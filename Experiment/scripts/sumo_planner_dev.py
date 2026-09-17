@@ -159,8 +159,15 @@ def main():
     for s in summary:
         print(f"  {s['init']}/{s['regime']}: term={s['termination']} safety={s['safety']} "
               f"steps={s['n_steps']}")
-    print(f"  intervention: candidate {intervention['candidate_unchanged']} -> "
-          f"{intervention['candidate_biased']} (action_changed={intervention['action_changed']})")
+    for iv in intervention:
+        print(f"  intervention intent={iv['intent']} bias={iv['bias_vt_vl']}: "
+              f"candidate {iv['candidate_unchanged']} -> {iv['candidate_biased']} "
+              f"(action_changed={iv['action_changed']}, max_cost_delta={iv['max_cost_delta']})")
+    # 附带把干预结果写入 jsonl 供交付
+    import json as _json
+    with open(ROOT / "results" / "sumo_planner_dev_intervention.jsonl", "w", encoding="utf-8") as f:
+        for iv in intervention:
+            f.write(_json.dumps(iv, ensure_ascii=False) + "\n")
 
 
 if __name__ == "__main__":
