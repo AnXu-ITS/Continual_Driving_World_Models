@@ -41,3 +41,27 @@ evidence.zip
 # Logs
 # =============================================================
 *.log
+
+# GitHub snapshot: local data/dependencies are retained on disk.
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/Experiment/runs/
+/Experiment/.research/experiment_only/plot_env/
+/Experiment/.research/experiment_only/mplconfig/
+/Experiment/.research/experiment_only/workflow_test_fixture/
+/Experiment/.research/experiment_only/queue.lock
+/process/**/rendered-pages/
+/process/**/downloads/
+/process/**/quarantine/
+/process/**/extracted_text/
+/process/**/text/
+/process/**/backup/
+/process/**/backups/
+/process/**/*.pdf
+# Execution logs are small audit evidence, unlike installed environment logs.
+!/Experiment/.research/experiment_only/*.log
+/process/**/*download_attempt.bin

@@ -1,0 +1,461 @@
+{
+  "scope": "local structural audit, not independent full reading of 134 papers",
+  "ledger_rows": 134,
+  "ledger_counts": {
+    "category": {
+      "D": 11,
+      "A": 10,
+      "B": 31,
+      "C": 82
+    },
+    "grade": {
+      "D": 13,
+      "A": 7,
+      "S": 3,
+      "B": 31,
+      "C": 80
+    },
+    "claim_tier": {
+      "T1": 21,
+      "T2": 83,
+      "T3": 30
+    },
+    "verification": {
+      "全文已读": 127,
+      "摘要级/全文不可得": 2,
+      "全文已读（含 Supplemental）": 1,
+      "全文已读（含 Appendix A/B/C）": 1,
+      "全文已读（正文+补充材料）": 1,
+      "摘要+部分章节": 1,
+      "全文不可得": 1
+    }
+  },
+  "library_rows": 6831,
+  "library_empty_abstract": 2520,
+  "library_high_score_empty_abstract": 54,
+  "library_pdf_files": 930,
+  "source_files": 134,
+  "notes_files": 134,
+  "evidence_checks": {
+    "missing_note": [],
+    "missing_source": [],
+    "legacy_text_cache_refs": 134,
+    "missing_field_names": [
+      {
+        "id": "A05",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C44",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C46",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C47",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C60",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C68",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C82",
+        "fields": "stage_sequence"
+      }
+    ]
+  },
+  "recoding_counts": {
+    "not_reported": 35,
+    "external_eval": 66,
+    "held_out": 39,
+    "independent_impl": 26,
+    "insufficient": 4,
+    "third_party": 1
+  },
+  "pdf_worklist": {
+    "matched_ids": 134,
+    "existing": 134,
+    "missing": [],
+    "valid_pdf_headers": 130,
+    "non_pdf_files": [
+      "A12",
+      "C78",
+      "C84",
+      "D07"
+    ]
+  },
+  "library_pdf_mapped": 880,
+  "library_duplicate_identifiers": {
+    "doi": [],
+    "arxiv_id": [
+      {
+        "identifier": "2009.13724",
+        "n": 2
+      }
+    ]
+  },
+  "search_log": {
+    "n_entries": 1645,
+    "entries_with_errors": 604,
+    "last_timestamp": "2026-09-14T19:29:26Z",
+    "sources": {
+      "openalex": 410,
+      "crossref": 410,
+      "semantic_scholar": 410,
+      "openreview": 410,
+      "rollup": 5
+    }
+  },
+  "source_quality": {
+    "control_character_files": [],
+    "unresolved_ref_files": [
+      {
+        "id": "B10",
+        "n": 2
+      }
+    ]
+  },
+  "library_score_counts": {
+    "5": 162,
+    "2": 4088,
+    "3": 2302,
+    "4": 279
+  },
+  "workbooks": {
+    "Survey_paper/Selected_Papers_Survey_v2.xlsx": {
+      "Sheet1": {
+        "rows": 137,
+        "columns": 6,
+        "first_rows": [
+          [
+            "filename",
+            "title",
+            "category",
+            "reason",
+            "Audit_Action",
+            "Audit_Notes"
+          ],
+          [
+            "2017_Bruce_one_shot_reinforcement_learning_for_robot_navigati_1711.10137.pdf",
+            "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+            "C",
+            "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria.",
+            "暂保留；补全文证据/迁移说明",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+          ]
+        ]
+      }
+    },
+    "process/Selected_Papers_Survey.xlsx": {
+      "Sheet1": {
+        "rows": 99,
+        "columns": 4,
+        "first_rows": [
+          [
+            "filename",
+            "title",
+            "category",
+            "reason"
+          ],
+          [
+            "2017_Bruce_one_shot_reinforcement_learning_for_robot_navigati_1711.10137.pdf",
+            "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+            "Category C",
+            "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria."
+          ]
+        ]
+      }
+    },
+    "process/TIV_WM_Literature_Coverage_Audit.xlsx": {
+      "审计总览": {
+        "rows": 20,
+        "columns": null,
+        "first_rows": [
+          [
+            "T-IV 持续驾驶世界模型｜文献覆盖审计",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "核验：2026-09-15  •  一篇 narrative survey  •  审计库覆盖，不评价未提供的正文稿",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      },
+      "补选建议": {
+        "rows": 39,
+        "columns": null,
+        "first_rows": [
+          [
+            "候选ID",
+            "优先级",
+            "库内位置",
+            "建议处理",
+            "建议分组",
+            "细分角色",
+            "论文规范题名",
+            "首发/出版日期文本",
+            "标识符",
+            "总库Excel行",
+            "建议章节",
+            "纳入理由",
+            "证据边界/不能宣称",
+            "核验深度",
+            "版本/发表状态",
+            "一手来源URL",
+            "关联版本ID"
+          ],
+          [
+            "ADD-01",
+            "P0",
+            "总库已有、未选",
+            "建议补选",
+            "A",
+            "车辆动力学预测组件",
+            "Locally Weighted Regression Pseudo-Rehearsal for Online Learning of Vehicle Dynamics",
+            "2019-05-13",
+            "1905.05162",
+            "817",
+            "IV/V",
+            "在线车辆模型、灾难性遗忘与伪回放直接相连；补足标题不含world model的车辆控制研究谱系。",
+            "是车辆动力学组件；仿真及1/5缩比车数据不能写成真实道路汽车持续闭环部署。",
+            "已核验原论文摘要/出版页面；全文待编码",
+            "预印本；正式版本待核验",
+            "https://arxiv.org/abs/1905.05162",
+            null
+          ]
+        ]
+      },
+      "已选库审计": {
+        "rows": 99,
+        "columns": null,
+        "first_rows": [
+          [
+            "原筛选Excel行",
+            "原文件名",
+            "原题名",
+            "原类别",
+            "原筛选理由",
+            "总库Excel行",
+            "规范arXiv ID",
+            "建议类别",
+            "建议处理",
+            "去重标记",
+            "审计说明",
+            "核验级别",
+            "来源URL"
+          ],
+          [
+            2,
+            "2017_Bruce_one_shot_reinforcement_learning_for_robot_navigati_1711.10137.pdf",
+            "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+            "C",
+            "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria.",
+            874,
+            "1711.10137",
+            "C",
+            "暂保留；补全文证据/迁移说明",
+            "未识别重复",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。",
+            "已核对两库元数据；未全文复筛",
+            "https://arxiv.org/abs/1711.10137"
+          ]
+        ]
+      },
+      "提案种子覆盖": {
+        "rows": 20,
+        "columns": null,
+        "first_rows": [
+          [
+            "提案编号",
+            "提案种子题名",
+            "规范ID",
+            "覆盖状态",
+            "筛选库Excel行",
+            "总库Excel行",
+            "来源URL",
+            "范围说明"
+          ],
+          [
+            "R02",
+            "World Models for Autonomous Driving: An Initial Survey",
+            "2403.02622",
+            "两库均未匹配",
+            null,
+            null,
+            "https://arxiv.org/abs/2403.02622",
+            "论文种子；不含期刊页面R01与讲座R20；命中不等于已全文阅读"
+          ]
+        ]
+      },
+      "主题覆盖": {
+        "rows": 9,
+        "columns": null,
+        "first_rows": [
+          [
+            "编号",
+            "叙述主题",
+            "提案/章节",
+            "现有锚点",
+            "本轮发现缺口",
+            "对应候选ID",
+            "综合判断",
+            "主张限制"
+          ],
+          [
+            "01",
+            "驾驶WM适应与失配归因",
+            "§7.1 / IV",
+            "AdaWM（72）；SAGE（74）；DynaDreamer（96，需细分）",
+            "有起点，但在线车辆模型和选择性更新谱系缺失",
+            "ADD-01、02、07、22",
+            "优先补强",
+            "车辆动力学组件与整体WM分层；零样本情境适应不等于持久学习。"
+          ]
+        ]
+      },
+      "总库索引": {
+        "rows": 898,
+        "columns": null,
+        "first_rows": [
+          [
+            "总库Excel行",
+            "原题名",
+            "原年份",
+            "规范arXiv ID",
+            "原DOI",
+            "元数据类型",
+            "筛选状态",
+            "原本地PDF路径"
+          ],
+          [
+            2,
+            "[Orphan File] 2019_Abu-Taieh_simulation_modelling_practice_and_theory.pdf",
+            null,
+            null,
+            null,
+            "Orphan占位",
+            "未选",
+            "library/pdf/2019_Abu-Taieh_simulation_modelling_practice_and_theory.pdf"
+          ]
+        ]
+      },
+      "检索说明": {
+        "rows": 21,
+        "columns": null,
+        "first_rows": [
+          [
+            "项目",
+            "内容",
+            "限制/解释"
+          ],
+          [
+            "核验日期",
+            "2026-09-15",
+            "此日期为本轮公开检索截止；正式投稿前需更新。"
+          ]
+        ]
+      }
+    }
+  },
+  "experiment_result": {
+    "keys": [
+      "config",
+      "orders",
+      "seeds"
+    ],
+    "config": {
+      "env": {
+        "name": "toy_ramp_merge",
+        "history_steps": 10,
+        "prediction_steps": 15,
+        "dt": 0.2,
+        "max_episode_steps": 150,
+        "regime_a": "yield",
+        "regime_b": "no_yield"
+      },
+      "model": {
+        "hidden": 32,
+        "obs_noise": 0.0,
+        "min_std": 0.05,
+        "share_ego_kinematics": true
+      },
+      "training": {
+        "seed": 0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "updates_per_phase": 60,
+        "current_replay_ratio": 1.0,
+        "seq_len": 25
+      },
+      "buffers": {
+        "capacity_bytes": 30000
+      },
+      "planner": {
+        "horizon": 15,
+        "n_candidates": 7,
+        "accel_set": [
+          -2.0,
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          2.0
+        ],
+        "cost_w_safety": 1.0,
+        "cost_w_comfort": 0.1,
+        "cost_w_goal": 0.5,
+        "violation_tailgate_m": 3.0,
+        "violation_merge_timeout": 60.0
+      },
+      "eval": {
+        "n_seeds": 5,
+        "orders": [
+          "ABA",
+          "BAB",
+          "AAA"
+        ],
+        "n_test_episodes_per_regime": 8,
+        "steps_per_phase": 400,
+        "stratify": [
+          "initial_gap",
+          "relative_speed",
+          "time_margin"
+        ],
+        "audit_repeats_per_candidate": 3,
+        "reproducibility_prefix": "same"
+      },
+      "identifiability": {
+        "train_ratio": 0.8,
+        "labeled_upper_bound_only": true,
+        "stratify_no_cue": true
+      }
+    },
+    "orders": [
+      "ABA"
+    ],
+    "seeds": [
+      "0",
+      "1"
+    ]
+  }
+}

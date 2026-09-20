@@ -2,11 +2,11 @@
 
 - 采集时保留 episode_id / step_id / obs / action / next_obs / terminated / truncated。
 - 只在同一 episode 内构造有效窗口；目标使用每条记录真实保存的 next_obs。
-- 不足长 episode 排除并记录覆盖率；先按 episode 划分集合，再在各集合内切窗口。
+- 不足长 episode 和尾部保留并用 valid mask 标记；先按 episode 划分集合，再在各集合内切窗口。
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, asdict
 from typing import Dict, List, Sequence, Tuple
 
 import numpy as np
@@ -16,7 +16,7 @@ from ..model.buffer import Segment
 
 @dataclass
 class Transition:
-    episode_id: int
+    episode_id: int | str
     step_id: int
     obs: np.ndarray
     action: float
@@ -29,17 +29,20 @@ class Transition:
 class CoverageReport:
     n_transitions: int
     n_episodes: int
-    n_episodes_usable: int      # 长度 >= seq_len+1 的 episode
-    n_episodes_excluded: int    # 不足长被排除
+    n_episodes_usable: int      # 至少含一个 transition 的 episode
+    n_episodes_excluded: int    # 空 episode 被排除
     n_windows: int
     n_terminated: int           # 内容性终止的 transition 数
     n_truncated: int
+    n_padded_windows: int = 0
+    n_valid_transitions_in_windows: int = 0
 
 
 def collect_transitions(env, regime: str, steps: int, rng: np.random.Generator,
                         max_episode_steps: int = 150,
                         episode_id_start: int = 0,
-                        init_sampler=None) -> List[Transition]:
+                        init_sampler=None, episode_namespace: str = "", record=None,
+                        n_episodes: int | None = None) -> List[Transition]:
     """按固定采集策略收集 transitions（保留 episode 身份与终止标志）。"""
     from ..env.toy_env import InitCondition, collection_policy
 
@@ -55,15 +58,24 @@ def collect_transitions(env, regime: str, steps: int, rng: np.random.Generator,
     transitions: List[Transition] = []
     collected = 0
     ep = episode_id_start
-    while collected < steps:
-        obs = env.reset(regime, init_sampler())
+    while (ep - episode_id_start < n_episodes) if n_episodes is not None else (collected < steps):
+        init = init_sampler()
+        obs = env.reset(regime, init)
+        ep_id = f"{episode_namespace}/{ep}" if episode_namespace else ep
+        if record is not None:
+            record("episodes_manifest", {"episode_id": ep_id, "regime": regime, "init": asdict(init)})
         for step_id in range(max_episode_steps):
             a = collection_policy(obs, rng)
             next_obs, done, info = env.step(a)
-            terminated = bool(info.get("merged") or info.get("collision") or info.get("tailgate"))
-            truncated = bool(info.get("timeout")) and not terminated
-            transitions.append(Transition(ep, step_id, obs.copy(), a,
+            terminated = bool(info.get("merged") or info.get("collision") or info.get("tailgate")
+                              or info.get("abnormal_removal") or info.get("normal_arrival"))
+            truncated = bool(info.get("timeout") or step_id == max_episode_steps - 1) and not terminated
+            transitions.append(Transition(ep_id, step_id, obs.copy(), a,
                                           next_obs.copy(), terminated, truncated))
+            if record is not None:
+                record("transitions", {"episode_id": ep_id, "regime": regime, "step_id": step_id,
+                       "obs": obs, "action_requested": a, "next_obs": next_obs,
+                       "terminated": terminated, "truncated": truncated, "info": info})
             collected += 1
             obs = next_obs
             if done:
@@ -101,25 +113,31 @@ def transitions_to_segments(transitions: Sequence[Transition], rng: np.random.Ge
     n_trunc = sum(1 for t in transitions if t.truncated)
     for ep in episodes:
         n = len(ep)
-        if n < T + 1:
+        if n == 0:
             n_excluded += 1
             continue
         n_usable += 1
-        # 非重叠窗口：start = 0, T, 2T, ...（每个窗口必须恰好 T+1 个 transition，不足的尾部丢弃）
+        # T transitions supply T+1 observations. Keep terminal tails with right padding.
         start = 0
-        while start + T + 1 <= n:
-            window = ep[start:start + T + 1]
+        while start < n:
+            window = ep[start:start + T]
             obs = np.empty((T + 1, window[0].obs.shape[0]), dtype=np.float64)
+            obs[:] = window[-1].next_obs
             obs[0] = window[0].obs
-            for i, tr in enumerate(window[:-1]):
+            for i, tr in enumerate(window):
                 obs[i + 1] = tr.next_obs          # 真实 next_obs，绝不跨 episode
-            act = np.array([[t.action] for t in window[:-1]], dtype=np.float32)
-            segs.append(Segment(obs=obs, act=act))
+            act = np.zeros((T, 1), dtype=np.float32)
+            act[:len(window), 0] = [t.action for t in window]
+            valid = np.arange(T) < len(window)
+            segs.append(Segment(obs=obs, act=act, valid=valid,
+                                episode_id=str(ep[0].episode_id), origin_step=start))
             start += T
     rep = CoverageReport(
         n_transitions=len(transitions), n_episodes=len(episodes),
         n_episodes_usable=n_usable, n_episodes_excluded=n_excluded,
         n_windows=len(segs), n_terminated=n_term, n_truncated=n_trunc,
+        n_padded_windows=sum(not s.valid.all() for s in segs),
+        n_valid_transitions_in_windows=sum(int(s.valid.sum()) for s in segs),
     )
     return segs, rep
 
@@ -127,8 +145,10 @@ def transitions_to_segments(transitions: Sequence[Transition], rng: np.random.Ge
 def episodes_to_segments(episodes: Sequence[List[Transition]], rng: np.random.Generator,
                          seq_len: int = 25) -> List[Segment]:
     """对一组 episode 做 episode 内切片（不跨 episode）。"""
-    flat = [t for ep in episodes for t in ep]
-    segs, _ = transitions_to_segments(flat, rng, seq_len)
+    segs = []
+    for episode in episodes:
+        part, _ = transitions_to_segments(episode, rng, seq_len)
+        segs.extend(part)
     return segs
 
 

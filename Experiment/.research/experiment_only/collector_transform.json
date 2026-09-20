@@ -1,0 +1,9 @@
+{
+  "frozen_source_sha256": "648a8dfc49678e22cf8de399621f9f1111ad2f80ac17440b0a36d97e55639c17",
+  "transformed_sha256": "a749f6a0cedf18e30858b88cf7f10d2aa093921534fb5ff9f0761dd33bd1f62c",
+  "numerical_prefix_ast_sha256": "67aa9b6be139193a05acb4758bd74d91bbbd3a26211e3084dc43d44f88c17de1",
+  "numerical_statements_preserved": true,
+  "io_route_only": "selected_run_path(u); logical spec and inference unchanged",
+  "removed": "prose result rendering and all Survey_paper mkdir/write calls; return evidence dict instead",
+  "frozen_source_file_modified": false
+}

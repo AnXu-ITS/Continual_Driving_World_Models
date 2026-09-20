@@ -19,14 +19,27 @@ import numpy as np
 class Segment:
     obs: np.ndarray    # (T+1, obs_dim)
     act: np.ndarray    # (T, act_dim)
+    valid: Optional[np.ndarray] = None
+    episode_id: str = ""
+    origin_step: int = 0
+
+    def __post_init__(self):
+        if self.valid is None:
+            self.valid = np.ones(len(self.act), dtype=np.bool_)
+        self.valid = np.asarray(self.valid, dtype=np.bool_)
+        if self.valid.shape != (len(self.act),) or len(self.obs) != len(self.act) + 1:
+            raise ValueError("Invalid segment shape")
+        if not self.valid.any() or np.any(np.diff(self.valid.astype(int)) > 0):
+            raise ValueError("Mask must be a nonempty valid prefix followed by padding")
 
     def nbytes(self) -> int:
-        return int(self.obs.nbytes) + int(self.act.nbytes)
+        return int(self.obs.nbytes) + int(self.act.nbytes) + int(self.valid.nbytes)
 
     def content_key(self) -> str:
         h = hashlib.sha256()
         h.update(np.ascontiguousarray(self.obs).tobytes())
         h.update(np.ascontiguousarray(self.act).tobytes())
+        h.update(self.valid.tobytes())
         return h.hexdigest()
 
 
@@ -101,6 +114,8 @@ class _BaseBuffer:
         return h.hexdigest()
 
     def _register(self, seg: Segment, phase: Optional[str]) -> str:
+        if seg.nbytes() > self.capacity_bytes:
+            raise ValueError("Replay budget cannot hold one segment including mask")
         self._n_seen += 1
         key = seg.content_key()
         self._seen_keys.add(key)
@@ -183,9 +198,12 @@ class ReservoirBuffer(_BaseBuffer):
         self._n_slots: Optional[int] = None
 
     def add(self, seg: Segment, phase: Optional[str] = None) -> None:
-        self._register(seg, phase)
         if self._n_slots is None:
-            self._n_slots = max(1, self.capacity_bytes // max(1, seg.nbytes()))
+            self._segment_bytes = seg.nbytes()
+            self._n_slots = self.capacity_bytes // seg.nbytes()
+        if seg.nbytes() != self._segment_bytes:
+            raise ValueError("Byte-budget reservoir requires equal-size segments")
+        self._register(seg, phase)
         n = self._n_seen
         if len(self.segments) < self._n_slots:
             self.segments.append(seg)
@@ -218,3 +236,8 @@ def to_batch(segs: List[Segment]) -> tuple[np.ndarray, np.ndarray]:
     obs = np.stack([s.obs for s in segs], axis=0)
     act = np.stack([s.act for s in segs], axis=0)
     return obs, act
+
+
+def to_masked_batch(segs: List[Segment]):
+    obs, act = to_batch(segs)
+    return obs, act, np.stack([s.valid for s in segs])

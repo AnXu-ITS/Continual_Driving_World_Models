@@ -1,4 +1,17 @@
 # 面向 T-IV 的研究提案
+
+> **2026-09-19 实施状态**：本提案保留设计沿革；实际研究采用 survey + 实验，并受[自主研究章程](Experiment/9TIV_Codex_Autonomous_Research_Charter.md)约束。独立 preformal 验证已通过，E1/E2 正式队列按 `charter_v1` 启动；[滚动计划](Experiment/.research/EXEC_PLAN.md)记录当前状态。[实验相关正文稿](Survey_paper/Continual_Update_Empirical_Sections.md)已形成，正式结果尚待冻结矩阵完成，不将下文历史“可选实验”解释为当前任务取消。
+
+> **2026-09-18 当前口径更新**：按作者要求采用 **survey + 受控驾驶实验**。下文 v2 的“可选案例”属于早期范围记录；当前实验计划以 `Experiment/1EXPERIMENT_PLAN.md` 为准，正式主比较尚未完成。文献当前登记见 `Survey_paper/Selected_Papers_Survey_v3.csv`。
+
+### 前作引用与贡献边界
+
+Xu 等的 *From Foresight to Reactive Traffic Worlds* 已按评价配置中的干预依赖关系区分回放约束、自车响应和交通反应，并将策略循环与交通尺度分开记录。[U01，PDF pp.2–5、19，DOI: 10.2139/ssrn.7383662；SSRN 预印本]
+
+本项目据此研究**经过持续更新后，这些预测、交互及决策相关能力能否保持**。证据单元应是指定更新阶段的模型配置；贡献来自持续更新对象、历史保持、资源限制和更新后再验证的综合，以及受控驾驶案例。前作的仿真分类作为明确引用的基础，不重复宣称为本项目的新分类，也不作为持续学习效果的原始实验依据。
+
+引用键 `Xu2026ReactiveTrafficWorlds`；[完整证据卡](evidence/U01.md)；[英文稿引用段落与版本说明](process/user_import/2026-09-18/SELF_CITATION_INTEGRATION.md)。
+
 ## 自动驾驶世界模型的持续学习：一篇问题驱动的叙述性综述
 
 **推荐英文题目：** *Continual Learning for World Models in Autonomous Driving: A Narrative Survey*  

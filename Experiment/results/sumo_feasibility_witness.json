@@ -1,0 +1,230 @@
+{
+  "rule": "rule_policy (state feedback, gap-based, no learned model)",
+  "lc_mode": 512,
+  "lc_safe_gap": 14.0,
+  "merged_witnesses": {
+    "A": [
+      "g14_rs-2_ms14",
+      "g16_rs-1_ms14"
+    ],
+    "B": []
+  },
+  "summary": [
+    {
+      "regime": "A",
+      "init": "g14_rs-2_ms14",
+      "termination": {
+        "merged": true,
+        "collision": false,
+        "tailgate": false,
+        "timeout": false
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 1,
+        "lc_requests": 1,
+        "lc_executed": 1
+      },
+      "n_steps": 145
+    },
+    {
+      "regime": "A",
+      "init": "g16_rs-1_ms14",
+      "termination": {
+        "merged": true,
+        "collision": false,
+        "tailgate": false,
+        "timeout": false
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 1,
+        "lc_requests": 1,
+        "lc_executed": 1
+      },
+      "n_steps": 147
+    },
+    {
+      "regime": "A",
+      "init": "g18_rs-1_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "A",
+      "init": "g20_rs0_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "A",
+      "init": "g22_rs-1_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "A",
+      "init": "g24_rs-2_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "B",
+      "init": "g14_rs-2_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "B",
+      "init": "g16_rs-1_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "B",
+      "init": "g18_rs-1_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "B",
+      "init": "g20_rs0_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "B",
+      "init": "g22_rs-1_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    },
+    {
+      "regime": "B",
+      "init": "g24_rs-2_ms14",
+      "termination": {
+        "merged": false,
+        "collision": false,
+        "tailgate": false,
+        "timeout": true
+      },
+      "safety": {
+        "collisions": 0,
+        "teleports_or_removals": 0,
+        "commands_constrained": 0,
+        "lc_requests": 0,
+        "lc_executed": 0
+      },
+      "n_steps": 150
+    }
+  ]
+}

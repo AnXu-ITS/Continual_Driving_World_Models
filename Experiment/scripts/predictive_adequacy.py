@@ -115,6 +115,11 @@ def main():
     tr, te = eps[:n_tr], eps[n_tr:]
     tr_segs = [(s, lab) for ep, lab in tr for s in episodes_to_segments([ep], rng, cfg.training.seq_len)]
     te_segs = [(s, lab) for ep, lab in te for s in episodes_to_segments([ep], rng, cfg.training.seq_len)]
+    # Legacy equal-length diagnostic: explicitly excludes padded tails; primary audit keeps them.
+    print("legacy_full_window_only: excluded train/test tails",
+          sum(not s.valid.all() for s, _ in tr_segs), sum(not s.valid.all() for s, _ in te_segs))
+    tr_segs = [(s, lab) for s, lab in tr_segs if s.valid.all()]
+    te_segs = [(s, lab) for s, lab in te_segs if s.valid.all()]
     te_only = [s for s, _ in te_segs]
     burn_in = min(cfg.env.history_steps, cfg.training.seq_len - 1)
     epochs = max(1, cfg.training.updates_per_phase // 20)

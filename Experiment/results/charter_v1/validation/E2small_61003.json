@@ -1,0 +1,366 @@
+{
+  "status": "PASS",
+  "unit_id": "E2small_61003",
+  "run_id": "formal_charter_v1_E2small_61003",
+  "verified_utc": "2026-09-19T08:05:59.763999+00:00",
+  "expected_cells": 24,
+  "frozen_validation": {
+    "status": "PASS",
+    "recomputed_checkpoint_regime_cells": 24,
+    "prediction_rows": 10032,
+    "closed_loop_episodes": 1440,
+    "paired_raw_ids_checked": true,
+    "shared_M0_and_frozen_hashes_checked": true,
+    "buffer_payload_bounds_checked": true,
+    "paired_analysis_recomputed": true,
+    "recovery_schedule_and_endpoints_checked": true,
+    "measured_resources_and_update_counts_checked": true,
+    "claim": "technical verification only, not formal scientific readiness"
+  },
+  "config_hash": "230606007fc0e31f567e1d19d346e65074d91ed1f506f3d338f4dceae33055b0",
+  "source_hash": "997fe9ba60200c66ffb3d3af1d447d4ff31cec4c40c2d8094c4f5bd4f85c540f",
+  "exact_method_order_checkpoint_matrix": true,
+  "all_prediction_and_closed_episode_counts": true,
+  "shared_closed_panel_hashes": {
+    "A": "285ce6efb488f601c6b956c0f529daf884af772c5f69a904c22be9e4b7dd9712",
+    "B": "7783c85c9ca9a82c772465841a30432e392097387d3608faef69ff59f747c4b0"
+  },
+  "cache_counts": {
+    "records": 1440,
+    "executed": 1200,
+    "reused": 240
+  },
+  "cached_outcomes_consistent": true,
+  "driving_failures_retained": true,
+  "coverage_no_omitted_transitions": true,
+  "full_checkpoint_state_verified": true,
+  "checkpoints": [
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\M0.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\M1.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\M2.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\return_u250.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\return_u500.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\return_u750.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\fifo\\return_u1000.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\M0.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\M1.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\M2.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\return_u250.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\return_u500.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\return_u750.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\ABA\\reservoir\\return_u1000.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\M0.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\M1.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\M2.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\return_u250.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\return_u500.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\return_u750.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\fifo\\return_u1000.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\M0.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\M1.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\M2.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\return_u250.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\return_u500.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\return_u750.pt",
+    "runs\\formal_charter_v1_E2small_61003\\checkpoints\\61003\\BAB\\reservoir\\return_u1000.pt"
+  ],
+  "ranking_available_counts": {
+    "('ABA', 'fifo')": 6,
+    "('ABA', 'reservoir')": 6,
+    "('BAB', 'fifo')": 6,
+    "('BAB', 'reservoir')": 6
+  },
+  "ranking_requested_per_arm_order": 6,
+  "artifact_index": [
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/analysis/paired_effects.json",
+      "bytes": 11368,
+      "sha256": "54ca4f639acdaa4f0f076a3976d792973f4b8e2c9134f50cd94348b0dcc18a7f"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/buffer_audit.jsonl",
+      "bytes": 17792,
+      "sha256": "dd13340c5dab2a1b397f657fec9915206def502b6785c82107782e0b0f3e640f"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/candidate_branches.jsonl",
+      "bytes": 43570,
+      "sha256": "d9b3c49e41a5034acf7a4fd038c576714e6cedb83ea42640ce00ec097fa340c1"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/candidate_manifest.json",
+      "bytes": 11725,
+      "sha256": "dc123f7593e835662dd656e3e3c753e45d13e4927aaa72ae3779d074d42b8138"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/M0.pt",
+      "bytes": 830741,
+      "sha256": "48d901b4c0d93c3da9acb4ef9b13fa6d9b149fb8f87c5b451abc4fe896cffb6d"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/M1.pt",
+      "bytes": 895509,
+      "sha256": "e539fb1ea63caa862f0138726b5e326b0d095be03e9d75ec83f2505ff930da86"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/M2.pt",
+      "bytes": 962197,
+      "sha256": "8989b7fec51977107fa118a4a5a760b1a230e6f51587693fb80a978509001bac"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/return_u1000.pt",
+      "bytes": 962197,
+      "sha256": "3bbb2e12f5cfc0204599b61b5db88bf8761316d1a8f0edb26c2e46febed1b7cd"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/return_u250.pt",
+      "bytes": 962197,
+      "sha256": "2efb991534f70dabfcd7e76b4b0aafade7efdccba79b7130fe3dc6efc2c229cb"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/return_u500.pt",
+      "bytes": 962197,
+      "sha256": "c87033b2cdaec50de86ea41019a6c474764b0e75e1839174190a389cde54e7af"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/fifo/return_u750.pt",
+      "bytes": 962197,
+      "sha256": "bfecd3fb5a2f8c4e3f2b92bc6919512b0fab7415783763b74a2b156d7ef84ee4"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/M0.pt",
+      "bytes": 833621,
+      "sha256": "9aa5770232618af54f17cd2d758f30cf24f92d11ce78f034413e5354dbdb2de5"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/M1.pt",
+      "bytes": 895253,
+      "sha256": "50eaf4327855653e145cbdba4d7d1f536a3ea6dc8cb94339ad415a2d3e6d5dc2"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/M2.pt",
+      "bytes": 966741,
+      "sha256": "ad29d3d2b0beb13e6a9dff17a440b7eec25e017a70c0ea669a1356fb0fe99c39"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/return_u1000.pt",
+      "bytes": 966805,
+      "sha256": "4944f8273d2a8415a4d430627054ff3722f22e3aa95988403bbb00de5c2c0e80"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/return_u250.pt",
+      "bytes": 966741,
+      "sha256": "3b5d6657b758a12774ab562dd3d6552bf88023d018c4e8fc26222dfbe2b75558"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/return_u500.pt",
+      "bytes": 966805,
+      "sha256": "d7616c7f91ecda22643b5a750f252fe31d4e39c280e360a409dac2e98c8d7544"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/ABA/reservoir/return_u750.pt",
+      "bytes": 966805,
+      "sha256": "c32a9011a096cccbc5ffde94d6cf3c1d36459a0683165277398f6ff1c88d3e17"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/M0.pt",
+      "bytes": 824277,
+      "sha256": "0829d0f6ae0495ac3ba8f2159adecbf3770f86398781e034140e600ac7aeabf4"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/M1.pt",
+      "bytes": 890773,
+      "sha256": "10b0816e4b3dbb88b95807c54560ce7401fb491793daae47d70a1e7ddb6acb21"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/M2.pt",
+      "bytes": 955541,
+      "sha256": "c45cee9d9e33e3609c29d0c5461ae75b123d96ccc77c4e4a81d16f153ea1e4e1"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/return_u1000.pt",
+      "bytes": 955541,
+      "sha256": "dcd2560c983393d362ad47ad6cc6308f80638ba263ff12c1b3aff7b6b972e1a3"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/return_u250.pt",
+      "bytes": 955541,
+      "sha256": "c704b8e461459c498ad237c118f03f129c8de49b8f18ea16f8490f93591c2c95"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/return_u500.pt",
+      "bytes": 955541,
+      "sha256": "41d4a62ae55c3f830e37cbad023b8f72c2e438e230e4a24c267971868a8f570d"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/fifo/return_u750.pt",
+      "bytes": 955541,
+      "sha256": "24557c9b42bd699cb8ead9e020f509530b30128489411361b854329d720fa53f"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/M0.pt",
+      "bytes": 826709,
+      "sha256": "5756bd94e465354ce6f11db5a157a7f4b9027d6c744ae3ac9f1cca6dc2c7e24e"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/M1.pt",
+      "bytes": 896661,
+      "sha256": "840d6bee16eae43e5cfe6a1e61d55d3662aa3b6e928b067abfe5b1f4c1da418a"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/M2.pt",
+      "bytes": 957525,
+      "sha256": "de249db7a45af88809ee7ea0a4bf8dfe10f029aa1139a5504b97f18e63505a29"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/return_u1000.pt",
+      "bytes": 957525,
+      "sha256": "1f99c563eddb483c96e9caa8240b5cf17b8d2fb9e94a6a6f17098bdcd82a954a"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/return_u250.pt",
+      "bytes": 957525,
+      "sha256": "2f57af250714c4e16554a6c4ddb028a6bae260eb72200f2a474e02e4593b8028"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/return_u500.pt",
+      "bytes": 957525,
+      "sha256": "4d9a95991ecf28786b73980c49b79a2429de9c6ea8e1275c2155bd4ff290f2ee"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/checkpoints/61003/BAB/reservoir/return_u750.pt",
+      "bytes": 957525,
+      "sha256": "299c866678f39defa82ce587629685c6a8710aea35fdd6c14993684e673fd85c"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/closed_loop_episodes.jsonl",
+      "bytes": 3694092,
+      "sha256": "41eed6a2838d269a3ad72b29a1f2199a4247a02da68629a003fdc7a05a6e6c8b"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/closed_loop_steps.jsonl",
+      "bytes": 114905051,
+      "sha256": "994e31c29185c7cb490ac2988099b862ecf88a811c1d4662b71015117ea5a262"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/costs.jsonl",
+      "bytes": 3238,
+      "sha256": "5314be42629b4bf05be0dfedab9f2aab444c56dbee134e264443a6ad8892bd1e"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/coverage.jsonl",
+      "bytes": 3004,
+      "sha256": "4f3fcf261cf161ae70ad0ee0f1dbac0760a61f045841db9de5cb06b419cd4a18"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/episodes_manifest.jsonl",
+      "bytes": 842213,
+      "sha256": "1ca719cad0f72310c1ac56a845df375c2ad2b1db979e0784aa1ccb5a2a748aca"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/evaluation_resources.jsonl",
+      "bytes": 8027,
+      "sha256": "bd7d92ffc3df0ecd1511b0f6222df0e0c36a042d742e4e3064f82a107565001b"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/experiment_results.json",
+      "bytes": 65597,
+      "sha256": "5e74d548a74b155a3650a123541dce4808b252ba2cdf81e438430307917ef7c7"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/metric_implementation.json",
+      "bytes": 398,
+      "sha256": "29ff74a1a9b4628c888eedaf61ae8f0f4ed0a5f9d517f5ae388b5edaa2fb76f8"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/partial/61003_ABA_fifo.json",
+      "bytes": 9465,
+      "sha256": "c14d2ed7b26ea7cbe9dd12abf66ff8242d29e089091051d06cdfe6216ce40822"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/partial/61003_ABA_reservoir.json",
+      "bytes": 10003,
+      "sha256": "05e6d7c6c7960b2d28205d10a535847be10898f1916f76f85530ef303d22819d"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/partial/61003_BAB_fifo.json",
+      "bytes": 9483,
+      "sha256": "619ced53bdf0bf8916efb7fb45506f86da9263716128a7889b92fd1104592404"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/partial/61003_BAB_reservoir.json",
+      "bytes": 9992,
+      "sha256": "89bb39514f3fb7b1b156f18c38848ffbb9e41b86bbc9671c87d579250f33119b"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/predictive_episode_nll.jsonl",
+      "bytes": 644692,
+      "sha256": "3008563bad4ce1c7b1c9915cf198961dbbebd63834660f49fe761b0b7a0a020e"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/predictive_origins.jsonl",
+      "bytes": 8831329,
+      "sha256": "f70e8fd3d8c7bec0614e803cbfd016103f67db16c49fc73f8c380543855d1e12"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/protocol_resolved.json",
+      "bytes": 3841,
+      "sha256": "a83250074553aa80a22dd2cdedd1a661272e860bcb3928780991e5443fa2472b"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/provenance.json",
+      "bytes": 6797,
+      "sha256": "49058a84b32927483fe34e4c6089b4fb8035ca24540816fd53190be7b557f518"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/recovery_origins.jsonl",
+      "bytes": 6464831,
+      "sha256": "df2a6f10f7700d03699e18375e9fc9ea08922171e2f342c735c561336ab539ab"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/source_snapshot.zip",
+      "bytes": 116934,
+      "sha256": "a9ec3736b158b224e822c527861188b4484e660e65f60f26fdc86bb1be5bc9d8"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/status.json",
+      "bytes": 79,
+      "sha256": "5b32ca0be4950522729cb243dd65f7e47cd9d9c2d6892dcd69cba10330061f90"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/storage_resources.json",
+      "bytes": 397,
+      "sha256": "125fd4f2e0f92a08e9ef658dba56786f9552e60845f158946c7768ea0eeec126"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/training_data/61003_ABA.pt",
+      "bytes": 7054688,
+      "sha256": "7026d9f6ebcfe83fd69642aa992cbbb78fc8bc2eb10ed17ab1c4cde2d018b892"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/training_data/61003_BAB.pt",
+      "bytes": 6723552,
+      "sha256": "744cb9862406a8a433353deb11edd2441b0db68a334f656bcdc13cd7a7705e63"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/training_resources.jsonl",
+      "bytes": 9615,
+      "sha256": "f1fce03f4845e5aab712e6d7adaa1a285a09e8dac748feb5a1c643f359d1d036"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/transitions.jsonl",
+      "bytes": 134250729,
+      "sha256": "828568f73d30ebfe49b0a6137ae46fdd3559a1613fceacc79f7fe3ef6a4dd496"
+    },
+    {
+      "path": "runs/formal_charter_v1_E2small_61003/validation.json",
+      "bytes": 480,
+      "sha256": "8bd54467bf04da8aef47aed9f87910b8663cc57c549daa70c6a7fbd9779d8b2b"
+    }
+  ],
+  "protected_manuscripts_unchanged": true,
+  "prediction_panel_data_hashes": {
+    "A": "6fcf1fbf470facc406a1bac14804c4f9cd4bfe65eb08bb59a0ba736e25ae943c",
+    "B": "dd9af882265eac9ff076c9f74f358dd0047cb9310521144ce9909e9cdc81b3ce"
+  }
+}

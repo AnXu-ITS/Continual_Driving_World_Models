@@ -18,6 +18,8 @@ class EnvConfig:
     max_episode_steps: int = 150
     regime_a: str = "yield"
     regime_b: str = "no_yield"
+    lead_gap: float = 32.0
+    lane_change_mode: int = 256
 
 
 @dataclass
@@ -36,6 +38,7 @@ class TrainingConfig:
     updates_per_phase: int = 2000
     current_replay_ratio: float = 1.0
     seq_len: int = 25
+    recovery_interval: int = 250
 
 
 @dataclass
@@ -60,12 +63,17 @@ class PlannerConfig:
 @dataclass
 class EvalConfig:
     n_seeds: int = 5
+    seeds: list = field(default_factory=list)
     orders: list = field(default_factory=lambda: ["ABA", "BAB", "AAA"])
     n_test_episodes_per_regime: int = 150
     steps_per_phase: int = 20000
     stratify: list = field(default_factory=lambda: ["initial_gap", "relative_speed", "time_margin"])
     audit_repeats_per_candidate: int = 10
     reproducibility_prefix: str = "same"
+    n_decision_states: int = 60
+    n_prediction_episodes_per_regime: int = 150
+    prediction_origin_stride: int = 15
+    arms: list = field(default_factory=lambda: ["frozen", "sequential", "fifo", "reservoir"])
 
 
 @dataclass
@@ -113,13 +121,13 @@ def _merge(cfg: Config, data: dict) -> Config:
     import typing
     for section, values in data.items():
         if not hasattr(cfg, section) or not isinstance(values, dict):
-            continue
+            raise ValueError(f"Unknown or invalid config section: {section}")
         sub = getattr(cfg, section)
         # get_type_hints 会把 `from __future__ import annotations` 的字符串注解解析为真实类型
         field_types = typing.get_type_hints(sub)
         for k, v in values.items():
             if not hasattr(sub, k):
-                continue
+                raise ValueError(f"Unknown config field: {section}.{k}")
             setattr(sub, k, _coerce(field_types.get(k), v))
     return cfg
 
@@ -133,7 +141,9 @@ def _coerce(ftype, v):
     if origin is list:
         return list(v)
     if ftype is bool:
-        return bool(v)
+        if not isinstance(v, bool):
+            raise ValueError("Boolean configuration values must be JSON/YAML booleans")
+        return v
     if ftype is int:
         return int(float(v)) if isinstance(v, str) else int(v)
     if ftype is float:

@@ -1,5 +1,9 @@
 # 单一受控实验：循环交互变化下，预测保持是否对应驾驶决策保持？
 
+> **当前状态（2026-09-19）**：配对统计、恢复快照、资源计量和独立 preformal 验证已完成；新协议 `charter_v1` 已通过可执行验收并启动 E1/E2 正式队列。**运行中不等于结果已完成**。请先读 [实时状态](.research/STATE.json)、[滚动计划](.research/EXEC_PLAN.md)及[冻结协议](config/charter_v1/analysis_spec.json)。9 月18 日早期审查、下文旧演示和旧快速开始命令均为历史材料，不作为重新开工入口，也不作为正式结果。
+
+**最新工作流：EXPERIMENTS_ONLY。** 论文写作与自动镜像已撤销，参见 [WORKFLOW_CONTROL](.research/WORKFLOW_CONTROL.json) 和[最新用户指令](TIV_Codex_Experiment_Only_Stop_Before_Writing.md)。确认实际进程及创建时间，只有受控调度器已停止时，才使用 `python .research/experiment_only/run_experiments_only.py` 恢复；不重复启动健康实验。旧 `scripts/run_charter_batch.py` 和 `scripts/collect_charter_results.py` 保留为冻结来源，不再作为运行入口。受控队列完成技术验收后进入 `WAITING_FOR_USER_OPTIMIZATION`，不会生成或继续论文。正式科学源码和配置保持原哈希。
+
 narrative survey《Continual Learning for World Models in Autonomous Driving》的受控实证案例（G2 检验）。
 
 > **主问题**：同一动作条件驾驶世界模型连续更新后，旧情境预测损失更低，是否也对应更正确地选择并线动作？
@@ -12,7 +16,7 @@ pip install -r requirements.txt        # numpy, torch（可选 PyYAML、SUMO/tra
 python scripts/check_reproducibility.py   # §9.2 可复现性 gate
 python scripts/run_identifiability.py     # §7.5 可辨识性前置 gate
 python scripts/run_pipeline.py            # 完整管线（step1→identifiability→主比较→排序诊断）
-python scripts/run_full_experiment.py --seeds 3 --orders ABA,BAB  # 多种子×多顺序演示规模主比较（toy env）
+python scripts/run_full_experiment.py --env toy --seeds 3 --orders ABA,BAB  # 开发规模；输出路径问题见审查
 python scripts/run_full_experiment.py --env sumo --seeds 2 --orders ABA,BAB  # SUMO 场景主比较（需 SUMO 1.18+）
 python scripts/make_figures.py --env toy    # 由 results/experiment_results.json 生成论文用图
 python scripts/make_figures.py --env sumo   # 由 results/experiment_results_sumo.json 生成 SUMO 用图
@@ -22,7 +26,7 @@ python -m pytest tests/ -q                # 冒烟测试
 
 ## 目录
 
-- `EXPERIMENT_PLAN.md` —— 设计文档（§7–§9 落地）。
+- [`1EXPERIMENT_PLAN.md`](1EXPERIMENT_PLAN.md) —— 初始设计文档（主预测指标已在后续登记中修订）。
 - `config/default.yaml` —— 起始开发参数（§7.4）；正式主比较前须冻结为 `config/frozen.json`。
 - `src/env/toy_env.py` —— 确定性对象状态匝道并线（A/B 情境响应）。
 - `src/env/sumo_scenario.py` —— SUMO + TraCI 反应式匝道并线（加速车道+换道，§9 安全层/反事实/replay-to-branch，本机 SUMO 1.27.1 实测通过）。

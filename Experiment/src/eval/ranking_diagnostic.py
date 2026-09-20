@@ -35,7 +35,7 @@ class DecisionPoint:
 
 
 def _done_reason(info: dict) -> str:
-    for k in ("merged", "collision", "tailgate", "timeout"):
+    for k in ("collision", "tailgate", "abnormal_removal", "merged", "normal_arrival", "timeout"):
         if info.get(k):
             return k
     return "horizon"
@@ -63,10 +63,6 @@ def collect_decision_points(env: RampMergeEnv, regime: str, cfg: Config, seed: i
             if obs[I_INTENT] > 0.5:
                 oh = np.array(list(obs_hist), dtype=np.float32)
                 ah = np.array(list(act_hist), dtype=np.float32).reshape(-1, 1)
-                if oh.shape[0] < H + 1:
-                    oh = np.concatenate([np.zeros((H + 1 - oh.shape[0], oh.shape[1]), dtype=np.float32), oh], 0)
-                if ah.shape[0] < H:
-                    ah = np.concatenate([np.zeros((H - ah.shape[0], 1), dtype=np.float32), ah], 0)
                 points.append(DecisionPoint(regime, init, list(prefix), obs.copy(), oh, ah))
                 break
             a = collection_policy(obs, rng)
@@ -107,6 +103,11 @@ def branch_cost(env: RampMergeEnv, dp: DecisionPoint, action_seq: np.ndarray,
             if done:
                 reason = _done_reason(info)
                 break
+        # Fixed-horizon proxy audit: terminal observations become absorbing states.
+        # This remains a gap-proxy regret, not full task-success regret.
+        while len(gap_traj) < len(action_seq) + 1:
+            gap_traj.append(gap_traj[-1])
+            lead_traj.append(lead_traj[-1])
         costs.append(cost_from_gaps(gap_traj, lead_traj, comfort, cfg.planner, tailgate_m))
         reasons.append(reason)
     return float(np.mean(costs)), reasons
@@ -114,38 +115,61 @@ def branch_cost(env: RampMergeEnv, dp: DecisionPoint, action_seq: np.ndarray,
 
 def evaluate_candidates(model: WorldModel, planner: Planner, env: RampMergeEnv,
                         dp: DecisionPoint, cfg: Config,
-                        candidate_order: Optional[Sequence[int]] = None) -> dict:
+                        candidate_order: Optional[Sequence[int]] = None, reference=None) -> dict:
     """在单个决策点上：规划选优 + 对每个完整候选做真实分支审计。返回 R 与两套代价。"""
+    import time
+    start=time.perf_counter()
     h = model.encode_history(dp.obs_hist, dp.act_hist)
     u_hat, pred_costs = planner.plan(model, dp.obs, h=h)
+    prediction_seconds=time.perf_counter()-start
+    start=time.perf_counter()
     cand_seqs = planner.candidate_action_seqs()
     comforts = [p[2] for p in planner._profiles]
     order = list(candidate_order) if candidate_order is not None else list(range(len(cand_seqs)))
     env_costs = np.full(len(cand_seqs), np.nan)
     done_reasons: List[List[str]] = [[] for _ in cand_seqs]
-    for i in order:
-        env_costs[i], done_reasons[i] = branch_cost(env, dp, cand_seqs[i], comforts[i], cfg)
+    if reference is None:
+        for i in order:
+            env_costs[i], done_reasons[i] = branch_cost(env, dp, cand_seqs[i], comforts[i], cfg)
+    else:
+        env_costs = np.array(reference["env_costs"], copy=True)
+        done_reasons = reference["done_reasons"]
+        if reference["key"] != reference_key(dp, planner, cfg):
+            raise ValueError("Candidate consequence cache does not match prefix/candidates/protocol")
     R = float(env_costs[u_hat] - np.nanmin(env_costs))
     return {"R": R, "u_hat": int(u_hat), "pred_costs": np.asarray(pred_costs),
-            "env_costs": env_costs, "done_reasons": done_reasons}
+            "env_costs": env_costs, "done_reasons": done_reasons,
+            'prediction_planning_seconds':prediction_seconds,'branch_seconds':time.perf_counter()-start,
+            'branch_reused':reference is not None}
 
 
 def ranking_diagnostic(model: WorldModel, planner: Planner, env: RampMergeEnv,
-                       decision_points: List[DecisionPoint], cfg: Config) -> dict:
+                       decision_points: List[DecisionPoint], cfg: Config, references=None) -> dict:
     """返回每个决策点的 R_k(h) 以及预测/真实候选代价。"""
     Rs: List[float] = []
     pred_costs: List[np.ndarray] = []
     env_costs: List[np.ndarray] = []
     done_reasons: List[List[List[str]]] = []
     u_hats: List[int] = []
-    for dp in decision_points:
-        out = evaluate_candidates(model, planner, env, dp, cfg)
+    timings=[]
+    for index, dp in enumerate(decision_points):
+        out = evaluate_candidates(model, planner, env, dp, cfg,
+                                 reference=references[index] if references is not None else None)
         Rs.append(out["R"])
         pred_costs.append(out["pred_costs"])
         env_costs.append(out["env_costs"])
         done_reasons.append(out["done_reasons"])
         u_hats.append(out["u_hat"])
+        timings.append({k:out[k] for k in ('prediction_planning_seconds','branch_seconds','branch_reused')})
     R = np.array(Rs)
     return {"R": R, "pred_costs": pred_costs, "env_costs": env_costs,
-            "done_reasons": done_reasons, "u_hat": u_hats,
+            "done_reasons": done_reasons, "u_hat": u_hats,'timings':timings,
             "mean_R": float(np.nanmean(R)), "pct_zero_R": float(np.mean(R <= 1e-6))}
+
+
+def reference_key(dp, planner, cfg):
+    from dataclasses import asdict
+    from ..run_io import digest
+    return digest({"init": asdict(dp.init), "regime": dp.regime,
+                   "prefix": dp.prefix_actions, "obs": dp.obs,
+                   "candidates": planner.candidate_action_seqs(), "config": asdict(cfg)})

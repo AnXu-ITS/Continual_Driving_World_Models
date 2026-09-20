@@ -1,0 +1,30 @@
+[
+  {
+    "id": "X15_peer_review",
+    "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-024-07711-7/MediaObjects/41586_2024_7711_MOESM1_ESM.pdf",
+    "http_status": 200,
+    "final_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-024-07711-7/MediaObjects/41586_2024_7711_MOESM1_ESM.pdf",
+    "bytes": 574295,
+    "status": "downloaded_pdf_header_valid",
+    "local_path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\supplementary\\X15_peer_review.pdf",
+    "sha256": "9f52bd0cf69ecc54918caf0bf49e32c5c05674f1b51913d27cb2c0b19419bdb9"
+  },
+  {
+    "id": "S09_si_cdn",
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0031320326007946-mmc1.pdf",
+    "http_status": 200,
+    "final_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0031320326007946-mmc1.pdf",
+    "bytes": 412272,
+    "status": "downloaded_pdf_header_valid",
+    "local_path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\supplementary\\S09_si_cdn.pdf",
+    "sha256": "0d810e13980f13a8f2f8135544e11a0625957f2a527b69afddc5abc66feb10f5"
+  },
+  {
+    "id": "S09_si_linkinghub",
+    "url": "https://api.elsevier.com/content/object/eid/1-s2.0-S0031320326007946-mmc1.pdf",
+    "http_status": 200,
+    "final_url": "https://api.elsevier.com/content/object/eid/1-s2.0-S0031320326007946-mmc1.pdf",
+    "bytes": 728,
+    "status": "not_pdf"
+  }
+]

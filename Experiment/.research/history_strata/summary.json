@@ -1,0 +1,13 @@
+{
+  "source": "runs\\dev_history_ambiguity_20260918",
+  "input_sha256": "d6eb8484ffb86d58c0475c50b22d82cc26931c4683ba2b8b602c40a6fa6e1a17",
+  "counts": {
+    "unpaired_or_insufficient": 774,
+    "matched_history": 160,
+    "diverged_history": 702
+  },
+  "tolerance": 1e-06,
+  "history_required": 10,
+  "primary_exclusions": 0,
+  "scope": "independent development diagnostic; overlapping origins not independent n; future outcome never input"
+}

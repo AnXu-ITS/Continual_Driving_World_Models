@@ -32,14 +32,34 @@ class _BiasedModel:
     def __init__(self, model, bias):
         self._m = model; self._bias = bias
 
-    def rollout(self, obs0, actions, h0=None):
-        traj = self._m.rollout(obs0, actions, h0=h0).copy()
-        traj[..., 4] += self._bias[0]
-        traj[..., 6] += self._bias[1]
-        return traj
-
     def encode_history(self, *a, **k):
         return self._m.encode_history(*a, **k)
+
+    def rollout(self, obs0, actions, h0=None):
+        import torch
+        m = self._m
+        m.eval()
+        obs = np.asarray(obs0, dtype=np.float32)
+        act = np.asarray(actions, dtype=np.float32)
+        squeeze = obs.ndim == 1
+        if squeeze:
+            obs = obs[None]; act = act[None]
+        B = obs.shape[0]
+        h = torch.zeros(B, m.hidden) if h0 is None else h0.to(torch.float32).expand(B, -1).contiguous().clone()
+        obs_t = torch.as_tensor(obs); act_t = torch.as_tensor(act)
+        preds = [obs]
+        for t in range(act_t.shape[1]):
+            h, mean_n, logstd = m.forward(h, obs_t, act_t[:, t])
+            mean_raw = m._denorm(mean_n).clone()
+            mean_raw[:, 4] += self._bias[0]   # v_trail
+            mean_raw[:, 6] += self._bias[1]   # v_lead
+            if m.ego_kinematic:
+                mean_raw = m._apply_kinematics(obs_t, mean_raw, act_t[:, t])
+            mean_raw = m._apply_flags(obs_t, mean_raw)
+            obs_t = mean_raw
+            preds.append(obs_t.detach().cpu().numpy())
+        out = np.stack(preds, axis=1)
+        return out[0] if squeeze else out
 
 
 def main():

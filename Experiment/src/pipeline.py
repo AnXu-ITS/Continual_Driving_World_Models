@@ -15,7 +15,7 @@ from .model.world_model import WorldModel, conditional_nll
 from .model.planner import Planner
 from .training.trainer import collect_phase
 from .training.identifiability import run_identifiability
-from .model.buffer import to_batch
+from .model.buffer import to_masked_batch
 
 
 def step1_min_validation(env: RampMergeEnv, cfg: Config) -> dict:
@@ -28,17 +28,17 @@ def step1_min_validation(env: RampMergeEnv, cfg: Config) -> dict:
     burn_in = min(cfg.env.history_steps, cfg.training.seq_len - 1)
 
     def loss_on(subset):
-        obs, act = to_batch(subset)
+        obs, act, mask = to_masked_batch(subset)
         return conditional_nll(model, torch.as_tensor(obs, dtype=torch.float32),
-                               torch.as_tensor(act, dtype=torch.float32), burn_in=burn_in).item()
+                               torch.as_tensor(act, dtype=torch.float32), burn_in=burn_in, valid_mask=mask).item()
 
     loss0 = loss_on(segs[:8])
     opt = torch.optim.Adam(model.parameters(), lr=cfg.training.lr)
     for _ in range(50):
         idx = rng.integers(0, len(segs), size=16)
-        obs, act = to_batch([segs[i] for i in idx])
+        obs, act, mask = to_masked_batch([segs[i] for i in idx])
         loss = conditional_nll(model, torch.as_tensor(obs, dtype=torch.float32),
-                               torch.as_tensor(act, dtype=torch.float32), burn_in=burn_in)
+                               torch.as_tensor(act, dtype=torch.float32), burn_in=burn_in, valid_mask=mask)
         opt.zero_grad(); loss.backward(); opt.step()
     loss1 = loss_on(segs[:8])
 
@@ -58,7 +58,11 @@ def run_pipeline(cfg: Config | None = None, seed: int = 0) -> dict:
     ident = run_identifiability(env, cfg, seed)
     # 开发冻结：把默认配置落盘（正式运行必须用该冻结版本，不再按测试结果改）
     exp_dir = Path(__file__).resolve().parents[1]
-    cfg.freeze(exp_dir / "config" / "frozen.json")
+    # Diagnostic execution must never rewrite the formal protocol.
+    from datetime import datetime, timezone
+    out = exp_dir / "runs" / ("legacy_pipeline_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%f"))
+    out.mkdir(parents=True, exist_ok=False)
+    cfg.freeze(out / "development_config.json")
 
     return {"step1": s1, "identifiability": ident,
             "note": "主比较请运行 scripts/run_full_experiment.py --env toy|sumo [--formal]"}

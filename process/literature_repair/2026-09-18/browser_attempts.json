@@ -1,0 +1,36 @@
+[
+  {
+    "id": "A12",
+    "route": "SciOpen landing -> PDF viewer -> public signed CDN",
+    "result": "verified_pdf",
+    "note": "HTTP viewer is HTML; extracted public media href and validated real PDF"
+  },
+  {
+    "id": "S03",
+    "route": "SSRN landing -> Download This Paper / Open PDF in Browser",
+    "result": "no_verified_local_pdf",
+    "note": "Automatic waiting resolved landing challenge; downloadMedia/click did not yield a verified local file"
+  },
+  {
+    "id": "C84",
+    "route": "ScienceDirect article in sidebar",
+    "result": "publisher_verification"
+  },
+  {
+    "id": "D07",
+    "route": "TechRxiv DOI -> article -> PDF",
+    "result": "blank_pdf_route_no_verified_file"
+  },
+  {
+    "id": "S02",
+    "route": "IEEE Xplore -> PDF",
+    "result": "institution_or_member_login_required"
+  },
+  {
+    "id": "A12",
+    "component": "SI",
+    "route": "ETSD DOI -> Download ZIP",
+    "result": "account_login_required",
+    "bytes_label": "8.09 MB"
+  }
+]

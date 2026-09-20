@@ -1,0 +1,186 @@
+{
+  "pdf_validation": [
+    {
+      "id": "C84",
+      "pages": 13,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "D07",
+      "pages": 21,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "S02",
+      "pages": 7,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "S03",
+      "pages": 12,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "S09",
+      "pages": 13,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "X11",
+      "pages": 15,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "X15",
+      "pages": 26,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "U01",
+      "pages": 24,
+      "hash_ok": true,
+      "source_moved": true,
+      "page_count_ok": true
+    },
+    {
+      "id": "S09_si_cdn.pdf",
+      "pages": 5,
+      "sha256": "0d810e13980f13a8f2f8135544e11a0625957f2a527b69afddc5abc66feb10f5",
+      "valid": true
+    },
+    {
+      "id": "X15_peer_review.pdf",
+      "pages": 40,
+      "sha256": "9f52bd0cf69ecc54918caf0bf49e32c5c05674f1b51913d27cb2c0b19419bdb9",
+      "valid": true
+    }
+  ],
+  "library_rows": 6853,
+  "project_registry_rows": 159,
+  "registry_pdf_paths_header_valid": 159,
+  "claim_rows": 44,
+  "core_rows": 134,
+  "core_pdf_paths_header_valid": 134,
+  "xlsx_rows": 159,
+  "own_card_audit": {
+    "schema_version": "1.0",
+    "summary": {
+      "status": "pass",
+      "passes": 14,
+      "warnings": 0,
+      "errors": 0
+    },
+    "metrics": {
+      "locator_mode": "page-grounded",
+      "sections_found": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "paper_pointer_count": 22,
+      "figures_in_bundle": 4,
+      "tables_in_bundle": 6,
+      "equations_in_bundle": 2
+    },
+    "findings": [
+      {
+        "level": "pass",
+        "code": "sections",
+        "message": "Sections 01-16 are present in order."
+      },
+      {
+        "level": "pass",
+        "code": "forbidden_sections",
+        "message": "No Sections 17 or 18 found."
+      },
+      {
+        "level": "pass",
+        "code": "status_header",
+        "message": "The evidence-status header has at least seven fields."
+      },
+      {
+        "level": "pass",
+        "code": "locator_mode_declaration",
+        "message": "The card declares locator mode: page-grounded."
+      },
+      {
+        "level": "pass",
+        "code": "paper_pointers",
+        "message": "Found 22 paper source pointers."
+      },
+      {
+        "level": "pass",
+        "code": "page_grounding",
+        "message": "PDF page pointers are explicit and unambiguous."
+      },
+      {
+        "level": "pass",
+        "code": "figures_coverage",
+        "message": "All 4 inventoried figures appear in the card."
+      },
+      {
+        "level": "pass",
+        "code": "tables_coverage",
+        "message": "All 6 inventoried tables appear in the card."
+      },
+      {
+        "level": "pass",
+        "code": "equations_coverage",
+        "message": "All 2 inventoried equations appear in the card."
+      },
+      {
+        "level": "pass",
+        "code": "limitations_split",
+        "message": "Sections 12 and 13 are both present."
+      },
+      {
+        "level": "pass",
+        "code": "idea_status",
+        "message": "Section 16 includes the required status field."
+      },
+      {
+        "level": "pass",
+        "code": "idea_validation",
+        "message": "Section 16 includes the required validation field."
+      },
+      {
+        "level": "pass",
+        "code": "idea_failure",
+        "message": "Section 16 includes the required failure field."
+      },
+      {
+        "level": "pass",
+        "code": "out_of_scope",
+        "message": "No excluded content detected."
+      }
+    ]
+  },
+  "unrelated_database_rows_changed": 0
+}

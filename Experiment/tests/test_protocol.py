@@ -45,19 +45,20 @@ def test_no_cross_reset_windows_and_real_next_obs():
     ep0 = _synth_episode(0, 0, 30, True)
     ep1 = _synth_episode(1, 100, 30, False)
     segs, rep = transitions_to_segments(ep0 + ep1, rng, seq_len=25)
-    assert rep.n_episodes_usable == 2 and len(segs) == 2
+    assert rep.n_episodes_usable == 2 and len(segs) == 4
     for s in segs:
-        for t in range(s.obs.shape[0] - 1):
+        for t in range(int(s.valid.sum())):
             # 目标必须是真实 next_obs（递增 1），绝不能出现 4→100 的跨 episode 跳变
             assert abs(s.obs[t + 1, 0] - s.obs[t, 0] - 1.0) < 1e-9, \
                 "目标不是真实 next_obs 或跨 episode"
 
 
-def test_short_episodes_excluded_and_counted():
+def test_short_episodes_retained_and_masked():
     rng = np.random.default_rng(0)
     ep = _synth_episode(0, 0, 10, True)   # 长度 10 < 26 → 排除
     segs, rep = transitions_to_segments(ep, rng, seq_len=25)
-    assert len(segs) == 0 and rep.n_episodes_excluded == 1
+    assert len(segs) == 1 and rep.n_episodes_excluded == 0
+    assert segs[0].valid.sum() == 10 and rep.n_valid_transitions_in_windows == 10
 
 
 # --------------------------------------------------------------------------- #

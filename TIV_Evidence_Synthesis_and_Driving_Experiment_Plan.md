@@ -1,5 +1,15 @@
 # T-IV 持续驾驶世界模型综述：证据综合、文章主线与单一实验设计
 
+> **2026-09-18 更新**：论文目标已固定为 survey + 受控驾驶实验，正式主比较尚未完成。旧版“可选”表述为历史记录。C84/D07 正文现已补齐，另完成 S02/S03/S09/X11/X15/U01 的本轮证据准备；当前状态见 `Survey_paper/Selected_Papers_Survey_v3.csv`。
+
+### 持续更新与已有仿真评价框架的衔接
+
+Xu 等（U01，*From Foresight to Reactive Traffic Worlds*，SSRN 2026，DOI: 10.2139/ssrn.7383662）将交通反应与策略循环分别定义，并要求仿真结论与实际验证的依赖及交通尺度相匹配（PDF pp.8、11–15、19）。本项目沿用这些区别，在时间轴上检查模型更新后的历史预测保持、候选动作判断和外部驾驶结果。U01 提供定义与评价设计依据；保持效果仍必须由持续学习原始研究及本项目实验支持。
+
+本轮新增可用证据明确了三个写作约束：S02 的 task-free 单遍更新与 S09 的多 epoch continual 设置分开；C84 的外部记忆和回放样本、S03 的新增参数均应进入资源账本；X15 的长期塑性不能由三阶段 ABA 保持结果替代。X11 已有 FR 消融，但任务顺序/历史矩阵和原文数值一致性有限，宜作为有局限的组件证据。逐项页码见相应 `evidence/ID.md`。
+
+[U01 引用整合与英文段落](process/user_import/2026-09-18/SELF_CITATION_INTEGRATION.md)。
+
 **依据**：`TIV_Continual_Driving_World_Models_Narrative_Proposal.md`（v2.0）与本次 `evidence.zip`。  
 **分析日期**：2026-09-16。  
 **论文定位**：单篇、自动驾驶主体、问题驱动的 narrative survey；一个可选受控驾驶案例。  

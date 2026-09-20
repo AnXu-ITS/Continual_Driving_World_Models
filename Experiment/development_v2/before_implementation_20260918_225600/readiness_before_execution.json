@@ -1,0 +1,28 @@
+{
+  "status": "preformal_partial",
+  "generated_at": "2026-09-17",
+  "source_hash": "7211d996ab6236eae0b49f26699cac7bad2404ae57d9354b7782bd01215f6a28",
+  "config_json_hash": "d604c844c30477b11fd9cd9d57aa9999e131349b422284eaf42d4257cb726043",
+  "config_yaml_hash": "dc26fe9d4e4e9cdd7956ab00761ba5881d3bf2d0590db3fbe84ea8369d059bcb",
+  "data_manifest_hash": null,
+  "protocol_tests": "passed: 11 protocol tests + smoke (see development_v1/TEST_OUTPUT.md)",
+  "predictive_adequacy": "no_observed_gain",
+  "predictive_adequacy_note": "one-step teacher-forced conditional NLL: current_state(-2.0252) ~= history(-1.9779) ~= labeled_upper(-2.0259), all far better than delta0(0.919). No history/label gain is observed at one-step level; this does NOT prove state sufficiency, absence of history information, or zero label value under all conditions.",
+  "partial_observability_limits": [
+    "one-step labeled-vs-unlabeled gap ~ 0.048 nats is far below 0.5*improvement; labeled_upper is a capacity/data/optimization-constrained reference, not a proven Bayes upper bound",
+    "whether A/B differences manifest within the planning horizon must be measured at the multi-step free-roll / decision level, without presupposing direction"
+  ],
+  "sumo_actual_planner_check": "mechanism_only",
+  "sumo_actual_planner_note": "toy-trained model + planner run end-to-end in SUMO under LC_MODE=512 (safety clean, residual=0, cost spread 3.9-16.6); intervention changes candidate COSTS and the selected full plan (e.g. 18->6), but candidates 18 and 6 share first command +2.0 so the first executed action does NOT change; feasible SUMO driving must be re-verified with a SUMO-trained model.",
+  "formal_budget_stream_audit": "constraint_active",
+  "formal_budget_audit_note": "formal capacity 1_000_000B + steps_per_phase=20000: phase1 triggers FIFO evictions=512 (first at stream pos 567) and reservoir replacements=351; content hashes diverge BEFORE phase1 training.",
+  "sumo_branch_replay_check": "passed",
+  "sumo_branch_replay_note": "3 decision points: prefix replay reproduced (reset+step), candidate permutation invariant, R in {0.0, 0.0, 1.62}.",
+  "claim_scope": "case is an illustrative tool in a narrative survey; one-step 'prediction keeping' is largely current-state-determined, so the regime-sensitive question should be framed at multi-step free-roll / decision level; no forgetting/reservoir-win/negative result is required.",
+  "ready_for_formal": false,
+  "blocking_reasons": [
+    "SUMO feasibility with an appropriately trained model is not yet demonstrated (toy-trained model achieved no merge under 512); requires a SUMO-trained model closed-loop check before unsealing formal SUMO runs.",
+    "formal toy main comparison (multi-seed, multi-order) not yet run; at least one formal-scale toy seed should be validated end-to-end before unsealing.",
+    "the one-step predictive-adequacy finding (no observed history/label gain) requires claim re-scoping to the deployment-consistent H-step gap-error main metric (conditional NLL kept auxiliary) before finalizing the main-metric narrative."
+  ]
+}

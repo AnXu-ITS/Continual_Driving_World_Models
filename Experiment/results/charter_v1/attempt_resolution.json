@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "created_utc": "2026-09-19T15:15:16.713864+00:00",
+  "frozen_analysis_spec_hash": "75bc03e830ded1a93016aa459fbcbd8caa19e7e62587db26f4032d16263edd5a",
+  "units": {
+    "E1_61005": {
+      "original_run_id": "formal_charter_v1_E1_61005",
+      "retry_run_id": "formal_charter_v1_E1_61005_retry1",
+      "protocol_hash": "c7f656cabd2234c7c29a86c08ad965bc4de0e4ed1a9843f8c714d3aaddd202e6",
+      "reason": "TECHNICAL_INTERRUPTION",
+      "selection_rule": "first_valid_attempt_no_outcome_selection",
+      "interruption_evidence": ".research/experiment_only/interruption_E1_61005_20260919.json",
+      "original_resources_path": "runs/formal_charter_v1_E1_61005",
+      "note": "Full same-config retry; original remains excluded from inference; completed-run resource totals exclude interruption overhead",
+      "original_log_path": ".research/formal_logs/E1_61005.log",
+      "original_log_sha256": "6c14a688fcd2f2dc516cc969d1ea46949a22f99ae2e9c16b95b4b8553f5ba798",
+      "retry_log_path": ".research/formal_logs/E1_61005_retry1.log"
+    }
+  }
+}

@@ -47,12 +47,13 @@ class _LabeledSegment:
     obs: np.ndarray
     act: np.ndarray
     label: int
+    valid: np.ndarray
 
 
 def _concat_label(seg: Segment, label: int) -> _LabeledSegment:
     oh = np.zeros((seg.obs.shape[0], 2), dtype=np.float32)
     oh[:, label] = 1.0
-    return _LabeledSegment(np.concatenate([seg.obs, oh], axis=1), seg.act, label)
+    return _LabeledSegment(np.concatenate([seg.obs, oh], axis=1), seg.act, label, seg.valid)
 
 
 def _train(model, optimizer, segs: List[Segment], cfg, rng, epochs):
@@ -61,7 +62,8 @@ def _train(model, optimizer, segs: List[Segment], cfg, rng, epochs):
         idx = rng.integers(0, len(segs), size=cfg.training.batch_size)
         obs = torch.as_tensor(np.stack([segs[i].obs for i in idx]), dtype=torch.float32)
         act = torch.as_tensor(np.stack([segs[i].act for i in idx]), dtype=torch.float32)
-        loss = conditional_nll(model, obs, act, burn_in=burn_in)
+        mask = np.stack([segs[i].valid for i in idx])
+        loss = conditional_nll(model, obs, act, burn_in=burn_in, valid_mask=mask)
         optimizer.zero_grad()
         loss.backward()
         optimizer.step()
@@ -74,7 +76,8 @@ def _eval_nll(model, segs: List[Segment], cfg) -> float:
     obs = torch.as_tensor(np.stack([s.obs for s in segs]), dtype=torch.float32)
     act = torch.as_tensor(np.stack([s.act for s in segs]), dtype=torch.float32)
     with torch.no_grad():
-        return float(conditional_nll(model, obs, act, burn_in=burn_in).item())
+        return float(conditional_nll(model, obs, act, burn_in=burn_in,
+                                    valid_mask=np.stack([s.valid for s in segs])).item())
 
 
 def _baseline_nll(model: WorldModel, segs: List[Segment], cfg) -> float:
@@ -86,7 +89,7 @@ def _baseline_nll(model: WorldModel, segs: List[Segment], cfg) -> float:
     n = 0
     for s in segs:
         obs_n = model._norm(torch.as_tensor(s.obs, dtype=torch.float32))
-        for t in range(s.act.shape[0]):
+        for t in range(int(s.valid.sum())):
             cur = obs_n[t, dims]
             nxt = obs_n[t + 1, dims]
             total += float(torch.sum(0.5 * ((nxt - cur) ** 2 + np.log(2 * np.pi))).item())

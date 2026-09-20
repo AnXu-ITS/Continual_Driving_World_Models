@@ -1,0 +1,32 @@
+[
+  {
+    "id": "X06",
+    "paper_id": "doi:10.48550/arxiv.2310.06253",
+    "title": "A Unified View on Solving Objective Mismatch in Model-Based Reinforcement Learning",
+    "jaccard": 1.0
+  },
+  {
+    "id": "X10",
+    "paper_id": "doi:10.3233/faia240843",
+    "title": "Informed Spectral Normalized Gaussian Processes for Trajectory Prediction",
+    "jaccard": 1.0
+  },
+  {
+    "id": "X11",
+    "paper_id": "doi:10.1016/j.cacaie.2026.100057",
+    "title": "A trajectory prediction method based on continual learning with dynamic adjustment of feature weights",
+    "jaccard": 1.0
+  },
+  {
+    "id": "X12",
+    "paper_id": "doi:10.1109/lra.2022.3231833",
+    "title": "Continual Pedestrian Trajectory Learning With Social Generative Replay",
+    "jaccard": 1.0
+  },
+  {
+    "id": "X15",
+    "paper_id": "doi:10.1038/s41586-024-07711-7",
+    "title": "Loss of plasticity in deep continual learning",
+    "jaccard": 1.0
+  }
+]

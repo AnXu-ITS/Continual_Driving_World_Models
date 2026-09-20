@@ -1,0 +1,173 @@
+{
+  "purpose": "pre-implementation backup, no source files moved",
+  "files": [
+    {
+      "path": "src/config.py",
+      "sha256": "9f91d7dd1af2f34233d6f3933426957b282af237e29feb3609e4689760311eb1"
+    },
+    {
+      "path": "src/pipeline.py",
+      "sha256": "7fb49c93fbb791bf1b34c2d9c452e35dd3569b48626110ce3418beff34e6e5ba"
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "9f18f26285f4e3d09261311cf3f63b5aa7b949a783e214d44175a89ff4c7b73a"
+    },
+    {
+      "path": "src/env/regimes.py",
+      "sha256": "d6d35aa8a4602a5cdab76607e3ff5e4c28306c4f9d253b45e5fcce64e1e35dfe"
+    },
+    {
+      "path": "src/env/sumo_scenario.py",
+      "sha256": "8b15158519fbc7cd2fe7558e760799ccfa5a2e4593fe71a7320c68b02ecb8a72"
+    },
+    {
+      "path": "src/env/toy_env.py",
+      "sha256": "d34446fb328a72aac016d1b24fb550ee76cc039c382129f18a9f3fc589947590"
+    },
+    {
+      "path": "src/env/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/eval/audit_matrix.py",
+      "sha256": "17bd68027307372d1f2a83d2c8d80ee77b4563c2db5e535892ceb055deea1ea8"
+    },
+    {
+      "path": "src/eval/ranking_diagnostic.py",
+      "sha256": "b01284beb0da5cbb03f13ee1096626ff812e30af0b07dcdfabdb3eef0e7ef3fe"
+    },
+    {
+      "path": "src/eval/stats.py",
+      "sha256": "fc3e6537d36f5c0b673c1ee695d1479d063ac8d02d4abb3d0462b02f4d93474c"
+    },
+    {
+      "path": "src/eval/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/model/buffer.py",
+      "sha256": "2ceb4a9fbe43f740e6ff0c760a1d77c034df6aafac1ef9bfe972227ed7703cb5"
+    },
+    {
+      "path": "src/model/planner.py",
+      "sha256": "fa3e8bd00047492caf516b7741d9084c4ba85463c156062cc233fdcfcce86cd3"
+    },
+    {
+      "path": "src/model/world_model.py",
+      "sha256": "27d5d4a5f6b73c79d86c364422c22e618ee68ff19fa8da932484d2a83df89028"
+    },
+    {
+      "path": "src/model/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/training/data.py",
+      "sha256": "61f26eb4e51b8dab7bc381d15f9a366380231db7c46a588779b87a70948510de"
+    },
+    {
+      "path": "src/training/identifiability.py",
+      "sha256": "708ee050e76d677e0760146ec771e5a1849cff61820fee84f94632047eadec00"
+    },
+    {
+      "path": "src/training/trainer.py",
+      "sha256": "b8b18668eeb21bb11265811222211673c5397cedafe6abf380b47c83a414446e"
+    },
+    {
+      "path": "src/training/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/check_reproducibility.py",
+      "sha256": "5b0a0a3c2b4c8c26d401c9753399e3a4016bd0e8f647f1b22f5c547cf7fcae8f"
+    },
+    {
+      "path": "scripts/formal_buffer_audit.py",
+      "sha256": "d2861416fe0f9f2f95e6012d3c137f53e900dd0b5725dab0bc2f71dacfc41fc8"
+    },
+    {
+      "path": "scripts/make_figures.py",
+      "sha256": "35bc3fbdfee97e39ab138e370c7d84175b23ab6d665f7f25ad52ddec286fa124"
+    },
+    {
+      "path": "scripts/predictive_adequacy.py",
+      "sha256": "54f87f880eed18b427300700b3f63448df7fb4facaad0fa84d85eaa34fd67ce5"
+    },
+    {
+      "path": "scripts/run_full_experiment.py",
+      "sha256": "1eb341b36bcb205d3582e8703d6e537f23f39f11ac44671b2e060e5d5ec7e8c3"
+    },
+    {
+      "path": "scripts/run_identifiability.py",
+      "sha256": "153e47877cfaeae657702cb3f83192a1fd9cef057d2a7d63993ffed89d995df2"
+    },
+    {
+      "path": "scripts/run_pipeline.py",
+      "sha256": "49b71368a4e71ca4fd21a56fb6193100f83ff63d8a341ea441c9821f7a3a06b8"
+    },
+    {
+      "path": "scripts/sumo_feasibility_witness.py",
+      "sha256": "1d3fbf7404f02a7aa28bd628cd805649f01619981a768da9342f3df88d931e27"
+    },
+    {
+      "path": "scripts/sumo_lc_mode_probe.py",
+      "sha256": "9b94111c3cf400be2543a6a2b50a91dce590e2ac6c5db68526cd15d12f9526d0"
+    },
+    {
+      "path": "scripts/sumo_planner_dev.py",
+      "sha256": "083386aa8432ba13d57f5b9c1521b2738c655db0f67d8ac591827aad3d5ba5a3"
+    },
+    {
+      "path": "scripts/sumo_ranking_audit.py",
+      "sha256": "3a0d3e15f4aa151e300982b00413c7829d234e447534c0047c1b54efba46949d"
+    },
+    {
+      "path": "scripts/verify_sumo_scenario.py",
+      "sha256": "951e694fc738c48738191274269046ad8f7617d485c3f07b3f8347290efafd56"
+    },
+    {
+      "path": "tests/test_protocol.py",
+      "sha256": "915fd22e95009c3ebe4f6815e3efafce9e117aefcfbd6baa7020ff0181aaf1c7"
+    },
+    {
+      "path": "tests/test_smoke.py",
+      "sha256": "f8a0caa804c9c4c4b1efd33289e295bc26a4ce74bb28ec9323dd9a9b775e1004"
+    },
+    {
+      "path": "config/default.yaml",
+      "sha256": "2cce40d44ae7679d38bf08f1149120ece6280e4f351b6c10d1b40217bd5be589"
+    },
+    {
+      "path": "config/frozen.json",
+      "sha256": "5a3d81eb23596d818babebfed2429ac88bbccd60bc04433b883b2db6c069a13a"
+    },
+    {
+      "path": "config/metrics_freeze.json",
+      "sha256": "62280cf78466103186aab69e88514b3629038b9e585c2164039ff046a0385fc5"
+    },
+    {
+      "path": "config/sumo/generate_sumo_network.py",
+      "sha256": "be47d7708630e20ad7d0601819ed898b78a683322d68eaf01e310d097a0f7f71"
+    },
+    {
+      "path": "config/sumo/ramp_merge.con.xml",
+      "sha256": "0075a953b7899acc31ec6ab97e113b559f147ba1f5e269b9bab156c2e232543b"
+    },
+    {
+      "path": "config/sumo/ramp_merge.edg.xml",
+      "sha256": "681f2243dcb59b68462867a8d3934b330ea5d7058599091af15e491f0bcfeb86"
+    },
+    {
+      "path": "config/sumo/ramp_merge.net.xml",
+      "sha256": "f8de68b4ba1e760c49b769de5c85a1ff077205126e9041e8094c63211899ec6e"
+    },
+    {
+      "path": "config/sumo/ramp_merge.nod.xml",
+      "sha256": "2a80e1dd889a01f51c13aa73b24a23d18bab0a1e7d64e281392c7672fbf0b934"
+    },
+    {
+      "path": "config/sumo/ramp_merge.rou.xml",
+      "sha256": "5b36e68abbc3c2edf6716f796d98482e670076672813bc89271baaa52a40a6aa"
+    }
+  ]
+}

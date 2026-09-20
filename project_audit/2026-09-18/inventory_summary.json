@@ -1,0 +1,1912 @@
+{
+  "scope": "local structural audit, not independent full reading of 134 papers",
+  "ledger_rows": 134,
+  "ledger_counts": {
+    "category": {
+      "D": 11,
+      "A": 10,
+      "B": 31,
+      "C": 82
+    },
+    "grade": {
+      "D": 13,
+      "A": 7,
+      "S": 3,
+      "B": 31,
+      "C": 80
+    },
+    "claim_tier": {
+      "T1": 21,
+      "T2": 83,
+      "T3": 30
+    },
+    "verification": {
+      "全文已读": 127,
+      "摘要级/全文不可得": 2,
+      "全文已读（含 Supplemental）": 1,
+      "全文已读（含 Appendix A/B/C）": 1,
+      "全文已读（正文+补充材料）": 1,
+      "摘要+部分章节": 1,
+      "全文不可得": 1
+    }
+  },
+  "library_rows": 6831,
+  "library_counts": {
+    "relevance_score": {
+      "5": 162,
+      "2": 4088,
+      "3": 2302,
+      "4": 279
+    },
+    "download_status": {
+      "failed:landing_page:pdf: HTTP 500 for https://doi.org/10.3929/ethz-c-000792771": 1,
+      "already_present": 395,
+      "invalid_pdf:landing_page:response is HTML, not a PDF": 688,
+      "skipped_below_threshold": 4088,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/14480220.2019.1629722": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3319535.3363226": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/1467-8268.12388": 1,
+      "invalid_pdf:landing_page:empty payload": 573,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/01691864.2023.2225232": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1136/bmjgh-2017-000539": 1,
+      "failed:landing_page:pdf: HTTP 403 for http://hdl.handle.net/11568/1127301": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.13140/rg.2.2.35948.42885": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1561/2200000086": 1,
+      "downloaded": 485,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3191513": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1001/jamapsychiatry.2018.4192": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/clinchem/hvaa304": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/neup.12560": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/02783649241": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s22166301": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/technologies11050117": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/mafi.12382": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1073/pnas.1800755115": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3292500.3330865": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s23167167": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/jsr.13276": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oso/9780198814771.001.0001": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/systems7010007": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acs.jpcb.4c04901": 1,
+      "failed:landing_page:wall-clock timeout after 20.0s": 11,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/19475683.2020.1870558": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/e24040455": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/smj.3148": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su12031267": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1126/science.adh3253": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acs.jctc.3c00279": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1063/5.0131787": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/nar/gkac958": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/foods8120654": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/nar/gky1055": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/joim.13483": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1136/bmj.n160": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/eurheartj/ehad152": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ijerph19031385": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su14095256": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/hep.31588": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/jcm9061753": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/psj.12394": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/v15020552": 1,
+      "failed:landing_page:pdf: HTTP 403 for http://hdl.handle.net/11573/1612489": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/fi15080260": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3149180": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/app10093092": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3580305.3599463": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1155/2019/8682124": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3485447.3512176": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3543507.3583237": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1126/science.aao0195": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/cells9040880": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/inm.12735": 1,
+      "invalid_pdf:landing_page:missing %PDF header": 27,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ijms22083891": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/cid/ciz830": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/ofid/ofaa105": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/anie.202311983": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/17460441.2018.1428555": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/emph/eoy013": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/er.6316": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/adma.202004831": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/bjet.13121": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su12187654": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/brainsci11010067": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/19490976.2024.2323237": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ijms24043205": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3636428": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/17460441.2024.2367023": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/ijem-07-2020-0347": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/ana.26299": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/23273798.2019.1660797": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3625820": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3290352": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/aaai.12087": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/make4010009": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s23198015": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1523/jneurosci.1116-23.2023": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3447548.3467330": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/gwat.12969": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/02626667.2019.1590583": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/408633": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3544548.3580817": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/jcp3040031": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/smj.2904": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/apps.12241": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/ecm.1333": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1136/bmjopen-2019-031763": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/scan/nsaa089": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1515/nanoph-2019-0474": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1039/d1sc00231g": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1161/cir.0000000000001078": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1200/jco.19.01461": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1126/scirobotics.aau9178": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/ej/ueab009": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7302417": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2021.10.20.465035": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6248124": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5840/wcp232018501010": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/technologies13120587": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5035279": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6989717": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202502.0264.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4971271": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5142381": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6460575": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7050287": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7306678": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3746027.3755284": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2025.02.05.636714": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202606.0406.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2024.01.13.575497": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5690554": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202607.1116.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7024355": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/electronics12040866": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3728485.3759169": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3776759.3776864": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/app10144848": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202601.0167.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5366091": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202607.1301.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.172263113.34343558/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1103/dv3k-75b9": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4690905": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.24.746712": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202605.1234.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6262581": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/bioinformatics/btab671": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/info17030238": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7344964": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202505.0072.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/a19010026": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3512798.3512803": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6776390": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6270324": 1,
+      "failed:landing_page:pdf: rate limited": 6,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6902442": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5352446": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.18": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.3": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5023256": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.26434/chemrxiv-2025-xtvpc": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3627043.3659564": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4162772": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5456/wpll.25.1.4": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su16020669": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6388946": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175427207.75884899/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.59117/20.500.11822/43796": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6954978": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/world7040058": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3696673.3723085": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6409744": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4516305": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3427773.3427867": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/math13162542": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4907420": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3319619.3322044": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/electronics15040771": 1,
+      "failed:landing_page:pdf: HTTP 404 for https://doi.org/10.32470/ccn.2022.1229-0": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5279436": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202601.1382.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/e26010093": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5319982": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202305.1532.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175695587.79272074/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3768421.3768475": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5361834": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2025.06.12.659433": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202511.0040.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6946182": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.3830012": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/en14144323": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/en11040714": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5456/wpll.28.1.54": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/drones9060410": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7283858": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5004179": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.22541/au.175067592.24998389/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4713352": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7230759": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6233020": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6459123": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.173886426.63028528/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.174961857.72290460/v2": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6464851": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4193419": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s23104751": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4531608": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.03.02.709046": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/comjnl/bxaf077": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3457682.3457685": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1115/imece-india2025-159641": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6767042": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7175419": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='www.ssrn.com', port=443): Max retries exceeded with url: /abstract=5292852 (Caused by SSL": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='www.ssrn.com', port=443): Max retries exceeded with url: /abstract=4123080 (Caused by SSL": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='www.ssrn.com', port=443): Max retries exceeded with url: /abstract=7404755 (Caused by SSL": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='www.ssrn.com', port=443): Max retries exceeded with url: /abstract=4846298 (Caused by SSL": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su16156289": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/10597123198": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/math13111738": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.07.06.736700": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6969938": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2025.09.19.677474": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6672679": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/electronics12030706": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/613265": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2022.02.25.481890": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202507.1749.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.22541/au.162464884.44336363/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/688622": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1103/584w-2mxq": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7343678": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6508718": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ai7070233": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2022.11.02.514897": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2025.11.25.690208": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6582686": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/app152212118": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.174961857.72290460/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6818904": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6248122": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.02.15.705283": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7285222": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5142382": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7218459": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.2": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.38": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.28": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5456/wpll.20.3.109": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oxfordhb/9780197506707.013.34": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6179380": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.22541/essoar.174585017.71785191/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.176462317.77455978/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6922216": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.173750048.81501603/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6514845": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6177802": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6087626": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7308321": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7423860": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/rnc.8001": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175744940.03690288/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/aerospace12080704": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.03.05.709973": 1,
+      "failed:landing_page:pdf: HTTP 404 for https://doi.org/10.25205/978-5-4437-1353-3-65": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.04.29.721709": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3664647.3681003": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7180558": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s24103139": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7328398": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/22221751.2020.1788995": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1142/s2196888826500132": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2020.01.16.908889": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7343398": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/bioinformatics/btab067": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1386/jgvw_00073_1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3774904.3792391": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3474085.3475535": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3366423.3380153": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3580305.3599516": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6592372": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3726302.3729959": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2024.06.10.597876": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5312/wjo.v15.i4.312": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2024.04.11.589000": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/app112412078": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1126/sciadv.adm8430": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/app15095196": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/haschl/qxaf160": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1016/s0262-1762(19)30319-0": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4344788": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4546371": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4394689": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.3944417": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.3428994": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6555398": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5061664": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4739091": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.4239/wjd.v16.i4.103546": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4991516": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/math11244943": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6080585": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/a17090400": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6339420": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175695836.60215814/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175606815.51615643/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3383455.3422532": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.14666214.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1142/s0218213021500068": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1287/deca.2025.0335": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2020.10.19.345512": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.65109/fcad3501": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6423239": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/17460441.2019.1593368": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/math14020365": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7077738": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6163866": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.21820/23987073.2022.3.26": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3770855.3817717": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/17460441.2023.2236547": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/17460441.2023.2267001": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3746027.3755660": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3399660": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5529499": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3711896.3737115": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/fut.70130": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/widm.1558": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/ctd2.173": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/23322039.2020.1803524": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/fut.22391": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/idd-01-2024-0014": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/02601370.2022.2086310": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/978-1-83708-068-720251004": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1016/j.juro.2018.02.1534": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/info17010099": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/10298649261": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/249904": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202608.0573.v1": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/full/10.3233/FI-222": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1484/m.mnt-eb.5.121609": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1521/soco.2021.39.3.352": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/nsr/nwag066": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oso/9780199641314.003.0003": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/09658211.2023.2196038": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3366/edinburgh/9781474461658.003.0008": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oso/9780199641314.003.0008": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3366/edinburgh/9781474461658.003.0003": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3366023": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.7551/mitpress/14953.003.0003": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oao/9781884446054.013.2000000016": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3341094": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/oso/9780198852698.003.0001": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.37547/tajssei/volume02issue08-08": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2166/9781780404684_0001": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.7208/chicago/9780226674865.003.0003": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2020.09.20.305250": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2024.04.11.589093": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.05.18.26353541": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3477314.3507170": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4907946": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6930460": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3748/wjg.v31.i6.100510": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/wmh3.465": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1161/blog.20251028.380534": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4310245": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4453583": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='mabasan.kemdikbud.go.id', port=443): Max retries exceeded with url: /index.php/MABASAN/ar": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.47827/vol1iss2pp1-10": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1039/d6dd00285d": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7279999": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.31949/th.v5i1.2090": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='dev-ejournal.umm.ac.id', port=443): Max retries exceeded with url: /index.php/jpbi/articl": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/apps.70097": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5627552": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3321707.3321804": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/sfr.30958": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5019917": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0568.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3185336": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.7551/mitpress/9780262037341.003.0008": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6922638": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4800032": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.4239/wjd.v15.i8.1677": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2471/blt.19.236356": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/twec.13354": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6818324": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2166/bgs.2025.111": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2020.10.19.339234": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7020158": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/f13101695": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.54120/jost.0000044": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4918035": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6464850": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/247460": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202602.1841.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1162/opmi.a.28": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6458419": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1162/neco_a_01430": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175099921.10546764/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5056002": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.176101032.28811178/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7298638": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6817840": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175751155.51223016/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/drones10040251": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.59562/jvkt.v1i1.6894": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4990691": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.23887/jisd.v5i3.37596": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.23887/jjpgsd.v13i3.102545": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3516875.3516876": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20527/bipf.v7i3.6139": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1162/isal_a_00459": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6470880": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.24042/1sd4aj52": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36269/hjrme.v8i2.3765": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/make7040134": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/systems13050331": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202605.1283.v1": 1,
+      "failed:landing_page:pdf: HTTP 404 for https://doi.org/10.1007/978-981-16-2327-1_41-1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6827441": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.4379458": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7366893": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1101/2022.08.06.503043": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6616122": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5656271": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='upravlenets.usue.ru', port=443): Max retries exceeded with url: /en/issues-2023/1451 (Cau": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.175736224.43024590/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7098198": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.7396220": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.177211798.85464735/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.174284875.58134352/v4": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.3370400": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3490099.3511124": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36227/techrxiv.176972367.76460794/v2": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/adrr.202500126": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/02783649251": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s23031611": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3659110": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6514551": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.6206920": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/robotics8040082": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/robotics13080113": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2139/ssrn.5983371": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journal.arttte.com', port=443): Max retries exceeded with url: /index.php/jmds/article/vi": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1162/coli.a.617": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.09.04.749460": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.25.747129": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/make8090257": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/electronics15173995": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s26165283": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2174/0115734056512153260820074645": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s26175494": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/aiie-07-2025-0193": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.14.744901": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/10775463261": 2,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/app16168204": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0639.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/machines14091036": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3832317": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/modelling7050189": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ijms27188129": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1001/jamaneurol.2026.2830": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.36728/iceete.v4i1.297": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.24093/awej/vol17no3.30": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.4329/wjr.123022": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/jcal.70323": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202608.1274.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202608.2279.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/wevj17090458": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/en19163858": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/en19174044": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0794.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acsomega.6c04451": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/educsci16091368": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0014.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s26165217": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/0309524X261": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/jmse14171634": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/nsr/nwag506": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/technologies14090528": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/e28090984": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/w18172084": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/sym18091453": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su18168433": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/drones10090697": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202608.1856.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.9734/ijecc/2026/v16i95649": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/healthcare14172777": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.14.744790": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/vehicles8080193": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acs.iecr.6c02753": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3827617": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ai7090334": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.28.747856": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.22541/authorea.15008665/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202608.1449.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.22.26361090": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/imaman/dpag028": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su18168499": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0677.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/978-1-80686-877-3": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='modernismmodernity.org', port=443): Max retries exceeded with url: /waller-importing-abst": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/00031305.2026.2723043": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1080/14746700.2026.2725290": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.08.17.745311": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/wevj17090479": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/tee.70413": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/wevj17090468": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/fintech5030073": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.31220/agrirxiv.2026.00484": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/wevj17090452": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.09.04.749363": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/en19184325": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/su18178695": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.12968/denu.2026.53.8.606": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.12968/denu.2026.53.8.552": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/electronics15173773": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/dpm-04-2025-0132": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/21565333261": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/nop2.70718": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202608.1739.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/knowledge6030023": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1142/s0218001426590342": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/rob.70320": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3842741": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/aaai.70074": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0894.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/systems14091118": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s26185720": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3845811": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/2319510X261": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.18235/0014489": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/twec.70149": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5409/wjcp.118862": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.5492/wjccm.119925": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/procel/pwag064": 1,
+      "failed:landing_page:pdf: HTTP 500 for https://doi.org/10.46245/ijorer.v7i5.1262": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.09.11.750342": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.24093/awej/vol17no3.10": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.7717/peerj-cs.4079": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/world7090158": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/09717218261": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/sd.71671": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202603.1933.v12": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202609.0676.v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3842627": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/designs10050097": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1128/mbio.01440-26": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/drones10090688": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/s26185779": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.26434/chemrxiv.15008399/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/biomedicines14092009": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.20944/preprints202607.0210.v2": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.2174/0113895575492610260817092827": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acs.jpca.6c03958": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/jacsau.6c00781": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acsomega.6c05089": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/en19184290": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.22541/essoar.15008748/v1": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/medicina62091751": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1093/comjnl/bxag092": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1111/cgf.70596": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1021/acs.analchem.6c04628": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/polym18182230": 1,
+      "failed:landing_page:pdf: HTTPSConnectionPool(host='journals.sagepub.com', port=443): Max retries exceeded with url: /doi/10.1177/08948453261": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.64898/2026.09.02.26362113": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/lodj-02-2026-0127": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1145/3837077": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1137/25m173507x": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1108/ijoa-04-2026-6913": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.3390/ijgi15090412": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1128/jcm.00987-26": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1002/suco.70780": 1,
+      "failed:landing_page:pdf: HTTP 403 for https://doi.org/10.1142/s0219843626400268": 1
+    },
+    "search_query_source": {
+      "openalex": 650,
+      "crossref": 4106,
+      "semantic_scholar": 1924,
+      "openreview": 148,
+      "seed_manifest": 2,
+      "snowball": 1
+    }
+  },
+  "library_empty_abstract": 2520,
+  "library_high_score_empty_abstract": 54,
+  "library_pdf_files": 930,
+  "source_files": 134,
+  "notes_files": 134,
+  "workbooks": {
+    "Survey_paper/Selected_Papers_Survey_v2.xlsx": {
+      "Sheet1": {
+        "rows": 137,
+        "columns": 6,
+        "first_rows": [
+          [
+            "filename",
+            "title",
+            "category",
+            "reason",
+            "Audit_Action",
+            "Audit_Notes"
+          ],
+          [
+            "2017_Bruce_one_shot_reinforcement_learning_for_robot_navigati_1711.10137.pdf",
+            "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+            "C",
+            "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria.",
+            "暂保留；补全文证据/迁移说明",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+          ],
+          [
+            "2018_Ha_world_models_1803.10122.pdf",
+            "World Models",
+            "C",
+            "The foundational 'World Models' paper in games/embodied AI, focusing on compressed spatial and temporal representations and memory.",
+            "暂保留；补全文证据/迁移说明",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+          ],
+          [
+            "2018_Nagabandi_deep_online_learning_via_meta_learning_continual_a_1812.07671.pdf",
+            "Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL",
+            "C",
+            "Focuses on continual adaptation for model-based RL, matching the online adaptation and continual learning criteria in robotics.",
+            "暂保留；补全文证据/迁移说明",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+          ]
+        ]
+      }
+    },
+    "process/Selected_Papers_Survey.xlsx": {
+      "Sheet1": {
+        "rows": 99,
+        "columns": 4,
+        "first_rows": [
+          [
+            "filename",
+            "title",
+            "category",
+            "reason"
+          ],
+          [
+            "2017_Bruce_one_shot_reinforcement_learning_for_robot_navigati_1711.10137.pdf",
+            "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+            "Category C",
+            "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria."
+          ],
+          [
+            "2018_Ha_world_models_1803.10122.pdf",
+            "World Models",
+            "Category C",
+            "The foundational 'World Models' paper in games/embodied AI, focusing on compressed spatial and temporal representations and memory."
+          ],
+          [
+            "2018_Nagabandi_deep_online_learning_via_meta_learning_continual_a_1812.07671.pdf",
+            "Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL",
+            "Category C",
+            "Focuses on continual adaptation for model-based RL, matching the online adaptation and continual learning criteria in robotics."
+          ]
+        ]
+      }
+    },
+    "process/TIV_WM_Literature_Coverage_Audit.xlsx": {
+      "审计总览": {
+        "rows": 20,
+        "columns": null,
+        "first_rows": [
+          [
+            "T-IV 持续驾驶世界模型｜文献覆盖审计",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "核验：2026-09-15  •  一篇 narrative survey  •  审计库覆盖，不评价未提供的正文稿",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "原筛选记录",
+            null,
+            "扣除已知重复后",
+            null,
+            "本轮补选候选",
+            null,
+            "两库均未匹配",
+            null
+          ],
+          [
+            98,
+            null,
+            96,
+            null,
+            38,
+            null,
+            33,
+            null
+          ]
+        ]
+      },
+      "补选建议": {
+        "rows": 39,
+        "columns": null,
+        "first_rows": [
+          [
+            "候选ID",
+            "优先级",
+            "库内位置",
+            "建议处理",
+            "建议分组",
+            "细分角色",
+            "论文规范题名",
+            "首发/出版日期文本",
+            "标识符",
+            "总库Excel行",
+            "建议章节",
+            "纳入理由",
+            "证据边界/不能宣称",
+            "核验深度",
+            "版本/发表状态",
+            "一手来源URL",
+            "关联版本ID"
+          ],
+          [
+            "ADD-01",
+            "P0",
+            "总库已有、未选",
+            "建议补选",
+            "A",
+            "车辆动力学预测组件",
+            "Locally Weighted Regression Pseudo-Rehearsal for Online Learning of Vehicle Dynamics",
+            "2019-05-13",
+            "1905.05162",
+            "817",
+            "IV/V",
+            "在线车辆模型、灾难性遗忘与伪回放直接相连；补足标题不含world model的车辆控制研究谱系。",
+            "是车辆动力学组件；仿真及1/5缩比车数据不能写成真实道路汽车持续闭环部署。",
+            "已核验原论文摘要/出版页面；全文待编码",
+            "预印本；正式版本待核验",
+            "https://arxiv.org/abs/1905.05162",
+            null
+          ],
+          [
+            "ADD-02",
+            "P0",
+            "两库均未匹配",
+            "建议补选",
+            "A",
+            "车辆动力学预测组件",
+            "Online Adaptation of Learned Vehicle Dynamics Model with Meta-Learning Approach",
+            "2024-09-23",
+            "2409.14950",
+            null,
+            "IV/VI",
+            "将元学习在线适应接到学习型车辆动力学与控制；比普通机器人域适应更直接。",
+            "继续核对适应数据量、历史保持协议与实验车辆规模；不能仅凭online声称长期保持。",
+            "已核验原论文摘要/出版页面；全文待编码",
+            "IROS 2024；arXiv页面标注",
+            "https://arxiv.org/abs/2409.14950",
+            null
+          ],
+          [
+            "ADD-03",
+            "P0",
+            "两库均未匹配",
+            "建议补选",
+            "A",
+            "驾驶生成器适应/遗忘",
+            "Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation",
+            "2025-08-22",
+            "2508.16512",
+            null,
+            "V/VI",
+            "直接展示驾驶视频微调的视觉质量—动态空间准确性权衡，并讨论跨域回放；是第五章关键驾驶证据。",
+            "生成/语义预测证据，不直接证明车辆闭环风险或道路安全。",
+            "已核验摘要及HTML §1/§3–5；实验全文仍需逐项编码",
+            "预印本；正式版本待核验",
+            "https://arxiv.org/abs/2508.16512",
+            null
+          ]
+        ]
+      },
+      "已选库审计": {
+        "rows": 99,
+        "columns": null,
+        "first_rows": [
+          [
+            "原筛选Excel行",
+            "原文件名",
+            "原题名",
+            "原类别",
+            "原筛选理由",
+            "总库Excel行",
+            "规范arXiv ID",
+            "建议类别",
+            "建议处理",
+            "去重标记",
+            "审计说明",
+            "核验级别",
+            "来源URL"
+          ],
+          [
+            2,
+            "2017_Bruce_one_shot_reinforcement_learning_for_robot_navigati_1711.10137.pdf",
+            "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+            "C",
+            "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria.",
+            874,
+            "1711.10137",
+            "C",
+            "暂保留；补全文证据/迁移说明",
+            "未识别重复",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。",
+            "已核对两库元数据；未全文复筛",
+            "https://arxiv.org/abs/1711.10137"
+          ],
+          [
+            3,
+            "2018_Ha_world_models_1803.10122.pdf",
+            "World Models",
+            "C",
+            "The foundational 'World Models' paper in games/embodied AI, focusing on compressed spatial and temporal representations and memory.",
+            15,
+            "1803.10122",
+            "C",
+            "暂保留；补全文证据/迁移说明",
+            "未识别重复",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。",
+            "已核对两库元数据；未全文复筛",
+            "https://arxiv.org/abs/1803.10122"
+          ],
+          [
+            4,
+            "2018_Nagabandi_deep_online_learning_via_meta_learning_continual_a_1812.07671.pdf",
+            "Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL",
+            "C",
+            "Focuses on continual adaptation for model-based RL, matching the online adaptation and continual learning criteria in robotics.",
+            844,
+            "1812.07671",
+            "C",
+            "暂保留；补全文证据/迁移说明",
+            "未识别重复",
+            "跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。",
+            "已核对两库元数据；未全文复筛",
+            "https://arxiv.org/abs/1812.07671"
+          ]
+        ]
+      },
+      "提案种子覆盖": {
+        "rows": 20,
+        "columns": null,
+        "first_rows": [
+          [
+            "提案编号",
+            "提案种子题名",
+            "规范ID",
+            "覆盖状态",
+            "筛选库Excel行",
+            "总库Excel行",
+            "来源URL",
+            "范围说明"
+          ],
+          [
+            "R02",
+            "World Models for Autonomous Driving: An Initial Survey",
+            "2403.02622",
+            "两库均未匹配",
+            null,
+            null,
+            "https://arxiv.org/abs/2403.02622",
+            "论文种子；不含期刊页面R01与讲座R20；命中不等于已全文阅读"
+          ],
+          [
+            "R03",
+            "A Survey of World Models for Autonomous Driving",
+            "2501.11260",
+            "两库均未匹配",
+            null,
+            null,
+            "https://arxiv.org/abs/2501.11260",
+            "论文种子；不含期刊页面R01与讲座R20；命中不等于已全文阅读"
+          ],
+          [
+            "R04",
+            "The Role of World Models in Shaping Autonomous Driving: A Comprehensive Survey",
+            "2502.10498",
+            "两库均未匹配",
+            null,
+            null,
+            "https://arxiv.org/abs/2502.10498",
+            "论文种子；不含期刊页面R01与讲座R20；命中不等于已全文阅读"
+          ]
+        ]
+      },
+      "主题覆盖": {
+        "rows": 9,
+        "columns": null,
+        "first_rows": [
+          [
+            "编号",
+            "叙述主题",
+            "提案/章节",
+            "现有锚点",
+            "本轮发现缺口",
+            "对应候选ID",
+            "综合判断",
+            "主张限制"
+          ],
+          [
+            "01",
+            "驾驶WM适应与失配归因",
+            "§7.1 / IV",
+            "AdaWM（72）；SAGE（74）；DynaDreamer（96，需细分）",
+            "有起点，但在线车辆模型和选择性更新谱系缺失",
+            "ADD-01、02、07、22",
+            "优先补强",
+            "车辆动力学组件与整体WM分层；零样本情境适应不等于持久学习。"
+          ],
+          [
+            "02",
+            "驾驶生成器遗忘与知识保持",
+            "§7.2 / V",
+            "通用回放：Continual-Dreamer、WMAR、DRAGO、ARROW；直接生成器遗忘锚点缺失",
+            "缺驾驶生成器微调导致能力权衡的直接证据",
+            "ADD-03",
+            "关键缺口",
+            "视觉质量、动态空间准确性与真实闭环安全不能互相替代。"
+          ],
+          [
+            "03",
+            "连续交通交互与运动预测",
+            "§4.4 / §7.2–7.3",
+            "已选目录未匹配本轮关键持续运动预测论文",
+            "漏检标题未写world model的预测组件",
+            "ADD-04、05、06；38条件候选",
+            "关键缺口",
+            "明确标为预测组件/相邻机制；非动作条件轨迹预测不能自动称反事实模拟器。"
+          ]
+        ]
+      },
+      "总库索引": {
+        "rows": 898,
+        "columns": null,
+        "first_rows": [
+          [
+            "总库Excel行",
+            "原题名",
+            "原年份",
+            "规范arXiv ID",
+            "原DOI",
+            "元数据类型",
+            "筛选状态",
+            "原本地PDF路径"
+          ],
+          [
+            2,
+            "[Orphan File] 2019_Abu-Taieh_simulation_modelling_practice_and_theory.pdf",
+            null,
+            null,
+            null,
+            "Orphan占位",
+            "未选",
+            "library/pdf/2019_Abu-Taieh_simulation_modelling_practice_and_theory.pdf"
+          ],
+          [
+            3,
+            "[Orphan File] 2024_Yang_continual_learning_for_segment_anything_model_adap_2412.06418.pdf",
+            null,
+            "2412.06418",
+            null,
+            "Orphan占位",
+            "未选",
+            "library/pdf/2024_Yang_continual_learning_for_segment_anything_model_adap_2412.06418.pdf"
+          ],
+          [
+            4,
+            "[Orphan File] 2019_How_state_of_charge_estimation_for_lithium_ion_batteri_2019.29422.pdf",
+            null,
+            "2019.29422",
+            null,
+            "Orphan占位",
+            "未选",
+            "library/pdf/2019_How_state_of_charge_estimation_for_lithium_ion_batteri_2019.29422.pdf"
+          ]
+        ]
+      },
+      "检索说明": {
+        "rows": 21,
+        "columns": null,
+        "first_rows": [
+          [
+            "项目",
+            "内容",
+            "限制/解释"
+          ],
+          [
+            "核验日期",
+            "2026-09-15",
+            "此日期为本轮公开检索截止；正式投稿前需更新。"
+          ],
+          [
+            "输入范围",
+            "筛选98条；总库897行；提案v2",
+            "程序逐行读取工作簿；无论文正文稿，不能判断段落完整性或写作质量。"
+          ],
+          [
+            "匹配方法",
+            "文件名、规范题名、arXiv ID、DOI及版本归一化",
+            "对候选进一步作题名相似匹配；‘两库均未匹配’不是证明全网此前不存在。"
+          ]
+        ]
+      }
+    }
+  },
+  "evidence_checks": {
+    "missing_note": [],
+    "missing_source": [],
+    "legacy_text_cache_refs": 134,
+    "missing_field_names": [
+      {
+        "id": "A05",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C44",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C46",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C47",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C60",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C68",
+        "fields": "stage_sequence"
+      },
+      {
+        "id": "C82",
+        "fields": "stage_sequence"
+      }
+    ]
+  },
+  "recoding_counts": {
+    "not_reported": 35,
+    "external_eval": 66,
+    "held_out": 39,
+    "independent_impl": 26,
+    "insufficient": 4,
+    "third_party": 1
+  },
+  "pdf_worklist": {
+    "matched_ids": 134,
+    "existing": 134,
+    "missing": [],
+    "valid_pdf_headers": 130,
+    "non_pdf_files": [
+      "A12",
+      "C78",
+      "C84",
+      "D07"
+    ]
+  },
+  "library_pdf_mapped": 880,
+  "library_duplicate_identifiers": {
+    "doi": [],
+    "arxiv_id": [
+      {
+        "identifier": "2009.13724",
+        "n": 2
+      }
+    ]
+  },
+  "search_log": {
+    "n_entries": 1645,
+    "entries_with_errors": 604,
+    "last_timestamp": "2026-09-14T19:29:26Z",
+    "sources": {
+      "openalex": 410,
+      "crossref": 410,
+      "semantic_scholar": 410,
+      "openreview": 410,
+      "rollup": 5
+    }
+  },
+  "source_quality": {
+    "control_character_files": [],
+    "unresolved_ref_files": [
+      {
+        "id": "B10",
+        "n": 2
+      }
+    ]
+  },
+  "result_files": {
+    "candidate_manifest.json": {
+      "bytes": 1945,
+      "sha256": "cf856bfad3329083f644c566b8cd5fbd9f53cb2ad5ad8b3a7e1783dce2a05df3"
+    },
+    "experiment_results.json": {
+      "bytes": 35256,
+      "sha256": "0d759c09984ae874dfefe36f22ac24dabc0c8a428b9efc6046a181dec2ae032d"
+    },
+    "fig_audit_matrix.png": {
+      "bytes": 52149,
+      "sha256": "c92500bdddb9513588f46a84f4718713b123f2b0e346d4bf43c76686831cc521"
+    },
+    "fig_main_comparison.png": {
+      "bytes": 24871,
+      "sha256": "a22d6a8dffb13fab1e6d32e05116a0281be36e73da5e6795337ec5661b62b0a1"
+    },
+    "fig_ranking_diagnostic.png": {
+      "bytes": 28760,
+      "sha256": "23a2530dc6cb0226c6013fa3815ee93e43c5102b5fc29e2753a49b30943f39d1"
+    },
+    "formal_buffer_audit.jsonl": {
+      "bytes": 3847,
+      "sha256": "6e0c1123cd8207d59f5cfb65285e68d58ea9d748c31a05a93503d3838e403112"
+    },
+    "predictive_adequacy.csv": {
+      "bytes": 375,
+      "sha256": "63e1d6130f42e373e6f5ffe56525a91c46f2e8c8400386b7d709018e6783b877"
+    },
+    "ranking_audit_dev.jsonl": {
+      "bytes": 2588,
+      "sha256": "7a5cbaff4f83f2646e62ed0de47e49e8981a05ccf68d28ce36a57d380b648ff5"
+    },
+    "sumo_ab_response.jsonl": {
+      "bytes": 1016,
+      "sha256": "fb75491774404c9ccd3c21b4f770b2c0cbbd0611f68dd22153f1b8a65f1050d4"
+    },
+    "sumo_feasibility_witness.csv": {
+      "bytes": 183821,
+      "sha256": "9cf701c2e8ca078ffdfc07e6d2d24e501b2fed7f2d94e1486f3aa288683fb03b"
+    },
+    "sumo_feasibility_witness.json": {
+      "bytes": 5216,
+      "sha256": "9ae0f99a0218557362e7f7b86739c16190388776e3ff62eee3925e1a5bc2c277"
+    },
+    "sumo_planner_dev.csv": {
+      "bytes": 65600,
+      "sha256": "5b6e5a3e109d0a21920a3998c15802c56fbead07e84f09c32106d87287777c80"
+    },
+    "sumo_planner_dev_intervention.jsonl": {
+      "bytes": 562,
+      "sha256": "2256ea71ac20b933120b0a944536dfa994d02fa7c95f4d5f4be90b6a6ce1c57a"
+    }
+  },
+  "experiment_result": {
+    "keys": [
+      "config",
+      "orders",
+      "seeds"
+    ],
+    "config": {
+      "env": {
+        "name": "toy_ramp_merge",
+        "history_steps": 10,
+        "prediction_steps": 15,
+        "dt": 0.2,
+        "max_episode_steps": 150,
+        "regime_a": "yield",
+        "regime_b": "no_yield"
+      },
+      "model": {
+        "hidden": 32,
+        "obs_noise": 0.0,
+        "min_std": 0.05,
+        "share_ego_kinematics": true
+      },
+      "training": {
+        "seed": 0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "updates_per_phase": 60,
+        "current_replay_ratio": 1.0,
+        "seq_len": 25
+      },
+      "buffers": {
+        "capacity_bytes": 30000
+      },
+      "planner": {
+        "horizon": 15,
+        "n_candidates": 7,
+        "accel_set": [
+          -2.0,
+          -1.0,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          2.0
+        ],
+        "cost_w_safety": 1.0,
+        "cost_w_comfort": 0.1,
+        "cost_w_goal": 0.5,
+        "violation_tailgate_m": 3.0,
+        "violation_merge_timeout": 60.0
+      },
+      "eval": {
+        "n_seeds": 5,
+        "orders": [
+          "ABA",
+          "BAB",
+          "AAA"
+        ],
+        "n_test_episodes_per_regime": 8,
+        "steps_per_phase": 400,
+        "stratify": [
+          "initial_gap",
+          "relative_speed",
+          "time_margin"
+        ],
+        "audit_repeats_per_candidate": 3,
+        "reproducibility_prefix": "same"
+      },
+      "identifiability": {
+        "train_ratio": 0.8,
+        "labeled_upper_bound_only": true,
+        "stratify_no_cue": true
+      }
+    },
+    "orders": [
+      "ABA"
+    ],
+    "seeds": [
+      "0",
+      "1"
+    ],
+    "first_order": {
+      "m0_hash": "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d",
+      "k_main": 1,
+      "old_regime": "A",
+      "arms": {
+        "frozen": {
+          "E": [
+            [
+              -1.3727108240127563,
+              -1.1403223276138306
+            ],
+            [
+              -1.3727108240127563,
+              -1.1403223276138306
+            ],
+            [
+              -1.3727108240127563,
+              -1.1403223276138306
+            ]
+          ],
+          "E_free": [
+            [
+              0.5143622159957886,
+              0.7486911416053772
+            ],
+            [
+              0.5143622159957886,
+              0.7486911416053772
+            ],
+            [
+              0.5143622159957886,
+              0.7486911416053772
+            ]
+          ],
+          "S": [
+            [
+              1.0,
+              0.75
+            ],
+            [
+              1.0,
+              0.75
+            ],
+            [
+              1.0,
+              0.75
+            ]
+          ],
+          "S_violation": [
+            [
+              0.0,
+              0.25
+            ],
+            [
+              0.0,
+              0.25
+            ],
+            [
+              0.0,
+              0.25
+            ]
+          ],
+          "S_timeout": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "checkpoint_hashes": [
+            "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d",
+            "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d",
+            "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d"
+          ],
+          "buffer_audits": [
+            null,
+            null,
+            null
+          ],
+          "mean_R": 0.0,
+          "pct_zero_R": 1.0,
+          "u_hat": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "sequential": {
+          "E": [
+            [
+              -1.3727108240127563,
+              -1.1403223276138306
+            ],
+            [
+              -2.0267584323883057,
+              -1.8629271984100342
+            ],
+            [
+              -1.974983811378479,
+              -1.8209306001663208
+            ]
+          ],
+          "E_free": [
+            [
+              0.5143622159957886,
+              0.7486911416053772
+            ],
+            [
+              0.250355988740921,
+              0.5213175415992737
+            ],
+            [
+              0.7403397560119629,
+              0.7376645803451538
+            ]
+          ],
+          "S": [
+            [
+              1.0,
+              0.75
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.5
+            ]
+          ],
+          "S_violation": [
+            [
+              0.0,
+              0.25
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5
+            ]
+          ],
+          "S_timeout": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "checkpoint_hashes": [
+            "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d",
+            "d2b0a4b9a65d7e90e59c038eb1096b1485ca645a518c18e25e95e1914a76666d",
+            "5f458dd6260c91d90d579c16cb5d2fa73253b616305c81a1ae072d5020263fe1"
+          ],
+          "buffer_audits": [
+            null,
+            null,
+            null
+          ],
+          "mean_R": 0.0,
+          "pct_zero_R": 1.0,
+          "u_hat": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "fifo": {
+          "E": [
+            [
+              -1.3727108240127563,
+              -1.1403223276138306
+            ],
+            [
+              -2.0120327472686768,
+              -1.8374621868133545
+            ],
+            [
+              -1.9826582670211792,
+              -1.894197702407837
+            ]
+          ],
+          "E_free": [
+            [
+              0.5143622159957886,
+              0.7486911416053772
+            ],
+            [
+              0.27181145548820496,
+              0.501247763633728
+            ],
+            [
+              0.6135154962539673,
+              0.5806885957717896
+            ]
+          ],
+          "S": [
+            [
+              1.0,
+              0.75
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.75
+            ]
+          ],
+          "S_violation": [
+            [
+              0.0,
+              0.25
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.25
+            ]
+          ],
+          "S_timeout": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "checkpoint_hashes": [
+            "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d",
+            "9fec87aa45c8cd28380127c54c1710d958f30b746861ff1d54386aa565307453",
+            "8349cad0fe53b3f6774a6afb4a33fe52d718a90ddd54be3da95659b452541d81"
+          ],
+          "buffer_audits": [
+            {
+              "stream_position": 11,
+              "unique_segments_seen": 11,
+              "inserted_segments": 11,
+              "buffer_slots": 11,
+              "buffer_payload_bytes": 19404,
+              "buffer_total_estimate_bytes": 20108,
+              "capacity_bytes": 30000,
+              "evictions": 0,
+              "replacements": 0,
+              "admissions_rejected": 0,
+              "segment_ages": [
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "segment_age_distribution": {
+                "1-10": 10,
+                "0-0": 1
+              },
+              "source_phase_distribution": {
+                "A": 11
+              },
+              "buffer_content_hash": "fbadb2d4b351869bb49425669d9558bc0cb19421a0e00f56d8a2f0fe3171639b"
+            },
+            {
+              "stream_position": 23,
+              "unique_segments_seen": 23,
+              "inserted_segments": 17,
+              "buffer_slots": 17,
+              "buffer_payload_bytes": 29988,
+              "buffer_total_estimate_bytes": 31076,
+              "capacity_bytes": 30000,
+              "evictions": 6,
+              "replacements": 0,
+              "admissions_rejected": 0,
+              "segment_ages": [
+                16,
+                15,
+                14,
+                13,
+                12,
+                11,
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "segment_age_distribution": {
+                "11-100": 6,
+                "1-10": 10,
+                "0-0": 1
+              },
+              "source_phase_distribution": {
+                "A": 5,
+                "B": 12
+              },
+              "buffer_content_hash": "af069694047ded3b266d82d51585e5f99ed25fc9c543e749009c24ac25976d12"
+            },
+            {
+              "stream_position": 34,
+              "unique_segments_seen": 34,
+              "inserted_segments": 17,
+              "buffer_slots": 17,
+              "buffer_payload_bytes": 29988,
+              "buffer_total_estimate_bytes": 31076,
+              "capacity_bytes": 30000,
+              "evictions": 17,
+              "replacements": 0,
+              "admissions_rejected": 0,
+              "segment_ages": [
+                16,
+                15,
+                14,
+                13,
+                12,
+                11,
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "segment_age_distribution": {
+                "11-100": 6,
+                "1-10": 10,
+                "0-0": 1
+              },
+              "source_phase_distribution": {
+                "B": 6,
+                "A": 11
+              },
+              "buffer_content_hash": "a055f46e0e828fde02cc50fc7cefcd24c98f39719a79c7b8f2e466deb09b943e"
+            }
+          ],
+          "mean_R": 0.0,
+          "pct_zero_R": 1.0,
+          "u_hat": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "reservoir": {
+          "E": [
+            [
+              -1.3727108240127563,
+              -1.1403223276138306
+            ],
+            [
+              -1.9984931945800781,
+              -1.8359647989273071
+            ],
+            [
+              -1.9909183979034424,
+              -1.8983319997787476
+            ]
+          ],
+          "E_free": [
+            [
+              0.5143622159957886,
+              0.7486911416053772
+            ],
+            [
+              0.2533411383628845,
+              0.48646917939186096
+            ],
+            [
+              0.49848127365112305,
+              0.549919843673706
+            ]
+          ],
+          "S": [
+            [
+              1.0,
+              0.75
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.75
+            ]
+          ],
+          "S_violation": [
+            [
+              0.0,
+              0.25
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.25
+            ]
+          ],
+          "S_timeout": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "checkpoint_hashes": [
+            "9825e37660bd3c432aa6f4230f066627d58bea539926fad8e45e287467b8ce4d",
+            "f346a637c5d5fcea499d77b8801323ec2cf7ad8657c3365f6fa257c29c6f681a",
+            "858dbba63a9588d3be48f68db997079018a9a7b0ef8424f2fdfcb9b6eed7a5f3"
+          ],
+          "buffer_audits": [
+            {
+              "stream_position": 11,
+              "unique_segments_seen": 11,
+              "inserted_segments": 11,
+              "buffer_slots": 11,
+              "buffer_payload_bytes": 19404,
+              "buffer_total_estimate_bytes": 20108,
+              "capacity_bytes": 30000,
+              "evictions": 0,
+              "replacements": 0,
+              "admissions_rejected": 0,
+              "segment_ages": [
+                10,
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0
+              ],
+              "segment_age_distribution": {
+                "1-10": 10,
+                "0-0": 1
+              },
+              "source_phase_distribution": {
+                "A": 11
+              },
+              "buffer_content_hash": "fbadb2d4b351869bb49425669d9558bc0cb19421a0e00f56d8a2f0fe3171639b"
+            },
+            {
+              "stream_position": 23,
+              "unique_segments_seen": 23,
+              "inserted_segments": 17,
+              "buffer_slots": 17,
+              "buffer_payload_bytes": 29988,
+              "buffer_total_estimate_bytes": 31076,
+              "capacity_bytes": 30000,
+              "evictions": 0,
+              "replacements": 6,
+              "admissions_rejected": 0,
+              "segment_ages": [
+                0,
+                21,
+                20,
+                19,
+                18,
+                2,
+                1,
+                15,
+                14,
+                13,
+                3,
+                11,
+                4,
+                9,
+                8,
+                5,
+                6
+              ],
+              "segment_age_distribution": {
+                "0-0": 1,
+                "11-100": 8,
+                "1-10": 8
+              },
+              "source_phase_distribution": {
+                "B": 10,
+                "A": 7
+              },
+              "buffer_content_hash": "733d87f637c0cf09d4bb36915228f28b4e8b8c35da922af09beaeeb57d2f2780"
+            },
+            {
+              "stream_position": 34,
+              "unique_segments_seen": 34,
+              "inserted_segments": 17,
+              "buffer_slots": 17,
+              "buffer_payload_bytes": 29988,
+              "buffer_total_estimate_bytes": 31076,
+              "capacity_bytes": 30000,
+              "evictions": 0,
+              "replacements": 10,
+              "admissions_rejected": 7,
+              "segment_ages": [
+                9,
+                10,
+                31,
+                30,
+                8,
+                13,
+                12,
+                26,
+                25,
+                24,
+                14,
+                22,
+                15,
+                20,
+                19,
+                4,
+                17
+              ],
+              "segment_age_distribution": {
+                "1-10": 4,
+                "11-100": 13
+              },
+              "source_phase_distribution": {
+                "A": 9,
+                "B": 8
+              },
+              "buffer_content_hash": "60215f90ae26eb9a8e292092c2feb0b2f99c6d51045601dfb99f49d00f4c9c48"
+            }
+          ],
+          "mean_R": 0.0,
+          "pct_zero_R": 1.0,
+          "u_hat": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      }
+    }
+  }
+}

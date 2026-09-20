@@ -32,6 +32,7 @@ def test_train_and_audit_smoke():
     cfg.training.updates_per_phase = 5
     cfg.eval.steps_per_phase = 300
     cfg.eval.n_test_episodes_per_regime = 4
+    cfg.eval.n_prediction_episodes_per_regime = 3
     cfg.buffers.capacity_bytes = 30_000
     env = RampMergeEnv(max_steps=60)
     rng = np.random.default_rng(0)

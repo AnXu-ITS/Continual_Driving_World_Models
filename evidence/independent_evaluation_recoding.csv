@@ -1,4 +1,4 @@
-id,indep_eval_v2
+﻿id,indep_eval_v2
 A01,not_reported
 A02,not_reported
 A03,external_eval
@@ -10,7 +10,7 @@ A08,not_reported
 A09,held_out;independent_impl
 A10,external_eval;held_out
 A11,external_eval;held_out;independent_impl
-A12,insufficient
+A12,not_reported
 B01,independent_impl
 B02,external_eval;held_out;independent_impl
 B03,external_eval;independent_impl
@@ -118,7 +118,7 @@ C74,not_reported
 C75,held_out;independent_impl
 C76,external_eval
 C77,independent_impl
-C78,insufficient
+C78,not_reported
 C79,not_reported
 C80,external_eval
 C81,external_eval;held_out

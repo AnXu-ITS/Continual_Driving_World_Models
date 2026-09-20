@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "source_type": "pdf",
+  "source_path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\supplementary\\S09_si_cdn.pdf",
+  "source_sha256": "0d810e13980f13a8f2f8135544e11a0625957f2a527b69afddc5abc66feb10f5",
+  "metadata": {
+    "format": "PDF 1.5",
+    "producer": "GPL Ghostscript 9.55.0",
+    "creationDate": "D:20260421054028+05'30'",
+    "modDate": "D:20260421054028+05'30'"
+  },
+  "page_count": 5,
+  "pages": [
+    {
+      "pdf_page": 1,
+      "printed_page": null,
+      "text": "Appendix\nAppendix A. Formula Derivation\nAppendix A.1. Derivations of the Causal Intervention in Section 3.3\nWe introduce causal interventions and do-calculus, the axiomatic basis of our deriva-\ntions. Let P(Y|X) denote the conditional probability of Y given observed X. When\nconfounders are associated with X, P(Y|X) does not reﬂect the true direct X-Y relation-\nship. To address this, we use P(Y|do(X)) for interventions on X: ﬁxing X = x severs\nall incoming information paths to X, isolating the direct causal eﬀect. We identify\ncausal eﬀects via the backdoor criterion [52]. Do-calculus oﬀers formal tools to iden-\ntify causal eﬀects from causal graph-encoded assumptions. It includes three inference\nrules for mapping interventional and observational distributions under speciﬁc Struc-\ntural Causal Model (SCM) conditions. G denotes a Directed Acyclic Graph (DAG)\nencoding causal attributes and interactions [53].\nLet X, Y, Z, and W be arbitrary disjoint node sets in a causal DAG G. We denote\nby GX the graph obtained by removing all incoming edges to nodes in X from G,\nand by GX the graph resulting from eliminating all outgoing edges from nodes in X.\nThe notation GXZ represents the simultaneous removal of both incoming arrows to\nX and outgoing arrows from Z. The following three rules hold for all interventional\ndistributions consistent with G:\nRule 1 (Insertion/deletion of observations):\nP(y|do(x), z, w) =P(y|do(x), w), if(Y ⊥⊥Z|X, W)GX.\n(A.1)\nRule 2 (Action/observation exchange):\nP(y|do(x), do(z), w) =P(y|do(x), z, w), if(Y ⊥⊥Z|X, W)GXZ.\n(A.2)\nRule 3 (Insertion/deletion of actions):\nP(y|do(x), do(z), w) =P(y|do(x), w), if(Y ⊥⊥Z|X, W)GXZ(W).\n(A.3)\nNext, we derive the expression for P(Y|do(X)) in our framework. Speciﬁcally, through\nintervention on X in the Structural Causal Model (illustrated in Fig. 1) and applying\n36",
+      "character_count": 1839
+    },
+    {
+      "pdf_page": 2,
+      "printed_page": null,
+      "text": "conditional probability rules, we obtain:\nP(Y|do(X)) = E P(Z)\nP(C) P(Y|do(X), Z,C) = E P(Z)\nP(C) P(Y|do(X), Z,C)P(Z|do(X),C)P(C|do(X))\n= E P(Z)\nP(C) P(Y|X, Z,C)P(Z|X,C)P(C|X) = E P(Z)\nP(C) P(Y|X, Z,C)P(Z|X,C)P(C)\n= E P(Z)\nP(C) P(Y, Z,C|X) = E P(Z)\nP(C) P(Y, Z|X)P(C) = EP(Z)\nP(Y, Z,C|X)\nP(C|X, Y, Z).\n(A.4)\nIn the above process, given that Y ⊥⊥X|Z,C and Z ⊥⊥X|C in GX, according to the Ac-\ntion/observation exchange Rule, it can be derived that P(Y|do(X), Z,C) = P(Y|X, Z,C)\nand P(Z|do(X),C) = P(Z|X,C). Similarly, with C ⊥⊥X in GX, by applying the In-\nsertion/Deletion of Actions Rule, it can be deduced that P(C|do(X)) = P(C|X). In\nthis context, directly accessing P(C) is challenging, making it infeasible to compute\nP(Y|do(X)) directly. Using the log-likelihood function for maximum likelihood esti-\nmation, Eq.A.4 are transformed as follows:\nlogP(Y|do(X)) = E\nP(Z)\nQ(C|X) logP(Y, Z,C|X)\nP(C|X, Y, Z) = E\nP(Z)\nQ(C|X) logP(Y, Z,C|X)Q(C|X)\nP(C|X, Y, Z)Q(C|X)\n= E\nP(Z)\nQ(C|X) logP(Y|X, Z,C)P(Z|X,C)P(C)Q(C|X)\nP(C|X, Y, Z)Q(C|X)\n= EQ(C|X) logP(Y|X, Z,C)P(C)Q(C|X)\nP(C|X, Y, Z)Q(C|X)\n= EQ(C|X)[logP(Y|X, Z,C)] + KL(Q(C|X)∥P(C|X, Y, Z)) −KL(Q(C|X)∥P(C))\n≥EQ(C|X)[logP(Y|X, Z,C)] −KL(Q(C|X)∥P(C))\n= EQ(C|X)[logP(Y|X, Z,C)] + H[Q(C|X)] + logP(C).\n(A.5)\nAppendix A.2. Derivations of the Objective Function in Section 3.4\nEq. 3 presents our optimization objective, with the detailed derivation of the second\nterm, the KL divergence, as follows:\nK\nX\ni=1\nE P(Ei(X))\nQi(C|X) KL[Qi(C|X)∥ˆP(C)] =\nK\nX\ni=1\nEP(Ei(X)) KL[Qi(C|X)∥αK−1(. . . α2(α1 ˆP1(C)\n+ (1 −α1) ˆP2(C)) + (1 −α2) ˆP3(C) + . . . ) + (1 −αK−1) ˆPK(C)]\n=\nK\nX\ni=1\nEP(Ei(X)) KL[Qi(C|X)∥\nK−1\nY\nj=1\nαj ˆP1(C) +\nK−1\nY\nj=2\nαj(1 −α1) ˆP2(C) + · · · + (1 −αK−1) ˆPK(C)].\n(A.6)\nFor the convenience of calculation, We deﬁne M≤K−1(C) =\nK−1\nQ\nj=1\nα j ˆP1(C)+\nK−1\nQ\nj=2\nα j(1−\nα1) ˆP2(C) + · · · + αK−1(1 −αK−2) ˆPK−1(C). Inspired by BooVAE [36], Eq. A.6 can be\n37",
+      "character_count": 1902
+    },
+    {
+      "pdf_page": 3,
+      "printed_page": null,
+      "text": "simpliﬁed as follows according to the calculation formula of the limit:\n(A.6) =\nK\nX\ni=1\nEP(Ei(X)) KL[Qi(C|X)∥(αK−1M≤K−1(C) + (1 −αK−1) ˆPK(C))]\n=\nK\nX\ni=1\nEP(Ei(X)) EQi(C|X)[log\nQi(C|X)\nαK−1M≤K−1(C) + (1 −αK−1) ˆPK(C)\n]\n= −\nK\nX\ni=1\nEP(Ei(X)) EQi(C|X)[αK−1log M≤K−1(C)\nQi(C|X) + log(1 + (1 −αK−1) ˆPK(C)\nαK−1M≤K−1(C) )]\n= −\nK\nX\ni=1\nEP(Ei(X)) EQi(C|X)[log M≤K−1(C)\nQi(C|X) + log(αK−1 + (1 −αK−1) ˆPK(C)\nM≤K−1(C)\n)]\n= −\nK\nX\ni=1\nEP(Ei(X)) EQi(C|X)[log M≤K−1(C)\nQi(C|X) + log((1 −αK−1)(\nˆPK(C)\nM≤K−1(C) −1) + 1)]\n≈\nK\nX\ni=1\nEP(Ei(X))[KL[Qi(C|X)∥M≤K−1(C)] −(1 −αK−1)( ˆPK(C) Qi(C|X)\nM≤K−1(C) −1)] + o(αK−1).\n(A.7)\nThe penultimate line’s derivation uses an approximation by taking the limit value.\nAppendix B. Algorithm Process\n38",
+      "character_count": 721
+    },
+    {
+      "pdf_page": 4,
+      "printed_page": null,
+      "text": "Algorithm 1 Training Process of C2INet.\nInput: The training trajectories from K task domains {Xi, Yi}K\ni=1, with a maximum prior\nqueue capacity of γ, training L epochs for each task.\nOutput: The optimized model parameters θ∗.\n1: for each i ∈[1, K] do\n2:\nfor each j ∈[1, L] do\n3:\nif j = 1 then\n4:\nif Online Mode then\n5:\nSample S trajectories from the current task.\n6:\nObtain the initial prior based on the sampled data and enqueue it.\n7:\nelse if Oﬄine Mode then\n8:\nCluster the accessible data and enqueue the cluster centers.\n9:\nend if\n10:\nend if\n11:\nMaximize the loss function of the causal intervention model Eq. 8 to optimize\nmodel parameters θ.\n12:\nif j mod ⌊L\nγ⌋= 0 then\n13:\nif Online Mode then\n14:\nCalculate the new component and add it to the prior queue.\n15:\nelse if Oﬄine Mode then\n16:\nOptimize the obtained components in the prior queue.\n17:\nend if\n18:\nend if\n19:\nend for\n20:\nif the queue length exceeds γ then\n21:\nPruning is performed with Eq. 11 until the quantity is reduced below γ.\n22:\nend if\n23: end for\n24: return The optimized model parameters θ∗.\n39",
+      "character_count": 1067
+    },
+    {
+      "pdf_page": 5,
+      "printed_page": null,
+      "text": "Appendix C. More Experimental Results\nGCRL\nCONTERFACTUAL\nSTGAT\nC2INet-offline\nC2INet-online\nEWC\nFigure C.10: ADE variations of validation sets across 5 task scenarios (seq: univ-eth-zara1-zara2-hotel) and\naverage training performance on ETH-UCY. X-axis: training epochs; Y-axis: metric values.\nAppendix C.1. Analysis of Training Process\nFig. C.10 presents the ADE metric evolution for representative models throughout\ncontinual training. It shows that performance on previously completed tasks deteri-\norates with the introduction of new tasks. The performance curves for STGAT and\nGCRL follow similar trends, exhibiting overall stability. Speciﬁcally, for the STGAT\nmodel, performance on the “univ” task declines sharply after adding the “eth” task.\nMeanwhile, GCRL experiences a more gradual performance decline following the in-\ntroduction of the \"hotel\" task, indicating a greater resilience to optimization loss. In\ncontrast, STGAT displays more abrupt, stepwise performance shifts. The EWC and\nCOUNTERFACTUAL exhibit greater volatility in performance throughout training,\nparticularly on the “eth”, “zara1” and “zara2” tasks. EWC, in particular, shows sharp\nﬂuctuations, resulting in signiﬁcant variations in its average performance. By compar-\nison, C2INet-oﬄine consistently delivers superior results, with its Continual Memory\nmodule retaining information from prior tasks, thereby guiding the optimization pro-\ncess and enabling stable performance improvements across all tasks. While C2INet-\nonline performs slightly below its oﬄine counterpart, its integrated training strategy\nproduces smoother performance curves, reﬂecting better stability throughout the train-\ning process.\n40",
+      "character_count": 1692
+    }
+  ],
+  "sections": [
+    {
+      "title": "Appendix",
+      "pdf_page": 1,
+      "printed_page": null
+    }
+  ],
+  "evidence_inventory": {
+    "figures": [],
+    "tables": [],
+    "equations": []
+  },
+  "rendered_pages_dir": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\TIV_Continual_Driving_World_Models_survey\\process\\user_import\\2026-09-18\\S09_SI\\rendered-pages",
+  "extraction": {
+    "engine": "PyMuPDF",
+    "visual_pages_rendered": true,
+    "confidence": "high"
+  },
+  "validation": {
+    "status": "valid_with_warnings",
+    "errors": [],
+    "warnings": [
+      "document title is unavailable",
+      "no figures, tables, or equations were detected"
+    ],
+    "recommended_locator_mode": "page-grounded",
+    "printed_page_labels_required": false
+  }
+}

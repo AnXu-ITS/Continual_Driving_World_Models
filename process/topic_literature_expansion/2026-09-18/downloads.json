@@ -1,0 +1,52 @@
+[
+  {
+    "id": "X13",
+    "kind": "main",
+    "url": "https://huanghuan945-ops.github.io/ADWM-survey/assets/World-Models-for-Autonomous-Driving.pdf?v=20260829-2",
+    "status": "verified_pdf",
+    "path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\pdf\\2026_X13_main.pdf",
+    "pages": 18,
+    "sha256": "e770827bf31b099ca53c09d7859116f0bd9adf295a6759cc7221c8dc03219de7",
+    "bytes": 3858722
+  },
+  {
+    "id": "X04",
+    "kind": "SI",
+    "url": "https://proceedings.mlr.press/v205/farid23a/farid23a-supp.pdf",
+    "status": "verified_pdf",
+    "path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\supplementary\\topic_expansion_2026-09-18\\2026_X04_SI.pdf",
+    "pages": 4,
+    "sha256": "a1fc90d5d75c61a5db3e50af9fd2a8a57d2ff91cccdb6d648e804c220f53bd26",
+    "bytes": 2602296
+  },
+  {
+    "id": "X05",
+    "kind": "SI",
+    "url": "https://papers.nips.cc/paper_files/paper/2020/file/3bb585ea00014b0e3ebe4c6dd165a358-Supplemental.pdf",
+    "status": "verified_pdf",
+    "path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\supplementary\\topic_expansion_2026-09-18\\2026_X05_SI.pdf",
+    "pages": 16,
+    "sha256": "bedb2aa1c777c38760f07c4b5cb51ef8f359cd940a428a201cb7263d8610fb31",
+    "bytes": 1294303
+  },
+  {
+    "id": "X14",
+    "kind": "main",
+    "url": "https://eprints.bournemouth.ac.uk/22491/1/ACM%20computing%20surveys.pdf",
+    "status": "verified_pdf",
+    "path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\pdf\\2026_X14_main.pdf",
+    "pages": 44,
+    "sha256": "6a03568647755f2c48d7f73747c76ec78e47d793fa01150d899bbc9aef43abc3",
+    "bytes": 748110
+  },
+  {
+    "id": "X03",
+    "kind": "SI",
+    "url": "https://raw.githubusercontent.com/julianschumann/Framework-for-benchmarking-gap-acceptance/main/Framework/Benchmark-Implementation.pdf",
+    "status": "verified_pdf",
+    "path": "C:\\Users\\xuan1\\OneDrive\\桌面\\PhD论文\\continual world model survey\\library\\library\\supplementary\\topic_expansion_2026-09-18\\2026_X03_SI.pdf",
+    "pages": 9,
+    "sha256": "5f7875ce0f1965c415c4551c62e45e1f08a5328cd552b2c67bf1535b79205b05",
+    "bytes": 276403
+  }
+]

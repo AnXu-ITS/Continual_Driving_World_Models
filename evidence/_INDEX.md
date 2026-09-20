@@ -1,183 +1,170 @@
-# Evidence 汇总索引（全文库，134 个研究单元）
+# 当前证据索引（2026-09-18 用户全文导入后）
 
-> 依据 `Selected_Papers_Survey_v2`（去重 2 对同研究后）逐篇精读、证据提取与分级。综合等级与主体类别为两套独立标签。每能力格：✓已测且支持 / △已测但不支持·权衡 / —未报告 / ?信息不足。主张边界：T1已在驾驶中验证 / T2跨领域可迁移 / T3设计可能性。
+核心集 134 个研究单元，C84/D07 已补齐；类别统计 {'D': 10, 'A': 10, 'B': 31, 'C': 83}。
 
-> 综合等级规则：S=主体A类且新域适应✓且旧域保持✓；A=主体A类但保持未测/受限；B=驾驶技术底座；C=跨领域可迁移机制；D=背景/近邻/边界对照。
+当前总登记 159 条：134 核心 + 24 检索增补 + 用户前作 U01。159 不是已完成系统筛选的纳入数；补充项的证据状态逐行列明。
 
-- 账本：`evidence_ledger.csv`（134 行）；逐篇：`evidence/{id}.md`；规范：`_SCHEMA.md`；文本缓存：`_text/`
+[当前项目清单](../Survey_paper/Selected_Papers_Survey_v3.csv) · [本轮报告](../process/user_import/2026-09-18/README.md) · [引用整合](../process/user_import/2026-09-18/SELF_CITATION_INTEGRATION.md)
 
-## 总览
+## A 类核心
 
-- 综合等级：{'A': 8, 'B': 30, 'C': 81, 'D': 12, 'S': 3}
-- 主体类别：{'A': 11, 'B': 30, 'C': 84, 'D': 9}
-- 主张边界：{'T1': 20, 'T2': 84, 'T3': 30}
-- 核验状态：{'全文不可得': 1, '全文已读': 127, '全文已读（含 Appendix A/B/C）': 1, '全文已读（含 Supplemental）': 1, '全文已读（正文+补充材料）': 1, '摘要级/全文不可得': 3}
+| ID | 题名 | 核验状态 |
+|---|---|---|
+| [A03](A03.md) | Incorporating Recurrent Reinforcement Learning into Model Predictive Control for Faster Adaption in Autonomous Driving | 全文已读 |
+| [A04](A04.md) | AdaWM: Adaptive World Model based Planning for Autonomous Driving | 全文已读 |
+| [A05](A05.md) | Self-Aware Active Learning Enables Continual Improvement in Autonomous Driving | 全文已读 |
+| [A06](A06.md) | Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback | 全文已读 |
+| [A07](A07.md) | Locally Weighted Regression Pseudo-Rehearsal for Online Learning of Vehicle Dynamics | 全文已读 |
+| [A08](A08.md) | Online Adaptation of Learned Vehicle Dynamics Model with Meta-Learning Approach | 全文已读 |
+| [A09](A09.md) | Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation | 全文已读 |
+| [A10](A10.md) | Continual Learning for Motion Prediction Model via Meta-Representation Learning and Optimal Memory Buffer Retention Strategy | 全文已读 |
+| [A11](A11.md) | H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving | 全文已读 |
+| [A12](A12.md) | Toward zero-forget continual learning for interactive trajectory prediction: A dynamically expandable approach | 全文已获取；关键章节复核 |
 
+## B 类核心
 
-## A 类（直接驾驶证据）
+| ID | 题名 | 核验状态 |
+|---|---|---|
+| [B01](B01.md) | CarDreamer: Open-Source Learning Platform for World Model Based Autonomous Driving | 全文已读 |
+| [B02](B02.md) | Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability | 全文已读 |
+| [B03](B03.md) | From Imitation to Exploration: End-to-end Autonomous Driving based on World Model | 全文已读 |
+| [B04](B04.md) | Learning Multiple Probabilistic Decisions from Latent World Model in Autonomous Driving | 全文已读 |
+| [B05](B05.md) | Bench2Drive-R: Turning Real World Data into Reactive Closed-Loop Autonomous Driving Benchmark by Generative Model | 全文已读 |
+| [B06](B06.md) | Game-Theoretic Risk-Shaped Reinforcement Learning for Safe Autonomous Driving | 全文已读 |
+| [B07](B07.md) | VLM-SAFE: Vision-Language Model-Guided Safety-Aware Reinforcement Learning with World Models for Autonomous Driving | 全文已读 |
+| [B08](B08.md) | ReconDreamer-RL: Enhancing Reinforcement Learning via Diffusion-based Scene Reconstruction | 全文已读 |
+| [B09](B09.md) | World Model Robustness via Surprise Recognition | 全文已读 |
+| [B10](B10.md) | Raw2Drive: Reinforcement Learning with Aligned World Models for End-to-End Autonomous Driving (in CARLA v2) | 全文已读 |
+| [B11](B11.md) | ReSim: Reliable World Simulation for Autonomous Driving | 全文已读 |
+| [B12](B12.md) | WorldRFT: Latent World Model Planning with Reinforcement Fine-Tuning for Autonomous Driving | 全文已读 |
+| [B13](B13.md) | Ego-Dynamics-Augmented World Model for Autonomous Driving with Zero-Shot Cross-Embodiment Adaptation | 全文已读 |
+| [B14](B14.md) | Vehicle Dynamics Embedded World Models for Autonomous Driving | 全文已读 |
+| [B15](B15.md) | Think2Drive: Efficient Reinforcement Learning by Thinking in Latent World Model for Quasi-Realistic Autonomous Driving (in CARLA-v2) | 全文已读 |
+| [B16](B16.md) | OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving | 全文已读 |
+| [B17](B17.md) | End-to-End Driving with Online Trajectory Evaluation via BEV World Model | 全文已读 |
+| [B18](B18.md) | WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World | 全文已读 |
+| [B19](B19.md) | Uncertainty-Aware Model-Based Reinforcement Learning with Application to Autonomous Driving | 全文已读 |
+| [B20](B20.md) | InDRiVE: Reward-Free World-Model Pretraining for Autonomous Driving via Latent Disagreement | 全文已读 |
+| [B21](B21.md) | Model-Based Imitation Learning for Urban Driving | 全文已读 |
+| [B22](B22.md) | Driving into the Future: Multiview Visual Forecasting and Planning with World Model for Autonomous Driving | 全文已读 |
+| [B23](B23.md) | MUVO: A Multimodal Generative World Model for Autonomous Driving with Geometric Representations | 全文已读 |
+| [B24](B24.md) | TrafficBots: Towards World Models for Autonomous Driving Simulation and Motion Prediction | 全文已读 |
+| [B25](B25.md) | MAD: Motion Appearance Decoupling for efficient Driving World Models | 全文已读 |
+| [B26](B26.md) | Orbis 2: A Hierarchical World Model for Driving | 全文已读 |
+| [B27](B27.md) | Drive-HWM: Hierarchical World Models for Dynamic-Latent Guided Autonomous Driving | 全文已读 |
+| [B28](B28.md) | Risk-Aware World Model Predictive Control for Generalizable End-to-End Autonomous Driving | 全文已读 |
+| [B29](B29.md) | How Can Driving World Models Do Counterfactual Prediction? | 全文已读 |
+| [B30](B30.md) | ACT-Bench: Towards Action Controllable World Models for Autonomous Driving | 全文已读 |
+| [C78](C78.md) | Iso-Dream: Isolating and Leveraging Noncontrollable Visual Dynamics in World Models | 全文已获取；关键章节复核 |
 
-| ID | 子标签 | 主张 | 等级 | 新域 | 保持 | 关键 | 决策 | 模拟器 | 独立 | 成本 | 核验 | 一句话 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A01 | A-模型-策略共同更新 | T1 | **A** | △ | — | △ | ✓ | △ | — | — | 全文已读 | 在 CARLA 行人交互场景中，用「信念式模式推断 + K 步 conjectural lookahead（COLA |
-| A03 | A-动力学组件 | T1 | **A** | ? | ? | ? | ? | ? | ? | ? | 全文已读 | 用递归强化学习（RRL）在 POMDP 框架下逐时步生成 MPC 内部动力学模型（kinematic bicycle |
-| A04 | A-模型-策略共同更新`（CARLA 仿 | T1 | **A** | ✓ | — | △ | ✓ | ✓ | ✓ | △ | 全文已读 | AdaWM 在"预训练-微调"范式中先做失配识别（TV 距离估计动力学模型失配 vs 策略失配），再按主导失配选择性 |
-| A05 | A-模型-策略共同更新 | T1 | **A** | ✓ | — | ✓ | ✓ | — | ✓ | △ | 全文已读 | SAGE 用一个「ensemble 动力学世界模型」预测下一时刻自车状态与安全代价，据此生成 fear（预测风险+认 |
-| A06 |  | T2 | **A** | ✓ | △ | △ | ✓ | △ | △ | △ | 全文已读 | 基于 DreamerV3 的在线持续强化学习框架，用世界模型预测残差（OPR/RPR）自动检测 OOD 事件并触发  |
-| A07 | A-动力学组件` / `A-缩比车辆 | T1 | **S** | ✓ | ✓ | — | ✓ | ? | ✓ | ✓ | 全文已读 | 用「神经网络（供 MPC 实时预测）+ 增量更新的 LWPR（生成伪样本）+ 静态 GMM（生成伪输入）+ 余弦约束 |
-| A08 | A-动力学组件`（缩比车平台） | T1 | **A** | ✓ | △ | — | ✓ | — | — | ? | 全文已读 | 将 Continual-MAML（OSAKA 连续/元学习）用于学习型车辆动力学神经网络，在 1/10 缩比车 TR |
-| A09 | A-生成器适应 | T1 | **A** | △ | △ | △ | — | △ | ✓ | — | 全文已读 | 在 nuScenes 上实证"微调视频生成器（SVD→驾驶域）提升视觉质量却牺牲语义关键目标（SCA）动态空间精度" |
-| A10 |  | T1 | **S** | ✓ | ✓ | — | — | — | △ | ✓ | 全文已读 | 提出 Continual Motion Prediction (CMP) 框架（稀疏 meta-representa |
-| A11 | A-交互/轨迹预测组件 | T1 | **S** | ✓ | ✓ | — | — | — | ✓ | ? | 全文已读 | 提出 H2C——海马回路（HPC）启发的**任务无关（task-free）重放式持续学习**方法，用于终身轨迹预测： |
-| A12 | A-交互/轨迹预测组件 | T1 | **A** | ? | △ | — | — | — | ? | — | 摘要级/全文不可 | DEITP 用「动态模型扩展（按模型相似度调控扩展时机以控制增长）+ familiarity autoencoder |
+## C 类核心
 
-## B 类（驾驶技术底座）
+| ID | 题名 | 核验状态 |
+|---|---|---|
+| [C01](C01.md) | One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay | 全文已读 |
+| [C02](C02.md) | World Models | 全文已读 |
+| [C03](C03.md) | Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL | 全文已读 |
+| [C04](C04.md) | Efficient transfer learning and online adaptation with latent variable models for continuous control | 全文已读 |
+| [C05](C05.md) | Continual Learning Using World Models for Pseudo-Rehearsal | 全文已读（含 Supplemental） |
+| [C06](C06.md) | Non-Stationary Markov Decision Processes: a Worst-Case Approach using Model-Based Reinforcement Learning | 全文已读 |
+| [C07](C07.md) | Adaptive Online Planning for Continual Lifelong Learning | 全文已读 |
+| [C08](C08.md) | Iterative Model-Based Reinforcement Learning Using Simulations in the Differentiable Neural Computer | 全文已读 |
+| [C09](C09.md) | A Perspective on Objects and Systematic Generalization in Model-Based RL | 全文已读 |
+| [C10](C10.md) | COBRA: Data-Efficient Model-Based RL through Unsupervised Object Discovery and Curiosity-Driven Exploration | 全文已读 |
+| [C11](C11.md) | Action and Perception as Divergence Minimization | 全文已读 |
+| [C12](C12.md) | Deep Reinforcement and InfoMax Learning | 全文已读 |
+| [C13](C13.md) | Planning to Explore via Self-Supervised World Models | 全文已读 |
+| [C14](C14.md) | Trajectory-wise Multiple Choice Learning for Dynamics Generalization in Reinforcement Learning | 全文已读 |
+| [C15](C15.md) | Dynamic Horizon Value Estimation for Model-based Reinforcement Learning | 全文已读 |
+| [C16](C16.md) | Adapting User Interfaces with Model-based Reinforcement Learning | 全文已读 |
+| [C17](C17.md) | The Effectiveness of World Models for Continual Reinforcement Learning | 全文已读 |
+| [C18](C18.md) | Neuro-Symbolic World Models for Adapting to Open World Novelty | 全文已读 |
+| [C19](C19.md) | Data-Efficient Task Generalization via Probabilistic Model-Based Meta Reinforcement Learning | 全文已读 |
+| [C20](C20.md) | Dynamic Update-to-Data Ratio: Minimizing World Model Overfitting | 全文已读（含 Appendix A/B/C） |
+| [C21](C21.md) | End-to-end Reinforcement Learning for Time-Optimal Quadcopter Flight | 全文已读 |
+| [C22](C22.md) | Neuro-Inspired Fragmentation and Recall to Overcome Catastrophic Forgetting in Curiosity | 全文已读 |
+| [C23](C23.md) | Informed POMDP: Leveraging Additional Information in Model-Based RL | 全文已读 |
+| [C24](C24.md) | Hieros: Hierarchical Imagination on Structured State Space Sequence World Models | 全文已读 |
+| [C25](C25.md) | Structured World Models from Human Videos | 全文已读 |
+| [C26](C26.md) | Harnessing Discrete Representations for Continual Reinforcement Learning | 全文已读 |
+| [C27](C27.md) | Continual Visual Reinforcement Learning with A Life-Long World Model | 全文已读 |
+| [C28](C28.md) | Replay Buffer with Local Forgetting for Adapting to Local Environment Changes in Deep Model-Based Reinforcement Learning | 全文已读 |
+| [C29](C29.md) | VDFD: Multi-Agent Value Decomposition Framework with Disentangled World Model | 全文已读 |
+| [C30](C30.md) | RePo: Resilient Model-Based Reinforcement Learning by Regularizing Posterior Predictability | 全文已读（正文+补充材料） |
+| [C31](C31.md) | Unsupervised Meta-Testing With Conditional Neural Processes for Hybrid Meta-Reinforcement Learning | 全文已读 |
+| [C32](C32.md) | Zero-shot Model-based Reinforcement Learning using Large Language Models | 全文已读 |
+| [C33](C33.md) | Scaling Offline Model-Based RL via Jointly-Optimized World-Action Model Pretraining | 全文已读 |
+| [C34](C34.md) | Learning World Models for Unconstrained Goal Navigation | 全文已读 |
+| [C35](C35.md) | Adaptive World Models: Learning Behaviors by Latent Imagination Under Non-Stationarity | 全文已读 |
+| [C36](C36.md) | Hierarchical World Models as Visual Whole-Body Humanoid Controllers | 全文已读 |
+| [C37](C37.md) | Continual Diffuser (CoD): Mastering Continual Offline Reinforcement Learning with Experience Rehearsal | 全文已读 |
+| [C38](C38.md) | VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning | 全文已读 |
+| [C39](C39.md) | Locality Sensitive Sparse Encoding for Learning World Models Online | 全文已读 |
+| [C40](C40.md) | MOTO: Offline Pre-training to Online Fine-tuning for Model-based Robot Learning | 全文已读 |
+| [C41](C41.md) | Exploring the limits of Hierarchical World Models in Reinforcement Learning | 全文已读 |
+| [C42](C42.md) | Multi-world Model in Continual Reinforcement Learning | 全文已读 |
+| [C43](C43.md) | Drama: Mamba-Enabled Model-Based Reinforcement Learning Is Sample and Parameter Efficient | 全文已读 |
+| [C44](C44.md) | Meta-DT: Offline Meta-RL as Conditional Sequence Modeling with World Model Disentanglement | 全文已读 |
+| [C45](C45.md) | Augmenting Replay in World Models for Continual Reinforcement Learning | 全文已读 |
+| [C46](C46.md) | t-DGR: A Trajectory-Based Deep Generative Replay Method for Continual Learning in Decision Making | 全文已读 |
+| [C47](C47.md) | ADAM: An Embodied Causal Agent in Open-World Environments | 全文已读 |
+| [C48](C48.md) | Reconciling Spatial and Temporal Abstractions for Goal Representation | 全文已读 |
+| [C49](C49.md) | Debiased Offline Representation Learning for Fast Online Adaptation in Non-stationary Dynamics | 全文已读 |
+| [C50](C50.md) | Decentralized Transformers with Centralized Aggregation are Sample-Efficient Multi-Agent World Models | 全文已读 |
+| [C51](C51.md) | Training Agents Inside of Scalable World Models | 全文已读 |
+| [C52](C52.md) | AdaPower: Specializing World Foundation Models for Predictive Manipulation | 全文已读 |
+| [C53](C53.md) | NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards | 全文已读 |
+| [C54](C54.md) | Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization | 全文已读 |
+| [C55](C55.md) | Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics | 全文已读 |
+| [C56](C56.md) | Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots | 全文已读 |
+| [C57](C57.md) | Scalable Offline Model-Based RL with Action Chunks | 全文已读 |
+| [C58](C58.md) | Distilling Reinforcement Learning Algorithms for In-Context Model-Based Planning | 全文已读 |
+| [C59](C59.md) | SOMBRL: Scalable and Optimistic Model-Based RL | 全文已读 |
+| [C60](C60.md) | Knowledge Retention for Continual Model-Based Reinforcement Learning | 全文已读 |
+| [C61](C61.md) | Dreaming Falcon: Physics-Informed Model-Based Reinforcement Learning for Quadcopters | 全文已读 |
+| [C62](C62.md) | Assessing Adaptive World Models in Machines with Novel Games | 全文已读 |
+| [C63](C63.md) | WMPO: World Model-based Policy Optimization for Vision-Language-Action Models | 全文已读 |
+| [C64](C64.md) | ARROW: Augmented Replay for RObust World models | 全文已读 |
+| [C65](C65.md) | Non-Stationary Functional Bilevel Optimization | 全文已读 |
+| [C66](C66.md) | WCM: World-Cognition Model for Generalizable Human-Robot Interaction | 全文已读 |
+| [C67](C67.md) | Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control | 全文已读 |
+| [C68](C68.md) | Model-Based Reinforcement Learning for Control under Time-Varying Dynamics | 全文已读 |
+| [C69](C69.md) | Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation | 全文已读 |
+| [C70](C70.md) | World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy | 全文已读 |
+| [C71](C71.md) | Measuring the Value of World-Model Updates: A Counterfactual Utility Protocol for Continual Adaptation | 全文已读 |
+| [C72](C72.md) | Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics | 全文已读 |
+| [C73](C73.md) | In-Context Planning with Latent Temporal Abstractions | 全文已读 |
+| [C74](C74.md) | Reward-Free Continual Adaptation for Resilient Space Robots | 全文已读 |
+| [C75](C75.md) | verdi: retrieval is not transfer for continual world model optimization | 全文已读 |
+| [C76](C76.md) | RISE: Self-Improving Robot Policy with Compositional World Model | 全文已读 |
+| [C77](C77.md) | Hierarchical Planning with Latent World Models | 全文已读 |
+| [C79](C79.md) | Continual Reinforcement Learning by Planning with Online World Models | 全文已读 |
+| [C80](C80.md) | AdaJEPA: An Adaptive Latent World Model | 全文已读 |
+| [C81](C81.md) | Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments | 全文已读 |
+| [C82](C82.md) | Joint Learning of Hierarchical Neural Options and Abstract World Model | 全文已读 |
+| [C83](C83.md) | The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL | 全文已读 |
+| [C84](C84.md) | Continual learning-based trajectory prediction with memory augmented networks | 全文已获取；方法/持续协议/结果已核对 |
 
-| ID | 子标签 | 主张 | 等级 | 新域 | 保持 | 关键 | 决策 | 模拟器 | 独立 | 成本 | 核验 | 一句话 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| B01 |  | T3 | **B** | — | — | △ | ✓ | ? | △ | ✓ | 全文已读 | CarDreamer 是首个面向 world-model-based RL 自动驾驶的开源学习平台/基准，集成 Dr |
-| B02 | B-占据/潜在/视频生成底座 | T2 | **B** | △ | — | △ | △ | △ | ✓ | ✓ | 全文已读 | 基于 Stable Video Diffusion（SVD）的前视驾驶视频生成世界模型，用动态先验注入（positi |
-| B03 |  | T3 | **B** | — | △ | △ | ✓ | ? | △ | ? | 全文已读 | RAMBLE 是一个端到端"世界模型 + RL"驾驶决策方法（非对称 VAE 压缩多模态输入 → transform |
-| B04 | （B-决策接口 / B-潜在世界模型底座 | T3 | **B** | — | — | ✓ | ✓ | — | ✓ | — | 全文已读 | LatentDriver 用自回归潜在世界模型（LWM）+ 多重概率规划器（MPP）把"下一潜在状态"与"自车下一动 |
-| B05 | B-评价基准 | T3 | **B** | △ | — | — | ✓ | ✓ | ✓ | — | 全文已读 | Bench2Drive-R 用「反应式行为控制器（nuPlan/IDM）+ 生成式渲染器（SDv1.5+Contro |
-| B06 | B-策略训练模拟器`（兼 `B-决策接口 | T3 | **B** | △ | — | ✓ | ✓ | ? | ✓ | — | 全文已读 | 提出博弈论风险塑形强化学习（GTR2L），用多层级博弈世界模型（集成对角高斯）预测交互行为与**代价**（非奖励）并 |
-| B07 | B-策略训练模拟器 | T1 | **B** | △ | — | △ | ✓ | ? | ✓ | — | 全文已读 | 在 CarDreamer/CARLA 仿真中，以 DreamerV3 世界模型作为「安全感知想象引擎」（新增 saf |
-| B08 | B-策略训练模拟器`（3DGS + 视频 | T3 | **B** | △ | — | ✓ | ✓ | ? | △ | △ | 全文已读 | ReconDreamer-RL 用"3DGS 场景重建 + 视频扩散先验（外观建模）+ 运动学自行车模型（物理建模） |
-| B09 | （B-层级/分解结构，含 B-决策接口） | T2 | **B** | △ | — | ✓ | ✓ | — | ✓ | △ | 全文已读 | 利用世界模型内置的 Bayesian surprise（后验-先验 KL 散度）在**推断时**识别并剔除被噪声/传 |
-| B10 | （B-策略训练模拟器 / 双流状态-模态 | T3 | **B** | — | — | ✓ | ✓ | ? | △ | ✓ | 全文已读 | Raw2Drive 提出首个面向原始传感器端到端驾驶（E2E-AD）的 model-based RL 框架，用"特权 |
-| B11 |  | T1 | **B** | △ | — | ✓ | △ | ? | ✓ | ✓ | 全文已读 | ReSim 是一个可控驾驶世界模型（CogVideoX 视频扩散底座 + 异质数据 + Video2Reward 奖 |
-| B12 | B-层级/分解结构 | T1 | **B** | — | — | — | ✓ | — | ✓ | △ | 全文已读 | 规划导向潜在世界模型——把端到端规划分解为「目标区域 / 空间路径 / 时序轨迹」三个预测接口，并用 GRPO 强化 |
-| B13 | B-层级/分解结构 | T1 | **B** | ✓ | — | — | ✓ | — | ✓ | — | 全文已读 | DynaDreamer 把可辨识底盘物理参数构成的 ego-dynamics 上下文（VD-context ψt + |
-| B14 | B-层级/分解结构`（兼 `B-决策接口 | T3 | **B** | ✓ | ? | — | ✓ | △ | ✓ | — | 全文已读 | 提出 VDD，把自车动力学与"环境转移动力学"解耦建模，用"目标状态 + PID 控制器"的动作接口与 PAD/PA |
-| B15 | B-策略训练模拟器 | T3 | **B** | — | — | ✓ | ✓ | ? | ✓ | ✓ | 全文已读 | 首个把紧凑 latent world model（DreamerV3/RSSM 底座）当作神经模拟器、在 CARLA |
-| B16 |  | T3 | **B** | — | — | — | △ | — | ✓ | ? | 全文已读 | OccWorld 提出以 3D 语义占据（semantic occupancy）为场景表示、以「VQ-VAE 场景  |
-| B17 | B-决策接口`（兼 `B-占据/潜在/视 | T1 | **B** | — | — | ✓ | ✓ | △ | ✓ | △ | 全文已读 | 提出 WoTE，用一个 BEV 世界模型在推理期预测多条轨迹候选对应的未来 BEV 状态，再由 Reward Mod |
-| B18 | （B-评价基准） | T3 | **B** | — | — | ? | △ | △ | ✓ | △ | 全文已读 | 一个驾驶生成式世界模型（WM）的"全谱"评价基准，把评价分解为 Generation / Reconstructio |
-| B19 | （B-策略训练模拟器 / B-决策接口  | T1 | **B** | △ | — | — | △ | ? | ✓ | △ | 全文已读 | 动作条件集成环境模型（视觉+物理+奖励）+ 不确定性（aleatoric+epistemic）驱动的自适应 roll |
-| B20 | （B-策略训练模拟器 / 潜在世界模型底 | T1 | **B** | ✓ | — | △ | △ | ? | — | △ | 全文已读 | DreamerV3 世界模型以"潜在集成分歧（latent ensemble disagreement）"为唯一内在 |
-| B21 |  | T3 | **B** | — | — | △ | ✓ | ✓ | ✓ | ✓ | 全文已读 | MILE 提出一种**离线模型式模仿学习**（jointly learn 世界模型 + 驾驶策略），以 3D 几何为 |
-| B22 | （`B-视频生成底座`，兼 `B-决策接 | T2 | **B** | △ | — | ✓ | △ | △ | △ | △ | 全文已读 | Drive-WM 是首个与端到端规划模型（VAD）兼容的多视角（6 视角）驾驶世界模型，用 latent video |
-| B23 |  | T3 | **B** | — | — | — | — | — | — | ? | 全文已读 | MUVO 是一个多模态（camera+lidar）生成式世界模型，以几何体素（3D occupancy）作为传感器无 |
-| B24 | B-策略训练模拟器`（兼 `B-层级/分 | T3 | **B** | — | — | — | — | ? | ✓ | ✓ | 全文已读 | 把数据驱动的多智能体交通仿真形式化为"面向规划模块的世界模型"——用可配置的多智能体策略 TrafficBots（d |
-| B25 | B-层级/分解结构`（运动/外观解耦） | T3 | **B** | ✓ | — | — | △ | — | ✓ | ✓ | 全文已读 | MAD 用两条 LoRA 把同一通用视频生成基座分两阶段适配为可控驾驶世界模型——先预测结构化运动（骨架 pose  |
-| B26 | B-层级/分解结构 | T3 | **B** | — | — | — | △ | — | ✓ | ✓ | 全文已读 | 提出一个两级层级驾驶世界模型——高层抽象预测器（2Hz，DINO 对齐的 16 维语义潜在）做长时程粗结构预测、低层 |
-| B27 | B-层级/分解结构`（兼 `B-决策接口 | T3 | **B** | — | — | △ | ✓ | — | ✓ | ✓ | 全文已读 | Drive-HWM 提出"慢世界模型（VL-JEPA + 光流监督的 Dynamic-Aware Latent，每  |
-| B28 | B-决策接口（预测-规划接口） | T2 | **B** | △ | — | ✓ | ✓ | △ | ✓ | △ | 全文已读 | RaWMPC 用一个动作条件 world model 前向预测未来语义/交通事件/ego 状态，并以显式风险代价做  |
-| B29 | （B-层级/分解结构 + B-评价基准） | T3 | **B** | — | — | ✓ | — | ✓ | ✓ | ✓ | 全文已读 | 该文用 Pearl 因果阶梯（abduction–action–prediction）论证驾驶世界模型的"直接动作条 |
-| B30 | B-评价基准 | T2 | **B** | — | — | — | — | — | — | — | 全文已读 | ACT-BENCH 提出一个开源的动作可控性（action fidelity）评测框架——包含 nuScenes 派 |
+## D 类核心
 
-## C 类（跨领域可迁移机制）
+| ID | 题名 | 核验状态 |
+|---|---|---|
+| [A01](A01.md) | Neurosymbolic Meta-Reinforcement Lookahead Learning Achieves Safe Self-Driving in Non-Stationary Environments | 全文已读 |
+| [A02](A02.md) | Stackelberg Driver Model for Continual Policy Improvement in Scenario-Based Closed-Loop Autonomous Driving | 全文已读 |
+| [D01](D01.md) | Latent World Models for Automated Driving: A Unified Taxonomy, Evaluation Framework, and Open Challenges | 全文已读 |
+| [D02](D02.md) | CLAD: A realistic Continual Learning benchmark for Autonomous Driving | 全文已读 |
+| [D03](D03.md) | World Models for Autonomous Driving: An Initial Survey | 全文已读 |
+| [D04](D04.md) | A Survey of World Models for Autonomous Driving | 全文已读 |
+| [D05](D05.md) | The Role of World Models in Shaping Autonomous Driving: A Comprehensive Survey | 全文已读 |
+| [D06](D06.md) | Post-Training in End-to-End Autonomous Driving: A Unified View | 全文已读 |
+| [D07](D07.md) | Progressive Robustness-Aware World Models in Autonomous Driving: A Review and Outlook | 全文已获取；框架/评价与展望已核对 |
+| [D08](D08.md) | LiloDriver: A Lifelong Learning Framework for Closed-loop Motion Planning in Long-tail Autonomous Driving Scenarios | 全文已读 |
 
-| ID | 子标签 | 主张 | 等级 | 新域 | 保持 | 关键 | 决策 | 模拟器 | 独立 | 成本 | 核验 | 一句话 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C01 |  | T2 | **C** | ✓ | — | — | △ | ✓ | — | △ | 全文已读 | 用单次遍历构建的交互式回放世界模型（pose graph）+ 冻结的 ImageNet 预训练视觉编码器 + 随机观 |
-| C02 | C-在线动力学/MPC`（兼 `C-表示 | T2 | **C** | △ | — | △ | ✓ | ✓ | △ | △ | 全文已读 | 提出"VAE 视觉压缩(V) + MDN-RNN 潜动力学预测器(M) + 极小线性控制器(C)"的可学习世界模型， |
-| C03 | C-表示/元学习`（兼 `C-在线动力学 | T2 | **C** | ✓ | ✓ | △ | ✓ | △ | △ | — | 全文已读 | 提出 MOLe——用 MAML 元学习一个动力学模型的先验初始化，测试时以在线 SGD + EM + Chinese |
-| C04 | C-表示/元学习（含在线动力学/MPC） | T2 | **C** | ✓ | — | — | ✓ | — | ✓ | — | 全文已读 | 用 latent-variable 条件动力学模型（ensemble + variational inference |
-| C05 | C-回放/记忆`（pseudo-rehe | T2 | **C** | ✓ | ✓ | — | △ | △ | ✓ | — | 全文已读（含 S | 在 Ha & Schmidhuber (2018) 的 VAE+MDN-RNN 世界模型框架内，用"世界模型自生成  |
-| C06 | C-在线动力学/MPC`（鲁棒最坏情况  | T2 | **C** | ✓ | — | ✓ | ✓ | — | — | ✓ | 全文已读 | 将随时间缓慢演化的 MDP 建模为 Lipschitz-连续的 Non-Stationary MDP，在"仅当前 s |
-| C07 | C-模型路由/专家`（兼 `C-在线动力 | T2 | **C** | ✓ | — | ? | ✓ | — | — | ✓ | 全文已读 | 提出 AOP，用 value-function ensemble 的 uncertainty（标准差 + Bellm |
-| C08 |  | T2 | **C** | ✓ | △ | — | ✓ | △ | — | — | 全文已读 | NCA 将 RL agent 与一个由 Differentiable Neural Computer（DNC）学习的 |
-| C09 |  | T3 | **C** | — | — | — | — | — | — | — | 全文已读 | 一篇立场性 essay（无实验），论证"动态绑定的对象（object = dynamically bound fea |
-| C10 | C-在线动力学/MPC（含 C-表示） | T2 | **C** | ✓ | — | — | ✓ | ✓ | — | △ | 全文已读 | COBRA 用无监督物体发现（MONet slot 表示）+ 好奇心驱动探索学到一个 action-conditio |
-| C11 | （C-表示/元学习；统一目标框架） | T3 | **C** | — | — | ? | — | — | — | — | 全文已读 | 提出 Action Perception Divergence（APD）框架，把感知（表示学习）与行动（控制/探索） |
-| C12 | C-表示/元学习 | T2 | **C** | ✓ | — | — | — | — | ✓ | ? | 全文已读 | DRIML 给 model-free RL（C51）加一个时间对比 InfoMax 辅助目标，训练编码器使 (s_t |
-| C13 | C-在线动力学/MPC（潜动力学世界模型 | T2 | **C** | ✓ | — | — | ✓ | ✓ | — | ? | 全文已读 | Plan2Explore 用 latent dynamics world model（RSSM/PlaNet 式）内 |
-| C14 | C-模型路由/专家`（次要：`C-表示/ | T2 | **C** | ✓ | — | ? | ✓ | ? | ✓ | — | 全文已读 | T-MCL 用 trajectory-wise multiple choice learning 训练"多预测头 + |
-| C15 |  | T2 | **C** | — | — | ? | ✓ | — | ✓ | — | 全文已读 | DMVE 在视觉控制任务上用"重构误差"作为世界模型泛化/新颖性的代理，动态选择 rollout horizon 来 |
-| C16 | C-在线动力学/MPC | T2 | **C** | △ | △ | △ | ✓ | △ | △ | ✓ | 全文已读 | 用「预测性 HCI 模型 + MCTS 规划 + 价值网络加速」对 UI 适应序列做 model-based pla |
-| C17 | C-回放/记忆`（世界模型 + 选择性经 | T2 | **C** | ✓ | △ | — | — | ? | ✓ | — | 全文已读 | 基于 DreamerV2（RSSM 世界模型 + 想象中训练策略）的首个 task-agnostic 模型式持续强化 |
-| C18 | C-在线动力学/MPC | T2 | **C** | ✓ | — | △ | △ | △ | △ | — | 全文已读 | 提出 WorldCloner——一个"神经策略 + 符号化 interval-based 世界模型（rule mod |
-| C19 | C-表示/元学习`（model-base | T2 | **C** | ✓ | — | — | ✓ | △ | △ | ✓ | 全文已读 | PACOH-RL 用 PAC-Bayesian 元学习（PACOH-NN）在少数任务上元学习一个 BNN 动力学模型 |
-| C20 | C-表示/元学习`（在线训练调度 / U | T2 | **C** | — | — | — | △ | — | ✓ | △ | 全文已读（含 A | DUTD 在模型基 RL 中用**独立验证缓冲**在线检测世界模型的 under/overfitting，并以乘性（ |
-| C21 |  | T2 | **C** | △ | — | — | ✓ | △ | △ | ? | 全文已读 | 用"物理名义模型 + 学习的残差模型（thrust/moment）+ 机载测量的外部力/力矩（Mext/Fext）自 |
-| C22 |  | T2 | **C** | △ | △ | — | △ | — | △ | △ | 全文已读 | 提出 FARCuriosity，用 surprisal 驱动的 fragmentation-and-recall（分 |
-| C23 | C-表示/元学习（含在线动力学/MPC  | T2 | **C** | — | — | ? | ✓ | △ | — | — | 全文已读 | 该文提出"informed POMDP"形式化，把仅在训练时可得的额外信息 i（如仿真器里的完整状态）作为监督信号， |
-| C24 |  | T2 | **C** | ? | — | ? | ✓ | △ | ✓ | ✓ | 全文已读 | Hieros 提出多层层级式模型基强化学习——每层 subactor 各自学习一个 S5（Simplified St |
-| C25 | （`C-在线动力学/MPC`，辅以 `C | T2 | **C** | ✓ | — | — | ✓ | ? | — | △ | 全文已读 | SWIM 用大规模人类自我中心视频（Epic-Kitchens）预训练一个 Dreamer 式潜变量世界模型，搭配" |
-| C26 | C-表示/元学习 | T2 | **C** | ✓ | — | ? | — | ✓ | △ | △ | 全文已读 | 在 Minigrid 网格环境上系统对比 VQ-VAE（multi-one-hot 离散）、FTA（稀疏连续）与 v |
-| C27 |  | T2 | **C** | ✓ | ✓ | — | △ | △ | ✓ | — | 全文已读 | 把 DreamerV2 世界模型改造为"任务条件化 Gaussian mixture latent dynamics |
-| C28 | C-回放/记忆 | T2 | **C** | ✓ | ✓ | — | ✓ | △ | ✓ | △ | 全文已读 | 提出 LOFO（Local Forgetting）回放缓冲——满缓冲时不删最旧样本，而删"新样本局部邻域内最旧样本" |
-| C29 | C-表示/元学习 | T2 | **C** | — | — | — | △ | ? | ✓ | △ | 全文已读 | 面向多智能体强化学习（MARL）的模型基方法，用解耦世界模型（action-conditioned / action |
-| C30 | C-表示/元学习`（兼及世界模型/测试时 | T2 | **C** | ✓ | — | — | △ | △ | △ | △ | 全文已读（正文+ | RePo 提出一个基于信息瓶颈（Information Bottleneck）的视觉 model-based RL  |
-| C31 | C-表示/元学习 | T2 | **C** | ✓ | — | ? | △ | △ | — | ? | 全文已读 | UMCNP 用 Conditional Neural Process (CNP) 离线学一个"条件过渡动力学模型（隐 |
-| C32 | C-表示/元学习 | T2 | **C** | — | — | — | △ | △ | △ | ✓ | 全文已读 | DICL 用冻结的预训练 LLM（Llama 3 系列）通过 in-context learning 对连续 MDP |
-| C33 | C-在线动力学/MPC | T2 | **C** | ✓ | — | — | ✓ | △ | ✓ | ✓ | 全文已读 | JOWA 用共享 Transformer 骨干联合优化「像素观测世界模型（下一帧 token/奖励/终止预测）」与「 |
-| C34 | C-时间抽象/options`（关键子目 | T2 | **C** | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | 全文已读 | MUN 提出基于双向 replay buffer 与关键子目标发现（DAD，Distinct Action Disc |
-| C35 | C-表示/元学习 | T2 | **C** | ✓ | — | — | ✓ | ✓ | — | ? | 全文已读 | 提出 HiP-POMDP 形式化，将非平稳性建模为附加的潜在任务变量 l，用 context set（最近 N 个转 |
-| C36 | C-在线动力学/MPC | T2 | **C** | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | 全文已读 | 提出 Puppeteer，一个以 TD-MPC2 为骨干的**层级世界模型**（低层追踪 WM 冻结复用 + 高层视 |
-| C37 | C-回放/记忆 | T2 | **C** | ✓ | ✓ | — | ✓ | — | ✓ | ✓ | 全文已读 | 用"经验回放 + 条件扩散轨迹模型"让 diffuser 在持续离线 RL 中同时保持可塑性(plasticity) |
-| C38 | C-表示/元学习（辅以 C-时间抽象/o | T2 | **C** | △ | — | ? | △ | △ | △ | ? | 全文已读 | 在模拟桌面机器人中"在线发明"神经-符号谓词（NSP）并由此学习由高层动作算子（HLA）构成的抽象世界模型，用于任务 |
-| C39 | C-在线动力学/MPC`（附 `C-表示 | T2 | **C** | ✓ | ✓ | ? | ✓ | ✓ | — | ✓ | 全文已读 | 提出 Losse-FTL——以"局部敏感稀疏编码（随机投影+软分箱）＋线性回归 + Follow-The-Leade |
-| C40 | C-在线动力学/MPC`（离线预训练→在 | T2 | **C** | △ | — | △ | △ | △ | ✓ | △ | 全文已读 | 提出 MOTO（Model-based Offline-To-Online）——用 RSSM/DreamerV2 离 |
-| C41 | C-时间抽象/options | T2 | **C** | — | — | — | △ | △ | ✓ | — | 全文已读 | 提出层级世界模型(HMBRL)——用堆叠的 RSSM 在不同时间抽象层模拟环境动力学、高层输出 goal 指挥低层  |
-| C42 | C-世界模型/生成器 | T3 | **D** | — | — | — | — | — | — | — | 全文已读 | 这是一篇 3 页的 AAAI-24 研究提案（学生摘要），提出在多个环境上训练一个"Multi-world Mode |
-| C43 | C-在线动力学/MPC | T2 | **C** | — | — | ? | △ | △ | △ | ✓ | 全文已读 | Drama 用 Mamba-2 SSM 作为模型基强化学习（MBRL）世界模型的隐动态序列骨干，以 O(n) 线性复 |
-| C44 | C-表示/元学习 | T2 | **C** | ✓ | — | — | ✓ | — | ✓ | ✓ | 全文已读 | Meta-DT 用 context-aware 世界模型（编码器 + 奖励/转移解码器）从离线多任务数据学出对行为策 |
-| C45 | C-回放/记忆 | T2 | **C** | ✓ | ✓ | ? | △ | ? | — | ✓ | 全文已读 | WMAR 给 DreamerV3 世界模型加装一个记忆高效的长期全局分布匹配回放缓冲（LTDM + spliced  |
-| C46 |  | T2 | **C** | ✓ | ✓ | — | ✓ | △ | ✓ | ✓ | 全文已读 | t-DGR 提出非自回归、按 trajectory timestep 条件化的扩散生成回放方法，在机器人操作持续学习 |
-| C47 | C-表示/元学习（符号因果图 + 干预式 | T2 | **C** | ✓ | — | — | ✓ | — | ✓ | — | 全文已读 | ADAM 在 Minecraft 中用「LLM 提出因果假设 + 具身干预验证」从零构建一个不断生长的符号因果图（t |
-| C48 | （C-时间抽象/options） | T2 | **C** | — | — | △ | ✓ | ✓ | ✓ | — | 全文已读 | 提出三层 Feudal HRL 算法 STAR，在目标空间中同时引入可达性感知的**空间抽象**（set-based |
-| C49 |  | T2 | **C** | ✓ | — | — | △ | — | △ | △ | 全文已读 | DORA 用信息瓶颈（IB）训练一个"去偏 dynamics 上下文编码器"（最大化 I(z;M)、最小化 I(z; |
-| C50 | C-在线动力学/MPC`（兼 `C-表示 | T2 | **C** | — | — | — | ✓ | ? | △ | ✓ | 全文已读 | 提出 MARIE（Multi-Agent auto-Regressive Imagination for Effic |
-| C51 | C-在线动力学/世界模型-想象训练 | T2 | **C** | ✓ | — | ? | ✓ | ✓ | ✓ | ✓ | 全文已读 | Dreamer 4 提出一个可扩展、可实时交互的世界模型（causal tokenizer + block-caus |
-| C52 | C-在线动力学/MPC`、`C-表示/元 | T2 | **C** | ✓ | — | — | ✓ | △ | ✓ | △ | 全文已读 | AdaPower 用 Temporal-Spatial Test-Time Training（TS-TTT，测试时时 |
-| C53 | （C-在线动力学/MPC，实际为离线 W | T2 | **C** | ✓ | — | — | ✓ | — | ✓ | ✓ | 全文已读 | 把动作条件世界模型 V-JEPA2-AC 当作"目标达成奖励"（goal-based reward）、叠加"偏离真值 |
-| C54 | C-表示/元学习 | T2 | **C** | ✓ | — | △ | ✓ | △ | ✓ | ✓ | 全文已读 | DALI 在 DreamerV3 上外挂一个自监督"上下文编码器"（transformer），从 K 步 (观测,动 |
-| C55 | C-在线动力学/世界模型 | T2 | **C** | ✓ | — | ✓ | ✓ | ✓ | — | ✓ | 全文已读 | RWM 提出双自回归 GRU 世界模型（自监督长 horizon 预测 + 特权接触信息辅助）与 MBPO-PPO（ |
-| C56 | C-不确定性感知动力学世界模型（离线MB | T2 | **C** | △ | — | ? | ✓ | ✓ | ✓ | ✓ | 全文已读 | 在机器人世界模型(RWM)上加 bootstrap ensemble 估计 epistemic uncertaint |
-| C57 | C-时间抽象/options（actio | T2 | **C** | — | — | — | ✓ | △ | ✓ | ✓ | 全文已读 | 离线 model-based RL 方法 MAC 用 action-chunk 多步动力学模型（一次预测 n 步后的 |
-| C58 |  | T2 | **C** | ✓ | — | — | ✓ | ✓ | ✓ | ✓ | 全文已读 | 在 in-context RL（Algorithm Distillation 族）中，让同一个 causal Tra |
-| C59 | C-在线动力学/MPC | T2 | **C** | △ | — | — | ✓ | △ | ✓ | ✓ | 全文已读 | SOMBRL 把"世界模型的 epistemic uncertainty"作为 intrinsic reward 与 |
-| C60 | C-回放/记忆`（generative  | T2 | **C** | ✓ | ✓ | — | △ | — | △ | △ | 全文已读 | DRAGO 在**无旧任务数据留存**的约束下，用"合成经验回放（generative rehearsal，VAE  |
-| C61 | C-在线动力学/物理知情MBRL | T3 | **C** | △ | — | — | — | — | — | — | 全文已读 | 在 Dreamer 式 online MBRL 框架下，用可学习 MLP 预测四旋翼净力/力矩、经已知 6DOF 方 |
-| C62 | C-表示/元学习（层级贝叶斯世界模型归纳 | T3 | **D** | — | — | — | — | — | — | — | 全文已读 | 认知科学视角的 Perspective，主张把 AI 世界模型的评估从"静态表征"转向"世界模型归纳（world m |
-| C63 | C-在线动力学/世界模型-想象训练 | T2 | **C** | ✓ | — | ? | ✓ | ✓ | ✓ | ✓ | 全文已读 | WMPO 用像素空间动作条件视频世界模型（OpenSora 骨干 + SDXL 2D VAE）作"想象中"训练环境， |
-| C64 | C-回放/记忆 | T2 | **C** | ✓ | ✓ | ? | △ | — | ✓ | ? | 全文已读 | ARROW 在 DreamerV3 世界模型（RSSM）上叠加双缓冲回放（短期 FIFO + 长期全局分布匹配 LT |
-| C65 | C-在线动力学`（非平稳双层优化的在线世 | T2 | **C** | ✓ | — | — | △ | — | ✓ | ✓ | 全文已读 | 提出 SmoothFBO——首个**非平稳函数空间双层优化（NS-FBO）**算法，用**时间平滑随机函数超梯度估计 |
-| C66 | C-回放/记忆 | T2 | **C** | ✓ | — | — | ✓ | — | △ | ✓ | 全文已读 | 一个面向物理人机交互（HRI）的具身智能体系统，用显式 SLAK 四层架构（Sensing/Logic/Action |
-| C67 |  | T2 | **C** | ✓ | △ | — | — | ✓ | — | ? | 全文已读 | 用「共享专家 + 控制模态专属专家」的 MoE 结构把三种异构动作控制（相机轨迹/locomotion、双臂机械臂/ |
-| C68 |  | T2 | **C** | ✓ | △ | ? | ✓ | ✓ | △ | △ | 全文已读 | 提出在非平稳（time-varying）动力学下用"数据缓冲重置/滑动窗口"限制过期数据影响、配合 uncertai |
-| C69 |  | T2 | **C** | ✓ | △ | — | ✓ | △ | — | ✓ | 全文已读 | 在仿真中预训练规划导向的潜在世界模型，实机部署时冻结编码器/奖励/价值/策略、仅以监督系统辨识方式微调潜在动力学模型 |
-| C70 |  | T2 | **C** | ✓ | — | △ | ✓ | ? | △ | ✓ | 全文已读 | World-VLA-Loop 提出"动作条件化视频世界模型 + VLA 策略"闭环共同进化框架——用 SANS（成功 |
-| C71 | C-更新时机/反事实评测 | T2 | **C** | △ | ? | — | ✓ | △ | ✓ | △ | 全文已读 | 提出"分叉账本"(fork ledger)反事实评测协议，在决策点把部署流分支为匹配的 UPDATE/HOLD 续写 |
-| C72 | C-时间抽象/options | T2 | **C** | ✓ | — | △ | △ | — | — | △ | 全文已读 | 提出一个 neuro-symbolic RL 框架，整合 hierarchical nested action ab |
-| C73 | （C-时间抽象/options + C- | T2 | **C** | ✓ | — | — | ✓ | — | △ | ✓ | 全文已读 | I-TAP 把 in-context（无梯度）适应与 MCTS 在线规划统一在「观察-宏动作」的残差量化潜在时序抽象 |
-| C74 | （C-在线动力学/MPC） | T2 | **C** | △ | — | ✓ | △ | △ | △ | △ | 全文已读 | 在 DreamerV3 latent-state 世界模型上，冻结 encoder / reward predict |
-| C75 |  | T2 | **C** | ✓ | — | ? | ✓ | ✓ | ✓ | ✓ | 全文已读 | 把"世界模型优化"本身当作持续学习对象——用共享推理探针构建 Optimization Fingerprint（IR |
-| C76 | C-在线动力学/世界模型-想象训练 | T2 | **C** | ✓ | △ | △ | ✓ | ? | △ | ✓ | 全文已读 | RISE 用一个 **Compositional World Model**（可控视频扩散 dynamics 模型  |
-| C77 |  | T2 | **C** | △ | — | — | ✓ | △ | ✓ | △ | 全文已读 | 在共享 latent space 中训练**多时间尺度（粗/细两级）的 latent world model**，并 |
-| C78 |  | T2 | **C** | ? | — | ? | ? | — | ? | — | 摘要级/全文不可 | 通过 inverse dynamics 将世界模型的 latent 分解为「可控（响应 ego 动作）」与「不可控（ |
-| C79 | C-在线动力学/MPC | T2 | **C** | ✓ | ✓ | — | ✓ | △ | △ | ✓ | 全文已读 | OA（Online Agent）用 Follow-The-Leader（FTL）浅层稀疏模型在线学习统一世界动力学（ |
-| C80 | C-在线动力学/MPC | T2 | **C** | ✓ | — | — | ✓ | ✓ | — | ✓ | 全文已读 | AdaJEPA 提出在闭环 MPC 内对潜在世界模型（JEPA）做**测试时自适应**（plan–execute–a |
-| C81 |  | T2 | **C** | ✓ | ✓ | — | ✓ | ? | ✓ | ✓ | 全文已读 | TMoW 在测试时更新 MoE 世界模型的路由函数（多粒度原型路由 + 测试时原型精炼）并以少样本蒸馏增补新专家（L |
-| C82 |  | T2 | **C** | ✓ | — | — | ✓ | △ | △ | ✓ | 全文已读 | AgentOWL 把符号化抽象世界模型（PoE-World 的 product-of-experts，抽象状态+时间 |
-| C83 | C-回放/记忆 | T2 | **C** | ✓ | ✓ | △ | △ | ✓ | △ | ✓ | 全文已读 | 在 never-clear replay 的 DreamerV3 世界模型智能体上做组件级遗忘定位——WM 记住旧任 |
-| C84 | C-回放/记忆 | T3 | **D** | ? | ? | — | — | — | ? | — | 全文不可得 | CLTP-MAN 将 memory augmented networks（记忆增强网络）引入**行人轨迹预测**的持 |
+## 本轮补充证据
 
-## D 类（背景/近邻）
-
-| ID | 子标签 | 主张 | 等级 | 新域 | 保持 | 关键 | 决策 | 模拟器 | 独立 | 成本 | 核验 | 一句话 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A02 | D-边界对照 | T1 | **D** | ✓ | △ | ✓ | ✓ | — | — | — | 全文已读 | 用 Stackelberg 博弈（AV=leader、BV=follower）对 AV-BV 交互建模，在 SUMO |
-| D01 | D-近邻综述` / `D-基准/协议 | T3 | **D** | △ | — | △ | ✓ | ✓ | — | △ | 全文已读 | 一篇对自动驾驶 latent world model（LWM）做"统一 taxonomy + 内部机理 + 闭环评价 |
-| D02 | D-基准/协议`（兼 `D-近邻综述`、 | T1 | **D** | ✓ | ✓ | ? | — | — | ✓ | ? | 全文已读 | 本文提出并报告了基于 SODA10M 真实行车影像的两个持续学习基准——在线持续分类 CLAD-C（自然时间顺序的类 |
-| D03 | D-近邻综述 | T3 | **D** | — | — | — | — | — | — | — | 全文已读 | 这是一篇驾驶世界模型（driving world model）的入门综述，系统梳理架构基础（RSSM/JEPA/Dr |
-| D04 |  | T3 | **D** | △ | — | △ | △ | △ | △ | △ | 全文已读 | Feng/Wang/Yang 的三层 taxonomy（未来物理世界生成 / 智能体行为规划 / 预测-规划交互）通 |
-| D05 | D-近邻综述 | T3 | **D** | ? | — | ? | ✓ | △ | ✓ | ? | 全文已读 | 以「预测模态」+「应用」双轴对 Driving World Model（DWM）做全面分类的综述，系统整理 simu |
-| D06 | D-近邻综述`（§7 兼 `D-基准/协 | T3 | **D** | ? | — | ? | ? | ? | ? | ? | 全文已读 | 一篇把 E2E 自动驾驶"后训练（post-training）"按监督形式分成 distillation / pre |
-| D07 | D-近邻综述 | T3 | **D** | ? | — | ? | ? | ? | — | — | 摘要级/全文不可 | 一份以"任务分类 × 渐进鲁棒性（Robustness 1.0→3.0）"为组织轴的驾驶世界模型综述/文献库（Tec |
-| D08 | D-边界对照 | T1 | **D** | ✓ | ✓ | ✓ | ✓ | — | △ | ✓ | 全文已读 | LiloDriver 是一个"LLM 推理 + 外部记忆 + 规则式行为规划器"的终身学习闭环运动规划框架，在 nu |
-
-## 关键发现（供正文综合）
-
-- **直接驾驶证据最完整（S，3 篇，均为组件级）**：A07（LW-PR2 车辆动力学，新域+旧域保持+闭环+成本全测）、A10（CMP 运动预测）、A11（H2C 轨迹预测）。三者是『预测组件持续学习』的最强直接证据，但都不是完整视觉 WM——支撑『组件级持续学习已有较强证据』，同时暴露『完整驾驶 WM 跨阶段保持』仍缺直接实证这一缺口。
-- **模型-策略共同更新（A01/A04/A05/A06）**：AdaWM(A04) 提供失配归因+二选一更新（动力学模型 vs 策略）；SAGE(A05) WM 与策略共同更新但旧域保持未测；Domberg(A06) 残差触发联合微调、明确放弃旧域保持（缩比车）。A01 的 transition 为 unknown（非学习式 WM）。
-- **两处边界对照（D）**：A02（Stackelberg『driver model』=博弈交互模型，更新的是策略非 WM）与 D08（LiloDriver，记忆增强规划器终身适应但不重训预测 WM），共同划清『持续策略/规划器适应』与『持续训练预测世界模型』的界限。
-- **生成器遗忘（A09）**：驾驶视频生成器微调提升视觉质量却牺牲动态空间精度（SCA），跨域回放可缓解——支撑『不能只看平均 loss』与『视觉质量≠动力学正确』。B25(MAD) 的运动/外观 LoRA 解耦是对应缓解设计。
-- **C 类迁移五问汇总（84 篇）**：可迁移机制集中在四类——① 回放/记忆（C05/C17/C28/C37/C45/C46/C60/C64/C75/C83 等）；② 在线动力学/MPC（C02/C03/C16/C18/C39/C43/C58/C59/C68/C74/C79/C80 等）；③ 表示/元学习（C03/C04/C19/C29/C30/C31/C32/C44/C47/C49/C69 等）；④ 时间抽象/options（C57/C72/C73/C77/C82 等）。共性失效假设：低维状态、离散动作、任务边界已知、episode 重置、无安全约束——均在驾驶中失效。
-- **C 类中与驾驶接口最近的机制**：C79（FTL 在线世界模型+no-regret 增量更新+MPC）、C80（AdaJEPA 闭环 MPC 内测试时自适应）、C83（WM 记而 actor 忘的组件级遗忘定位）、C71（WM 更新的反事实效用协议）——前两者可接驾驶在线 MPC，后两者分别支撑『组件定位』与『更新时机』论点。
-- **D 类近邻综述（D01/D03/D04/D05/D07）均未系统讨论持续学习**，仅列 challenge/future work（如 D03 明列 catastrophic forgetting 为挑战）；D01 是最接近的 taxonomy 对照。这为本综述的『持续学习是贯穿主线而非末节』定位提供直接的新颖性论据。
-- **需补全文 3 篇**：A12（DEITP，SciOpen 落地页）、C78（Iso-Dream，NeurIPS 落地页）、C84（CLTP-MAN，ScienceDirect 验证页）——均按摘要级/全文不可得诚实降权，待获取正文后升级核验。
-
-## 状态
-- 覆盖 `Selected_Papers_Survey_v2` 全部 134 个去重研究单元（A12/B30/C84/D8）。
+- [S02](S02.md)：驾驶直接证据：task-free 协议与失败诊断
+- [S03](S03.md)：驾驶直接组件证据：冻结骨干与扩展拼接
+- [S09](S09.md)：跨领域持续预测：先验记忆与去混杂；含补充车辆数据分析
+- [X11](X11.md)：驾驶直接组件证据：复杂度加权与保持；协议限制
+- [X15](X15.md)：跨领域诊断：可塑性损失与遗忘的区别
+- [U01](U01.md)：用户前作：模拟器反馈能力与证据边界

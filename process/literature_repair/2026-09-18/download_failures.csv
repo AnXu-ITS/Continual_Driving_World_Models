@@ -1,0 +1,3 @@
+﻿id,title,component,status,attempts,next_action
+A12,Toward zero-forget continual learning for interactive trajectory prediction: A dynamically expandable approach,supporting_package,login_required,PDF p.10 指向 ETSD DOI；侧栏确认 8.09 MB ZIP；点击后跳转登录。,登录 ETS-Data 后下载 ETSD.2026.9190004。
+S01,Complementary Learning System Empowers Online Continual Learning of Vehicle Motion Forecasting in Smart Cities,supporting_document,referenced_not_obtained,正文多次引用独立 SI；检查 arXiv/作者 Dual-LS 仓库未发现 SI 文档；arXiv src 下载失败。,取得作者补充文档；外链数据/结果仓库不能自动充当 SI。

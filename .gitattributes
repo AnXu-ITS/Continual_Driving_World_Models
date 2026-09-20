@@ -1,23 +1,2 @@
-# Normalize line endings across platforms
-* text=auto
-
-# Explicit text files
-*.md    text
-*.py    text
-*.json  text
-*.yaml  text
-*.yml   text
-*.csv   text
-*.txt   text
-*.tex   text
-*.gitignore text
-*.gitattributes text
-
-# Binary files
-*.png   binary
-*.jpg   binary
-*.jpeg  binary
-*.gif   binary
-*.pdf   binary
-*.xlsx  binary
-*.zip   binary
+# Preserve original bytes: frozen science and manuscript hashes depend on them.
+* -text

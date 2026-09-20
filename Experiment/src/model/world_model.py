@@ -197,7 +197,8 @@ class WorldModel(nn.Module):
 # 指标
 # --------------------------------------------------------------------------- #
 def conditional_nll(model: WorldModel, obs_seq: torch.Tensor, act_seq: torch.Tensor,
-                    burn_in: int = 0, dims: Sequence[int] = LEARNED_DIMS) -> torch.Tensor:
+                    burn_in: int = 0, dims: Sequence[int] = LEARNED_DIMS,
+                    valid_mask=None) -> torch.Tensor:
     """条件（teacher-forced）Gaussian NLL，正确缩放（含 1/2）。
 
     obs_seq: (B, T+1, obs_dim)；act_seq: (B, T, act_dim)。
@@ -207,23 +208,27 @@ def conditional_nll(model: WorldModel, obs_seq: torch.Tensor, act_seq: torch.Ten
     B, T = act_seq.shape[0], act_seq.shape[1]
     h = torch.zeros(B, model.hidden, device=obs_seq.device)
     total = torch.zeros((), device=obs_seq.device)
-    n_steps = 0
+    valid = torch.ones((B, T), dtype=torch.bool, device=obs_seq.device) if valid_mask is None else torch.as_tensor(valid_mask, dtype=torch.bool, device=obs_seq.device)
+    lengths = valid.sum(1)
+    burn = torch.minimum(torch.full_like(lengths, burn_in), (lengths - 1).clamp_min(0))
+    per_sample = torch.zeros(B, device=obs_seq.device)
+    counts = torch.zeros(B, device=obs_seq.device)
     dims = list(dims)
     for t in range(T):
-        h, deployed_mean_raw, logstd = model.transition(h, obs_seq[:, t], act_seq[:, t])
-        if t < burn_in:
-            continue
+        h_next, deployed_mean_raw, logstd = model.transition(h, obs_seq[:, t], act_seq[:, t])
+        h = torch.where(valid[:, t, None], h_next, h)
         mean_n = model._norm(deployed_mean_raw)
         target_n = model._norm(obs_seq[:, t + 1])
         # 标准标量高斯 NLL = 0.5 * (log(2π) + 2 logσ + (x-μ)^2/σ^2)
         inv_var = torch.exp(-2 * logstd[:, dims])
         mse = (target_n[:, dims] - mean_n[:, dims]) ** 2 * inv_var
         nll = 0.5 * (mse + 2 * logstd[:, dims] + np.log(2 * np.pi))
-        total = total + nll.mean()
-        n_steps += 1
-    if n_steps == 0:
-        return total  # 0
-    return total / n_steps
+        scored = valid[:, t] & (t >= burn)
+        per_sample = per_sample + torch.where(scored, nll.mean(1), 0.0)
+        counts = counts + scored
+    if not (counts > 0).all():
+        raise ValueError("Every training segment must have a valid target")
+    return (per_sample / counts).mean()
 
 
 @torch.no_grad()
@@ -244,4 +249,9 @@ def free_roll_error(model: WorldModel, obs_hist, act_hist, actions: np.ndarray,
         return {"rmse": np.zeros(len(dims), dtype=np.float32), "rmse_mean": float("nan"), "H": 0}
     err = pred[1:H + 1] - ref[1:H + 1]                    # (H, obs_dim)
     rmse = np.sqrt(np.mean(err[:, list(dims)] ** 2, axis=0))
-    return {"rmse": rmse, "rmse_mean": float(np.mean(rmse)), "H": H}
+    # 主预测指标 E_gap（部署接口一致，§6.2）：前后间隙的 H 步平均绝对误差，单位米。
+    # 分母 = 2×|T_i|（trail+lead 两维 × 有效预测步），终止遮罩由 ref 有效步数 T_i 决定。
+    gap_mae = float(np.mean(np.abs(err[:, [I_XT, I_XL]])))
+    return {"rmse": rmse, "rmse_mean": float(np.mean(rmse)), "H": H, "gap_mae": gap_mae,
+            "trail_gap_mae": float(np.mean(np.abs(err[:, I_XT]))),
+            "lead_gap_mae": float(np.mean(np.abs(err[:, I_XL])))}

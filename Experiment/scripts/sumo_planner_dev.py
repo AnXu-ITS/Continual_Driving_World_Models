@@ -30,20 +30,42 @@ from src.training.trainer import collect_phase, pretrain_m0, train_arm  # noqa: 
 
 
 class _BiasedModel:
-    """只包装 rollout：给 v_trail/v_lead 预测加常数偏置，用于"模型干预"检查 planner 是否用预测。"""
+    """干预用模型：在每一步 transition 的 v_trail/v_lead 学习维预测上（运动学覆盖前）加偏置，
+    使 gap_trail/gap_lead 经由运动学随之改变，从而真正进入规划代价。
+    （不能只给最终轨迹的 v 列加偏置——代价只依赖 gap，而 gap 已在 rollout 内部用运动学算好。）"""
 
     def __init__(self, model: WorldModel, bias: tuple):
         self._m = model
         self._bias = bias
 
-    def rollout(self, obs0, actions, h0=None):
-        traj = self._m.rollout(obs0, actions, h0=h0).copy()
-        traj[..., I_VT] += self._bias[0]
-        traj[..., I_VL] += self._bias[1]
-        return traj
-
     def encode_history(self, *a, **k):
         return self._m.encode_history(*a, **k)
+
+    def rollout(self, obs0, actions, h0=None):
+        import torch
+        m = self._m
+        m.eval()
+        obs = np.asarray(obs0, dtype=np.float32)
+        act = np.asarray(actions, dtype=np.float32)
+        squeeze = obs.ndim == 1
+        if squeeze:
+            obs = obs[None]; act = act[None]
+        B = obs.shape[0]
+        h = torch.zeros(B, m.hidden) if h0 is None else h0.to(torch.float32).expand(B, -1).contiguous().clone()
+        obs_t = torch.as_tensor(obs); act_t = torch.as_tensor(act)
+        preds = [obs]
+        for t in range(act_t.shape[1]):
+            h, mean_n, logstd = m.forward(h, obs_t, act_t[:, t])
+            mean_raw = m._denorm(mean_n).clone()
+            mean_raw[:, I_VT] += self._bias[0]   # 学习维干预（运动学前）
+            mean_raw[:, I_VL] += self._bias[1]
+            if m.ego_kinematic:
+                mean_raw = m._apply_kinematics(obs_t, mean_raw, act_t[:, t])
+            mean_raw = m._apply_flags(obs_t, mean_raw)
+            obs_t = mean_raw
+            preds.append(obs_t.detach().cpu().numpy())
+        out = np.stack(preds, axis=1)
+        return out[0] if squeeze else out
 
 
 def _train_toy_model(cfg, seed):
@@ -144,7 +166,8 @@ def main():
                 "intent": int(dp.obs[I_INTENT]),
                 "bias_vt_vl": list(bias),
                 "candidate_unchanged": int(idx0), "candidate_biased": int(idxb),
-                "action_changed": bool(idx0 != idxb),
+                "plan_changed": bool(idx0 != idxb),
+                "action_changed": bool(not np.isclose(planner.candidates[idx0], planner.candidates[idxb])),
                 "max_cost_delta": round(float(np.max(np.abs(c0 - cb))), 3),
             })
 

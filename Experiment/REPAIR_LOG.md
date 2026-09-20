@@ -112,4 +112,28 @@
 - 条件 NLL 只在 `LEARNED_DIMS=(v_trail,v_lead)` 上评估（含 0.5）；自由滚动误差单独报（5 维）。
 - heldout/test RNG 偏移 +1_000_000 / +2_000_000，强制 episode 级 train/test 隔离。
 - 主比较检查点 `k_main=1`（旧情境 order[0] 上"B 已学、A 未重学"）；排序诊断在同一检查点/情境/完整候选上执行。
-- `ΔE = E_FIFO − E_reservoir`、`ΔS = S_reservoir − S_FIFO`（主时点），正值分别表示"预测/决策保持更差"。
+
+## 6. 报告措辞修正（§7，不改原始数据）
+
+- **主差值方向**：`ΔE = E_FIFO − E_reservoir`、`ΔS = S_reservoir − S_FIFO`（主时点）。
+  两者为**正**均表示 **reservoir 在对应指标上优于 FIFO**（ΔE>0=FIFO 预测更差，ΔS>0=reservoir 成功更高），
+  不可省略参照对象写成"正值表示保持更差"。
+- **相对共同 M0 的遗忘量**：`F_m^E = E_{m,k_main,old} − E_{M0,old}`、`F_m^S = S_{M0,old} − S_{m,k_main,old}`。
+  二者为正才分别表示方法 m 相对初始掌握的预测/行为退化。跨方法主差值只解释"保持差异"，
+  不直接等于绝对遗忘（两组都相对 M0 改善时仍可有相对优势）。
+- **负 NLL 可报告**：两维条件 NLL 是"动作条件速度预测"的概率评分（正确缩放、含常数项与方差下限），
+  连续密度下为负属正常，不隐藏。正文重点展示配对差，补充材料保留完整绝对矩阵、评价维度、
+  归一化、对数底、常数项、方差下限与聚合方式；不把两维条件 NLL 命名为"完整八维场景联合密度"。
+- **R=0 的准确含义**："在当前模型版本、已审计历史和完整候选集合中，所选候选的实测代价与该集合
+  最小实测代价相等（在设定容差内）。"它不证明全序正确、所有状态或连续动作空间最优，
+  也不证明长期排序保持。
+
+## 7. 正式前轮次修订（2026-09-17 二次，见 PREFORMAL_READINESS.md）
+
+- **G3 补充 · lane/intent 来源**：`WorldModel._apply_flags` 在部署转移中确定性覆盖 `l_e`（保留上一步观测）
+  与 `intent`（由预测 gap_trail + l_e 按 env 规则推导），不再把无监督网络输出反馈进循环状态。
+  纵向动作空间下 lane 状态在 H 步内不变的近似已注明。测试：`test_flag_dims_deterministic_in_rollout`。
+- **G6 补充 · cue 时间权限**：移除上一版基于"有线索子组 vs 无线索子组平均 NLL"的 `cue_helps`
+  （子总体难度不同、且 cue 窥视预测起点后未来观测）。`run_identifiability` 现只回答"部分可观测性"
+  （带标签上界 gap），verdict 三态化；"历史相对当前状态是否增值"交由 `predictive_adequacy.py` 同样本诊断。
+- 其它诊断/验收产物见 `PREFORMAL_READINESS.md` 与 `results/*.csv|jsonl`。

@@ -1,0 +1,6 @@
+{"init": "g14_rs-2_ms14", "first_divergence_step": 47, "H": 15, "max_gap_trail_diff": 2.0, "max_v_trail_diff": 1.1, "gap_trail_A_end": -3.89, "gap_trail_B_end": -5.89}
+{"init": "g16_rs-1_ms14", "first_divergence_step": 49, "H": 15, "max_gap_trail_diff": 1.96, "max_v_trail_diff": 1.1, "gap_trail_A_end": -3.85, "gap_trail_B_end": -5.81}
+{"init": "g18_rs-1_ms14", "first_divergence_step": 57, "H": 15, "max_gap_trail_diff": 1.72, "max_v_trail_diff": 1.1, "gap_trail_A_end": -3.74, "gap_trail_B_end": -5.46}
+{"init": "g20_rs0_ms14", "first_divergence_step": 60, "H": 15, "max_gap_trail_diff": 1.66, "max_v_trail_diff": 1.1, "gap_trail_A_end": -3.8, "gap_trail_B_end": -5.46}
+{"init": "g22_rs-1_ms14", "first_divergence_step": 71, "H": 15, "max_gap_trail_diff": 1.57, "max_v_trail_diff": 1.1, "gap_trail_A_end": -3.73, "gap_trail_B_end": -5.3}
+{"init": "g24_rs-2_ms14", "first_divergence_step": 83, "H": 15, "max_gap_trail_diff": 1.62, "max_v_trail_diff": 1.1, "gap_trail_A_end": -3.69, "gap_trail_B_end": -5.31}
