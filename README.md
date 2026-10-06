@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Repo-Private-ef4444" alt="Private repo">
 </p>
 
-# 自动驾驶世界模型持续学习综述（研究项目）目标期刊——TIV
+# 自动驾驶世界模型持续学习综述（研究项目）目标期刊——TVT
 
 > **Continual Learning for World Models in Autonomous Driving: A Narrative Survey**
 > 目标期刊：**IEEE Transactions on Intelligent Vehicles (T-IV)** · 论文类型：**单篇叙述性综述（narrative survey）**
