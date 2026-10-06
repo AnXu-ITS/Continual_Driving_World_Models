@@ -16,7 +16,7 @@
 # Continual Learning for World Models in Autonomous Driving (Research Project)
 
 > **Continual Learning for World Models in Autonomous Driving: A Narrative Survey**
-> Target venue: **IEEE Transactions on Intelligent Vehicles (T-IV)** · Article type: **single narrative survey**
+> Target venue: **IEEE Transactions on Vehicular Technology (TVT)** · Article type: **single narrative survey**
 
 This project is organized around one core question: **when driving conditions and the behavior of the driving system keep changing, how should an autonomous-driving world model update its predictive knowledge, retain the knowledge that is still valid, and provide evidence that its decisions remain usable after the update?**
 
