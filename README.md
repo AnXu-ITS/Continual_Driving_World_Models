@@ -16,7 +16,7 @@
 # 自动驾驶世界模型持续学习综述（研究项目）目标期刊——TVT
 
 > **Continual Learning for World Models in Autonomous Driving: A Narrative Survey**
-> 目标期刊：**IEEE Transactions on Intelligent Vehicles (T-IV)** · 论文类型：**单篇叙述性综述（narrative survey）**
+> 目标期刊：**IEEE Transactions on Vehicular Technology（TVT）** · 论文类型：**单篇叙述性综述（narrative survey）**
 
 本项目围绕一个核心问题组织：**当驾驶环境与系统行为持续变化时，自动驾驶世界模型（world model）应如何更新预测知识、保留仍然有效的知识，并提供更新后决策可用性的证据？**
 
