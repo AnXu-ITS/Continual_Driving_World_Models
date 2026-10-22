@@ -1,0 +1,111 @@
+{
+  "task": "e4_closed_loop_cost",
+  "phase": "development",
+  "not_a_result": true,
+  "citation_warning": "RESOURCE MEASUREMENT on a development checkpoint; not an E4 result.",
+  "checkpoint": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\runs\\dev_chain\\checkpoints\\dev_O1_81101\\age20.pt",
+  "device": "cuda",
+  "planner": {
+    "horizon": 15,
+    "n_candidates": 7,
+    "accel_set": [
+      -2.0,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "cost_w_safety": 1.0,
+    "cost_w_comfort": 0.1,
+    "cost_w_goal": 0.5,
+    "tailgate_m": 3.0,
+    "n_particles": 8,
+    "n_profiles": 20
+  },
+  "n_episodes": 8,
+  "wall_seconds": 673.8,
+  "plan_calls": 553,
+  "plan_seconds_mean": 1.2074,
+  "plan_seconds_median": 1.2177,
+  "episode_seconds_mean": 1.0048,
+  "seconds_per_step_mean": 1.0048,
+  "episodes": [
+    {
+      "mechanism": "A",
+      "steps": 52,
+      "seconds": 43.21,
+      "merged": true,
+      "timeout": false,
+      "reason": "merged"
+    },
+    {
+      "mechanism": "A",
+      "steps": 57,
+      "seconds": 49.99,
+      "merged": true,
+      "timeout": false,
+      "reason": "merged"
+    },
+    {
+      "mechanism": "B",
+      "steps": 150,
+      "seconds": 175.88,
+      "merged": false,
+      "timeout": true,
+      "reason": "timeout"
+    },
+    {
+      "mechanism": "B",
+      "steps": 150,
+      "seconds": 175.85,
+      "merged": false,
+      "timeout": true,
+      "reason": "timeout"
+    },
+    {
+      "mechanism": "C",
+      "steps": 62,
+      "seconds": 63.72,
+      "merged": true,
+      "timeout": false,
+      "reason": "merged"
+    },
+    {
+      "mechanism": "C",
+      "steps": 54,
+      "seconds": 53.46,
+      "merged": true,
+      "timeout": false,
+      "reason": "merged"
+    },
+    {
+      "mechanism": "D",
+      "steps": 62,
+      "seconds": 63.09,
+      "merged": true,
+      "timeout": false,
+      "reason": "merged"
+    },
+    {
+      "mechanism": "D",
+      "steps": 46,
+      "seconds": 43.7,
+      "merged": true,
+      "timeout": false,
+      "reason": "merged"
+    }
+  ],
+  "projection": {
+    "episodes_per_full_panel": 240,
+    "ages": 5,
+    "methods": 5,
+    "seeds": 5,
+    "seconds_per_episode": 83.61,
+    "seconds_per_full_panel_one_state": 20067.0,
+    "hours_per_full_panel_one_state": 5.57,
+    "hours_per_seed_all_method_age_cells": 139.4,
+    "hours_all_seeds": 696.8
+  }
+}

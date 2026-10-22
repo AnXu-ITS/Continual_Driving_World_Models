@@ -1,0 +1,230 @@
+<!doctype html><meta charset="utf-8"><title>[2605.24892] X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling</title><style>body{max-width:950px;margin:40px auto;font:18px/1.7 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>[2605.24892] X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling</h1><p>Archived 2026-10-14 · <a href="https://arxiv.org/abs/2605.24892">Original source</a> · Text snapshot; online video and interactive content are not embedded.</p><pre>[2605.24892] X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling
+
+ Skip to main content
+
+ Search
+
+ Submit
+ Donate
+
+ Log in
+
+ Search arXiv
+
+ Press Enter to search · Advanced search
+
+Computer Science &gt; Computer Vision and Pattern Recognition
+
+ arXiv:2605.24892 (cs)
+
+ [Submitted on 24 May 2026 (v1), last revised 7 Jul 2026 (this version, v4)]
+
+Title:X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling
+
+Authors:Baolu Li, Jingyu Qian, Rui Guo, Yilun Chen, Hanpeng Liu, Yuan Lin, Junhong Zhou, Ruixin Liu, Liu Yang, Yutong Zheng, Zhenli Zhang, Sean Li, Chaoda Zheng, Boyang Wang, Tenglong (Victor)Gu, Zhuangzhuang Ding, Pengkun Zheng, Yu Zhang, Xianming Liu 
+View a PDF of the paper titled X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling, by Baolu Li and 18 other authors
+ View PDF
+ HTML (experimental)
+
+ Abstract:Physical world knowledge resides mainly in videos. Equipping Vision-Language-Action (VLA) models with such knowledge is fundamental for safe and generalizable planning. Predictive world modeling enables VLA to internalize physical dynamics and long-term causality by predicting future video from past observations. However, naive next-frame prediction faces two challenges: 1) unlike semantically distinct text tokens, video tokens are low-entropy and redundant, causing prediction to degenerate into trivial extrapolation. 2) world modeling poses a temporal dilemma: dense prediction captures instantaneous dynamics, but cannot efficiently model long-horizon causality.
+
+To learn world knowledge effectively, we introduce X-Foresight, a predictive world model integrated directly into the VLA architecture to jointly learn world modeling and real-time action control. At its core lies a long-horizon chunk-wise auto-regressive strategy that addresses both challenges: by predicting semantically distant chunks rather than adjacent frames, it escapes trivial extrapolation, while preserving dense intra-chunk frames for instantaneous dynamics and sparse inter-chunk transitions for long-term causality. A curriculum learning schedule progressively extends prediction horizons and stabilizes long-horizon training. To capture long-term causality effectively, we present temporal importance sampling, which concentrates supervision on safety-critical chunks identified by ego-motion and behavioral signals. We further delegate photorealistic synthesis to a diffusion-based multi-view renderer, improving photorealistic appearance.
+
+Comprehensive experiments demonstrate that X-Foresight significantly outperforms VLA baselines in planning performance while maintaining strong generative fidelity, establishing a robust paradigm for world-knowledge-driven autonomous systems.
+
+ Subjects:
+
+ Computer Vision and Pattern Recognition (cs.CV)
+
+ Cite as:
+ arXiv:2605.24892 [cs.CV]
+
+ (or 
+ arXiv:2605.24892v4 [cs.CV] for this version)
+
+ https://doi.org/10.48550/arXiv.2605.24892
+
+ Focus to learn more
+
+ arXiv-issued DOI via DataCite
+
+Submission history From: Baolu Li [view email] 
+ [v1]
+ Sun, 24 May 2026 06:37:04 UTC (9,769 KB)
+
+ [v2]
+ Fri, 29 May 2026 21:54:20 UTC (9,767 KB)
+
+ [v3]
+ Mon, 8 Jun 2026 05:12:43 UTC (9,767 KB)
+
+ [v4]
+ Tue, 7 Jul 2026 19:02:30 UTC (9,767 KB)
+
+ Full-text links:
+
+Access Paper:
+
+View a PDF of the paper titled X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling, by Baolu Li and 18 other authors
+View PDF
+HTML (experimental)
+TeX Source
+
+ view license
+
+Current browse context:
+
+cs.CV
+
+ &lt; prev
+
+   |   
+ next &gt;
+
+ new
+ | 
+ recent
+ | 2026-05
+
+ Change to browse by:
+
+ cs
+
+References &amp; Citations
+
+NASA ADS
+Google Scholar
+
+Semantic Scholar
+
+ export BibTeX citation
+ Loading...
+
+BibTeX formatted citation
+ ×
+
+ loading...
+
+ Data provided by: 
+
+Bookmark
+
+ Bibliographic Tools
+
+Bibliographic and Citation Tools
+
+ Bibliographic Explorer Toggle
+
+ Bibliographic Explorer (What is the Explorer?)
+
+ Connected Papers Toggle
+
+ Connected Papers (What is Connected Papers?)
+
+ Litmaps Toggle
+
+ Litmaps (What is Litmaps?)
+
+ scite.ai Toggle
+
+ scite Smart Citations (What are Smart Citations?)
+
+ Code, Data, Media
+
+Code, Data and Media Associated with this Article
+
+ alphaXiv Toggle
+
+ alphaXiv (What is alphaXiv?)
+
+ Links to Code Toggle
+
+ CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+
+ DagsHub Toggle
+
+ DagsHub (What is DagsHub?)
+
+ GotitPub Toggle
+
+ Gotit.pub (What is GotitPub?)
+
+ Huggingface Toggle
+
+ Hugging Face (What is Huggingface?)
+
+ ScienceCast Toggle
+
+ ScienceCast (What is ScienceCast?)
+
+ Demos
+
+Demos
+
+ Replicate Toggle
+
+ Replicate (What is Replicate?)
+
+ Spaces Toggle
+
+ Hugging Face Spaces (What is Spaces?)
+
+ Spaces Toggle
+
+ TXYZ.AI (What is TXYZ.AI?)
+
+ Related Papers
+
+Recommenders and Search Tools
+
+ Link to Influence Flower
+
+ Influence Flower (What are Influence Flowers?)
+
+ Core recommender toggle
+
+ CORE Recommender (What is CORE?)
+
+Author
+
+Venue
+
+Institution
+
+Topic
+
+ About arXivLabs
+
+arXivLabs: experimental projects with community collaborators
+
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+
+Have an idea for a project that will add value for arXiv&#x27;s community? Learn more about arXivLabs.
+
+ Which authors of this paper are endorsers? |
+ Disable MathJax (What is MathJax?)
+
+ We gratefully acknowledge support from
+ our major funders,
+ member institutions, ,
+ and all contributors.
+
+ About
+ ·
+ Help
+ ·
+ Contact
+ ·
+ Subscribe
+ ·
+ Copyright
+ ·
+ Privacy
+ ·
+ Accessibility
+ ·
+ Operational Status (opens in new tab)
+
+Major funding support from</pre>

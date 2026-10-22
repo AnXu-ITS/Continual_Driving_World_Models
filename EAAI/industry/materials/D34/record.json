@@ -1,0 +1,24 @@
+{
+  "id": "D34",
+  "company": "Tesla",
+  "title": "Tesla tesla-x-cvpr-2026",
+  "url": "https://www.tesla.com/event/tesla-x-cvpr-2026",
+  "kind": "webpage",
+  "download_url": "https://www.tesla.com/event/tesla-x-cvpr-2026",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "historical_body_unavailable",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D34/browser_event_notice.txt",
+      "sha256": "7724c56a3a9b649a9c3beb95140684d794758d8c3bd3124dafa833e36663d5ee",
+      "bytes": 214,
+      "role": "browser_observed_event_notice",
+      "capture_scope": "Visible event notice only; navigation/footer omitted."
+    }
+  ],
+  "error": "403 Client Error: Forbidden for url: https://www.tesla.com/event/tesla-x-cvpr-2026",
+  "browser_check": "Current public page is EVENT CLOSED; historical technical descriptions were not returned.",
+  "si_status": "historical_event_material_unavailable"
+}

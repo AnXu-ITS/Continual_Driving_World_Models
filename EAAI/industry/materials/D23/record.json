@@ -1,0 +1,38 @@
+{
+  "id": "D23",
+  "company": "Waymo",
+  "title": "GitHub - waymo-research/waymax: A JAX-based simulator for autonomous driving research. · GitHub",
+  "url": "https://github.com/waymo-research/waymax",
+  "kind": "repository",
+  "download_url": "https://github.com/waymo-research/waymax",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D23/source.html",
+      "sha256": "fd9083bffc71630eb4390cee1b16f91ca860645b559fb72ed554662213839d93",
+      "bytes": 303382,
+      "text_path": "EAAI/industry/materials/D23/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D23/reader.html",
+      "page_title": "GitHub - waymo-research/waymax: A JAX-based simulator for autonomous driving research. · GitHub",
+      "text_characters": 8353,
+      "final_url": "https://github.com/waymo-research/waymax",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D23/source_a64dfec9be85.zip",
+      "sha256": "7165d3455c9a1080bfa882b465bb0c4a1cf3ef61686df53407155a1dd980f6fb",
+      "bytes": 9259201,
+      "source_url": "https://api.github.com/repos/waymo-research/waymax/zipball/a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+      "role": "public_code_and_documentation",
+      "commit": "a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+      "members": 129,
+      "crc": "PASS"
+    }
+  ],
+  "si_status": "main_appendix_and_public_code_docs_archived",
+  "pinned_commit": "a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+  "code_executed": false
+}

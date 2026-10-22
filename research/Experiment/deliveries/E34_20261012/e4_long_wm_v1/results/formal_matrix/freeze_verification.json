@@ -1,0 +1,109 @@
+{
+  "artifact": "E4 formal run freeze verification",
+  "checked_at_local": "2026-10-12T03:34:13+0800",
+  "freeze_file": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\protocol\\PROTOCOL_FREEZE.json",
+  "freeze_file_sha256": "2cf3d36a0cfe5a6826ac34ac73b2844c646aee2ab65814b72c1b8ada8925a5f0",
+  "freeze_revision": 4,
+  "frozen_at_local": "2026-09-21T10:16:21+0800",
+  "decision": "GO_FORMAL",
+  "gates": {
+    "independent_preformal_PASS": true,
+    "resource_feasibility_PASS": true,
+    "no_formal_result_exposure": true
+  },
+  "source_tree_frozen": "a9f0697f3fbe86a48235e0abd3822ff10a775cad96dc6a888f894af715d89e57",
+  "source_tree_recomputed": "a9f0697f3fbe86a48235e0abd3822ff10a775cad96dc6a888f894af715d89e57",
+  "source_tree_match": true,
+  "per_file_sha256": {
+    "src/statistics.py": "da558a4a913cf4760caaa05b0c83727e9178d6759bbb60c064c785e904c87658",
+    "src/evaluate.py": "5fc5ed4ab9bb10d8f98f6e8f01b4e5c21dce3ec1a3bb5d2c6d1b693da2e409e8",
+    "src/probe_runner.py": "f6eca35cd4b5f726bcd86f77af206693149a81e0ab9b73b226316d150b5dcf6d",
+    "src/probe_data.py": "33ed714f0b48df4d8ba3a1e630198473e157852500aee37453af1c46ebba5960",
+    "src/stream.py": "0177bee7db8d8f5ff417106c0f270d2d37f2dadfabe88d1356282410c1a5e004",
+    "src/train.py": "fc0bd23bd4dbbaf135c215b411d6ef70aa78b76d3c67448d036cce5ac8d6d837",
+    "src/replay.py": "bb6e02c8ac9c3182b804dface33df0c24e232292d5056237ee698213c049291a",
+    "src/cbp_adapter.py": "664810f10b9374b3781f68580fd5946ae0cb36d899dc23556d4e7b40e3f812b2",
+    "src/rssm.py": "716762112570593b7e2907d32311cd852476d44c05c58316cc878850a55137ab",
+    "src/sumo_env.py": "7c38931ab898a4a530b91b6b03da9c13346d8e6b6ff5b6905429dc15ddfbf02b",
+    "src/regimes.py": "853f393c6fdbe8c5d3a052e889f5790484a520a13fc55ba0c90d07e9e4e9bfde",
+    "src/planner.py": "ae81c0d3f89e28a92c4d5b2187f15c079550a59a10b532f46921ddd4b428139e",
+    "scripts/run_dev_chain.py": "a0ed55cb800dae36f72ff5f7a56adc83fb64142d501529079665716d0bdcf303"
+  },
+  "analysis_spec_hash_frozen": "1da0a1fee3a89d704ddec3cd2bb2da0ae6a7f499d46619ee389124a94ab9d25e",
+  "analysis_spec_hash_recomputed": "1da0a1fee3a89d704ddec3cd2bb2da0ae6a7f499d46619ee389124a94ab9d25e",
+  "analysis_spec_match": true,
+  "primary_pooled_behavioral_metric": {
+    "mechanisms": [
+      "A",
+      "C",
+      "D"
+    ],
+    "definition": "mean over the panel mechanisms of the within-mechanism merged fraction at equal initial-state weight",
+    "why": "the trailing vehicle's yield channel is identically zero in B (yield_gain = 0), so B's merge outcome carries no information about the policy in the moderate-action regime; measured, not assumed - see analysis_role_revision.evidence"
+  },
+  "mechanism_B_role": "separate",
+  "data_manifest_hash_expected": {
+    "manifest_schema": "b2ae44e974f6987b529a2fe2d0ba60358a26c06b2f783d88d57ae893ab45fee1",
+    "regime_registry_sha256": "c1db1892c319d8ce99bb195a00b601332bdf1a09402552332c5a956def848e24"
+  },
+  "data_manifest_hash_recomputed": {
+    "manifest_schema": "b2ae44e974f6987b529a2fe2d0ba60358a26c06b2f783d88d57ae893ab45fee1",
+    "regime_registry_sha256": "c1db1892c319d8ce99bb195a00b601332bdf1a09402552332c5a956def848e24"
+  },
+  "data_manifest_match": true,
+  "analysis_role_revision": {
+    "revision": 4,
+    "previous_record_sha256": "cb7d5be525addc9b92dc530e3c0ac437564a6b9316e459b40b01acf380e62812",
+    "previous_frozen_at_local": "2026-09-21T08:51:10+0800",
+    "previous_analysis_spec_hash": "73071f8c425f09ca0ec9d94c28277bf93592aba4b6db1280c59e45c4022f6e4d",
+    "new_analysis_spec_hash": "1da0a1fee3a89d704ddec3cd2bb2da0ae6a7f499d46619ee389124a94ab9d25e",
+    "analysis_spec_changed": true,
+    "analysis_spec_keys_added": [
+      "closed_loop_scope"
+    ],
+    "analysis_spec_keys_removed": [],
+    "analysis_spec_keys_changed": [],
+    "formal_matrix_started_before_this_revision": null,
+    "no_formal_result_existed_when_revised": true,
+    "unchanged_and_reverified": [
+      "the formal panel and its mechanism set A/B/C/D (section 8.1)",
+      "the flow, the 20 blocks, the transition and update budgets",
+      "the model, the five methods, the buffer budget",
+      "the probes P1/P2, their ages and update points",
+      "rho = 1e-05, the frozen seeds 81001-81005, the orders O1/O2",
+      "the estimator (paired seed-bundle bootstrap, 10000 resamples, RNG 91401)"
+    ],
+    "what_changed_and_why": "Only the analysis role of mechanism B was made explicit. Before this revision the record said nothing about how the A/B/C/D closed-loop panel is pooled, so the obvious implementation - one success ratio over all four mechanisms - was the unstated default, and it mixes two different driving-state sets in one column (protocol section 8.3 forbids exactly that for the prediction metric). The audit evidence is in analysis_role_revision.evidence.",
+    "evidence": {
+      "probe_1": "extensions/e4_long_wm_v1/runs/audit_b_behavior/b_behavior_probe.json",
+      "probe_2": "extensions/e4_long_wm_v1/runs/audit_b_invariance/b_invariance_probe.json",
+      "probe_2_wide": "extensions/e4_long_wm_v1/runs/audit_b_invariance_wide/b_invariance_probe.json",
+      "analytic": "src/regimes.py gives the trailing vehicle a_trail = headway terms - yield_gain * intent * (1 - gap/zone) + ...; with B's yield_gain = 0 the intent-dependent part is identically zero over the whole state grid, while A/C/D are strictly negative. B's trailing vehicle therefore has no channel through which the ego policy changes its response, and A/C/D's trail brakes at least as hard for every ego action.",
+      "measured": "SUMO ramp_merge, 20 sampled protocol initial states x 6 blind constant-acceleration controllers x 4 mechanisms: for every controller with a <= 0.6, A/C/D merge and B merges 0/20 (A 5..20/20, C 5..20/20, D 6..20/20); B reaches 1/20 only at a=0.8 and 4/20 at a=1.0, i.e. at accelerations far outside the behaviour a world-model policy produces in this scenario.",
+      "reading": "Inside the action regime the models actually occupy, B's merged fraction is a mechanism constant (zero) with no policy channel, so including B in the primary pooled behavioural metric adds a constant that dilutes the A/C/D contrast and makes the pooled number readable as 'the model fails a quarter of the time'. B is kept in the panel and fully reported - it is a mechanism that never merges within the decision budget - but it is not part of the primary pooled number.",
+      "no_science_bearing_constant_changed": true
+    },
+    "code_revisions_since_previous_freeze": [
+      {
+        "id": "probe_fit_generator_device",
+        "file": "src/probe_runner.py",
+        "severity": "high (blocks the frozen probe matrix on CUDA)",
+        "symptom": "the standard probe died on its first reparameterised sample: RuntimeError: Expected a 'cuda' device type for generator but found 'cpu'",
+        "cause": "ProbeRunner._fit built the reparameterisation generator with torch.Generator(), which is always a CPU generator, while the probe copy lives on the tracked device",
+        "fix": "build it on the same device as the probe model; the seed is unchanged, so the draw sequence and every CPU result stay identical",
+        "same_defect_class_as": "the training-side fix in MethodRunner.train_rng, recorded as D-1 in the development round status",
+        "why_it_was_not_seen": "the development probe matrix ran on the CPU, where a CPU generator is correct",
+        "verified_by": "runs/formal_cost_benchmark.json fits a probe copy on CUDA after the fix; tests/test_device_portability.py covers the same class for the training path"
+      }
+    ],
+    "source_tree_changed_since_previous_freeze": false,
+    "previous_source_tree_sha256": "a9f0697f3fbe86a48235e0abd3822ff10a775cad96dc6a888f894af715d89e57",
+    "new_source_tree_sha256": "a9f0697f3fbe86a48235e0abd3822ff10a775cad96dc6a888f894af715d89e57"
+  },
+  "runner": {
+    "path": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\scripts\\run_formal.py",
+    "sha256": "b0a52e15eaa18f3b3883a1790aa900a4cf81642a20ca0f69ba8e8e6151669367",
+    "note": "the driver is not part of the frozen source list (that list is the scientific implementation), so the run records the exact bytes of the driver that produced it"
+  },
+  "note": "The freeze record is READ, never rewritten, and a mismatch is reported as found. A source-tree mismatch is a stopped gate only if it also breaks analysis_spec_match or data_manifest_match."
+}

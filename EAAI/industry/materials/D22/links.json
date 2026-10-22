@@ -1,0 +1,242 @@
+[
+  {
+    "url": "https://waymo.com/intl/zh-cn/research/waymax/#main",
+    "label": "跳至主要内容"
+  },
+  {
+    "url": "https://waymo.com/",
+    "label": ""
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/rides/",
+    "label": "出行"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/rides/",
+    "label": "我们的服务"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/rides/#rides-map",
+    "label": "Where we operate"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/rides/#rides-how-it-works",
+    "label": "How it works"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/waymo-driver/",
+    "label": "技术"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/waymo-driver/",
+    "label": "Our Technology"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/about/",
+    "label": "关于我们"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/about/#about-timeline",
+    "label": "我们的历史"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/about/#blog",
+    "label": "最新动态"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/about/#press",
+    "label": "新闻资源"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/about/#leadership",
+    "label": "Waymo 领导团队"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/safety/",
+    "label": "安全"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/safety/",
+    "label": "Waymo 的安全理念"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/safety/research/",
+    "label": "安全研究"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/safety/impact/",
+    "label": "安全影响力"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/community/",
+    "label": "社区"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/community/voices/",
+    "label": "社区之声"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/community/partners/",
+    "label": "社区合作伙伴"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/community/impact/",
+    "label": "社区影响力"
+  },
+  {
+    "url": "https://careers.withwaymo.com",
+    "label": "招贤纳士"
+  },
+  {
+    "url": "https://careers.withwaymo.com/why-waymo",
+    "label": "为何选择 Waymo"
+  },
+  {
+    "url": "https://careers.withwaymo.com/working-at-waymo",
+    "label": "在 Waymo 工作"
+  },
+  {
+    "url": "https://careers.withwaymo.com/teams",
+    "label": "团队"
+  },
+  {
+    "url": "https://careers.withwaymo.com/early-careers",
+    "label": "实习机会"
+  },
+  {
+    "url": "https://careers.withwaymo.com/benefits",
+    "label": "福利"
+  },
+  {
+    "url": "https://careers.withwaymo.com/jobs/search",
+    "label": "空缺职位"
+  },
+  {
+    "url": "https://waymo.com/open/data/motion/",
+    "label": "Waymo Open Motion Dataset"
+  },
+  {
+    "url": "https://github.com/google/jax",
+    "label": "JAX"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "https://github.com/waymo-research/waymax"
+  },
+  {
+    "url": "https://waymo.com/open/data/motion/",
+    "label": "https://waymo.com/open/data/motion/"
+  },
+  {
+    "url": "https://github.com/google/brax",
+    "label": "Brax API"
+  },
+  {
+    "url": "https://github.com/deepmind/dm_env",
+    "label": "dm-env API"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2310.08710",
+    "label": "下载 PDF"
+  },
+  {
+    "url": "https://arxiv.org/abs/2310.08710",
+    "label": "ArXiv"
+  },
+  {
+    "url": "https://waymo.com/",
+    "label": ""
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/faq/",
+    "label": "常见问题解答"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/business",
+    "label": "Waymo for Business"
+  },
+  {
+    "url": "https://blog.waymo.com/",
+    "label": "博客"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/privacy/",
+    "label": "隐私权政策"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/research/",
+    "label": "研究"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/terms/",
+    "label": "条款"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/legal/legal-regulatory-requests/",
+    "label": "Legal and Regulatory Requests"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/zero-tolerance/",
+    "label": "零容忍"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/first-responders/",
+    "label": "应急第一响应人"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/safety/",
+    "label": "安全文献"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/community",
+    "label": "Waymo 社区"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/contact/",
+    "label": "联系我们"
+  },
+  {
+    "url": "https://support.google.com/waymo",
+    "label": "Waymo Help Center"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/sustainability/",
+    "label": "可持续发展"
+  },
+  {
+    "url": "https://shop.withwaymo.com/",
+    "label": "Waymo Shop"
+  },
+  {
+    "url": "https://waymo.com/intl/zh-cn/updates/",
+    "label": "注册"
+  },
+  {
+    "url": "https://twitter.com/waymo/",
+    "label": ""
+  },
+  {
+    "url": "https://www.linkedin.com/company/waymo",
+    "label": ""
+  },
+  {
+    "url": "https://www.instagram.com/waymo/?hl=en",
+    "label": ""
+  },
+  {
+    "url": "https://facebook.com/waymo/",
+    "label": ""
+  },
+  {
+    "url": "https://www.youtube.com/waymo",
+    "label": ""
+  },
+  {
+    "url": "https://www.tiktok.com/@waymo",
+    "label": ""
+  },
+  {
+    "url": "https://waymo.com/privacy/",
+    "label": "Privacy Policy"
+  }
+]

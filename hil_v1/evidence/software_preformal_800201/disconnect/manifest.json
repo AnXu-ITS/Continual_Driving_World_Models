@@ -1,0 +1,29 @@
+{
+  "evidence_level": "HOST_SIMULATION_REAL_UDP",
+  "hardware_participation": false,
+  "data_role": "preformal_software",
+  "run_id": 800211,
+  "regime": "N",
+  "fault": "disconnect",
+  "checkpoint": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\hil_v1\\evidence\\candidate_development_700501\\M0.pt",
+  "checkpoint_sha256": "95752fd1fe641ecb2e9ae81915ad2ce6c5bae28034905b26c39dc8bbb66b6c1a",
+  "ports": {
+    "plant": 33001,
+    "guard_obs": 33002,
+    "guard_cmd": 33003,
+    "host_obs": 33004,
+    "host_guard": 33005,
+    "host_execution": 33006
+  },
+  "ready": [
+    "plant",
+    "guard",
+    "host"
+  ],
+  "formal_started": false,
+  "periods_ms": {
+    "plant": 10,
+    "guard": 10,
+    "wm": 200
+  }
+}

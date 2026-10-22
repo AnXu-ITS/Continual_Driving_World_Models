@@ -1,0 +1,54 @@
+{
+  "script": "scripts/report_baseline_scale.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "model": "constant_velocity (no training)",
+  "units": "metres, metric recomputed in metric coordinates",
+  "n_scored": 183,
+  "skipped": {
+    "focal_not_vehicle": 17
+  },
+  "per_city_scored": {
+    "ATX": 40,
+    "MIA": 46,
+    "PIT": 42,
+    "PAO": 9,
+    "WDC": 19,
+    "DTW": 27
+  },
+  "ADE_6s": {
+    "mean": 4.395,
+    "median": 3.6686,
+    "p10": 0.6424,
+    "p90": 9.7752,
+    "n": 183
+  },
+  "FDE_6s": {
+    "mean": 11.8194,
+    "median": 8.7905,
+    "p10": 1.9386,
+    "p90": 25.6467,
+    "n": 183
+  },
+  "error_1s": {
+    "mean": 0.2318,
+    "median": 0.1794,
+    "p10": 0.0318,
+    "p90": 0.519,
+    "n": 183
+  },
+  "error_3s": {
+    "mean": 1.3129,
+    "median": 1.0278,
+    "p10": 0.1733,
+    "p90": 2.8149,
+    "n": 183
+  },
+  "error_6s": {
+    "mean": 4.395,
+    "median": 3.6686,
+    "p10": 0.6424,
+    "p90": 9.7752,
+    "n": 183
+  },
+  "interpretation": "Reference scale only. A learned E3 model must beat these numbers; this file says nothing about model quality and is not an E3 result."
+}

@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 15
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D36\\manifest.json",
+  "results": [
+    {
+      "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D36\\PDFs\\Cosmos-Drive-Dreams_Scalable_Synthetic_Driving_Data_Generation_with_World_Foundation_Models.pdf",
+      "bytes": 24319933,
+      "sha256": "9634ab6d4e3bbde1a526c880d06bd115fc3c818cba800155ebec0d783fc42d43",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2506.09042",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

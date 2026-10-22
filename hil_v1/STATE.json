@@ -1,0 +1,20 @@
+{
+  "current_phase": "PREFORMAL_INCOMPLETE",
+  "formal_started": false,
+  "writing_authorized": false,
+  "go_formal_authorized": false,
+  "next_action": "complete_dual_hardware_integration_and_independent_preformal",
+  "permissions": {
+    "software_development": true,
+    "temporary_host_addresses": true,
+    "isolated_virtual_target_apps": true,
+    "target_ip_firmware_startup_changes": false,
+    "interrupt_existing_lab_tasks": false,
+    "real_vehicle_outputs": false
+  },
+  "hardware": {
+    "target_A": {"host_interface": 50, "mac": "00-07-32-BA-F8-49", "address": "192.168.7.5", "connected": true, "assigned_role": "plant"},
+    "target_B": {"host_interface": 54, "mac": "A4-1C-B4-04-B8-54", "address": "192.168.7.5", "connected": true, "assigned_role": "guard"}
+  },
+  "formal_launch_policy": "No formal runner exists in this branch. Require completed hardware preformal, frozen identities and explicit future user GO_FORMAL."
+}

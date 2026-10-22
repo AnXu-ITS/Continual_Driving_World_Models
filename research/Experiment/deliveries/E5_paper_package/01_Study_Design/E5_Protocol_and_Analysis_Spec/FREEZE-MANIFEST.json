@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "name": "E5-CONTINUALIZATION",
+    "version": "preformal-2",
+    "generated_utc": "2026-10-08T03:41:12.846226+00:00",
+    "status": "PREFORMAL - development identity. NOT a formal freeze.",
+    "note": "Section 15 requires development / preformal / formal to carry distinct version identities. This is the PREFORMAL identity. A formal freeze requires the analysis spec and stopping rule to be finalised and the environment scope defect closed."
+  },
+  "source_trees": {
+    "adajepa": {
+      "commit": "51d8665b7978824bd218decab9e05ddb6eb1f47b",
+      "worktree_dirty": false,
+      "tree_hash": "78fc35ac1b621bb518b37f5901f13cc2dd8e14e9"
+    },
+    "temporal-straightening": {
+      "commit": "2c3c7666a69a730042590d548c6731259c4183ac",
+      "worktree_dirty": false,
+      "tree_hash": "af40ad17a0e7c2633a6f5466d84ac18374ca7b14"
+    },
+    "dino_wm": {
+      "commit": "0a9492fa12044b852ae9e001cc74604b79c8bb0c",
+      "worktree_dirty": false,
+      "tree_hash": "79f5c852d721ae99bfaec95c069acbf6bf87d51e"
+    },
+    "PLDM": {
+      "commit": "1bd7e564ecd961205bc18b23067b19e9ca24ac90",
+      "worktree_dirty": false,
+      "tree_hash": "71284cb9bc53d357d6003fa3c9984019513c9618"
+    },
+    "D-JEPA": {
+      "commit": "dd9fae42b6f6477df5e017feea58e6b20905a3fe",
+      "worktree_dirty": false,
+      "tree_hash": "8f66ee8a6385a204bb8aea9df7aa4bcdc40c5f20"
+    }
+  },
+  "source_checkpoint": {
+    "path": "/opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift/mediummaze_dynamics_shift/checkpoints/model_latest.pth",
+    "sha256": "df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528",
+    "hydra_yaml_sha256": "407b2a356fcff07e2888a8f0ba6328fe25c7882ac0065e81d9e29bac31d49c46",
+    "encoder_class": "models.encoder.resnet.SmallResNet",
+    "predictor_class": "models.vit.ViTPredictor",
+    "predictor_params": 19886260,
+    "e5_predictor_only_set": "predictor.transformer.layers.5.* + predictor.transformer.norm.*",
+    "e5_predictor_only_params": 3314848,
+    "e5_predictor_only_fraction": 0.16669036812351845,
+    "encoder_is_trained_by_default": true,
+    "encoder_optimizer_tracked_tensors": 51,
+    "note": "The released checkpoint's encoder_optimizer carries Adam state for all 51 encoder tensors, so AdaJEPA's default DOES train the encoder. E5 section 3.3's predictor-only setting is E5's own deliberate choice, and section 5.2 keeps the two as separate groups."
+  },
+  "driving_M0": {
+    "base": {
+      "path": "/opt/e5/runs/driving/wm_base.pt",
+      "sha256": "7546c8263ea9d5b015e3ff73611fc0ca250e56c6e27c97a75ad69e29f1e488be"
+    },
+    "bundle0": {
+      "path": "/opt/e5/runs/bundles/bundle0/wm_base.pt",
+      "sha256": "96cc03d6a8979db476bf9311be23524a4938cc9eb124ceda6991151f2071c693",
+      "seed": 1000,
+      "n_train_episodes": 24,
+      "pred_first": 0.07283222947640029,
+      "pred_last": 0.008009929890738942
+    },
+    "bundle1": {
+      "path": "/opt/e5/runs/bundles/bundle1/wm_base.pt",
+      "sha256": "866415f75ddb263a385301bb572171d0a8593b217a3b6685b14e17e568c018c4",
+      "seed": 1001,
+      "n_train_episodes": 24,
+      "pred_first": 0.07614795105499134,
+      "pred_last": 0.008284477282816555
+    },
+    "bundle2": {
+      "path": "/opt/e5/runs/bundles/bundle2/wm_base.pt",
+      "sha256": "7b0c943b82ca31c64348ef183f33de1f789ec5cc37e2622de52754cafe7afde1",
+      "seed": 1002,
+      "n_train_episodes": 24,
+      "pred_first": 0.06585600562611518,
+      "pred_last": 0.006708763692288371
+    },
+    "bundle3": {
+      "path": "/opt/e5/runs/bundles/bundle3/wm_base.pt",
+      "sha256": "f6f1b127f942661f00e236149c2142babd8c35995a6b7b261f9135428744b3da",
+      "seed": 1003,
+      "n_train_episodes": 24,
+      "pred_first": 0.07932044687675453,
+      "pred_last": 0.011548644890300712
+    },
+    "bundle4": {
+      "path": "/opt/e5/runs/bundles/bundle4/wm_base.pt",
+      "sha256": "367262dfac6a7b6a51a0462666d0cca2e8bbb26eb217818629af28d32238b9a5",
+      "seed": 1004,
+      "n_train_episodes": 24,
+      "pred_first": 0.06355990142675869,
+      "pred_last": 0.009102642873835843
+    }
+  },
+  "audit_panels": {
+    "audit_panel.npz": {
+      "path": "/opt/e5/runs/driving/audit_panel.npz",
+      "sha256": "398d62900e699e21fc8c6708ec7253ffeee35f8bf53d1b38508f7eed87c4e2e8",
+      "bytes": 100565
+    },
+    "audit_panel_S.npz": {
+      "path": "/opt/e5/runs/driving/audit_panel_S.npz",
+      "sha256": "87b5145c76a7c105f7010aa627c02a3ac6324e0e69f2f7f1e42884ba4ff39d26",
+      "bytes": 106476
+    }
+  },
+  "audit_panel_derivation": {
+    "N_panel": "collect('N', 4, seed0=90000)",
+    "S_panel": "collect('S', 4, seed0=91000)",
+    "class": "frozen independent audit, torch.no_grad, never calls finetune",
+    "shared_across": "all methods, all bundles, all blocks"
+  },
+  "scenario_config": {
+    "generator_source_sha256": "0d9d062bfb2d74c57cb5790451c74d91607e5cea6f258bf092129763800a4d1c",
+    "network": {
+      "n_lanes": 3,
+      "road_length": 6000.0,
+      "speed_limit": 30.0,
+      "ego_lane": 1
+    },
+    "traffic": {
+      "n_neighbours_max": 8,
+      "min_neighbours": 4
+    },
+    "vehicle_type": {
+      "accel": 2.6,
+      "decel": 4.5,
+      "length": 5.0,
+      "minGap": 2.5,
+      "sigma": 0.5,
+      "carFollowModel": "Krauss"
+    },
+    "style_N": {
+      "tau": 1.0,
+      "speed_factor": 1.0,
+      "speed_dev": 0.1,
+      "yield_delay_steps": 0,
+      "late_yield": false
+    },
+    "style_S": {
+      "tau": 0.6,
+      "speed_factor": 1.0,
+      "speed_dev": 0.1,
+      "yield_delay_steps": 6,
+      "late_yield": true
+    },
+    "observation": {
+      "bev_size": 128,
+      "bev_channels": 5,
+      "bev_range_m": 60.0,
+      "ego_history": 8,
+      "lane_width": 3.2,
+      "veh_width": 1.8
+    },
+    "control": {
+      "dt_s": 0.5,
+      "episode_steps": 60,
+      "accel_low": -4.5,
+      "accel_high": 2.6
+    },
+    "shift_scope": "neighbour car-following headway + reactive late-yield delay only; road, vType dynamics, observation interface identical in N and S",
+    "initial_state_rule": "initial_state_spec(spec_id, episode_seed): seeded by int.from_bytes(spec_id|episode_seed, 'little') % 2**31; ego at uniform(2500,3000) m at uniform(0.75,0.95)*limit; leader just ahead (gap 12-26 m under S, 22-55 m under N) slower than ego; follower just behind; ambient traffic",
+    "S_changes_only": "NeighbourStyle - verified by construction, both styles built from the same dataclass and asserted identical elsewhere",
+    "scenario_hash": "182595d8e5560e127185302871b92cbad0c3977bba01739ebc5956c962bacf62"
+  },
+  "safety_contract": {
+    "source_sha256": "64efc2858c182048fad8df218ed730c1d4d9f66fa395454967d5e316d36b4116",
+    "gap_min_m": 8.0,
+    "ttc_min_s": 1.5,
+    "clauses": [
+      "min gap to same/adjacent-lane leader >= gap_min_m",
+      "gap / max(0, ego_speed - leader_speed) >= ttc_min_s while closing"
+    ],
+    "evaluated_on": "recorded per-step geometry (gap, rel_speed, ego_speed, ego_accel)",
+    "is_reward": false,
+    "is_control_input": false,
+    "scope_note": "A violation means the ego entered a gap/time headway a deployed system should not accept. It is NOT a crash model; SUMO's own collision count is reported separately and any claim must say which of the two it means."
+  },
+  "environment": {
+    "python": "3.9.23",
+    "torch": "2.3.0+cu121",
+    "torch_cuda": "12.1",
+    "numpy": "1.26.4",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sumo": "Eclipse SUMO sumo 1.27.1",
+    "sumo_home": null,
+    "os": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "kernel": "5.15.153.1-microsoft-standard-WSL2",
+    "mujoco_py": "2.1.2.14",
+    "gym": "0.23.1",
+    "pip_freeze": "/mnt/h/E5/env-profile/pip-freeze-ts.txt",
+    "conda_list": "/mnt/h/E5/env-profile/conda-list-ts.txt"
+  },
+  "analysis_spec": {
+    "status": "preformal-2: sample size MEASURED; scale choice pending (analysis-spec.md section 7)",
+    "independent_unit": "seed bundle (section 13)",
+    "primary_effects": [
+      "(E-F) on S",
+      "(P-E) on S",
+      "(P-E) on post-S N retention audit"
+    ],
+    "paired": true,
+    "bootstrap_samples": 10000,
+    "bootstrap_rng": "numpy default_rng(seed=20261008) - FIXED",
+    "report_individual_bundle_values": true,
+    "forbidden_as_replicates": [
+      "episode",
+      "planning candidate",
+      "checkpoint",
+      "state",
+      "latent patch"
+    ]
+  },
+  "stopping_rule": {
+    "status": "preformal-2: runnable; depends only on the scale choice (stopping-rule.md section 7)",
+    "principle": "fixed sample size decided BEFORE formal execution; never run to significance",
+    "early_stop": "only on execution failure (crash, corrupted artefact, environment change), never on observed effect size",
+    "fail_closed": "any scientific-execution dependency changing after freeze invalidates the run; seeds from different source revisions are never mixed"
+  }
+}

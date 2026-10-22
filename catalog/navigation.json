@@ -1,0 +1,23 @@
+{
+  "current_documents": [
+    "CONTRIBUTING.md",
+    "EAAI/PROJECT_STATUS.md",
+    "EAAI/industry/README.md",
+    "README.en.md",
+    "README.md",
+    "archive/README.md",
+    "catalog/README.md",
+    "docs/CORPUS_GUIDE.md",
+    "docs/DATA_AVAILABILITY.md",
+    "docs/LITERATURE_INDEX.md",
+    "docs/RESEARCH_MAP.md",
+    "docs/RESTRUCTURE_20261022.md",
+    "hil_v1/README.md",
+    "research/Experiment/README.md",
+    "research/README.md",
+    "research/Survey_paper/README.md",
+    "research/evidence/README.md",
+    "research/evidence/_INDEX.md"
+  ],
+  "scope": "Strict checks for current navigation; imported historical text is preserved, including original path references."
+}

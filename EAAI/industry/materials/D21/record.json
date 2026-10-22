@@ -1,0 +1,26 @@
+{
+  "id": "D21",
+  "company": "Waymo",
+  "title": "The Waymo World Model: A New Frontier For Autonomous Driving Simulation",
+  "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+  "kind": "webpage",
+  "download_url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D21/source.html",
+      "sha256": "951a87b8787cff0fce00c8bd85d6d1de81148263d40883b81e0fdc83869bde1c",
+      "bytes": 151908,
+      "text_path": "EAAI/industry/materials/D21/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D21/reader.html",
+      "page_title": "The Waymo World Model: A New Frontier For Autonomous Driving Simulation",
+      "text_characters": 13819,
+      "final_url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

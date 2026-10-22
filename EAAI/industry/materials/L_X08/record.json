@@ -1,0 +1,35 @@
+{
+  "id": "L_X08",
+  "company": "Waymo",
+  "title": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research",
+  "url": "",
+  "kind": "paper",
+  "reuse": "library/library/pdf/2023_X08_Waymax_An_Accelerated_Data_Driven_Simulator_for_Large_Scale_Autonomous_Driving_Research.pdf",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "reused_existing_pdf",
+  "assets": [
+    {
+      "path": "library/library/pdf/2023_X08_Waymax_An_Accelerated_Data_Driven_Simulator_for_Large_Scale_Autonomous_Driving_Research.pdf",
+      "sha256": "88484a55f4c2ea8793fefc258d8baad35e313ecfcad97f171b7be108381356ea",
+      "bytes": 1055643,
+      "pages": 16,
+      "text_path": "EAAI/industry/materials/L_X08/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": true,
+      "appendix_keyword_pdf_pages": [
+        5,
+        9,
+        14
+      ]
+    }
+  ],
+  "si_status": "appendix_or_supplement_in_full_pdf",
+  "si_inspected_project_records": [
+    "D22",
+    "D23"
+  ],
+  "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "D15",
+  "company": "Momenta",
+  "title": "Momenta R7世界模型，上车凯迪拉克",
+  "url": "https://www.momenta.cn/article/609.html",
+  "kind": "webpage",
+  "download_url": "https://www.momenta.cn/article/609.html",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D15/source.html",
+      "sha256": "34bf2f6fd3cf6d46f65e13688a577d3f929515f49570982a1d077085f9f2e14a",
+      "bytes": 30191,
+      "text_path": "EAAI/industry/materials/D15/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D15/reader.html",
+      "page_title": "Momenta R7世界模型，上车凯迪拉克",
+      "text_characters": 2868,
+      "final_url": "https://www.momenta.cn/article/609.html",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

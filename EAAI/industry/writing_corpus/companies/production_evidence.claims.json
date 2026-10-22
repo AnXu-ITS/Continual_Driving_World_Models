@@ -1,0 +1,489 @@
+[
+  {
+    "id": "P01",
+    "entity": "NIO",
+    "topic": "rollout_timeline",
+    "claim_zh": "2025-06-03 官方业绩公告表示，第一版 NWM 自 2025 年 5 月下旬开始逐步向 Banyan 平台车辆推送。",
+    "evidence_type": "reported_official_release",
+    "source_ids": [
+      "materials:D08"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/node/11191/pdf"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D08/fulltext.txt:181-185; PDF physical p.2"
+    ],
+    "cl_status": "deployment_update_not_sufficient_for_CL",
+    "limitation": "该公告没有给出顺序训练协议、历史域保持结果或每车覆盖完成时间。",
+    "survey_use": "作为量产时间线的起点，区分平台分批推送与所有车型完成部署。"
+  },
+  {
+    "id": "P02",
+    "entity": "NIO",
+    "topic": "closed_loop_reinforcement_learning",
+    "claim_zh": "2026-02-01 公告记载 1 月 28 日发布的 NWM 引入全闭环强化学习；Banyan 已逐步向超过 46 万辆推送，Cedar/Cedar S 为后续计划。",
+    "evidence_type": "reported_official_release",
+    "source_ids": [
+      "materials:D10"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D10/fulltext.txt:12-17; PDF physical p.1"
+    ],
+    "cl_status": "learning_mechanism_reported_retention_unquantified",
+    "limitation": "46 万是企业报告的车辆覆盖，不是独立实验样本；无法推出车端在线改权重。",
+    "survey_use": "将生产发布与训练机制联系起来，并保留当时的平台先后关系。"
+  },
+  {
+    "id": "P03",
+    "entity": "NIO",
+    "topic": "three_stage_training",
+    "claim_zh": "2026-07-01 公告将 6 月 18 日升级的训练框架表述为世界模型、监督微调、闭环强化学习三层。",
+    "evidence_type": "reported_official_release",
+    "source_ids": [
+      "materials:D11"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/node/11921/pdf"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D11/fulltext.txt:14-18; PDF physical p.1"
+    ],
+    "cl_status": "training_stages_reported_sequential_retention_unquantified",
+    "limitation": "三层训练并不等于按任务序列更新；缺少阶段消融和历史域回归矩阵。",
+    "survey_use": "支持产业预训练/后训练/部署流程分类，避免将训练阶段直接写成持续学习任务序列。"
+  },
+  {
+    "id": "P04",
+    "entity": "NIO",
+    "topic": "world_model_architecture",
+    "claim_zh": "2025 年报将 NWM 描述为多变量自回归生成模型，并说明车端数据闭环、生成仿真和闭环仿真支持训练数据覆盖及迭代。",
+    "evidence_type": "reported_official_annual_report",
+    "source_ids": [
+      "materials:D12"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D12/fulltext.txt:5249-5277; PDF physical p.122; printed p.121"
+    ],
+    "cl_status": "data_and_training_loop_reported",
+    "limitation": "公开段落不足以重建完整计算图、参数更新范围、损失或数据回放方案；不采纳未经独立验证的行业第一表述。",
+    "survey_use": "用于比较世界模型承担表征/生成/驾驶架构的不同角色。"
+  },
+  {
+    "id": "P05",
+    "entity": "NIO",
+    "topic": "heterogeneous_deployment",
+    "claim_zh": "NIO 报告跨通用芯片与自研芯片平台同步开发发布；这使保持研究需要同时考察场景分布变化和部署硬件变化。",
+    "evidence_type": "reported_release_plus_author_inference",
+    "source_ids": [
+      "materials:D11",
+      "materials:D12"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/node/11921/pdf",
+      "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D11/fulltext.txt:14-18; PDF physical p.1",
+      "EAAI/industry/materials/D12/fulltext.txt:5278-5287; PDF physical p.122"
+    ],
+    "cl_status": "cross_platform_release_reported_retention_inferred_as_requirement",
+    "limitation": "同步发布不证明各平台性能相同；异构部署下保持约束是作者提出的研究问题。",
+    "survey_use": "提出固定教师、跨芯片回归、量化/蒸馏误差与学习遗忘分离的研究议题。"
+  },
+  {
+    "id": "P06",
+    "entity": "Momenta",
+    "topic": "data_selection_pipeline",
+    "claim_zh": "Momenta 技术页将 CLA 描述为从量产回流数据中自动筛选高价值数据并推动算法迭代的工具链。",
+    "evidence_type": "reported_official_technology_page",
+    "source_ids": [
+      "materials:D13"
+    ],
+    "source_urls": [
+      "https://momenta.cn/technology.html"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D13/fulltext.txt:92-117,137-141"
+    ],
+    "cl_status": "data_loop_reported_CL_algorithm_unspecified",
+    "limitation": "未公开筛选评分、真实/合成比例、旧域回放预算；当前页面无明确发布日期。",
+    "survey_use": "作为流式数据选择和回放覆盖需求的产业动机，不把数据飞轮写成已验证 CL 算法。"
+  },
+  {
+    "id": "P07",
+    "entity": "Momenta",
+    "topic": "world_model_based_RL",
+    "claim_zh": "2026-04-26 技术说明区分真实驾驶数据预训练、世界模型闭环仿真、世界模型内强化学习三个层次。",
+    "evidence_type": "reported_official_technical_announcement",
+    "source_ids": [
+      "materials:D14"
+    ],
+    "source_urls": [
+      "https://www.momenta.cn/article/476.html"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D14/fulltext.txt:92-106"
+    ],
+    "cl_status": "model_based_training_reported_retention_unquantified",
+    "limitation": "公开机制说明未给出可复现实验协议，无法推出所有阶段都在车端运行或达到人类以上水平。",
+    "survey_use": "分析可控经验生成、交互式策略训练和世界模型误差利用风险。"
+  },
+  {
+    "id": "P08",
+    "entity": "Momenta",
+    "topic": "announcement_vs_delivery",
+    "claim_zh": "2026-03-16 页面宣布 R7 即将推出并在上汽大众 ID. ERA 9X 首发搭载，属于前瞻发布而非该日全量交付证明。",
+    "evidence_type": "reported_official_announcement",
+    "source_ids": [
+      "materials:D16"
+    ],
+    "source_urls": [
+      "https://www.momenta.ai/article/424.html"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D16/fulltext.txt:92-102"
+    ],
+    "cl_status": "future_rollout_not_CL_evidence",
+    "limitation": "先锋用户计划与量产可用性应分开；文中体验提升倍数未公开比较协议。",
+    "survey_use": "将量产成熟度与模型能力成熟度分开编码。"
+  },
+  {
+    "id": "P09",
+    "entity": "Momenta",
+    "topic": "OEM_adaptation",
+    "claim_zh": "2026-09-08 官方文章记载 9 月 7 日凯迪拉克 XT5 PHEV 上市搭载 R7，并称与泛亚基于真实驾驶数据联合调校。",
+    "evidence_type": "reported_official_product_release",
+    "source_ids": [
+      "materials:D15"
+    ],
+    "source_urls": [
+      "https://www.momenta.cn/article/609.html"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D15/fulltext.txt:92-116"
+    ],
+    "cl_status": "production_adaptation_reported_retention_unquantified",
+    "limitation": "上市/搭载说明不提供每车软件激活版本；跨 OEM 合作不能替代跨车型泛化实验。",
+    "survey_use": "提出多车型动力学、控制风格和本地数据适应下的保持研究。"
+  },
+  {
+    "id": "P10",
+    "entity": "Huawei",
+    "topic": "cloud_vehicle_role_split",
+    "claim_zh": "ADS 4 的新闻和年报将 World Engine 放在云端，将 World Action Model 放在车端；年报将长尾样本稀缺与高维感知–动作建模列为难题。",
+    "evidence_type": "reported_official_release_and_annual_report",
+    "source_ids": [
+      "materials:D17",
+      "materials:D37"
+    ],
+    "source_urls": [
+      "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+      "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D17/fulltext.txt:35-43",
+      "EAAI/industry/materials/D37/fulltext.txt:5700-5715; PDF physical p.68; printed p.66",
+      "EAAI/industry/materials/D37/fulltext.txt:5865-5875; PDF physical p.71; printed p.69"
+    ],
+    "cl_status": "training_infrastructure_and_deployed_policy_roles_reported",
+    "limitation": "不能将华为 WEWA 的 World Engine 与 OpenDriveLab WorldEngine 合并；发布 L3 方案不等于全部车辆获得 L3 运行授权。",
+    "survey_use": "在世界模型用途分类中区分训练环境和车端策略，保留量产授权边界。"
+  },
+  {
+    "id": "P11",
+    "entity": "Huawei",
+    "topic": "online_RL_location",
+    "claim_zh": "2026-04-23 官方发布将 WEWA 2.0 的多智能体博弈和在线强化学习置于云端世界模型侧，车端世界行为模型引入安全风险场。",
+    "evidence_type": "reported_official_technical_announcement",
+    "source_ids": [
+      "P-S01",
+      "materials:D18"
+    ],
+    "source_urls": [
+      "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu",
+      "https://auto.huawei.com/en/ads"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D18/fulltext.txt:33-50"
+    ],
+    "cl_status": "online_RL_reported_not_on_vehicle_continual_weight_learning",
+    "limitation": "发布页使用将采用表述；没有公开更新节奏、回放方法、旧域保持协议或在线车端梯度更新证据。",
+    "survey_use": "讨论训练交互的在线性与部署后的持续参数适应之间的区别。"
+  },
+  {
+    "id": "P12",
+    "entity": "Huawei",
+    "topic": "release_state_drift",
+    "claim_zh": "当前 D18 是 ADS 5/WEWA 2.0 页面；2026-07-16 官方新闻仍将 ADS 5 OTA 商用推送表述为即将陆续开始。",
+    "evidence_type": "reported_current_product_page_and_release",
+    "source_ids": [
+      "materials:D18",
+      "P-S01",
+      "P-S02"
+    ],
+    "source_urls": [
+      "https://auto.huawei.com/en/ads",
+      "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu",
+      "https://auto.huawei.com/cn/news/2026/2026-7-16-media-open-day"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D18/fulltext.txt:33-54,227-229"
+    ],
+    "cl_status": "version_rollout_evidence_not_retention_result",
+    "limitation": "动态产品页不能回填为 ADS 4 历史内容；4 月发布不是全量交付日。",
+    "survey_use": "构建发布日期、OTA 状态与车型适用范围分开的证据表。"
+  },
+  {
+    "id": "P13",
+    "entity": "Huawei",
+    "topic": "performance_claim_boundary",
+    "claim_zh": "ADS 4/5 的难例密度、训练效率及风险改善数字为企业自报；当前 ADS 页面还注明实验室数据、AI 生成视频和车型/未来 OTA 适用限制。",
+    "evidence_type": "reported_official_disclosures_with_evidence_appraisal",
+    "source_ids": [
+      "materials:D17",
+      "materials:D18",
+      "P-S01"
+    ],
+    "source_urls": [
+      "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+      "https://auto.huawei.com/en/ads",
+      "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D17/fulltext.txt:39-43",
+      "EAAI/industry/materials/D18/fulltext.txt:52-54,225-231"
+    ],
+    "cl_status": "no_independent_retention_benchmark",
+    "limitation": "公开页面未提供足以复算的分母、场景配比和对照；生成展示不能当道路安全样本。",
+    "survey_use": "企业定量数字放入单独自报列，不进入跨企业算法优劣排名。"
+  },
+  {
+    "id": "P14",
+    "entity": "Li Auto",
+    "topic": "personalization",
+    "claim_zh": "2025 年报将 Li AD Max 的 VLA 能力描述为可学习和适应用户驾驶风格与偏好。",
+    "evidence_type": "reported_official_annual_report",
+    "source_ids": [
+      "materials:D33"
+    ],
+    "source_urls": [
+      "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D33/fulltext.txt:5290-5299; PDF physical p.80; printed p.77"
+    ],
+    "cl_status": "personalization_claim_mechanism_unspecified",
+    "limitation": "没有说明参数学习、偏好状态、检索记忆或上下文适应的具体机制，也未量化长期保持。",
+    "survey_use": "把个体适应列为待识别学习对象，禁止直接断定已实现持续权重更新。"
+  },
+  {
+    "id": "P15",
+    "entity": "Li Auto",
+    "topic": "simulation_and_reinforcement_learning",
+    "claim_zh": "Li Auto 2025 年报明确把自研世界模型用于仿真评估与强化学习，以生成场景补充真实数据。",
+    "evidence_type": "reported_official_annual_report",
+    "source_ids": [
+      "materials:D33"
+    ],
+    "source_urls": [
+      "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D33/fulltext.txt:5310-5315; PDF physical p.81; printed p.78"
+    ],
+    "cl_status": "training_and_evaluation_infrastructure_reported",
+    "limitation": "未说明世界模型是否部署到量产车端、训练更新方案及独立泛化/保持实验。",
+    "survey_use": "在产业章节将其归入研发世界模型用途，提出评价器独立性与 sim-to-real 验证需求。"
+  },
+  {
+    "id": "P16",
+    "entity": "Li Auto",
+    "topic": "fleet_data_pipeline",
+    "claim_zh": "年报说明真实驾驶决策和行为数据进入云端平台并通过算法和数据挖掘用于系统优化。",
+    "evidence_type": "reported_official_annual_report",
+    "source_ids": [
+      "materials:D33"
+    ],
+    "source_urls": [
+      "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D33/fulltext.txt:5300-5304; PDF physical p.80; printed p.77"
+    ],
+    "cl_status": "cloud_data_loop_reported",
+    "limitation": "数据回流不能证明模型每次增量更新；数据隐私处理亦为企业披露，本文不进行合规认证。",
+    "survey_use": "连接数据闭环与更新触发、样本选择和数据–模型版本溯源。"
+  },
+  {
+    "id": "P17",
+    "entity": "Li Auto",
+    "topic": "persistent_state_migration",
+    "claim_zh": "官方 VLA 泊车手册提示架构升级后会主动清除旧空间记忆路线，说明版本更新涉及持久状态兼容性。",
+    "evidence_type": "reported_official_manual_plus_author_inference",
+    "source_ids": [
+      "P-S03",
+      "P-S05"
+    ],
+    "source_urls": [
+      "https://manuals.lixiang.com/zh-cn/X032025ULTRA/20260731142514/topic-2022-526575EF-023.html",
+      "https://manuals.lixiang.com/zh-cn/W012025HOME/20260731091501/topic-2023-3FE04EA9-015.html"
+    ],
+    "local_locators": [],
+    "cl_status": "state_migration_observation_not_catastrophic_forgetting_evidence",
+    "limitation": "来源章节为空间记忆/路线学习，未保存本地完整正文；不由 URL 版本目录推断车型或发布日期；主动清除不等于参数遗忘。",
+    "survey_use": "引入参数保持、用户状态保留、软件兼容三层评价与重新学习成本。"
+  },
+  {
+    "id": "P18",
+    "entity": "Tesla",
+    "topic": "interactive_generation_demo",
+    "claim_zh": "Tesla CVPR 2026 官方活动页分别列出方向盘交互的生成式驾驶仿真与 FSD V14.2 试乘，并公布车队数据策展及策略训练讲座议题。",
+    "evidence_type": "reported_official_event_page",
+    "source_ids": [
+      "materials:D34"
+    ],
+    "source_urls": [
+      "https://www.tesla.com/event/tesla-x-cvpr-2026"
+    ],
+    "local_locators": [],
+    "cl_status": "research_demo_and_policy_talk_not_CL_validation",
+    "limitation": "本地 D34 只含旧 EVENT CLOSED 通知；历史正文来自 2026-10-16 live open；不构成独立可复现实验。",
+    "survey_use": "将 Tesla 记录为交互式生成仿真研发/演示证据，并注明生产关联尚未在该源披露。"
+  },
+  {
+    "id": "P19",
+    "entity": "Tesla",
+    "topic": "production_graph_inference_limit",
+    "claim_zh": "同一活动同时展示视频生成模型和 FSD，不能据此判断生成器是否在 FSD 车端计算图内或用于特定版本的强化学习。",
+    "evidence_type": "author_inference_on_evidence_scope",
+    "source_ids": [
+      "materials:D34"
+    ],
+    "source_urls": [
+      "https://www.tesla.com/event/tesla-x-cvpr-2026"
+    ],
+    "local_locators": [],
+    "cl_status": "production_linkage_undisclosed_in_inspected_source",
+    "limitation": "这是推理边界，不能反向声称 Tesla 没有使用世界模型。",
+    "survey_use": "区分数据生成、策略开发与车端决策三类用途的证据门槛。"
+  },
+  {
+    "id": "P20",
+    "entity": "Cross-company",
+    "topic": "retention_evidence_gap",
+    "claim_zh": "本轮受检公开材料没有提供可复现的顺序任务协议、旧域性能矩阵、遗忘曲线及统一预算下的跨企业比较。",
+    "evidence_type": "bounded_literature_inspection",
+    "source_ids": [
+      "materials:D10",
+      "materials:D11",
+      "materials:D12",
+      "materials:D14",
+      "materials:D18",
+      "materials:D33",
+      "materials:D34"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update",
+      "https://ir.nio.com/node/11921/pdf",
+      "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+      "https://www.momenta.cn/article/476.html",
+      "https://auto.huawei.com/en/ads",
+      "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+      "https://www.tesla.com/event/tesla-x-cvpr-2026"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D10/fulltext.txt:12-17",
+      "EAAI/industry/materials/D11/fulltext.txt:14-18",
+      "EAAI/industry/materials/D12/fulltext.txt:5249-5287",
+      "EAAI/industry/materials/D14/fulltext.txt:103-108",
+      "EAAI/industry/materials/D18/fulltext.txt:33-54",
+      "EAAI/industry/materials/D33/fulltext.txt:5290-5315"
+    ],
+    "cl_status": "public_evidence_insufficient_for_strict_CL_comparison",
+    "limitation": "仅描述截止 2026-10-16 的受检资料，不证明企业内部没有相关机制、回归测试或结果。",
+    "survey_use": "作为从产业数据循环走向可审查持续学习评价的研究缺口。"
+  },
+  {
+    "id": "P21",
+    "entity": "Cross-company",
+    "topic": "evaluation_protocol_recommendation",
+    "claim_zh": "建议采用版本×历史域矩阵，并比较顺序微调、真实回放、生成回放、模块化适配和联合重训，报告最坏域退化与成本。",
+    "evidence_type": "author_recommendation",
+    "source_ids": [
+      "materials:D11",
+      "materials:D14",
+      "P-S01"
+    ],
+    "source_urls": [
+      "https://ir.nio.com/node/11921/pdf",
+      "https://www.momenta.cn/article/476.html",
+      "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu"
+    ],
+    "local_locators": [],
+    "cl_status": "proposed_CL_evaluation_not_company_practice",
+    "limitation": "这些是由产业需求推导的研究设计，不是企业公开采用的算法，也不是新增实验结果。",
+    "survey_use": "用于 survey 的 research agenda；给出场景增量、预算与真实闭环验证要求。"
+  },
+  {
+    "id": "P22",
+    "entity": "Cross-company",
+    "topic": "co_adaptation_risk",
+    "claim_zh": "世界模型和驾驶策略同时更新时，只用最新生成环境验证最新策略可能掩盖共同偏差；应保留历史环境和独立真实回归集。",
+    "evidence_type": "author_inference_and_recommendation",
+    "source_ids": [
+      "materials:D14",
+      "materials:D33",
+      "P-S01"
+    ],
+    "source_urls": [
+      "https://www.momenta.cn/article/476.html",
+      "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+      "https://auto.huawei.com/cn/news/2026/2026-04-23-jishu"
+    ],
+    "local_locators": [],
+    "cl_status": "proposed_retention_and_simulator_validation_requirement",
+    "limitation": "是一般性风险分析，受检资料没有报告这些企业已经发生该失败。",
+    "survey_use": "联系模型偏差、生成回放、策略漏洞利用及评价独立性。"
+  },
+  {
+    "id": "P23",
+    "entity": "NIO",
+    "topic": "specific_platform_rollout_plan",
+    "claim_zh": "本轮恢复的 D09 官方正文日期为 2025-05-26，说明新 ET5/ET5T 采用 NT.Cedar S/NX9031，并把 NWM 智驾向 Cedar S 推送列为 6 月下旬计划。",
+    "evidence_type": "reported_official_product_announcement_recovered",
+    "source_ids": [
+      "materials:D09"
+    ],
+    "source_urls": [
+      "https://www.nio.com/news/20250525001"
+    ],
+    "local_locators": [],
+    "cl_status": "announced_feature_and_future_delivery_not_CL_result",
+    "limitation": "本地记录仍是旧抓取失败，事实来自 live page；不可用 URL 字符串猜测发布日期或把计划写为完成。",
+    "survey_use": "补足 Banyan 与 Cedar S 的平台时间差，避免量产与软件交付合并。"
+  },
+  {
+    "id": "P24",
+    "entity": "Li Auto",
+    "topic": "OTA_version_update",
+    "claim_zh": "2026-02-01 官方交付摘要称 1 月已推送 OTA 8.2，同时推出强化版 VLA Driver。",
+    "evidence_type": "reported_official_search_excerpt",
+    "source_ids": [
+      "P-S04"
+    ],
+    "source_urls": [
+      "https://ir.lixiang.com/static-files/90e3ebf9-5eaa-431e-b7a4-dcd9263992a3"
+    ],
+    "local_locators": [],
+    "cl_status": "OTA_and_model_version_change_not_specific_CL_algorithm",
+    "limitation": "本轮 direct open 403，仅官方搜索摘要；reinforced 一词不能独自证明具体强化学习方法。",
+    "survey_use": "作为低于完整全文的版本时间线补充，不承担算法机制关键结论。"
+  }
+]

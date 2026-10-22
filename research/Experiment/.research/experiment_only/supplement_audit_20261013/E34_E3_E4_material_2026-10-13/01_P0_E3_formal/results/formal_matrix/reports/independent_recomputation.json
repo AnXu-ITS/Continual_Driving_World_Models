@@ -1,0 +1,124 @@
+{
+  "artifact": "E3 independent recomputation",
+  "phase": "formal",
+  "writing_authorized": false,
+  "source": {
+    "unit_rows": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\results\\formal_matrix\\units",
+    "n_rows": 1450800,
+    "report": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\results\\formal_matrix\\reports\\formal_report.json",
+    "rows_are_scenario_level": true,
+    "model_loaded": false,
+    "training_rerun": false
+  },
+  "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+  ],
+  "point": 0.0489925576101002,
+  "bootstrap": {
+    "point": 0.04899255761010036,
+    "ci_low": -0.007534019649397865,
+    "ci_high": 0.10635255503936042,
+    "resamples": 10000,
+    "rng_seed": 91301,
+    "alpha": 0.05,
+    "method": "paired_crossed_seed_x_provenance_group",
+    "method_a": "FIFO",
+    "method_b": "Reservoir",
+    "checkpoint": "M3",
+    "orders": [
+      "forward_then_first_city_return",
+      "reverse_then_first_city_return"
+    ],
+    "old_cities_by_order": {
+      "forward_then_first_city_return": [
+        "PIT",
+        "MIA",
+        "ATX"
+      ],
+      "reverse_then_first_city_return": [
+        "DTW",
+        "ATX",
+        "MIA"
+      ]
+    },
+    "invalid_rows": {},
+    "weighting": "old_city_then_order_then_seed",
+    "group_draw_shared_across_orders": true
+  },
+  "per_seed": {
+    "71001": 0.00290605112508128,
+    "71002": -0.016464942487339318,
+    "71003": 0.11715854921265981,
+    "71004": 0.03238292179381622,
+    "71005": 0.10898020840628297
+  },
+  "fde_point": 0.143430376311044,
+  "forgetting": {
+    "F_FIFO": 0.06421742946990064,
+    "F_Reservoir": -0.012963740298375132,
+    "F_FIFO_minus_F_Reservoir": 0.07718116976827577
+  },
+  "reported": {
+    "primary_point": 0.0489925576101002,
+    "primary_ci": [
+      -0.007534019649397865,
+      0.10635255503936042
+    ],
+    "fde_point": 0.1434303763110438
+  },
+  "checks": {
+    "primary_point": {
+      "reported": 0.0489925576101002,
+      "recomputed": 0.0489925576101002,
+      "delta": 0.0
+    },
+    "bootstrap_point": {
+      "reported": 0.04899255761010036,
+      "recomputed": 0.04899255761010036,
+      "delta": 0.0
+    },
+    "bootstrap_ci_low": {
+      "reported": -0.007534019649397865,
+      "recomputed": -0.007534019649397865
+    },
+    "bootstrap_ci_high": {
+      "reported": 0.10635255503936042,
+      "recomputed": 0.10635255503936042
+    },
+    "per_seed": {
+      "reported": {
+        "71001": 0.00290605112508128,
+        "71002": -0.016464942487339318,
+        "71003": 0.11715854921265981,
+        "71004": 0.03238292179381622,
+        "71005": 0.10898020840628297
+      },
+      "recomputed": {
+        "71001": 0.00290605112508128,
+        "71002": -0.016464942487339318,
+        "71003": 0.11715854921265981,
+        "71004": 0.03238292179381622,
+        "71005": 0.10898020840628297
+      },
+      "max_abs_delta": 0.0
+    },
+    "fde_secondary_point": {
+      "reported": 0.1434303763110438,
+      "recomputed": 0.143430376311044,
+      "delta": 1.942890293094024e-16
+    },
+    "aggregation_max_abs_delta": {
+      "reported": 0.0
+    },
+    "resamples": {
+      "requested": 10000,
+      "reported": 10000
+    }
+  },
+  "verdict": "PASS",
+  "note": "Every number here is rebuilt from the scenario-level rows of the formal run through the canonical estimator. A mismatch means the published aggregate is not the one those rows support."
+}

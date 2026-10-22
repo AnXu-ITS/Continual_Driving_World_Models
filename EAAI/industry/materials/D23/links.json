@@ -1,0 +1,662 @@
+[
+  {
+    "url": "https://github.com/waymo-research/waymax#start-of-content",
+    "label": "Skip to content"
+  },
+  {
+    "url": "https://github.com/",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fwaymo-research%2Fwaymax",
+    "label": "Sign in"
+  },
+  {
+    "url": "https://github.com/features/copilot",
+    "label": "GitHub CopilotWrite better code with AI"
+  },
+  {
+    "url": "https://github.com/features/ai/github-app",
+    "label": "GitHub Copilot appDirect agents from issue to merge"
+  },
+  {
+    "url": "https://github.com/mcp",
+    "label": "MCP RegistryIntegrate external tools"
+  },
+  {
+    "url": "https://github.com/features/actions",
+    "label": "ActionsAutomate any workflow"
+  },
+  {
+    "url": "https://github.com/features/codespaces",
+    "label": "CodespacesInstant dev environments"
+  },
+  {
+    "url": "https://github.com/features/issues",
+    "label": "IssuesPlan and track work"
+  },
+  {
+    "url": "https://github.com/features/code-review",
+    "label": "Code ReviewManage code changes"
+  },
+  {
+    "url": "https://github.com/features/code-quality",
+    "label": "Code QualityEnforce quality at merge"
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "label": "GitHub Advanced SecurityFind and fix vulnerabilities"
+  },
+  {
+    "url": "https://github.com/security/advanced-security/code-security",
+    "label": "Code securitySecure your code as you build"
+  },
+  {
+    "url": "https://github.com/security/advanced-security/secret-protection",
+    "label": "Secret protectionStop leaks before they start"
+  },
+  {
+    "url": "https://github.com/why-github",
+    "label": "Why GitHub"
+  },
+  {
+    "url": "https://docs.github.com",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://github.blog",
+    "label": "Blog"
+  },
+  {
+    "url": "https://github.blog/changelog",
+    "label": "Changelog"
+  },
+  {
+    "url": "https://github.com/marketplace",
+    "label": "Marketplace"
+  },
+  {
+    "url": "https://github.com/features",
+    "label": "View all features"
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "label": "Enterprises"
+  },
+  {
+    "url": "https://github.com/team",
+    "label": "Small and medium teams"
+  },
+  {
+    "url": "https://github.com/enterprise/startups",
+    "label": "Startups"
+  },
+  {
+    "url": "https://github.com/solutions/industry/nonprofits",
+    "label": "Nonprofits"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/app-modernization",
+    "label": "App Modernization"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devsecops",
+    "label": "DevSecOps"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devops",
+    "label": "DevOps"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/ci-cd",
+    "label": "CI/CD"
+  },
+  {
+    "url": "https://github.com/solutions/use-case",
+    "label": "View all use cases"
+  },
+  {
+    "url": "https://github.com/solutions/industry/healthcare",
+    "label": "Healthcare"
+  },
+  {
+    "url": "https://github.com/solutions/industry/financial-services",
+    "label": "Financial services"
+  },
+  {
+    "url": "https://github.com/solutions/industry/manufacturing",
+    "label": "Manufacturing"
+  },
+  {
+    "url": "https://github.com/solutions/industry/government",
+    "label": "Government"
+  },
+  {
+    "url": "https://github.com/solutions/industry",
+    "label": "View all industries"
+  },
+  {
+    "url": "https://github.com/solutions",
+    "label": "View all solutions"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=ai",
+    "label": "AI"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=software-development",
+    "label": "Software Development"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=devops",
+    "label": "DevOps"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=security",
+    "label": "Security"
+  },
+  {
+    "url": "https://github.com/resources/articles",
+    "label": "View all topics"
+  },
+  {
+    "url": "https://github.com/customer-stories",
+    "label": "Customer stories"
+  },
+  {
+    "url": "https://github.com/resources/events",
+    "label": "Events & webinars"
+  },
+  {
+    "url": "https://github.com/resources/whitepapers",
+    "label": "Ebooks & reports"
+  },
+  {
+    "url": "https://github.com/solutions/executive-insights",
+    "label": "Business insights"
+  },
+  {
+    "url": "https://skills.github.com",
+    "label": "GitHub Skills"
+  },
+  {
+    "url": "https://docs.github.com",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://support.github.com",
+    "label": "Customer support"
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions",
+    "label": "Community forum"
+  },
+  {
+    "url": "https://github.com/trust-center",
+    "label": "Trust center"
+  },
+  {
+    "url": "https://github.com/partners",
+    "label": "Partners"
+  },
+  {
+    "url": "https://github.com/resources",
+    "label": "View all resources"
+  },
+  {
+    "url": "https://github.com/open-source/sponsors",
+    "label": "GitHub SponsorsFund open source developers"
+  },
+  {
+    "url": "https://securitylab.github.com",
+    "label": "Security Lab"
+  },
+  {
+    "url": "https://maintainers.github.com",
+    "label": "Maintainer Community"
+  },
+  {
+    "url": "https://stars.github.com",
+    "label": "GitHub Stars"
+  },
+  {
+    "url": "https://archiveprogram.github.com",
+    "label": "Archive Program"
+  },
+  {
+    "url": "https://github.com/topics",
+    "label": "Topics"
+  },
+  {
+    "url": "https://github.com/trending",
+    "label": "Trending"
+  },
+  {
+    "url": "https://github.com/collections",
+    "label": "Collections"
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "label": "Enterprise platformAI-powered developer platform"
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "label": "GitHub Advanced SecurityEnterprise-grade security features"
+  },
+  {
+    "url": "https://github.com/features/copilot/copilot-business",
+    "label": "Copilot for BusinessEnterprise-grade AI features"
+  },
+  {
+    "url": "https://github.com/enterprise/premium-support",
+    "label": "Premium SupportEnterprise-grade 24/7 support"
+  },
+  {
+    "url": "https://github.com/pricing",
+    "label": "Pricing"
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fwaymo-research%2Fwaymax",
+    "label": "Sign in"
+  },
+  {
+    "url": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=waymo-research%2Fwaymax",
+    "label": "Sign up"
+  },
+  {
+    "url": "https://github.com/waymo-research",
+    "label": "waymo-research"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "waymax"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "Code"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/issues",
+    "label": "Issues15 (15)"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/pulls",
+    "label": "Pull requests7 (7)"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/discussions",
+    "label": "Discussions"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/actions",
+    "label": "Actions"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/projects",
+    "label": "Projects"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/security",
+    "label": "Security and quality"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/pulse",
+    "label": "Insights"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "waymax"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fwaymo-research%2Fwaymax",
+    "label": "Notifications"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fwaymo-research%2Fwaymax",
+    "label": "Fork133 (133)"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fwaymo-research%2Fwaymax",
+    "label": "Star1.1k (1.1k)"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#readme-ov-file",
+    "label": "Readme"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#License-1-ov-file",
+    "label": "License"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#contributing-ov-file",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/activity",
+    "label": "Activity"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/custom-properties",
+    "label": "Custom properties"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/forks",
+    "label": "133 forks"
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fwaymo-research%2Fwaymax&report=waymo-research+%28user%29",
+    "label": "Report repository"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/branches",
+    "label": "Branches"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tags",
+    "label": "Tags"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/branches",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tags",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/commits/main/",
+    "label": "11 Commits"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/commits/main/",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/docs",
+    "label": "docs"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/docs",
+    "label": "docs"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax",
+    "label": "waymax"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax",
+    "label": "waymax"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/CHANGELOG.md",
+    "label": "CHANGELOG.md"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/CHANGELOG.md",
+    "label": "CHANGELOG.md"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/CONTRIBUTING.md",
+    "label": "CONTRIBUTING.md"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/CONTRIBUTING.md",
+    "label": "CONTRIBUTING.md"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/LICENSE",
+    "label": "LICENSE"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/LICENSE",
+    "label": "LICENSE"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/README.md",
+    "label": "README.md"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/README.md",
+    "label": "README.md"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/setup.py",
+    "label": "setup.py"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/setup.py",
+    "label": "setup.py"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "README"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax",
+    "label": "License"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#waymax-an-accelerated-simulator-for-autonomous-driving-research",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/actions/workflows/ci-build.yml/badge.svg",
+    "label": ""
+  },
+  {
+    "url": "https://arxiv.org/abs/2310.08710",
+    "label": ""
+  },
+  {
+    "url": "https://waymo-research.github.io/waymax/docs/",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://waymo-research.github.io/waymax/docs/getting_started.html",
+    "label": "Tutorials"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#overview",
+    "label": ""
+  },
+  {
+    "url": "https://waymo.com/open/",
+    "label": "Waymo Open Motion Dataset"
+  },
+  {
+    "url": "https://cloud.google.com/tpu",
+    "label": "TPUs"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/LICENSE",
+    "label": "Waymax License Agreement for Non-Commercial Use"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#installation",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/jax-ml/jax#installation",
+    "label": "JAX"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#configure-access-to-waymo-open-motion-dataset",
+    "label": ""
+  },
+  {
+    "url": "https://waymo.com/open",
+    "label": "Waymo Open Dataset"
+  },
+  {
+    "url": "https://cloud.google.com/sdk/docs/install",
+    "label": "gcloud CLI"
+  },
+  {
+    "url": "https://colab.google",
+    "label": "colab"
+  },
+  {
+    "url": "https://www.tensorflow.org/datasets/gcs#authentication",
+    "label": "TF Datasets"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#components",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/deepmind/dm_env",
+    "label": "dm-env"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#dataloading",
+    "label": ""
+  },
+  {
+    "url": "https://waymo.com/open/",
+    "label": "Waymo Open Motion Dataset"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#metrics",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/metrics/overlap.py",
+    "label": "Overlap"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/metrics/roadgraph.py",
+    "label": "Offroad"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/metrics/roadgraph.py",
+    "label": "Wrong-way"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/metrics/route.py",
+    "label": "Route-following"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/metrics/comfort.py",
+    "label": "Kinematic infeasibility"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/metrics/imitation.py",
+    "label": "Log divergence (MSE)"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#agents",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/tree/main/waymax/agents/waypoint_following_agent.py",
+    "label": "IDM"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#environments-and-dynamics",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/deepmind/dm_env",
+    "label": "dm-env"
+  },
+  {
+    "url": "https://github.com/google/brax",
+    "label": "brax"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#tutorials",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/docs/notebooks",
+    "label": "colab tutorials"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/docs/notebooks/data_demo.ipynb",
+    "label": "data_demo.ipynb"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/docs/notebooks/multi_actors_demo.ipynb",
+    "label": "multi_actors_demo.ipynb"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/docs/notebooks/sdc_paths_demo.ipynb",
+    "label": "sdc_paths_demo.ipynb"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/blob/main/docs/notebooks/wosac_submission_via_waymax.ipynb",
+    "label": "wosac_submission_via_waymax.ipynb"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#citing-waymax",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#readme-ov-file",
+    "label": "Readme"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#License-1-ov-file",
+    "label": "License"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax#contributing-ov-file",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/activity",
+    "label": "Activity"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/custom-properties",
+    "label": "Custom properties"
+  },
+  {
+    "url": "https://github.com/waymo-research/waymax/forks",
+    "label": "133 forks"
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fwaymo-research%2Fwaymax&report=waymo-research+%28user%29",
+    "label": "Report repository"
+  },
+  {
+    "url": "https://github.com",
+    "label": ""
+  },
+  {
+    "url": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "label": "Terms"
+  },
+  {
+    "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "label": "Privacy"
+  },
+  {
+    "url": "https://github.com/security",
+    "label": "Security"
+  },
+  {
+    "url": "https://www.githubstatus.com/",
+    "label": "Status"
+  },
+  {
+    "url": "https://github.community/",
+    "label": "Community"
+  },
+  {
+    "url": "https://docs.github.com/",
+    "label": "Docs"
+  },
+  {
+    "url": "https://support.github.com?tags=dotcom-footer",
+    "label": "Contact"
+  }
+]

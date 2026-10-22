@@ -1,0 +1,38 @@
+{
+  "id": "D20",
+  "company": "OpenDriveLab",
+  "title": "GitHub - OpenDriveLab/WorldEngine: WorldEngine: Towards the Era of Post-Training for Autonomous Driving · GitHub",
+  "url": "https://github.com/OpenDriveLab/WorldEngine",
+  "kind": "repository",
+  "download_url": "https://github.com/OpenDriveLab/WorldEngine",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D20/source.html",
+      "sha256": "bae8461ccd301b8ee2150e2ac901a19a319077b332b45f4d435cbc87c04c937b",
+      "bytes": 429449,
+      "text_path": "EAAI/industry/materials/D20/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D20/reader.html",
+      "page_title": "GitHub - OpenDriveLab/WorldEngine: WorldEngine: Towards the Era of Post-Training for Autonomous Driving · GitHub",
+      "text_characters": 17947,
+      "final_url": "https://github.com/OpenDriveLab/WorldEngine",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D20/source_3eded7e8ac64.zip",
+      "sha256": "98513df9876d0ff7c7c99a14696858000ff25fc761c3475725dd0bd14f08b761",
+      "bytes": 16511599,
+      "source_url": "https://api.github.com/repos/OpenDriveLab/WorldEngine/zipball/3eded7e8ac64e5bed817860765089b5914ab698f",
+      "role": "public_code_and_documentation",
+      "commit": "3eded7e8ac64e5bed817860765089b5914ab698f",
+      "members": 591,
+      "crc": "PASS"
+    }
+  ],
+  "si_status": "main_appendix_and_public_code_docs_archived",
+  "pinned_commit": "3eded7e8ac64e5bed817860765089b5914ab698f",
+  "code_executed": false
+}

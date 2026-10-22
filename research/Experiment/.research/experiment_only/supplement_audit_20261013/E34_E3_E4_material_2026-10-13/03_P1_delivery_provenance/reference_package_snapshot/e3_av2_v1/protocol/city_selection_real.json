@@ -1,0 +1,85 @@
+{
+  "script": "scripts/verify_city_selection_real.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "n_read": 3000,
+  "city_codes": {
+    "ATX": 683,
+    "MIA": 784,
+    "PIT": 649,
+    "PAO": 167,
+    "WDC": 374,
+    "DTW": 343
+  },
+  "eligible": 2678,
+  "selected": [],
+  "sufficient": false,
+  "decisions": [
+    {
+      "city": "PIT",
+      "city_preference_entry": "PIT",
+      "parquet_name": "pittsburgh",
+      "train_eligible": 559,
+      "val_eligible": 0,
+      "train_need": 107,
+      "val_need": 10,
+      "eval_floor_used": 5,
+      "selected": false
+    },
+    {
+      "city": "MIA",
+      "city_preference_entry": "MIA",
+      "parquet_name": "miami",
+      "train_eligible": 672,
+      "val_eligible": 0,
+      "train_need": 107,
+      "val_need": 10,
+      "eval_floor_used": 5,
+      "selected": false
+    },
+    {
+      "city": "ATX",
+      "city_preference_entry": "ATX",
+      "parquet_name": "austin",
+      "train_eligible": 626,
+      "val_eligible": 0,
+      "train_need": 107,
+      "val_need": 10,
+      "eval_floor_used": 5,
+      "selected": false
+    },
+    {
+      "city": "DTW",
+      "city_preference_entry": "DTW",
+      "parquet_name": "dearborn",
+      "train_eligible": 324,
+      "val_eligible": 0,
+      "train_need": 107,
+      "val_need": 10,
+      "eval_floor_used": 5,
+      "selected": false
+    },
+    {
+      "city": "PAO",
+      "city_preference_entry": "PAO",
+      "parquet_name": "palo-alto",
+      "train_eligible": 161,
+      "val_eligible": 0,
+      "train_need": 107,
+      "val_need": 10,
+      "eval_floor_used": 5,
+      "selected": false
+    },
+    {
+      "city": "WDC",
+      "city_preference_entry": "WDC",
+      "parquet_name": "washington-dc",
+      "train_eligible": 336,
+      "val_eligible": 0,
+      "train_need": 107,
+      "val_need": 10,
+      "eval_floor_used": 5,
+      "selected": false
+    }
+  ],
+  "note": "Development-scale thresholds and a PARTIAL train split (download in progress). This is not the formal city_selection.json."
+}

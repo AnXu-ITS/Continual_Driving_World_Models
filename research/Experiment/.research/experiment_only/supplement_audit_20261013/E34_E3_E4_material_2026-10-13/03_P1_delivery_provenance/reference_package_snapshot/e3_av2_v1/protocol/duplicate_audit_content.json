@@ -1,0 +1,15 @@
+{
+  "script": "scripts/audit_duplicates_content.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "inventory_rows": 224896,
+  "rows_with_raw_hash": 224896,
+  "byte_identical_raw_groups": 0,
+  "scenarios_in_duplicate_groups": 0,
+  "duplicate_groups_spanning_train_and_val": 0,
+  "duplicate_groups_spanning_multiple_assigned_roles": 0,
+  "cross_role_examples": [],
+  "distinct_maps": 197713,
+  "maps_shared_by_multiple_scenarios": 18730,
+  "max_scenarios_per_shared_map": 50,
+  "conclusion": "See the printed verdict. Byte-identical duplicates are reported, never silently removed; the rule remains to keep the evaluation-side member and record the before/after counts."
+}

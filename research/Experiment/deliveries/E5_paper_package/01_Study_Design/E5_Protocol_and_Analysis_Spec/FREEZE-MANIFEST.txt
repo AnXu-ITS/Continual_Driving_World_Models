@@ -1,0 +1,63 @@
+E5 FREEZE MANIFEST  (section 15)
+============================================================================
+version : preformal-2
+status  : PREFORMAL - development identity. NOT a formal freeze.
+generated: 2026-10-08T03:41:12.846226+00:00
+
+--- source trees ---
+  adajepa                  51d8665b7978824bd218decab9e05ddb6eb1f47b  dirty=False
+  temporal-straightening   2c3c7666a69a730042590d548c6731259c4183ac  dirty=False
+  dino_wm                  0a9492fa12044b852ae9e001cc74604b79c8bb0c  dirty=False
+  PLDM                     1bd7e564ecd961205bc18b23067b19e9ca24ac90  dirty=False
+  D-JEPA                   dd9fae42b6f6477df5e017feea58e6b20905a3fe  dirty=False
+
+--- source checkpoint ---
+  sha256 : df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528
+  config : 407b2a356fcff07e2888a8f0ba6328fe25c7882ac0065e81d9e29bac31d49c46
+  E5 predictor-only set: 3314848 of 19886260 params (16.67%)
+
+--- driving M0 ---
+  base       7546c8263ea9d5b015e3ff73611fc0ca250e56c6e27c97a75ad69e29f1e488be
+  bundle0    96cc03d6a8979db476bf9311be23524a4938cc9eb124ceda6991151f2071c693  pred 0.072832->0.008010
+  bundle1    866415f75ddb263a385301bb572171d0a8593b217a3b6685b14e17e568c018c4  pred 0.076148->0.008284
+  bundle2    7b0c943b82ca31c64348ef183f33de1f789ec5cc37e2622de52754cafe7afde1  pred 0.065856->0.006709
+  bundle3    f6f1b127f942661f00e236149c2142babd8c35995a6b7b261f9135428744b3da  pred 0.079320->0.011549
+  bundle4    367262dfac6a7b6a51a0462666d0cca2e8bbb26eb217818629af28d32238b9a5  pred 0.063560->0.009103
+
+--- audit panels ---
+  audit_panel.npz    398d62900e699e21fc8c6708ec7253ffeee35f8bf53d1b38508f7eed87c4e2e8
+  audit_panel_S.npz  87b5145c76a7c105f7010aa627c02a3ac6324e0e69f2f7f1e42884ba4ff39d26
+
+--- scenario config ---
+  scenario_hash : 182595d8e5560e127185302871b92cbad0c3977bba01739ebc5956c962bacf62
+  generator     : 0d9d062bfb2d74c57cb5790451c74d91607e5cea6f258bf092129763800a4d1c
+
+--- safety contract (section 6.1) ---
+  gap_min_m     : 8.0
+  ttc_min_s     : 1.5
+  source        : 64efc2858c182048fad8df218ed730c1d4d9f66fa395454967d5e316d36b4116
+
+--- environment ---
+  python       3.9.23
+  torch        2.3.0+cu121
+  torch_cuda   12.1
+  numpy        1.26.4
+  gpu          NVIDIA GeForce RTX 4090
+  sumo         Eclipse SUMO sumo 1.27.1
+  os           Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35
+
+--- analysis spec ---
+  status                           preformal-2: sample size MEASURED; scale choice pending (analysis-spec.md section 7)
+  independent_unit                 seed bundle (section 13)
+  primary_effects                  ['(E-F) on S', '(P-E) on S', '(P-E) on post-S N retention audit']
+  paired                           True
+  bootstrap_samples                10000
+  bootstrap_rng                    numpy default_rng(seed=20261008) - FIXED
+  report_individual_bundle_values  True
+  forbidden_as_replicates          ['episode', 'planning candidate', 'checkpoint', 'state', 'latent patch']
+
+--- stopping rule ---
+  status       preformal-2: runnable; depends only on the scale choice (stopping-rule.md section 7)
+  principle    fixed sample size decided BEFORE formal execution; never run to significance
+  early_stop   only on execution failure (crash, corrupted artefact, environment change), never on observed effect size
+  fail_closed  any scientific-execution dependency changing after freeze invalidates the run; seeds from different source revisions are never mixed

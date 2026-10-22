@@ -1,0 +1,74 @@
+{
+  "checkpoint": "/opt/e5/runs/v2_dev/wm_v2_base_96.pt",
+  "seeds": [
+    90100,
+    90101
+  ],
+  "ladder": [
+    [
+      1,
+      0.0005
+    ],
+    [
+      4,
+      0.0005
+    ],
+    [
+      16,
+      0.0005
+    ],
+    [
+      16,
+      0.005
+    ],
+    [
+      64,
+      0.005
+    ]
+  ],
+  "rows": [
+    {
+      "steps": 1,
+      "lr": 0.0005,
+      "E_minus_F_divergence": 0.0,
+      "P_minus_E_divergence": 0.0019722221768461168,
+      "E_cmd_sd": 0.0,
+      "P_cmd_sd": 0.021514403953314453
+    },
+    {
+      "steps": 4,
+      "lr": 0.0005,
+      "E_minus_F_divergence": 0.021694444174257418,
+      "P_minus_E_divergence": 0.0039444441596666975,
+      "E_cmd_sd": 0.17282564078711554,
+      "P_cmd_sd": 0.19752767593346027
+    },
+    {
+      "steps": 16,
+      "lr": 0.0005,
+      "E_minus_F_divergence": 0.0,
+      "P_minus_E_divergence": 0.0019722221768461168,
+      "E_cmd_sd": 0.0,
+      "P_cmd_sd": 0.021514403953314453
+    },
+    {
+      "steps": 16,
+      "lr": 0.005,
+      "E_minus_F_divergence": 0.05916666498718162,
+      "P_minus_E_divergence": 0.03549999858175094,
+      "E_cmd_sd": 0.3404811789084149,
+      "P_cmd_sd": 0.16046666853351074
+    },
+    {
+      "steps": 64,
+      "lr": 0.005,
+      "E_minus_F_divergence": 0.03944444344379008,
+      "P_minus_E_divergence": 0.017749999836087226,
+      "E_cmd_sd": 0.27554703449314777,
+      "P_cmd_sd": 0.21818696236750248
+    }
+  ],
+  "verdict": "mechanism intact; behaviour moves once the adaptation dose is raised above the design value",
+  "note": "diagnostic ladder only; no hyperparameter was selected for its effect size and no formal result was consulted; the design value remains the design value",
+  "scope": "bounded diagnostic; cost weights, thresholds, action range and scenario unchanged"
+}

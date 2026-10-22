@@ -1,0 +1,19 @@
+{
+  "n_candidates": 32,
+  "horizon": 8,
+  "task_mean": 10.867056865991373,
+  "task_range": 127.38459698575025,
+  "pen_mean": 35.54101938241105,
+  "pen_range": 100.23750000000001,
+  "total_range": 160.04813063788419,
+  "argmin_total": 1,
+  "argmin_task": 16,
+  "argmin_pen": 1,
+  "first_action_of_argmin_total": 0.0,
+  "pred_speed_mean": 28.643483757972717,
+  "pred_speed_range": 1.6729049682617188,
+  "pred_gap_mean": 128.564555644989,
+  "target_speed": 28.0,
+  "verdict": "MIXED: report the measured spreads and argmins as-is.",
+  "scope": "diagnostic; no simulator change, no threshold change"
+}

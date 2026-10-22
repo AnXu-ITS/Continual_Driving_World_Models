@@ -1,0 +1,278 @@
+{
+  "artifact": "E3 city selection freeze",
+  "protocol": "E3-AV2-DESIGN-v1.0",
+  "selected_cities": [
+    "PIT",
+    "MIA",
+    "ATX",
+    "DTW"
+  ],
+  "reserved_external_domains": [
+    "PAO",
+    "WDC"
+  ],
+  "excluded_but_eligible_cities": [
+    "PAO",
+    "WDC"
+  ],
+  "excluded_but_eligible_counts": {
+    "PAO": {
+      "train_eligible": 11217,
+      "val_eligible": 1345
+    },
+    "WDC": {
+      "train_eligible": 22483,
+      "val_eligible": 2846
+    }
+  },
+  "excluded_but_eligible_note": "PAO and WDC clear every pre-declared gate. They are registered as reserved external domains: the main experiment must not add them later on the basis of results, and no preformal/formal run may select cities again.",
+  "per_city_counts": {
+    "PIT": {
+      "development_eval": 305,
+      "development_train": 1063,
+      "formal_evaluation": 1001,
+      "formal_training:core": 4038,
+      "formal_training:return": 4104,
+      "preformal_dev": 145
+    },
+    "MIA": {
+      "development_eval": 388,
+      "development_train": 1039,
+      "formal_evaluation": 1018,
+      "formal_training:core": 4043,
+      "formal_training:return": 4152,
+      "preformal_dev": 168
+    },
+    "ATX": {
+      "development_eval": 303,
+      "development_train": 1048,
+      "formal_evaluation": 1005,
+      "formal_training:core": 4078,
+      "formal_training:return": 4001,
+      "preformal_dev": 160
+    },
+    "DTW": {
+      "development_eval": 269,
+      "development_train": 1039,
+      "formal_evaluation": 1006,
+      "formal_training:core": 4051,
+      "formal_training:return": 4055,
+      "preformal_dev": 67
+    }
+  },
+  "role_counts": {
+    "development_eval": 1265,
+    "development_train": 4189,
+    "formal_evaluation": 4030,
+    "formal_training:core": 16210,
+    "formal_training:return": 16312,
+    "preformal_dev": 540
+  },
+  "provenance_group_counts": {
+    "PIT": {
+      "development_eval": 2,
+      "development_train": 8,
+      "formal_evaluation": 57,
+      "formal_training:core": 29,
+      "formal_training:return": 29,
+      "preformal_dev": 1
+    },
+    "MIA": {
+      "development_eval": 2,
+      "development_train": 6,
+      "formal_evaluation": 46,
+      "formal_training:core": 23,
+      "formal_training:return": 23,
+      "preformal_dev": 1
+    },
+    "ATX": {
+      "development_eval": 2,
+      "development_train": 7,
+      "formal_evaluation": 52,
+      "formal_training:core": 27,
+      "formal_training:return": 26,
+      "preformal_dev": 1
+    },
+    "DTW": {
+      "development_eval": 3,
+      "development_train": 12,
+      "formal_evaluation": 89,
+      "formal_training:core": 45,
+      "formal_training:return": 45,
+      "preformal_dev": 1
+    }
+  },
+  "provenance_group_source": [
+    "hash_bucket"
+  ],
+  "provenance_disclosure": "provenance groups are salted hash buckets over (official_split, city, scenario_id); cross-scenario recording independence is NOT claimed, and hash buckets must never be described as recording-disjoint.",
+  "gate_table": {
+    "PIT": {
+      "formal_training:core": {
+        "count": 4038,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_training:return": {
+        "count": 4104,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_evaluation": {
+        "count": 1001,
+        "requirement": 1000,
+        "meets": true
+      }
+    },
+    "MIA": {
+      "formal_training:core": {
+        "count": 4043,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_training:return": {
+        "count": 4152,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_evaluation": {
+        "count": 1018,
+        "requirement": 1000,
+        "meets": true
+      }
+    },
+    "ATX": {
+      "formal_training:core": {
+        "count": 4078,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_training:return": {
+        "count": 4001,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_evaluation": {
+        "count": 1005,
+        "requirement": 1000,
+        "meets": true
+      }
+    },
+    "DTW": {
+      "formal_training:core": {
+        "count": 4051,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_training:return": {
+        "count": 4055,
+        "requirement": 4000,
+        "meets": true
+      },
+      "formal_evaluation": {
+        "count": 1006,
+        "requirement": 1000,
+        "meets": true
+      }
+    }
+  },
+  "selection_rule": {
+    "rule": "metadata/count-only: train_eligible >= dev_train+dev_eval+preformal+core+return and eval_eligible >= max(min_eval_per_city, eval_target)",
+    "n_cities_required": 4,
+    "city_preference": [
+      "PIT",
+      "MIA",
+      "ATX",
+      "DTW",
+      "PAO",
+      "WDC"
+    ],
+    "evidence": "count-only",
+    "model_output_used": false,
+    "performance_used": false
+  },
+  "selection_decisions": [
+    {
+      "city": "PIT",
+      "city_preference_entry": "PIT",
+      "parquet_name": "pittsburgh",
+      "train_eligible": 35930,
+      "val_eligible": 4519,
+      "train_need": 9314,
+      "val_need": 1000,
+      "eval_floor_used": 300,
+      "eval_source": "official_val",
+      "selected": true
+    },
+    {
+      "city": "MIA",
+      "city_preference_entry": "MIA",
+      "parquet_name": "miami",
+      "train_eligible": 45761,
+      "val_eligible": 5686,
+      "train_need": 9314,
+      "val_need": 1000,
+      "eval_floor_used": 300,
+      "eval_source": "official_val",
+      "selected": true
+    },
+    {
+      "city": "ATX",
+      "city_preference_entry": "ATX",
+      "parquet_name": "austin",
+      "train_eligible": 38512,
+      "val_eligible": 4825,
+      "train_need": 9314,
+      "val_need": 1000,
+      "eval_floor_used": 300,
+      "eval_source": "official_val",
+      "selected": true
+    },
+    {
+      "city": "DTW",
+      "city_preference_entry": "DTW",
+      "parquet_name": "dearborn",
+      "train_eligible": 22837,
+      "val_eligible": 2913,
+      "train_need": 9314,
+      "val_need": 1000,
+      "eval_floor_used": 300,
+      "eval_source": "official_val",
+      "selected": true
+    }
+  ],
+  "selection_timestamp_local": "2026-09-20T20:28:31+0800",
+  "selection_timestamp_unix": 1789907311.473673,
+  "inventory_hash": {
+    "path": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\data\\inventory_hashed\\inventory\\scenario_inventory.parquet",
+    "sha256": "6f50da312e7682e46486670e3d3e90497d70920c6ff58d2347175e33d3566368",
+    "rows": 224896,
+    "eligible_rows": 198874
+  },
+  "split_manifest_hash": {
+    "path": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\data\\splits_formal\\splits\\split_manifest.parquet",
+    "sha256": "5800a3b470434df5d587772f031a0ecd05cd3a9395dc976312be85c958dd71eb",
+    "split_hash_field": "ff6466768bc0d10ae5dc51bf9ac9b609565f51beeb4f67b86f35be7b8c443745",
+    "split_hash_recomputed": "ff6466768bc0d10ae5dc51bf9ac9b609565f51beeb4f67b86f35be7b8c443745",
+    "rows": 224896
+  },
+  "decision_reason": "All six candidate cities satisfy the pre-declared data gates (coverage, completeness, provenance grouping and split construction) at full protocol scale. The four main cities were therefore chosen by the protocol's pre-declared preference order applied to count-only evidence, and the choice was frozen BEFORE any preformal or formal model performance comparison existed. No claim is made that these four are the best, the most different or the most representative of the six.",
+  "not_claimed": [
+    "that the selected four are the best-performing cities",
+    "that the selected four differ most from each other",
+    "that the selected four are the most representative sample of the six",
+    "that PAO and WDC are in any way inferior; they are simply not selected"
+  ],
+  "frozen": true,
+  "frozen_before_any_model_performance_comparison": true,
+  "repartitioning_forbidden": "The frozen formal evaluation panel must not be re-partitioned after this point to improve any model result.",
+  "source": {
+    "git_commit": null,
+    "source_tree_sha256": "7968ba7be5854c4c56fefaaf1513e2ed134b33b81d85a3a48b818a1899fb2e06"
+  },
+  "writing_authorized": false,
+  "prior_results_present": {
+    "checked_dir": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\results",
+    "override_used": false
+  }
+}

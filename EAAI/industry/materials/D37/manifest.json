@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-14T11:28:56.987Z",
+  "request": {
+    "topic": "",
+    "title": "Huawei 2025 Annual Report",
+    "dois": [],
+    "pdf_url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 4.4
+  },
+  "results": [
+    {
+      "title": "Huawei 2025 Annual Report",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D37\\PDFs\\Huawei_2025_Annual_Report.pdf",
+      "bytes": 36313184,
+      "sha256": "d2cbf8d87fd39043b87df2df85eed2010b887b2ddba2cb1ff49548330ccb4d49",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

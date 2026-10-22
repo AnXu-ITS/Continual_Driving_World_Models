@@ -1,0 +1,1018 @@
+[
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#start-of-content",
+    "label": "Skip to content"
+  },
+  {
+    "url": "https://github.com/",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FOpenDriveLab%2FWorldEngine",
+    "label": "Sign in"
+  },
+  {
+    "url": "https://github.com/features/copilot",
+    "label": "GitHub CopilotWrite better code with AI"
+  },
+  {
+    "url": "https://github.com/features/ai/github-app",
+    "label": "GitHub Copilot appDirect agents from issue to merge"
+  },
+  {
+    "url": "https://github.com/mcp",
+    "label": "MCP RegistryIntegrate external tools"
+  },
+  {
+    "url": "https://github.com/features/actions",
+    "label": "ActionsAutomate any workflow"
+  },
+  {
+    "url": "https://github.com/features/codespaces",
+    "label": "CodespacesInstant dev environments"
+  },
+  {
+    "url": "https://github.com/features/issues",
+    "label": "IssuesPlan and track work"
+  },
+  {
+    "url": "https://github.com/features/code-review",
+    "label": "Code ReviewManage code changes"
+  },
+  {
+    "url": "https://github.com/features/code-quality",
+    "label": "Code QualityEnforce quality at merge"
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "label": "GitHub Advanced SecurityFind and fix vulnerabilities"
+  },
+  {
+    "url": "https://github.com/security/advanced-security/code-security",
+    "label": "Code securitySecure your code as you build"
+  },
+  {
+    "url": "https://github.com/security/advanced-security/secret-protection",
+    "label": "Secret protectionStop leaks before they start"
+  },
+  {
+    "url": "https://github.com/why-github",
+    "label": "Why GitHub"
+  },
+  {
+    "url": "https://docs.github.com",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://github.blog",
+    "label": "Blog"
+  },
+  {
+    "url": "https://github.blog/changelog",
+    "label": "Changelog"
+  },
+  {
+    "url": "https://github.com/marketplace",
+    "label": "Marketplace"
+  },
+  {
+    "url": "https://github.com/features",
+    "label": "View all features"
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "label": "Enterprises"
+  },
+  {
+    "url": "https://github.com/team",
+    "label": "Small and medium teams"
+  },
+  {
+    "url": "https://github.com/enterprise/startups",
+    "label": "Startups"
+  },
+  {
+    "url": "https://github.com/solutions/industry/nonprofits",
+    "label": "Nonprofits"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/app-modernization",
+    "label": "App Modernization"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devsecops",
+    "label": "DevSecOps"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devops",
+    "label": "DevOps"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/ci-cd",
+    "label": "CI/CD"
+  },
+  {
+    "url": "https://github.com/solutions/use-case",
+    "label": "View all use cases"
+  },
+  {
+    "url": "https://github.com/solutions/industry/healthcare",
+    "label": "Healthcare"
+  },
+  {
+    "url": "https://github.com/solutions/industry/financial-services",
+    "label": "Financial services"
+  },
+  {
+    "url": "https://github.com/solutions/industry/manufacturing",
+    "label": "Manufacturing"
+  },
+  {
+    "url": "https://github.com/solutions/industry/government",
+    "label": "Government"
+  },
+  {
+    "url": "https://github.com/solutions/industry",
+    "label": "View all industries"
+  },
+  {
+    "url": "https://github.com/solutions",
+    "label": "View all solutions"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=ai",
+    "label": "AI"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=software-development",
+    "label": "Software Development"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=devops",
+    "label": "DevOps"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=security",
+    "label": "Security"
+  },
+  {
+    "url": "https://github.com/resources/articles",
+    "label": "View all topics"
+  },
+  {
+    "url": "https://github.com/customer-stories",
+    "label": "Customer stories"
+  },
+  {
+    "url": "https://github.com/resources/events",
+    "label": "Events & webinars"
+  },
+  {
+    "url": "https://github.com/resources/whitepapers",
+    "label": "Ebooks & reports"
+  },
+  {
+    "url": "https://github.com/solutions/executive-insights",
+    "label": "Business insights"
+  },
+  {
+    "url": "https://skills.github.com",
+    "label": "GitHub Skills"
+  },
+  {
+    "url": "https://docs.github.com",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://support.github.com",
+    "label": "Customer support"
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions",
+    "label": "Community forum"
+  },
+  {
+    "url": "https://github.com/trust-center",
+    "label": "Trust center"
+  },
+  {
+    "url": "https://github.com/partners",
+    "label": "Partners"
+  },
+  {
+    "url": "https://github.com/resources",
+    "label": "View all resources"
+  },
+  {
+    "url": "https://github.com/open-source/sponsors",
+    "label": "GitHub SponsorsFund open source developers"
+  },
+  {
+    "url": "https://securitylab.github.com",
+    "label": "Security Lab"
+  },
+  {
+    "url": "https://maintainers.github.com",
+    "label": "Maintainer Community"
+  },
+  {
+    "url": "https://stars.github.com",
+    "label": "GitHub Stars"
+  },
+  {
+    "url": "https://archiveprogram.github.com",
+    "label": "Archive Program"
+  },
+  {
+    "url": "https://github.com/topics",
+    "label": "Topics"
+  },
+  {
+    "url": "https://github.com/trending",
+    "label": "Trending"
+  },
+  {
+    "url": "https://github.com/collections",
+    "label": "Collections"
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "label": "Enterprise platformAI-powered developer platform"
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "label": "GitHub Advanced SecurityEnterprise-grade security features"
+  },
+  {
+    "url": "https://github.com/features/copilot/copilot-business",
+    "label": "Copilot for BusinessEnterprise-grade AI features"
+  },
+  {
+    "url": "https://github.com/enterprise/premium-support",
+    "label": "Premium SupportEnterprise-grade 24/7 support"
+  },
+  {
+    "url": "https://github.com/pricing",
+    "label": "Pricing"
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FOpenDriveLab%2FWorldEngine",
+    "label": "Sign in"
+  },
+  {
+    "url": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=OpenDriveLab%2FWorldEngine",
+    "label": "Sign up"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab",
+    "label": "OpenDriveLab"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "WorldEngine"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "Code"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/issues",
+    "label": "Issues2 (2)"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/pulls",
+    "label": "Pull requests"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/discussions",
+    "label": "Discussions"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/actions",
+    "label": "Actions"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/projects",
+    "label": "Projects"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/security",
+    "label": "Security and quality"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/pulse",
+    "label": "Insights"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "WorldEngine"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2FOpenDriveLab%2FWorldEngine",
+    "label": "Notifications"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2FOpenDriveLab%2FWorldEngine",
+    "label": "Fork34 (34)"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2FOpenDriveLab%2FWorldEngine",
+    "label": "Star520 (520)"
+  },
+  {
+    "url": "https://opendrivelab.com/WorldEngine/",
+    "label": "opendrivelab.com/WorldEngine/"
+  },
+  {
+    "url": "https://github.com/topics/3dgs",
+    "label": "3dgs"
+  },
+  {
+    "url": "https://github.com/topics/autonoumous-driving",
+    "label": "autonoumous-driving"
+  },
+  {
+    "url": "https://github.com/topics/end-to-end-autonomous-driving",
+    "label": "end-to-end-autonomous-driving"
+  },
+  {
+    "url": "https://github.com/topics/post-training",
+    "label": "post-training"
+  },
+  {
+    "url": "https://github.com/topics/simulation",
+    "label": "simulation"
+  },
+  {
+    "url": "https://github.com/topics/world-model",
+    "label": "world-model"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#readme-ov-file",
+    "label": "Readme"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#Apache-2.0-1-ov-file",
+    "label": "Apache-2.0 license"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#coc-ov-file",
+    "label": "Code of conduct"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#contributing-ov-file",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/activity",
+    "label": "Activity"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/custom-properties",
+    "label": "Custom properties"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/forks",
+    "label": "34 forks"
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FOpenDriveLab%2FWorldEngine&report=OpenDriveLab+%28user%29",
+    "label": "Report repository"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/branches",
+    "label": "Branches"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tags",
+    "label": "Tags"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/branches",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tags",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/commits/main/",
+    "label": "31 Commits"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/commits/main/",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/.github",
+    "label": ".github"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/.github",
+    "label": ".github"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/docs",
+    "label": "docs"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/docs",
+    "label": "docs"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/projects",
+    "label": "projects"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/projects",
+    "label": "projects"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/scripts",
+    "label": "scripts"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/tree/main/scripts",
+    "label": "scripts"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/.gitignore",
+    "label": ".gitignore"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/.gitignore",
+    "label": ".gitignore"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/.pre-commit-config.yaml",
+    "label": ".pre-commit-config.yaml"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/.pre-commit-config.yaml",
+    "label": ".pre-commit-config.yaml"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/CHANGELOG.md",
+    "label": "CHANGELOG.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/CHANGELOG.md",
+    "label": "CHANGELOG.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/CODE_OF_CONDUCT.md",
+    "label": "CODE_OF_CONDUCT.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/CODE_OF_CONDUCT.md",
+    "label": "CODE_OF_CONDUCT.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/CONTRIBUTING.md",
+    "label": "CONTRIBUTING.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/CONTRIBUTING.md",
+    "label": "CONTRIBUTING.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/LICENSE",
+    "label": "LICENSE"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/LICENSE",
+    "label": "LICENSE"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/README.md",
+    "label": "README.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/README.md",
+    "label": "README.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/kmeans_navsim_traj_20.npy",
+    "label": "kmeans_navsim_traj_20.npy"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/kmeans_navsim_traj_20.npy",
+    "label": "kmeans_navsim_traj_20.npy"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "README"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "Code of conduct"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "label": "Apache-2.0 license"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/imgs/WE_title.png",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#towards-the-era-of-post-training-for-autonomous-driving",
+    "label": ""
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.19836",
+    "label": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=P1zEyfqa1uY",
+    "label": ""
+  },
+  {
+    "url": "https://huggingface.co/datasets/OpenDriveLab/WorldEngine",
+    "label": ""
+  },
+  {
+    "url": "https://www.modelscope.cn/datasets/OpenDriveLab/WorldEngine",
+    "label": ""
+  },
+  {
+    "url": "https://pytorch.org",
+    "label": ""
+  },
+  {
+    "url": "https://www.python.org",
+    "label": ""
+  },
+  {
+    "url": "https://opensource.org/licenses/Apache-2.0",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/imgs/README_overall.jpg",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#table-of-contents",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#highlights",
+    "label": "Highlights"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#news",
+    "label": "News"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#benchmark",
+    "label": "Benchmark"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#qualitative-results--closed-loop-simulation-on-nuplan",
+    "label": "Qualitative Results — Closed-Loop Simulation on nuPlan"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#on-road-deployment--night-urban-driving",
+    "label": "On-Road Deployment — Night Urban Driving"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#system-architecture",
+    "label": "System Architecture"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#roadmap",
+    "label": "Roadmap"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#getting-started",
+    "label": "Getting Started"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#documentation-overview",
+    "label": "Documentation Overview"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#installation",
+    "label": "Installation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#quick-test",
+    "label": "Quick Test"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#deep-dive-by-module",
+    "label": "Deep Dive by Module"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#simengine---photorealistic-closed-loop-simulation",
+    "label": "SimEngine - Photorealistic Closed-Loop Simulation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#algengine---end-to-end-model-training--fine-tuning",
+    "label": "AlgEngine - End-to-End Model Training & Fine-Tuning"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#scene-reconstruction---3d-gaussian-splatting-based-method-mtgs",
+    "label": "Scene Reconstruction - 3D Gaussian Splatting-based method, MTGS"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#citation",
+    "label": "Citation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#contributing",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#license",
+    "label": "License"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#acknowledgements",
+    "label": "Acknowledgements"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#related-resources",
+    "label": "Related Resources"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#highlights",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#news",
+    "label": ""
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.19836",
+    "label": "World Engine: Towards the Era of Post-Training for Autonomous Driving"
+  },
+  {
+    "url": "https://huggingface.co/datasets/OpenDriveLab/WorldEngine",
+    "label": "OpenDriveLab/WorldEngine"
+  },
+  {
+    "url": "https://www.modelscope.cn/datasets/OpenDriveLab/WorldEngine",
+    "label": "OpenDriveLab/WorldEngine (ModelScope)"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#benchmark",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/autonomousvision/navsim",
+    "label": "NAVSIM v1.1"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/algengine_usage.md#rare-case-extraction",
+    "label": "Rare Case Extraction"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#vadv2-base-planner",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#hydramdp",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#qualitative-results--closed-loop-simulation-on-nuplan",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/imgs/nuplan_1.png",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/imgs/nuplan_2.png",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/imgs/nuplan_3.png",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/imgs/nuplan_4.png",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#on-road-deployment--night-urban-driving",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/gif/WE_road_night_01.gif",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/gif/WE_road_night_02.gif",
+    "label": ""
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OpenDriveLab/opendrivelab.github.io/refs/heads/master/WorldEngine/gif/WE_road_night_03.gif",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#system-architecture",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/WE_simulation.md",
+    "label": "SimEngine"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/AlgEngine.md",
+    "label": "AlgEngine"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#roadmap",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#getting-started",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#documentation-overview",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/installation.md",
+    "label": "Installation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/data_organization.md",
+    "label": "Data Organization"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/quick_start.md",
+    "label": "Quick Start"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/simengine_usage.md",
+    "label": "SimEngine Usage"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/algengine_usage.md",
+    "label": "AlgEngine Usage"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#installation",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/installation.md",
+    "label": "docs/installation.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#quick-test",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/quick_start.md",
+    "label": "docs/quick_start.md"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#deep-dive-by-module",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#simengine---photorealistic-closed-loop-simulation",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/simengine_usage.md",
+    "label": "SimEngine Usage Guide"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#algengine---end-to-end-model-training--fine-tuning",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/algengine_usage.md",
+    "label": "AlgEngine Usage Guide"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#scene-reconstruction---3d-gaussian-splatting-based-method-mtgs",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/MTGS",
+    "label": "MTGS Repository"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#citation",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#contributing",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/issues",
+    "label": "Issue"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/pulls",
+    "label": "Pull Request"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs",
+    "label": "documentation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/issues",
+    "label": "Issues"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#license",
+    "label": ""
+  },
+  {
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "label": "Apache-2.0 license"
+  },
+  {
+    "url": "https://www.nuscenes.org/nuplan",
+    "label": "nuPlan"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "label": "CC-BY-NC-SA 4.0"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#acknowledgements",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#related-resources",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/MTGS",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/SimScale",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/nerfstudio-project/nerfstudio",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/open-mmlab/mmdetection3d",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/UniAD",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/priest-yang/VADv2",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/autonomousvision/navsim",
+    "label": ""
+  },
+  {
+    "url": "https://www.nuscenes.org/nuplan",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/metadriverse/metadrive",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/ray-project/ray",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/facebookresearch/hydra",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/installation.md",
+    "label": "Installation"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/quick_start.md",
+    "label": "Quick Start"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/issues",
+    "label": "Issues"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/discussions",
+    "label": "Discussions"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/discussions",
+    "label": "Discussions"
+  },
+  {
+    "url": "https://opendrivelab.com/WorldEngine/",
+    "label": "opendrivelab.com/WorldEngine/"
+  },
+  {
+    "url": "https://github.com/topics/3dgs",
+    "label": "3dgs"
+  },
+  {
+    "url": "https://github.com/topics/autonoumous-driving",
+    "label": "autonoumous-driving"
+  },
+  {
+    "url": "https://github.com/topics/end-to-end-autonomous-driving",
+    "label": "end-to-end-autonomous-driving"
+  },
+  {
+    "url": "https://github.com/topics/post-training",
+    "label": "post-training"
+  },
+  {
+    "url": "https://github.com/topics/simulation",
+    "label": "simulation"
+  },
+  {
+    "url": "https://github.com/topics/world-model",
+    "label": "world-model"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#readme-ov-file",
+    "label": "Readme"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#Apache-2.0-1-ov-file",
+    "label": "Apache-2.0 license"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#coc-ov-file",
+    "label": "Code of conduct"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine#contributing-ov-file",
+    "label": "Contributing"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/activity",
+    "label": "Activity"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/custom-properties",
+    "label": "Custom properties"
+  },
+  {
+    "url": "https://github.com/OpenDriveLab/WorldEngine/forks",
+    "label": "34 forks"
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FOpenDriveLab%2FWorldEngine&report=OpenDriveLab+%28user%29",
+    "label": "Report repository"
+  },
+  {
+    "url": "https://github.com",
+    "label": ""
+  },
+  {
+    "url": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "label": "Terms"
+  },
+  {
+    "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "label": "Privacy"
+  },
+  {
+    "url": "https://github.com/security",
+    "label": "Security"
+  },
+  {
+    "url": "https://www.githubstatus.com/",
+    "label": "Status"
+  },
+  {
+    "url": "https://github.community/",
+    "label": "Community"
+  },
+  {
+    "url": "https://docs.github.com/",
+    "label": "Docs"
+  },
+  {
+    "url": "https://support.github.com?tags=dotcom-footer",
+    "label": "Contact"
+  }
+]

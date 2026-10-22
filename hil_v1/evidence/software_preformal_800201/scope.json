@@ -1,0 +1,7 @@
+{
+  "evidence_level": "HOST_SIMULATION_REAL_UDP",
+  "hardware_participation": false,
+  "data_role": "preformal_software",
+  "formal_started": false,
+  "cannot_satisfy_hardware_P1_P2_P3": true
+}

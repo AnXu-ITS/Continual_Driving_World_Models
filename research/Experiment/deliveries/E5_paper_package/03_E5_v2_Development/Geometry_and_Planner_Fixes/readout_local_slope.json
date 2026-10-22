@@ -1,0 +1,22 @@
+{
+  "grid_min_action": 0.06428571428571406,
+  "grid_min_speed": 25.014877319335938,
+  "speed_at_-4.5": 26.624954223632812,
+  "speed_at_0": 25.016189575195312,
+  "speed_at_2.6": 25.871910095214844,
+  "local_slopes": {
+    "braking  a in [-4.5,-2.0]": -0.34372625216631525,
+    "mild     a in [-1.0, 0.0]": -0.2737846968348917,
+    "accel    a in [ 0.0,+2.6]": 0.32688571727418275
+  },
+  "whole_range_linear_slope": -0.17092599341354975,
+  "supported_claims": [
+    "the speed channel's action response is non-monotonic with a minimum near a = +0.06",
+    "on the braking side an absolute speed-tracking cost is misaligned with the action"
+  ],
+  "unsupported_claims": [
+    "a blanket wrong-sign claim for the speed response",
+    "that the geometry labels caused this (not tested)"
+  ],
+  "constraint": "runs no simulator and no training"
+}

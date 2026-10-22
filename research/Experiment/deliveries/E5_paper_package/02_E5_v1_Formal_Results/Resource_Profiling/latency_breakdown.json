@@ -1,0 +1,217 @@
+{
+  "supplemental": true,
+  "note": "Latency sample on the FROZEN formal protocol. Does not replace or alter the formal matrix in /opt/e5/runs/formal1.",
+  "base_ckpt": "/opt/e5/runs/bundles/bundle0/wm_base.pt",
+  "base_sha256_prefix": "96cc03d6a8979db4",
+  "device": "cuda",
+  "episodes_per_block": 6,
+  "n_parallel_processes": 1,
+  "cuda_synchronised": true,
+  "rows": [
+    {
+      "method": "F",
+      "bundle": 0,
+      "wall_s": 17.778095194999878,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.782607525008037,
+      "plan_per_step": 13.537723480563576,
+      "env_step_per_step": 7.358581611112591,
+      "cycle_per_step": 23.686839683341532,
+      "adapt_per_call": 0.008344280691925478
+    },
+    {
+      "method": "E",
+      "bundle": 0,
+      "wall_s": 19.314905944999737,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.2454239638768234,
+      "plan_per_step": 14.319148180556516,
+      "env_step_per_step": 6.712493533340571,
+      "cycle_per_step": 29.036158533320602,
+      "adapt_per_call": 6.062203005838626
+    },
+    {
+      "method": "P",
+      "bundle": 0,
+      "wall_s": 18.136479592999876,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.1672582194557637,
+      "plan_per_step": 13.072315133318726,
+      "env_step_per_step": 7.118580916661206,
+      "cycle_per_step": 26.000023752760626,
+      "adapt_per_call": 3.8335468245525575
+    },
+    {
+      "method": "F",
+      "bundle": 1,
+      "wall_s": 15.686828699000216,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 1.8491915499806864,
+      "plan_per_step": 12.124855166660431,
+      "env_step_per_step": 6.190069741671778,
+      "cycle_per_step": 20.171767938865692,
+      "adapt_per_call": 0.008054190055573647
+    },
+    {
+      "method": "E",
+      "bundle": 1,
+      "wall_s": 18.06589409800017,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.138553441651917,
+      "plan_per_step": 13.977825472209638,
+      "env_step_per_step": 6.254695219442713,
+      "cycle_per_step": 26.378581969413514,
+      "adapt_per_call": 4.218429301167631
+    },
+    {
+      "method": "P",
+      "bundle": 1,
+      "wall_s": 18.347388237999894,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.1755933722475773,
+      "plan_per_step": 14.43450435278161,
+      "env_step_per_step": 6.232379138889932,
+      "cycle_per_step": 27.115845705590246,
+      "adapt_per_call": 4.49828299123276
+    },
+    {
+      "method": "F",
+      "bundle": 2,
+      "wall_s": 17.212508265999986,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.2143737694553542,
+      "plan_per_step": 15.06597778334632,
+      "env_step_per_step": 6.270478136117517,
+      "cycle_per_step": 23.559249622254203,
+      "adapt_per_call": 0.00886308772106526
+    },
+    {
+      "method": "E",
+      "bundle": 2,
+      "wall_s": 17.192403585999728,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.0621607277576004,
+      "plan_per_step": 12.664069852758075,
+      "env_step_per_step": 5.973693786103873,
+      "cycle_per_step": 24.379913652714748,
+      "adapt_per_call": 3.8736729327317936
+    },
+    {
+      "method": "P",
+      "bundle": 2,
+      "wall_s": 17.061103309999908,
+      "n_steps": 360,
+      "n_adapt_calls": 342,
+      "encode_per_step": 2.036174852771132,
+      "plan_per_step": 12.276320599981874,
+      "env_step_per_step": 5.990249547216485,
+      "cycle_per_step": 23.754112916636434,
+      "adapt_per_call": 3.6330188596494146
+    }
+  ],
+  "summary_by_method": {
+    "E": {
+      "cycle_per_step": {
+        "mean": 26.59821805181629,
+        "sd": 2.335879727974449,
+        "n": 3
+      },
+      "plan_per_step": {
+        "mean": 13.653681168508077,
+        "sd": 0.8738553741916611,
+        "n": 3
+      },
+      "encode_per_step": {
+        "mean": 2.148712711095447,
+        "sd": 0.09205303631571422,
+        "n": 3
+      },
+      "env_step_per_step": {
+        "mean": 6.313627512962385,
+        "sd": 0.37290887364592046,
+        "n": 3
+      },
+      "adapt_per_call": {
+        "mean": 4.71810174657935,
+        "sd": 1.176720181160774,
+        "n": 3
+      },
+      "cycle_vs_dt_ratio": 0.05319643610363258
+    },
+    "F": {
+      "cycle_per_step": {
+        "mean": 22.472619081487142,
+        "sd": 1.9936165105904626,
+        "n": 3
+      },
+      "plan_per_step": {
+        "mean": 13.576185476856777,
+        "sd": 1.47093849479319,
+        "n": 3
+      },
+      "encode_per_step": {
+        "mean": 2.282057614814693,
+        "sd": 0.47037450271144066,
+        "n": 3
+      },
+      "env_step_per_step": {
+        "mean": 6.606376496300629,
+        "sd": 0.652668199421646,
+        "n": 3
+      },
+      "adapt_per_call": {
+        "mean": 0.008420519489521461,
+        "sd": 0.00040980254270026956,
+        "n": 3
+      },
+      "cycle_vs_dt_ratio": 0.044945238162974285
+    },
+    "P": {
+      "cycle_per_step": {
+        "mean": 25.6233274583291,
+        "sd": 1.712231558452485,
+        "n": 3
+      },
+      "plan_per_step": {
+        "mean": 13.261046695360738,
+        "sd": 1.0914000089771403,
+        "n": 3
+      },
+      "encode_per_step": {
+        "mean": 2.1263421481581575,
+        "sd": 0.0781983028017494,
+        "n": 3
+      },
+      "env_step_per_step": {
+        "mean": 6.4470698675892075,
+        "sd": 0.5940134691741589,
+        "n": 3
+      },
+      "adapt_per_call": {
+        "mean": 3.9882828918115774,
+        "sd": 0.45291052343068977,
+        "n": 3
+      },
+      "cycle_vs_dt_ratio": 0.0512466549166582
+    }
+  },
+  "memory": {
+    "peak_vram_allocated_MB": 151.28173828125,
+    "peak_vram_reserved_MB": 162.0,
+    "device_total_MB": 24563.5,
+    "peak_rss_MB": 1593.13671875
+  },
+  "control_period_ms": 500.0,
+  "latency_label": "synchronous simulated plan-act-adapt (section 14); NOT a real-time vehicle claim",
+  "adapted_params": 52240,
+  "adapted_fraction_of_predictor": 0.23261612995155315,
+  "buffer_size": "no long-term replay buffer (section 7 default)"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "D26",
+  "company": "Wayve",
+  "title": "Wayve Labs: Building Embodied AI for the Real World",
+  "url": "https://wayve.ai/labs/",
+  "kind": "webpage",
+  "download_url": "https://wayve.ai/labs/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D26/source.html",
+      "sha256": "76c3ebfd1aed54e8c250b5d562c130c4e428db1038447399d7f83117614df483",
+      "bytes": 81962,
+      "text_path": "EAAI/industry/materials/D26/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D26/reader.html",
+      "page_title": "Wayve Labs: Building Embodied AI for the Real World",
+      "text_characters": 10910,
+      "final_url": "https://wayve.ai/labs/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

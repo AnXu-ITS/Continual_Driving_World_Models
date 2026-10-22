@@ -1,0 +1,464 @@
+{
+  "artifact": "E4 probe AULC cross-check against the development matrix",
+  "phase": "development",
+  "not_a_result": true,
+  "writing_authorized": false,
+  "source": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\runs\\dev_chain\\probe_matrix.json",
+  "n_curves": 32,
+  "max_abs_delta": 0.0,
+  "worst_curve": null,
+  "all_E_start_match": true,
+  "all_E_end_match": true,
+  "verdict": "PASS",
+  "note": "The canonical estimator reproduces every AULC that a separate driver recorded, on real curve values. This does not validate the formal run, but it does validate the scoring path the formal recomputation uses.",
+  "curves": [
+    {
+      "curve": "O1|DualMemoryInspired|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.0934564567033065,
+      "recomputed_aulc": 1.0934564567033065,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|DualMemoryInspired|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.9942262317019481,
+      "recomputed_aulc": 0.9942262317019481,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|DualMemoryInspired|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.8808486019342564,
+      "recomputed_aulc": 0.8808486019342564,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|DualMemoryInspired|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.1535208776386245,
+      "recomputed_aulc": 1.1535208776386245,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|ReservoirCBPInspired|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.0184945006535768,
+      "recomputed_aulc": 1.0184945006535768,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|ReservoirCBPInspired|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.0367462219551844,
+      "recomputed_aulc": 1.0367462219551844,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|ReservoirCBPInspired|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.9583915595724074,
+      "recomputed_aulc": 0.9583915595724074,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|ReservoirCBPInspired|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.1535208776386245,
+      "recomputed_aulc": 1.1535208776386245,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Reservoir|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.0625121598718341,
+      "recomputed_aulc": 1.0625121598718341,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Reservoir|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.8820122447744427,
+      "recomputed_aulc": 0.8820122447744427,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Reservoir|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.9312842881651942,
+      "recomputed_aulc": 0.9312842881651942,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Reservoir|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.1535208776386245,
+      "recomputed_aulc": 1.1535208776386245,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Sequential|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.9596947788812772,
+      "recomputed_aulc": 0.9596947788812772,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Sequential|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.727781250976302,
+      "recomputed_aulc": 0.727781250976302,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Sequential|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.950799596595957,
+      "recomputed_aulc": 0.950799596595957,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O1|Sequential|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.93222439814083,
+      "recomputed_aulc": 0.93222439814083,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|DualMemoryInspired|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.7629835495656287,
+      "recomputed_aulc": 0.7629835495656287,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|DualMemoryInspired|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.1940130988308402,
+      "recomputed_aulc": 1.1940130988308402,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|DualMemoryInspired|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.0350131625723509,
+      "recomputed_aulc": 1.0350131625723509,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|DualMemoryInspired|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.102417922366294,
+      "recomputed_aulc": 1.102417922366294,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|ReservoirCBPInspired|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.1353066093184883,
+      "recomputed_aulc": 1.1353066093184883,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|ReservoirCBPInspired|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.8355695949160252,
+      "recomputed_aulc": 0.8355695949160252,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|ReservoirCBPInspired|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.1856816240965768,
+      "recomputed_aulc": 1.1856816240965768,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|ReservoirCBPInspired|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.102417922366294,
+      "recomputed_aulc": 1.102417922366294,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Reservoir|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.9521383169555553,
+      "recomputed_aulc": 0.9521383169555553,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Reservoir|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.087037766570467,
+      "recomputed_aulc": 1.087037766570467,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Reservoir|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.8998813280214866,
+      "recomputed_aulc": 0.8998813280214866,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Reservoir|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.102417922366294,
+      "recomputed_aulc": 1.102417922366294,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Sequential|10",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 1.2573447969336822,
+      "recomputed_aulc": 1.2573447969336822,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Sequential|15",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.9594450929130997,
+      "recomputed_aulc": 0.9594450929130997,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Sequential|20",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.8984573967754841,
+      "recomputed_aulc": 0.8984573967754841,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    },
+    {
+      "curve": "O2|Sequential|5",
+      "n_points": 3,
+      "updates": [
+        0,
+        10,
+        30
+      ],
+      "reported_aulc": 0.880384400533081,
+      "recomputed_aulc": 0.880384400533081,
+      "delta": 0.0,
+      "E_start_matches": true,
+      "E_end_matches": true
+    }
+  ]
+}

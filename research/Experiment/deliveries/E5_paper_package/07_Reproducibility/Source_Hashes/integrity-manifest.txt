@@ -1,0 +1,302 @@
+# E5 INTEGRITY MANIFEST
+# generated : 2026-10-07T15:07:21+08:00
+# host      : DESKTOP-5T1FN8D
+# purpose   : design doc E5_Continualized_Robot_to_Driving_WM_Design_v2.md section 15
+# status    : DEVELOPMENT identity - NOT a formal freeze
+# note      : source trees verified byte-exact vs their git blobs (see section 1)
+
+==============================================================================
+## 1. Source repositories (section 15: source tree hash, upstream commit)
+==============================================================================
+
+--- adajepa
+remote        : https://github.com/agentic-learning-ai-lab/adajepa.git
+commit        : 51d8665b7978824bd218decab9e05ddb6eb1f47b
+commit_short  : 51d8665
+describe      : 51d8665
+commit_date   : 2026-09-09T04:36:59+00:00
+subject       : Restore the env/wall/data package the release omitted
+worktree_dirty: no
+tree_hash     : 78fc35ac1b621bb518b37f5901f13cc2dd8e14e9
+content_sha256: 6a42b95b4cfe999740bbac654d4432859df32c2388fdea520d4cc4f53d587c82
+tracked_files : 210
+byte_exact    : yes (every tracked file hashes to its blob)
+
+--- temporal-straightening
+remote        : https://github.com/agentic-learning-ai-lab/temporal-straightening.git
+commit        : 2c3c7666a69a730042590d548c6731259c4183ac
+commit_short  : 2c3c766
+describe      : 2c3c766
+commit_date   : 2026-09-10T19:09:18-04:00
+subject       : Updated README with ckpts and data
+worktree_dirty: no
+tree_hash     : af40ad17a0e7c2633a6f5466d84ac18374ca7b14
+content_sha256: 645ca7015166bc6912ed2968694eb6b138c5a7da4d020415f04fb2b207aefd32
+tracked_files : 197
+byte_exact    : yes (every tracked file hashes to its blob)
+
+--- dino_wm
+remote        : https://github.com/gaoyuezhou/dino_wm.git
+commit        : 0a9492fa12044b852ae9e001cc74604b79c8bb0c
+commit_short  : 0a9492f
+describe      : 0a9492f
+commit_date   : 2025-03-24T15:46:34-04:00
+subject       : add checkpoints
+worktree_dirty: no
+tree_hash     : 79f5c852d721ae99bfaec95c069acbf6bf87d51e
+content_sha256: 0dc6208408c854e12c5db26c858334aa65119bb2bf63ae8362f505e655a9ceb2
+tracked_files : 190
+byte_exact    : yes (every tracked file hashes to its blob)
+
+--- PLDM
+remote        : https://github.com/vladisai/PLDM.git
+commit        : 1bd7e564ecd961205bc18b23067b19e9ca24ac90
+commit_short  : 1bd7e56
+describe      : 1bd7e56
+commit_date   : 2025-10-29T18:33:15-04:00
+subject       : Add files via upload
+worktree_dirty: no
+tree_hash     : 71284cb9bc53d357d6003fa3c9984019513c9618
+content_sha256: 30705d142ea6394acca3c5053ee0d2013c3541be55862cb77878e77314fe7658
+tracked_files : 169
+byte_exact    : yes (every tracked file hashes to its blob)
+
+--- D-JEPA
+remote        : https://github.com/NEBULIS-Lab/D-JEPA.git
+commit        : dd9fae42b6f6477df5e017feea58e6b20905a3fe
+commit_short  : dd9fae4
+describe      : dd9fae4
+commit_date   : 2026-10-07T02:34:40+08:00
+subject       : feat(web): polish gap and cross-task scenes
+worktree_dirty: no
+tree_hash     : 8f66ee8a6385a204bb8aea9df7aa4bcdc40c5f20
+content_sha256: a1329e86f483569c2f1d0d209dfb0c2e6027769fe68a3c9dc8c7b7677e8c4b57
+tracked_files : 338
+byte_exact    : yes (every tracked file hashes to its blob)
+
+==============================================================================
+## 2. Key source artifacts (file-level hashes)
+==============================================================================
+e815c40c675e78ff195010656909d10ad08cbfb917242678edc63cd2747e62de  /opt/e5/code/adajepa/environment.yaml
+3cd8065d53ed8c471b9b99c348999cfff2d76af7910b57cc86f8f19b531fde0e  /mnt/h/E5/scripts/environment-e5.yaml
+ac76769ab9832f06c9ab40c15c4af954a445259a4e448eaf0b12fd1081e9ec35  /mnt/h/E5/scripts/03-wsl-bootstrap.sh
+7205aff3e4259fe7b1e1c1a026d4dcb235839aa244fa750f535c3579b1097197  /mnt/h/E5/scripts/05-e5-env-setup.sh
+f82f8767a9ce6aeffa462bb819486b304467c5f669a2497d7acafb8bcbaca6d7  /mnt/h/E5/scripts/08-provision-sources.sh
+92183ef0b9a8ebadc5659eec5915f4c77d4d3e2e02f4840448ade73d4c6bea32  /mnt/h/E5/scripts/10-acceptance-test.sh
+6ebc2d61538d257d76e9821c5b0f04f27cd4217c9091531a533f1e92e98aa900  /mnt/h/E5/scripts/acceptance-c-adajepa.py
+d11039dc1e7f7afe60f03aca0e2dc1f48def47f89e462165725b863d475aea4a  /mnt/h/E5/scripts/.wslconfig
+c8f079a91df184d35cb20c5990e547473aa9694cd8c2b29661cc97a4895737ae  /opt/e5/code/adajepa/planning/adajepa.py
+c2d7130c6331414599f840e2eeacd7cf28d5fcf21a5758eab72c1d2db5a9a015  /opt/e5/code/adajepa/planning/adajepa_mpc.py
+767bef7c35bffbcbafb3e6a30460d11dd18590785fc1c8470bc7bd3c042e5975  /opt/e5/code/adajepa/planning/mpc.py
+f9aa80aec22072bb8653007f6b7388a389fc0f3e1597ee92f14cfe65e2d42e65  /opt/e5/code/adajepa/conf/adajepa_plan_gd_maze.yaml
+d36b37fba386d0db5509516b03ea8686ba1a7b3fb5e6ad036b805b01a0f3bd08  /opt/e5/code/adajepa/plan.py
+f69297bbd059bd4b88f4add4aacb4e7e3723182c07b192c945b606f4c00ecbee  /opt/e5/code/adajepa/train.py
+
+==============================================================================
+## 3. Downloads (section 15: environment version, SUMO version)
+==============================================================================
+1483cc5c1dce13064f774834cbffdff226559fd522a67a381a8ea77d63fb4109  /mnt/h/E5/downloads/wsl/ubuntu-jammy-wsl-amd64-ubuntu22.04lts.rootfs.tar.gz (341130963 bytes)
+d7b057add20ef68c08143fec2920e48de6d52453c4de829cbb3210083f76d14d  /mnt/h/E5/downloads/wsl/SHA256SUMS (440 bytes)
+281b0ac7d550802efc81af633225a5e6116d29ae72f3ab4eae7168c3931a4c05  /mnt/h/E5/downloads/Miniforge3-Linux-x86_64.sh (124514161 bytes)
+6c48ccf22c90b9af8dcf0e2cd70849aec8dd8e214ac5f1f09552bf8bc9494acc  /mnt/h/E5/downloads/osf/point_maze.zip (718363945 bytes)
+
+rootfs provenance: mirror published SHA256SUMS pinned this file to
+  1483cc5c1dce13064f774834cbffdff226559fd522a67a381a8ea77d63fb4109  (verified at import)
+
+--- reference papers
+f925d3b0fa733ff7ad82b45b5a729c7d7d97792a44aac8b63f76af5160f0b1fd  AD-E2E-JEPA_2609.34085.pdf
+a74eed1ae797ddf2880033fcc6df3dab990fd2f6274c28ea3e2a07a797c1178b  AD-L-JEPA_2501.04969.pdf
+8e4dfbf66b1f4b0ef46122dab4a291a470ff55cd736a384de298516df3c4b2f1  AdaJEPA_2606.32026.pdf
+b31912b74fa18707be69a921941de3b5ef7a43cb2d00fd18deca45df69ad7aa5  D-JEPA_2609.24749.pdf
+fb3f211c969252f951a77bca8bb15c9311eff7d404adb5da1471ce5b5642e890  JEPA-TTT_2610.00722.pdf
+
+==============================================================================
+## 4. Dataset identity
+==============================================================================
+point_maze.zip (DINO-WM point-maze dataset, osf.io/bmw48 datasets/)
+  local path : H:\E5\downloads\osf\point_maze.zip
+  sha256     : 6c48ccf22c90b9af8dcf0e2cd70849aec8dd8e214ac5f1f09552bf8bc9494acc
+  bytes      : 718363945  (685.1 MB, matches the OSF-reported size exactly)
+  contents   : point_maze/{states.pth, actions.pth, seq_lengths.pth, obses/episode_*.pth}
+               2005 entries, 2001 episodes
+  LIMITATION : this is the UMAZE point_maze release. It contains NO medium maze.
+               E5-A's stated default task is PointMaze-Medium (design doc 5.1), which
+               AdaJEPA and temporal-straightening both distribute ONLY via Google
+               Drive, which is unreachable from this host. See BLOCKERS.md B3.
+
+==============================================================================
+## 5. Runtime identity
+==============================================================================
+kernel        : 5.15.153.1-microsoft-standard-WSL2
+distro        : Ubuntu 22.04.5 LTS
+cpus          : 16
+mem_total     : 39 GB
+conda         : conda 26.7.2
+mamba         : 2.9.0
+env_prefix    : /opt/e5/envs/ts
+python        : Python 3.9.23
+conda_env_yaml: /mnt/h/E5/scripts/environment-e5.yaml
+
+--- nvidia (driver passthrough; NO Linux driver is installed inside WSL)
+name, driver_version, memory.total [MiB], compute_cap
+NVIDIA GeForce RTX 4090, 610.88, 24564 MiB, 8.9
+
+--- key python packages (the set that defines scientific behaviour)
+torch                  2.3.0+cu121
+torchvision            0.18.0+cu121
+triton                 2.3.0
+numpy                  1.26.4
+scipy                  1.13.1
+mujoco                 3.2.7
+dm-control             1.0.27
+gym                    0.23.1
+gymnasium              1.1.1
+hydra-core             1.2.0
+omegaconf              2.3.0
+jax                    0.4.27
+jaxlib                 0.4.27
+flax                   0.7.5
+optax                  0.1.5
+einops                 0.4.1
+matplotlib             3.5.3
+opencv-python          4.6.0.66
+scikit-image           0.19.3
+scikit-learn           1.6.1
+transformers           4.21.1
+wandb                  0.13.1
+eclipse-sumo           1.27.1
+stable-baselines3      2.7.1
+pandas                 2.3.3
+statsmodels            0.14.6
+numba                  0.59.1
+imageio                2.37.0
+pillow                 11.3.0
+cloudpickle            2.1.0
+tensorflow             (not installed)
+
+--- SUMO version
+SUMO: Eclipse SUMO sumo 1.27.1
+SUMO:  Build features: Linux-6.17.0-1018-azure x86_64 GNU 14.2.1 Release FMI Proj GUI Intl SWIG Parquet Eigen GDAL GL2PS JuPedSim
+SUMO:  Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de
+SUMO: 
+SUMO_HOME: /opt/e5/envs/ts/lib/python3.9/site-packages/sumo
+sumo_binary_sha256: 118bd81749f3fc0e4bd8c5840053ebe65a29770c940cb4e43e9eb561b06b7591
+
+--- acceptance test result
+last run: (no log)
+log     : H:\E5\logs\acceptance-test.log
+
+==============================================================================
+## 6. Obtained AdaJEPA artifacts (section 15: source checkpoint ID/hash)
+==============================================================================
+ba9e7495f319a2d95f20a6081a9407aa0aedade3815bb2a70a07741a39896b9b      13337163  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states.zip
+5b7435a19655b8cac0f4aa05e976269f02a2bc2fa438a080317b86e4b7ebb5ec       6401180  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/actions.pth
+f144b5cfbeb55f82bf0bae0d63e5cb6dcc3040f2bf640682eae06ab2dd41e4a1           996  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/metadata.pth
+3be33d223f073589202b93676d786aabb07df673b75b8f7568b413891e23ebff         33200  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/seq_lengths.pth
+7461f25ec7a3943b1db49bdf3d23acee87251f43bc99d2941df2882103e6177d      12801111  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/states.pth
+950008c61d6725611b0f05ef523ae9f5cb854ca97706f13cfde4199ac779fe2b     411759035  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift.zip
+628ec6daeddfda8c9c41fdadc023a56fb70d46df1520b52b1ee03b493e2c58b4           276  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift/__MACOSX/diversemaze_layout_shift/._hydra.yaml
+ea178401f573406e91f9df49836c85e9d51726a51756217918c4dcd62ec4e562     458126772  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift/diversemaze_layout_shift/checkpoints/model_latest.pth
+3b8164c1a12d9f9b4837e46de4b163ee4bd6b43ec6da563c0450cdeb44f6ab97          2101  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift/diversemaze_layout_shift/hydra.yaml
+aabeed20d4aa52e0d4b5ce91bfa0ce1f2660e2f703b885ac9389ca21623189d2     403112822  /opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift.zip
+df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528     458127735  /opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift/mediummaze_dynamics_shift/checkpoints/model_latest.pth
+407b2a356fcff07e2888a8f0ba6328fe25c7882ac0065e81d9e29bac31d49c46          2094  /opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift/mediummaze_dynamics_shift/hydra.yaml
+d7dc41750e81dccfb759d40a074bf5a4555a2f95e453ef8a03705eb6799c1f62     382577198  /opt/e5/data/adajepa/adajepa_release/checkpoints/pushobj_shape_shift.zip
+6a0a75a94eefa4ca1e261cd1010c2c886e1465ce77035ec8a802eb75db3ead95     418103400  /opt/e5/data/adajepa/adajepa_release/checkpoints/pushobj_shape_shift/pushobj_shape_shift/checkpoints/model_latest.pth
+f78036e5186f236c37000f52e4532183807bd275ad5e4db1f8a2df7890e90fdd          2084  /opt/e5/data/adajepa/adajepa_release/checkpoints/pushobj_shape_shift/pushobj_shape_shift/hydra.yaml
+d43cedce1729f0c36a5681dab2a06354db68d754e27d3cdc97bb7d45fca9f899     310210277  /opt/e5/data/adajepa/adajepa_release/checkpoints/pusht_visual_shift.zip
+9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32     336945193  /opt/e5/data/adajepa/adajepa_release/checkpoints/pusht_visual_shift/pusht_visual_shift/checkpoints/model_latest.pth
+453b201d220e362fcf5df85b116b0f369419b65fec49951f9678a6856db5053a          2085  /opt/e5/data/adajepa/adajepa_release/checkpoints/pusht_visual_shift/pusht_visual_shift/hydra.yaml
+e2d9fdcdf819d8d655ef623bfb48ed2988dfbfc13fe41910688eb92da885c120        557861  /opt/e5/data/adajepa/adajepa_release/data/diverse_maze.zip
+92c81379bae925726cc8300bcd1da8db62777e39e6b006fc736622d59877f756       4147919  /opt/e5/data/adajepa/adajepa_release/data/pushobj_eval.zip
+47091aee0931528cb377e33f09fa64257c420b04ce4d7d2ba9e35a018cd7d069     265389728  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+9743cc0d26e9c6912602c88ee7a0406162b14bd4292a2d11042a786136c634d3          2642  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+08a2ebdfd24a52f3d9977bd24bd1b3d3c80a0bfdbe29d54bf869a77dfde61423     146948067  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+e0c42dba8acbe751ba49025390abfe22c57a17e51337d25ce6d7775c8dfc9313          2231  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+515d2bf087adf1ac5a4d290df5be271b676f864dee536a8e8eb34b17c5d16114     554311694  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-1_projglobal_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+2a88fe56b9eb3138642b8b703788b3ff1788002722971b191032ed8a55ce2623          2728  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-1_projglobal_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+990edee2e6aa21c87f35a91c464a9e4fbdb097c63b9b75b7df3aa5da05d6d8eb     458130563  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-2_resnet_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+9f6694bd708d4d0937993d6fa423755aaf5addd3e9e171ac600645629925ae2f          2170  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-2_resnet_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+171a1a3d9117e7b5eb5d932f01917fe6cd12a933047c39909051ce6234871b0a     265389728  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+b6b5214381947ccd8cab2ea82bc56749af89030633986d0392c04440e22d08d9          2604  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+30b34eb854cead76287cb3796db22f9d61f725a658527003d65b3b9124634eaa     146948067  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+307b43a7bb72ffef7e2e604fd0d5b73b78cf33ed723990fc612738c48d690d05          2193  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+b5a7f6927a35929ac661018a1b557c2f3390717dc19bc355291b44eca5b7d4f9     418105973  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_gem_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+39694500f347826fe3a190546dc9c9f93b785ff32f4dc249d95cc3f3a0e3c003          2148  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_gem_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+5f5c178ea27f4a1a8088cf9dfb25516bbcb8b46b8bbd95e7c536655be25b8455     554311694  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_projglobal_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+5bd58796f439c54f2207551dbaeb9c178e71873bfa12fd664ffd603f611e1f9f          2690  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_projglobal_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+f99ee570f82146ef753e13d737131becf75fd347bf485c1d3c94ce7478f2aa0f     265389728  /opt/e5/data/adajepa/temporal_straightening_ckpts/umaze_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+2634e2888d3d81553e45fa614dc8535844e996a43d75d6f1f8b8423efe8dd89b          2626  /opt/e5/data/adajepa/temporal_straightening_ckpts/umaze_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+
+artifact count: 38
+full list     : H:\E5\env-profile\artifacts-adajepa.txt
+
+--- E5-A source checkpoint (the one section 5.3 parity runs against)
+  mediummaze_dynamics_shift/checkpoints/model_latest.pth
+    encoder   : models.encoder.resnet.SmallResNet     7,603,415 params
+                emb_dim=384, latent_ndim=1, name=small_resnet
+                NOTE: NOT DINOv2 - despite plan.py:536 constructing one.
+    predictor : models.vit.ViTPredictor              19,886,260 params
+                transformer.layers = 6, model dim = 404, pos_embedding (1,3,404)
+    total     : 37,630,038 params (incl. VQVAE decoder + action/proprio encoders)
+    config    : straighten=cos1e-1, num_hist=3, num_pred=1, frameskip=5,
+                concat_dim=1, img_size=224, action_emb_dim=10, proprio_emb_dim=10,
+                num_action_repeat=1, num_proprio_repeat=1, stop_grad=true,
+                env=point_maze_medium, seed=0, epochs=20, epoch saved=20
+    trainable under E5 predictor-only (finetune_encoder=False, last_layer_only=True):
+                transformer.layers.5.* + transformer.norm.*
+                = 3,314,848 of 19,886,260 predictor params (16.67%)
+                = 13 tensors
+                NOTE: predictor.pos_embedding is NOT in the adapted set.
+
+--- E5-A source data
+  point_maze_medium_states.zip  -> point_maze_medium_states/
+    metadata.pth    : n_trajs=4000, traj_len=100, maze_type=medium,
+                      env_id=maze2d-medium-v0, enable_teleport=False
+    states.pth      : (4000, 100, 4) float64   point-mass position(2)+velocity(2)
+    actions.pth     : (4000, 100, 2) float64   force in [-1, 1]
+    seq_lengths.pth : (4000,) int64, all 100
+    examples/       : 10 example mp4 renders
+    LIMITATION      : states only - frames must be rendered locally before the
+                      released checkpoint can consume them (upstream says so too).
+                      The image path therefore remains an IMPLEMENTATION TASK,
+                      not a completed step.
+
+==============================================================================
+## 7. Not yet frozen (formal gate, design doc section 20)
+==============================================================================
+The following are REQUIRED before any formal E5 run and are deliberately absent
+here, because this manifest covers DEVELOPMENT environment identity only:
+
+  [x] source checkpoint ID/hash   -> section 6 above (OBTAINED)
+  [ ] driving M0 checkpoint hashes (5 seed bundles)
+  [ ] SUMO scenario config hashes (N / S / N_return)
+  [ ] audit panel hashes (N panel, S panel)
+  [ ] analysis spec + paired-bootstrap RNG seed
+  [ ] stopping rule
+  [ ] JEPA-TTT full-text verification that cyclic old-domain return / retention
+      is not already covered (design doc section 2.4 requires this before freeze)
+
+BLOCKER STATUS (full detail in BLOCKERS.md):
+  B1 RESOLVED  Google Drive reachable via the host VPN proxy + mirrored WSL
+               networking. AdaJEPA checkpoints and medium-maze data obtained.
+  B2 RESOLVED  DINOv2 pinned to b48308a394a04ccb9c4dd3a1f0a4daa1ce0579b8, the
+               last revision that is Python-3.9 clean. Upstream's default branch
+               moved to PEP 604 unions (commit 12592a9, 2025-06-11) which 3.9
+               cannot parse, while AdaJEPA pins python=3.9.
+               NOTE plan.py:536 constructs a DINOv2Encoder unconditionally even
+               though the released checkpoint carries its own SmallResNet, so the
+               dependency is real for the official entry point. Satisfied without
+               patching any upstream file, by placing the pinned checkout where
+               torch.hub looks. Residual risk: the encoder revision the authors
+               actually used is unknowable (encoder is gitignored), so this is a
+               DECLARED DEVIATION.
+  B3 RESOLVED  point_maze_medium_states.zip obtained. Data is STATES ONLY, so a
+               local renderer is still required (open item O1).
+  B4 open      C: nearly full; session non-elevated.
+  B5 open      H: is a slow, 86%-full HDD - archive only.
+  B6 open      WSL2 has libcuda stubs but no nvcc/CUPTI.
+  B7 open      numba/llvmlite pins are Python-3.9 bound.
+  B8 NEW       the VPN proxy port is a runtime dependency (proxy.env + probe).
+
+# end of manifest

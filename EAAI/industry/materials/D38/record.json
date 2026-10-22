@@ -1,0 +1,26 @@
+{
+  "id": "D38",
+  "company": "Wayve",
+  "title": "Wayve Technology: Solving Self-Driving with Embodied AI",
+  "url": "https://wayve.ai/technology/",
+  "kind": "webpage",
+  "download_url": "https://wayve.ai/technology/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D38/source.html",
+      "sha256": "5f17897109afbc6dff6647bcca0085a35d4cca24c2d92a8a0f345873a955d45b",
+      "bytes": 65645,
+      "text_path": "EAAI/industry/materials/D38/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D38/reader.html",
+      "page_title": "Wayve Technology: Solving Self-Driving with Embodied AI",
+      "text_characters": 8298,
+      "final_url": "https://wayve.ai/technology/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

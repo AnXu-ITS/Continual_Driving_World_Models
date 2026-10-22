@@ -1,0 +1,11 @@
+{
+  "phase": "development", "frozen": false, "formal_started": false,
+  "plant_step_ms": 10, "guard_step_ms": 10, "wm_step_ms": 200,
+  "admission_observation_age_ticks": 20, "command_hold_ticks": 40,
+  "observation_timeout_ticks": 5, "min_accel": -2.0, "max_accel": 2.0,
+  "slew_per_tick": 0.2, "no_state_accel": -1.0,
+  "development_seed_range": [700000,799999], "preformal_seed_range": [800000,899999],
+  "formal_seed_range_reserved_only": [900000,999999],
+  "formal_dataset_access": "disabled", "training_between_episodes_only": true,
+  "reason_for_hold_margin": "First software UDP run fell back at tick 220 because new 200ms command needs nonzero computation/transit time. Admission stays 200ms; maximum hold is 400ms."
+}

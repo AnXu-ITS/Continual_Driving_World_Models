@@ -1,0 +1,62 @@
+{
+  "status": "DEVELOPMENT_VALIDATED_FORMAL_PROTOCOL_PENDING",
+  "generated_at": "2026-09-18",
+  "ready_for_formal": false,
+  "source_hash": "60a1772df9103706930b2b533fc21a51e647cce3b070eef6ee24821d9389ac12",
+  "historical_frozen_sha256": "5a3d81eb23596d818babebfed2429ac88bbccd60bc04433b883b2db6c069a13a",
+  "report": "7TIV_Execution_Report_20260918.md",
+  "protocol_tests": "11 protocol + 7 vnext + 3 smoke tests passed",
+  "raw_result_validations": {
+    "preformal_toy_vnext_20260918_r2": {
+      "status": "PASS",
+      "recomputed_checkpoint_regime_cells": 48,
+      "prediction_rows": 456,
+      "closed_loop_episodes": 144,
+      "paired_raw_ids_checked": true,
+      "shared_M0_and_frozen_hashes_checked": true,
+      "buffer_payload_bounds_checked": true,
+      "claim": "technical verification only, not formal scientific readiness"
+    },
+    "preformal_sumo_vnext_20260918": {
+      "status": "PASS",
+      "recomputed_checkpoint_regime_cells": 48,
+      "prediction_rows": 912,
+      "closed_loop_episodes": 144,
+      "paired_raw_ids_checked": true,
+      "shared_M0_and_frozen_hashes_checked": true,
+      "buffer_payload_bounds_checked": true,
+      "claim": "technical verification only, not formal scientific readiness"
+    },
+    "preformal_sumo_cached_20260918": {
+      "status": "PASS",
+      "recomputed_checkpoint_regime_cells": 48,
+      "prediction_rows": 696,
+      "closed_loop_episodes": 96,
+      "paired_raw_ids_checked": true,
+      "shared_M0_and_frozen_hashes_checked": true,
+      "buffer_payload_bounds_checked": true,
+      "claim": "technical verification only, not formal scientific readiness"
+    }
+  },
+  "sumo_feasibility": "A and B witnessed; finite development grid, not population guarantee",
+  "exact_reference": "A 39 steps / B 41 steps at one shared initial condition; replay error 0",
+  "sumo_model_adequacy": "single-domain SUMO GRU improves E_gap on development holdout, success counts equal to CV baseline",
+  "partial_observability": "160 identical-history pairs; 128 have future gap difference >=0.25m; overlapping dependent origins",
+  "formal_blocking_reasons": [
+    "Finalize prediction/decision claim and history-ambiguity strata before formal freeze",
+    "Implement and freeze stratified sampling and paired seed/episode inference",
+    "Add scheduled return-phase learning-curve checkpoints and full memory accounting",
+    "Generate separate resolved vNext formal config and hash-bound readiness gate; preserve historical freeze"
+  ],
+  "not_required_for_release": [
+    "Reservoir superiority",
+    "statistical significance",
+    "desired effect direction"
+  ],
+  "next_sequence": [
+    "analysis and sampling protocol implementation",
+    "return curves and resource accounting",
+    "independent preformal verification",
+    "freeze vNext and execute E1"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿[
+    {
+        "Scope":  "SINGLE_REAL_TARGET_COLOCATED_SUPERVISOR",
+        "Fault":  "none",
+        "Name":  "wm_normal_01",
+        "FormalStarted":  false
+    },
+    {
+        "Scope":  "SINGLE_REAL_TARGET_COLOCATED_SUPERVISOR",
+        "Fault":  "none",
+        "Name":  "wm_normal_02",
+        "FormalStarted":  false
+    }
+]

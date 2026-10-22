@@ -1,0 +1,133 @@
+{
+  "artifact": "E3 formal matrix throughput accounting",
+  "phase": "formal_operational",
+  "not_a_result": true,
+  "writing_authorized": false,
+  "reconstructed_after_the_run": true,
+  "why_reconstructed": "this attempt's throughput file was never written; it was produced in the earlier attempt from in-flight probes, which cannot be re-run after the fact. The numbers below are taken from the run's own unit records and aggregate report, not from a new measurement of the code.",
+  "what_is_measured": {
+    "train_seconds_per_unit": "measured by the driver around src.train.run_order",
+    "unit_seconds_per_unit": "measured by the driver around the whole unit",
+    "panel_prewarm_seconds": "measured once per process by the driver",
+    "panel_scenarios": "the sealed formal panel the driver loaded"
+  },
+  "what_is_a_difference_of_two_measured_numbers": {
+    "evaluation_plus_prep_seconds_per_unit": "unit_seconds - train_seconds; it covers checkpoint saving, evaluation on the sealed panel and the return snapshots, and is not split further because the driver does not record those separately in the unit record"
+  },
+  "per_unit": [
+    {
+      "unit": "forward_then_first_city_return_seed71001",
+      "train_seconds": 20976.0,
+      "unit_seconds": 22388.2,
+      "evaluation_plus_prep_seconds": 1412.2,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "reverse_then_first_city_return_seed71001",
+      "train_seconds": 18425.8,
+      "unit_seconds": 18981.8,
+      "evaluation_plus_prep_seconds": 556.0,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "forward_then_first_city_return_seed71002",
+      "train_seconds": 11834.0,
+      "unit_seconds": 12384.0,
+      "evaluation_plus_prep_seconds": 550.0,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "reverse_then_first_city_return_seed71002",
+      "train_seconds": 11771.3,
+      "unit_seconds": 12328.2,
+      "evaluation_plus_prep_seconds": 556.9,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "forward_then_first_city_return_seed71003",
+      "train_seconds": 11659.1,
+      "unit_seconds": 12216.9,
+      "evaluation_plus_prep_seconds": 557.8,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "reverse_then_first_city_return_seed71003",
+      "train_seconds": 11901.0,
+      "unit_seconds": 12489.4,
+      "evaluation_plus_prep_seconds": 588.4,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "forward_then_first_city_return_seed71004",
+      "train_seconds": 12848.5,
+      "unit_seconds": 13445.9,
+      "evaluation_plus_prep_seconds": 597.4,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "reverse_then_first_city_return_seed71004",
+      "train_seconds": 11597.7,
+      "unit_seconds": 12164.3,
+      "evaluation_plus_prep_seconds": 566.6,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "forward_then_first_city_return_seed71005",
+      "train_seconds": 11556.7,
+      "unit_seconds": 12102.9,
+      "evaluation_plus_prep_seconds": 546.2,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    },
+    {
+      "unit": "reverse_then_first_city_return_seed71005",
+      "train_seconds": 11745.6,
+      "unit_seconds": 12295.0,
+      "evaluation_plus_prep_seconds": 549.4,
+      "n_metric_rows": 145080,
+      "updates_per_method": 5000
+    }
+  ],
+  "totals": {
+    "units": 10,
+    "n_metric_rows": 1450800,
+    "train_seconds_total": 134315.6,
+    "train_hours_total": 37.31,
+    "unit_seconds_total": 140796.6,
+    "unit_hours_total": 39.11,
+    "evaluation_plus_prep_seconds_total": 6481.0,
+    "train_seconds_mean_per_unit": 13431.6,
+    "train_seconds_median_per_unit": 11802.6,
+    "train_seconds_min_per_unit": 11556.7,
+    "train_seconds_max_per_unit": 20976.0,
+    "panel_prewarm_seconds": 121.8,
+    "panel_scenarios": 4030,
+    "panel_ms_per_scenario": 30.22
+  },
+  "per_update_cost": {
+    "updating_arms_per_unit": 3,
+    "updates_per_arm_per_unit": 5000,
+    "updates_per_unit": 15000,
+    "seconds_per_update_mean": 0.8954,
+    "basis": "training seconds divided by 3 updating arms x 5,000 updates; the Frozen arm performs no updates and is excluded from the denominator",
+    "flatness_note": "the two slowest units are the first of each seed block to run, which is where the aggregate is least representative of a steady state; the median is reported alongside the mean for that reason"
+  },
+  "known_losses": {
+    "interrupted_unit_restart": {
+      "at_local": "2026-09-23T19:48:32+0800 -> 2026-09-24T09:20:49+0800",
+      "what": "the queue was killed while forward_then_first_city_return_seed71005 was training; about 1.8 h of updates produced no artifact and the unit was trained again from the start",
+      "accounting": "that time is a loss, not progress, and is not included above"
+    },
+    "resumed_aggregation_overhead_seconds": 1102.2,
+    "aggregation_note": "the resumed process rebuilt the training pools and the sealed panel before it could aggregate; this is separate from the unit timings above"
+  },
+  "written_at_local": "2026-09-24T17:09:15+0800"
+}

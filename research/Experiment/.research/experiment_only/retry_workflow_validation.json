@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "time": "2026-09-19T15:16:40.712761+00:00",
+  "rejected_invalid_fields": [
+    "retry_run_id",
+    "protocol_hash",
+    "reason"
+  ],
+  "existing14_unit_numerical_evidence_unchanged": true,
+  "numerical_AST_unchanged_except_audited_input_path": true,
+  "frozen_hashes_unchanged": true,
+  "preformal_fixture_pass": true,
+  "actual_manuscript_write_probe_rejected": true,
+  "logical_units": 15,
+  "accepted_units": 14
+}

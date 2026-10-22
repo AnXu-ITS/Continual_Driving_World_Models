@@ -1,0 +1,9 @@
+{
+  "script": "scripts/test_real_leakage.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "n_scenarios_checked": 40,
+  "future_perturbation_leaves_output_unchanged": 40,
+  "history_perturbation_changes_output": 40,
+  "failures": [],
+  "interpretation": "A pass on the first count means no future information reaches the model for REAL samples whose context actors genuinely carry post-origin states. The second count guards against an inert model producing a trivial pass."
+}

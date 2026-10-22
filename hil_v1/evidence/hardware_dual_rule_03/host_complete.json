@@ -1,0 +1,11 @@
+{
+  "mode": "rule",
+  "fault": "none",
+  "received_observation": true,
+  "planned_commands": 95,
+  "checkpoint": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\research\\Experiment\\runs\\preformal_toy_vnext_20260918_r2\\checkpoints\\41001\\BAB\\reservoir\\M0.pt",
+  "model_hash": "2bd9e899dbdda069bd390d8f126f2bf5f9ded5f98b2a83ea3702c0c047c0794c",
+  "history_action_semantics": "mean received actual acceleration since previous planning frame",
+  "scope": "TWO_REAL_TARGETS",
+  "formal_started": false
+}

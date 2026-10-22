@@ -1,0 +1,2 @@
+{"scale": "DEVELOPMENT_ONLY", "kind": "probe_adapt", "probe_id": "P1", "seed": 81101, "note": "开发捷径：本轮复用 M0 片段；协议 §9.3 要求独立的 10,000 转移 probe_adapt，正式前必须重新生成并记录 hash", "source": "M0_A_pretrain_segments"}
+{"scale": "DEVELOPMENT_ONLY", "kind": "probe_adapt", "probe_id": "P2", "seed": 81101, "note": "同上；P1/P2 正式实例不得参与选超参数", "source": "M0_A_pretrain_segments"}

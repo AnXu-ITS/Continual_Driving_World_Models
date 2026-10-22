@@ -1,0 +1,33 @@
+{
+  "id": "D08",
+  "company": "NIO",
+  "title": "NIO Inc. Reports Unaudited First Quarter 2025 Financial Results",
+  "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+  "kind": "webpage",
+  "download_url": "https://ir.nio.com/node/11191/pdf",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "official_alternative_pdf_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D08/PDFs/NIO_Inc._Reports_Unaudited_First_Quarter_2025_Financial_Results.pdf",
+      "sha256": "9f3ea33e401ac5ba7d17a43a79832d22f7e2275ac6f1709cf36491fb64afdd12",
+      "bytes": 77592,
+      "pages": 9,
+      "text_path": "EAAI/industry/materials/D08/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": false,
+      "source_url": "https://ir.nio.com/node/11191/pdf"
+    }
+  ],
+  "attempt_history": [
+    {
+      "status": "failed_after_attempt",
+      "error": "403 Client Error: Forbidden for url: https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+      "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results"
+    }
+  ],
+  "si_status": "official_release_no_separate_si"
+}

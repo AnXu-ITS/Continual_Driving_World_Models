@@ -1,0 +1,164 @@
+{
+  "script": "scripts/validate_formal_split.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "manifest_rows": 224896,
+  "cities": [
+    "PIT",
+    "MIA",
+    "ATX",
+    "DTW"
+  ],
+  "requirements": {
+    "development_train": 1000,
+    "development_eval": 250,
+    "preformal_dev": 64,
+    "formal_training:core": 4000,
+    "formal_training:return": 4000,
+    "formal_evaluation": 1000
+  },
+  "per_city": {
+    "PIT": {
+      "development_train": {
+        "got": 1063,
+        "need": 1000,
+        "ok": true
+      },
+      "development_eval": {
+        "got": 305,
+        "need": 250,
+        "ok": true
+      },
+      "preformal_dev": {
+        "got": 145,
+        "need": 64,
+        "ok": true
+      },
+      "formal_training:core": {
+        "got": 4038,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_training:return": {
+        "got": 4104,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_evaluation": {
+        "got": 1001,
+        "need": 1000,
+        "ok": true
+      }
+    },
+    "MIA": {
+      "development_train": {
+        "got": 1039,
+        "need": 1000,
+        "ok": true
+      },
+      "development_eval": {
+        "got": 388,
+        "need": 250,
+        "ok": true
+      },
+      "preformal_dev": {
+        "got": 168,
+        "need": 64,
+        "ok": true
+      },
+      "formal_training:core": {
+        "got": 4043,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_training:return": {
+        "got": 4152,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_evaluation": {
+        "got": 1018,
+        "need": 1000,
+        "ok": true
+      }
+    },
+    "ATX": {
+      "development_train": {
+        "got": 1048,
+        "need": 1000,
+        "ok": true
+      },
+      "development_eval": {
+        "got": 303,
+        "need": 250,
+        "ok": true
+      },
+      "preformal_dev": {
+        "got": 160,
+        "need": 64,
+        "ok": true
+      },
+      "formal_training:core": {
+        "got": 4078,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_training:return": {
+        "got": 4001,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_evaluation": {
+        "got": 1005,
+        "need": 1000,
+        "ok": true
+      }
+    },
+    "DTW": {
+      "development_train": {
+        "got": 1039,
+        "need": 1000,
+        "ok": true
+      },
+      "development_eval": {
+        "got": 269,
+        "need": 250,
+        "ok": true
+      },
+      "preformal_dev": {
+        "got": 67,
+        "need": 64,
+        "ok": true
+      },
+      "formal_training:core": {
+        "got": 4051,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_training:return": {
+        "got": 4055,
+        "need": 4000,
+        "ok": true
+      },
+      "formal_evaluation": {
+        "got": 1006,
+        "need": 1000,
+        "ok": true
+      }
+    }
+  },
+  "structural_checks": {
+    "scenarios_in_multiple_roles": 0,
+    "groups_spanning_training_and_evaluation": 0,
+    "groups_spanning_two_assigned_roles": 0,
+    "groups_pairing_assigned_with_unused": 472,
+    "formal_evaluation_official_split": {
+      "val": 4030
+    },
+    "training_pools_official_split": {
+      "train": 37251
+    },
+    "official_test_rows": 0
+  },
+  "verdict": "PASS",
+  "note": "Validation of the built manifest. This is not a protocol freeze and not a formal result."
+}

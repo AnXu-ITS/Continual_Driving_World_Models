@@ -1,0 +1,146 @@
+{
+  "artifact": "machine_inventory",
+  "handoff_ref": "E3_E4_Test_Machine_Engineering_Handoff.md §4 (目标机首次接手检查)",
+  "collected_at_local": "2026-09-20 10:25-11:00 +08:00",
+  "collected_by": "target-machine agent (read-only reconnaissance)",
+  "status": "READY_FOR_DEVELOPMENT",
+  "status_note": "Updated after all 7 blocking items were resolved; see .research/blocker_resolution.json",
+  "environment_built": {
+    "venv": "C:\\Users\\Sti\\Desktop\\E34\\environments\\e34-py312",
+    "python": "3.12.7",
+    "size_GB": 6.42,
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "cuda_build": "12.4",
+    "av2": "0.3.6",
+    "SUMO": "1.27.1 (exact source-machine baseline)",
+    "traci_sumolib": "1.27.1",
+    "numpy": "1.26.4",
+    "pyarrow": "16.1.0",
+    "base_anaconda_untouched": true,
+    "lock_file": "environments/requirements.lock.txt"
+  },
+  "data_root": {
+    "chosen": "C:\\E34_data",
+    "C_free_GB": 1232,
+    "D_rejected_reason": "55.5 GB free < 56.8 GB train+val payload"
+  },
+  "host": {
+    "hostname": "DESKTOP-DVQ7EEU",
+    "os": "Microsoft Windows NT 10.0.26200.0",
+    "os_arch": "64-bit",
+    "cpu": "AMD Ryzen 7 9800X3D 8-Core Processor",
+    "cpu_logical_processors": 16,
+    "cpu_max_clock_mhz": 4691,
+    "cpu_identifier": "AMD64 Family 26 Model 68 Stepping 0",
+    "ram_commit_limit_GB": 67.8,
+    "ram_committed_GB": 57.4,
+    "ram_available_GB": 25.3,
+    "uptime_hours": 44.0
+  },
+  "gpu": {
+    "present": true,
+    "name": "NVIDIA GeForce RTX 4090",
+    "vram_total_MiB": 24564,
+    "vram_free_MiB": 22423,
+    "vram_used_MiB": 1716,
+    "compute_capability": "8.9",
+    "driver_version": "591.86",
+    "driver_max_cuda": "13.1",
+    "vbios": "95.02.3c.40.b7",
+    "max_sm_clock_MHz": 3105,
+    "power_limit_W": 450.0,
+    "ecc": "Disabled",
+    "device_uuid": "GPU-3c009417-fceb-d205-d542-d6beafcaeaa3",
+    "cuda_toolkits_installed": ["v11.8", "v12.9"],
+    "cuda_compute_verified": false,
+    "cuda_compute_verified_note": "nvidia-smi answers, but no framework is installed to run a real kernel. Handoff §4 forbids treating nvidia-smi alone as the CUDA check.",
+    "processes_using_gpu": "desktop apps only (explorer, Edge, MATLAB), no training process running"
+  },
+  "storage": {
+    "C_free_bytes": 1352279089152,
+    "C_free_GB": 1352.3,
+    "C_inspected_used_GB": 616.4,
+    "D_free_bytes": 55475269632,
+    "D_free_GB": 55.5,
+    "D_inspected_used_GB": 1790.3,
+    "handoff_minimum_free_GB": 15,
+    "assessment": "C: is the only volume that can hold the AV2 Motion Forecasting payload; D: (55.5 GB free) is smaller than the 56.8 GB train+val payload alone.",
+    "measurement_method": "directory walk for used bytes (WMI/Get-Volume denied); 'dir' bytes-free for free space"
+  },
+  "software": {
+    "python_default": {
+      "executable": "C:\\ProgramData\\Anaconda3\\python.exe",
+      "version": "3.12.7",
+      "vendor": "Anaconda, Inc. (base env)"
+    },
+    "python_other": ["C:\\Python314\\python.exe (registered as py -V:3.14, only pip installed)"],
+    "conda_version": "24.9.2",
+    "pip_version": "25.3 (user site: C:\\Users\\Sti\\AppData\\Roaming\\Python\\Python312\\site-packages)",
+    "conda_envs": [],
+    "site_packages_writable": false,
+    "site_packages_note": "pip reports 'Defaulting to user installation because normal site-packages is not writeable'; a dedicated venv/conda env is required for E3/E4.",
+    "present": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "pyarrow": "16.1.0",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.2",
+      "scikit-learn": "1.5.1",
+      "numba": "0.60.0",
+      "PyYAML": "6.0.1",
+      "tqdm": "4.65.2",
+      "psutil": "5.9.0",
+      "git": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "nvcc": "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v11.8\\bin\\nvcc.exe",
+      "curl": "system curl.exe (usable, but sandbox blocks its schannel credential store)",
+      "tar": "C:\\WINDOWS\\system32\\tar.exe"
+    },
+    "missing_blocking": {
+      "torch": "NOT INSTALLED - hard prerequisite for both E3 and E4",
+      "torchvision": "NOT INSTALLED",
+      "av2": "NOT INSTALLED - required by E3 for scenario/map loading",
+      "sumolib": "NOT INSTALLED - required by E4",
+      "traci": "NOT INSTALLED - required by E4",
+      "sumo_binary": "NOT INSTALLED - no SUMO installation found; E4 baseline was SUMO 1.27.1",
+      "s5cmd": "NOT INSTALLED - recommended AV2 bulk downloader (a pure-python S3 alternative exists)",
+      "aws_cli": "NOT INSTALLED",
+      "rclone": "NOT INSTALLED",
+      "tensorboard": "NOT INSTALLED"
+    },
+    "installability_check": {
+      "index_used": "https://download.pytorch.org/whl/cu124",
+      "resolved": "torch-2.6.0+cu124-cp312-cp312-win_amd64.whl",
+      "result": "resolvable and downloadable",
+      "note": "dry-run only; nothing was installed"
+    }
+  },
+  "network": {
+    "https_egress": "working for pypi.org, files.pythonhosted.org, github.com, raw.githubusercontent.com, argoverse.org, argoverse.github.io, s3.amazonaws.com, arxiv.org, nature.com, sumo.dlr.de, proceedings.mlr.press",
+    "dns_tcp443": "all tested hosts reachable",
+    "s3_anonymous_access": "confirmed (HTTP 200 on ListObjectsV2 against the argoverse bucket, no credentials)",
+    "throughput_samples_MBps": [2.6, 6.48],
+    "throughput_note": "S3 ranged GET measured 2.6 MB/s and 6.5 MB/s on two runs; treat as variable. Extrapolated 56.8 GB at 6.5 MB/s ~ 2.4 h, at 2.6 MB/s ~ 6.2 h."
+  },
+  "sandbox_constraints_observed": {
+    "policy_during_early_probe": "workspace-write",
+    "policy_at_end_of_probe": "danger-full-access",
+    "history": "Under workspace-write, python multiprocessing raised PermissionError WinError 5 and pip could not complete installs. Both were re-tested after the policy changed to danger-full-access and both then PASSED.",
+    "resolved": true,
+    "current_status": "mp.Queue exitcode=0, mp.Pool map=[1,4,9,16], pip install works",
+    "conclusion": "Those failures were DSH sandbox artifacts, NOT defects of this host. DataLoader(num_workers>0) and dependency installation are fine under the current policy.",
+    "caveat": "If a future session drops back to a restricted policy, pip installs and DataLoader workers will fail again; suspect the policy before the environment.",
+    "still_blocked": ["WMI/CIM (Get-CimInstance, Get-Volume, Get-PhysicalDisk, wmic)", "fsutil diskfree"],
+    "not_blocked": ["subprocess.PIPE capture", "multiprocessing.shared_memory", "loopback TCP (127.0.0.1) - fine for SUMO TraCI", "workspace + system TEMP writes"]
+  },
+  "readiness": {
+    "E3_data_layer": "READY - anonymous S3 access works, exact payload sizes measured, av2 API verified",
+    "E3_compute_layer": "READY - torch 2.6.0+cu124 installed, real GPU kernels verified (2.52 TFLOP/s fp32, fp64 correct)",
+    "E4_environment_layer": "READY - SUMO 1.27.1 + traci + sumolib verified against the reference ramp_merge network",
+    "overall": "READY_FOR_DEVELOPMENT",
+    "remaining_user_authorized_steps": [
+      "Download AV2 motion-forecasting train+val (56.78 GB as parquet / 57.24 GB via tar) into C:\\E34_data",
+      "Begin E3 pipeline and E4 code implementation"
+    ]
+  }
+}

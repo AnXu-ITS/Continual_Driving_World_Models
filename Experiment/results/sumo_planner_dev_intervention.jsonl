@@ -1,4 +1,0 @@
-{"intent": 1, "bias_vt_vl": [1.0, 1.0], "candidate_unchanged": 5, "candidate_biased": 5, "action_changed": false, "max_cost_delta": 0.0}
-{"intent": 1, "bias_vt_vl": [5.0, 5.0], "candidate_unchanged": 5, "candidate_biased": 5, "action_changed": false, "max_cost_delta": 0.0}
-{"intent": 1, "bias_vt_vl": [1.0, 1.0], "candidate_unchanged": 6, "candidate_biased": 6, "action_changed": false, "max_cost_delta": 0.0}
-{"intent": 1, "bias_vt_vl": [5.0, 5.0], "candidate_unchanged": 6, "candidate_biased": 6, "action_changed": false, "max_cost_delta": 0.0}

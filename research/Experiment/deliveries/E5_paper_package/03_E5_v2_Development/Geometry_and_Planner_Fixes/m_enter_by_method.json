@@ -1,0 +1,438 @@
+{
+  "episodes_per_cell": 6,
+  "seed0": 90300,
+  "styles": [
+    "N",
+    "S"
+  ],
+  "low_speed": 2.0,
+  "pooled": {
+    "F": {
+      "entered_frac": 0.0,
+      "min_speed": 22.644999997578562,
+      "mean_speed": 25.407520007182757,
+      "stall_frac": 0.0,
+      "n": 12
+    },
+    "E": {
+      "entered_frac": 0.0,
+      "min_speed": 22.644999997578562,
+      "mean_speed": 25.399302414779232,
+      "stall_frac": 0.0,
+      "n": 12
+    },
+    "P": {
+      "entered_frac": 0.0,
+      "min_speed": 22.644999997578562,
+      "mean_speed": 25.399302414779232,
+      "stall_frac": 0.0,
+      "n": 12
+    }
+  },
+  "v1_stall_reference": {
+    "F": 0.0,
+    "E": 0.01,
+    "P": 0.391
+  },
+  "v2_entry_spread": 0.0,
+  "verdict": "no method enters low speed in v2; the v1 stall is not reproducible, and the v1 planner defect is the most economical explanation",
+  "rows": [
+    {
+      "method": "F",
+      "seed": 90300,
+      "style": "N",
+      "entered": false,
+      "min_speed": 24.91999999757856,
+      "mean_speed": 24.96916666543577,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90301,
+      "style": "N",
+      "entered": false,
+      "min_speed": 27.38199999757856,
+      "mean_speed": 27.431166665435764,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90302,
+      "style": "N",
+      "entered": false,
+      "min_speed": 25.80599999757856,
+      "mean_speed": 25.855166665435767,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90303,
+      "style": "N",
+      "entered": false,
+      "min_speed": 27.22299999757856,
+      "mean_speed": 27.27216666543578,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90304,
+      "style": "N",
+      "entered": false,
+      "min_speed": 23.80599999757856,
+      "mean_speed": 23.855166665435767,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90305,
+      "style": "N",
+      "entered": false,
+      "min_speed": 24.65199999757856,
+      "mean_speed": 24.701166665435768,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "E",
+      "seed": 90300,
+      "style": "N",
+      "entered": false,
+      "min_speed": 24.801666666967794,
+      "mean_speed": 24.870555556593462,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.00727777776774019,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90301,
+      "style": "N",
+      "entered": false,
+      "min_speed": 27.38199999757856,
+      "mean_speed": 27.431166665435764,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90302,
+      "style": "N",
+      "entered": false,
+      "min_speed": 25.80599999757856,
+      "mean_speed": 25.855166665435767,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90303,
+      "style": "N",
+      "entered": false,
+      "min_speed": 27.22299999757856,
+      "mean_speed": 27.27216666543578,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90304,
+      "style": "N",
+      "entered": false,
+      "min_speed": 23.80599999757856,
+      "mean_speed": 23.855166665435767,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90305,
+      "style": "N",
+      "entered": false,
+      "min_speed": 24.65199999757856,
+      "mean_speed": 24.701166665435768,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90300,
+      "style": "N",
+      "entered": false,
+      "min_speed": 24.801666666967794,
+      "mean_speed": 24.870555556593462,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.00727777776774019,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90301,
+      "style": "N",
+      "entered": false,
+      "min_speed": 27.38199999757856,
+      "mean_speed": 27.431166665435764,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90302,
+      "style": "N",
+      "entered": false,
+      "min_speed": 25.80599999757856,
+      "mean_speed": 25.855166665435767,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90303,
+      "style": "N",
+      "entered": false,
+      "min_speed": 27.22299999757856,
+      "mean_speed": 27.27216666543578,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90304,
+      "style": "N",
+      "entered": false,
+      "min_speed": 23.80599999757856,
+      "mean_speed": 23.855166665435767,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90305,
+      "style": "N",
+      "entered": false,
+      "min_speed": 24.65199999757856,
+      "mean_speed": 24.701166665435768,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "F",
+      "seed": 90300,
+      "style": "S",
+      "entered": false,
+      "min_speed": 26.36099999757856,
+      "mean_speed": 26.410166665435774,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90301,
+      "style": "S",
+      "entered": false,
+      "min_speed": 23.696999997578562,
+      "mean_speed": 23.746166665435773,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90302,
+      "style": "S",
+      "entered": false,
+      "min_speed": 25.03899999757856,
+      "mean_speed": 25.088166665435764,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90303,
+      "style": "S",
+      "entered": false,
+      "min_speed": 26.58599999757856,
+      "mean_speed": 26.635166665435765,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90304,
+      "style": "S",
+      "entered": false,
+      "min_speed": 22.644999997578562,
+      "mean_speed": 22.694166665435763,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "F",
+      "seed": 90305,
+      "style": "S",
+      "entered": false,
+      "min_speed": 24.641721938551196,
+      "mean_speed": 26.232406766399688,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 0
+    },
+    {
+      "method": "E",
+      "seed": 90300,
+      "style": "S",
+      "entered": false,
+      "min_speed": 26.36099999757856,
+      "mean_speed": 26.410166665435774,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90301,
+      "style": "S",
+      "entered": false,
+      "min_speed": 23.696999997578562,
+      "mean_speed": 23.746166665435773,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90302,
+      "style": "S",
+      "entered": false,
+      "min_speed": 25.03899999757856,
+      "mean_speed": 25.088166665435764,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90303,
+      "style": "S",
+      "entered": false,
+      "min_speed": 26.58599999757856,
+      "mean_speed": 26.635166665435765,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90304,
+      "style": "S",
+      "entered": false,
+      "min_speed": 22.644999997578562,
+      "mean_speed": 22.694166665435763,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "E",
+      "seed": 90305,
+      "style": "S",
+      "entered": false,
+      "min_speed": 24.641721938551196,
+      "mean_speed": 26.232406766399688,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90300,
+      "style": "S",
+      "entered": false,
+      "min_speed": 26.36099999757856,
+      "mean_speed": 26.410166665435774,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90301,
+      "style": "S",
+      "entered": false,
+      "min_speed": 23.696999997578562,
+      "mean_speed": 23.746166665435773,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90302,
+      "style": "S",
+      "entered": false,
+      "min_speed": 25.03899999757856,
+      "mean_speed": 25.088166665435764,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90303,
+      "style": "S",
+      "entered": false,
+      "min_speed": 26.58599999757856,
+      "mean_speed": 26.635166665435765,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90304,
+      "style": "S",
+      "entered": false,
+      "min_speed": 22.644999997578562,
+      "mean_speed": 22.694166665435763,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    },
+    {
+      "method": "P",
+      "seed": 90305,
+      "style": "S",
+      "entered": false,
+      "min_speed": 24.641721938551196,
+      "mean_speed": 26.232406766399688,
+      "stall_frac": 0.0,
+      "cmd_mean": -0.0033333334140479565,
+      "adapt_calls": 57
+    }
+  ],
+  "scope": "bounded measurement of existing behaviour; no press, no scenario, threshold or weight change"
+}

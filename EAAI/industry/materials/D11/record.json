@@ -1,0 +1,33 @@
+{
+  "id": "D11",
+  "company": "NIO",
+  "title": "NIO Inc. Provides June and Second Quarter 2026 Delivery Update",
+  "url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/",
+  "kind": "webpage",
+  "download_url": "https://ir.nio.com/zh-hant/node/11921/pdf",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "official_alternative_pdf_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D11/PDFs/NIO_Inc._Provides_June_and_Second_Quarter_2026_Delivery_Update.pdf",
+      "sha256": "6d5ee33dd44a64107074787817842776fd5a518b4c235bfe270de0fff80b1bdb",
+      "bytes": 18095,
+      "pages": 2,
+      "text_path": "EAAI/industry/materials/D11/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": false,
+      "source_url": "https://ir.nio.com/zh-hant/node/11921/pdf"
+    }
+  ],
+  "attempt_history": [
+    {
+      "status": "failed_after_attempt",
+      "error": "403 Client Error: Forbidden for url: https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/",
+      "url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/"
+    }
+  ],
+  "si_status": "official_release_no_separate_si"
+}

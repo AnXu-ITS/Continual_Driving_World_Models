@@ -1,0 +1,25 @@
+{
+  "id": "D12",
+  "company": "NIO",
+  "title": "NIO 2025 Annual Report",
+  "url": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+  "kind": "annual_report",
+  "download_url": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "open_access_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D12/PDFs/NIO_2025_Annual_Report.pdf",
+      "sha256": "c0726b2c4c8532a4062da996bbdd0f490d900f15bf4826e80a873368678f6305",
+      "bytes": 9161321,
+      "pages": 414,
+      "text_path": "EAAI/industry/materials/D12/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": true
+    }
+  ],
+  "si_status": "appendix_in_main_pdf"
+}

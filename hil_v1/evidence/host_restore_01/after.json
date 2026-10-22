@@ -1,0 +1,14 @@
+﻿[
+    {
+        "InterfaceIndex":  54,
+        "Dhcp":  1,
+        "AutomaticMetric":  1,
+        "InterfaceMetric":  35
+    },
+    {
+        "InterfaceIndex":  50,
+        "Dhcp":  1,
+        "AutomaticMetric":  1,
+        "InterfaceMetric":  35
+    }
+]

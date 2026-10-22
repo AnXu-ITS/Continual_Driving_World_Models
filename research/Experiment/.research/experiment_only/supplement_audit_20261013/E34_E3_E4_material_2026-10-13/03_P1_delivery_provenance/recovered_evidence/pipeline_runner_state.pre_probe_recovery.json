@@ -1,0 +1,45 @@
+{
+  "artifact": "E3 -> E4 pipeline runner record",
+  "writing_authorized": false,
+  "not_a_result": true,
+  "updated_at_local": "2026-09-26T17:16:33+0800",
+  "tree_hash_at_start": "cf71b7a167e871a26d4fc6053ce712fe25ba8dbb5a08b89558e4d03f6fc45780",
+  "frozen_source_hash": "cf71b7a167e871a26d4fc6053ce712fe25ba8dbb5a08b89558e4d03f6fc45780",
+  "tree_hash_matches_frozen": true,
+  "e3_gate": {
+    "units": 10,
+    "identity_present": true,
+    "package_present": true,
+    "recompute_present": true,
+    "identity_verdict": "PASS",
+    "recompute_verdict": "PASS",
+    "recompute_rows": 1450800,
+    "recompute_matches_reported": true,
+    "pass": true
+  },
+  "e3_summary": {
+    "readable": true,
+    "protocol_scale": true,
+    "units": [
+      "forward_then_first_city_return_seed71001",
+      "reverse_then_first_city_return_seed71001",
+      "forward_then_first_city_return_seed71002",
+      "reverse_then_first_city_return_seed71002",
+      "forward_then_first_city_return_seed71003",
+      "reverse_then_first_city_return_seed71003",
+      "forward_then_first_city_return_seed71004",
+      "reverse_then_first_city_return_seed71004",
+      "forward_then_first_city_return_seed71005",
+      "reverse_then_first_city_return_seed71005"
+    ],
+    "primary_point": 0.0489925576101002,
+    "primary_ci": [
+      -0.007534019649397865,
+      0.10635255503936042
+    ]
+  },
+  "e4_adopted_pids": [
+    43256,
+    52992
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "checked_date": "2026-10-16",
+  "claim_count": 93,
+  "entity_count": 40,
+  "claim_input_files": 4,
+  "current_check_records": 66,
+  "archived_material_count": 42,
+  "local_markdown_links_checked": 30,
+  "broken_local_links": [],
+  "unresolved_source_ids": [],
+  "duplicate_claim_ids": false,
+  "files": {
+    "academic.claims.json": {
+      "bytes": 8768,
+      "sha256": "c9936a4be0541e6fa9a4882d73405652c857be25aaaf60fd61ef4f41cd2a8680"
+    },
+    "academic.sources.json": {
+      "bytes": 6808,
+      "sha256": "00461e3af52ed6ac14fdbbc5544e74abc5d42035b7a448bf6525cc058acd685e"
+    },
+    "build_corpus.py": {
+      "bytes": 11040,
+      "sha256": "fd8f85294ffd1ccc65392c5bdeb8da68d60da0c386cfc3fc6acbb561fb217d9b"
+    },
+    "claims.jsonl": {
+      "bytes": 87924,
+      "sha256": "6b862b5604d72c0e6f7a42961ba58a005c5ffb3956319ed7e940b3317571d31d"
+    },
+    "CONTINUAL_LEARNING_BRIDGE.md": {
+      "bytes": 8703,
+      "sha256": "2ebdad77f82bcf710e8597c0d84b9ccae4aa3562cf6c8ae1b93a0298ec17c2ff"
+    },
+    "corpus_sources.bib": {
+      "bytes": 19339,
+      "sha256": "eee2881ae97ed9982aebc690b446b8e9c5712009866e9ca36989fed58287c008"
+    },
+    "EVALUATION_PROTOCOL.md": {
+      "bytes": 8020,
+      "sha256": "fecb83603185a6a2e79e8ac7e1fcb7e54aab27b66d2d9c05ae7330519ce09c0d"
+    },
+    "index.html": {
+      "bytes": 93899,
+      "sha256": "2a68172e86f7eb02faf2a3277b54f446e5f7f980a6c96c035a6e6ada6149d491"
+    },
+    "prepare_academic.py": {
+      "bytes": 5926,
+      "sha256": "afb68af994cf2b9b078a0cdfb1d066011f5bbe0b0f6c2d73d9eced1c06fd4bf5"
+    },
+    "README.md": {
+      "bytes": 6195,
+      "sha256": "4ed69565cc7c3d3fe769419c2823b2c63fe9214f9481dfb72bd25b75f650d44f"
+    },
+    "source_registry.json": {
+      "bytes": 66370,
+      "sha256": "19321196073b76b1230b6fb0db2f7801bd03e1036f6b1cccf284179be779c2be"
+    },
+    "SURVEY_ANALYSIS.md": {
+      "bytes": 18436,
+      "sha256": "ac44475f57df7c2df42b36f610b8fca3356a831a884ce5ed6d296e603d3f4b99"
+    },
+    "verify_preview.py": {
+      "bytes": 2542,
+      "sha256": "7b0e4f78c935dd8152a14d0d5211e0b88d50e444003c7408eafea5c799519079"
+    },
+    "WRITING_PARAGRAPHS.md": {
+      "bytes": 9480,
+      "sha256": "35bc4743e645bad7a3ca17262fdccc31d021532b4eed030c6dab39c05e230c9e"
+    },
+    "companies/production_evidence.claims.json": {
+      "bytes": 22258,
+      "sha256": "1b202bb7c237e5f29adf099f1218af3b295299024b38376b620a0e53c31f6774"
+    },
+    "companies/production_evidence.md": {
+      "bytes": 26417,
+      "sha256": "800933169b338529d70ee257d94738b2123cc9a1d3d1228251ebd1eec3142f31"
+    },
+    "companies/production_evidence.sources.json": {
+      "bytes": 12940,
+      "sha256": "7b9f9739d9600b42cce134f3988c3845b2a24b988031abecb84dcaef33cada40"
+    },
+    "companies/simulation_fleet.claims.json": {
+      "bytes": 27113,
+      "sha256": "9b03176f13e2a556621ac8581e4c6b04dd876ec09e53c94a81858c91ec009ee4"
+    },
+    "companies/simulation_fleet.md": {
+      "bytes": 29823,
+      "sha256": "14e64e5f9d2498e778bf91f9d7fdb6fb2635a8d59df0efdcd8856b7a9f703e4d"
+    },
+    "companies/simulation_fleet.sources.json": {
+      "bytes": 10663,
+      "sha256": "6db3cfe65673db1f52876f88b8f573a15b845a480f07623b78ae30cdd31ce25e"
+    },
+    "companies/technical_models.claims.json": {
+      "bytes": 31578,
+      "sha256": "2facb31ab4cc2a5745359609bb263d06acd4c47509004c86b63f589506372ccf"
+    },
+    "companies/technical_models.md": {
+      "bytes": 31890,
+      "sha256": "51243c0514b264d2fad4032d50e3d8b1a010acf08db964b8137ef0eda617eb0f"
+    },
+    "companies/technical_models.sources.json": {
+      "bytes": 9211,
+      "sha256": "ee7537e10facb33d25294ba1153d631541046cd2e9afd24272dbbd5d122ccd3f"
+    },
+    "qa/browser_check.json": {
+      "bytes": 304,
+      "sha256": "8f4408830f17be4b45c0249db1409fc01b2a84162e3b69559d66af7483cb2c6c"
+    },
+    "qa/mobile.png": {
+      "bytes": 44479,
+      "sha256": "d15d2d6eadbf4f759dc51ea2453d796b2a028e933be8b1b0215a18319fbefa4c"
+    },
+    "qa/overview.png": {
+      "bytes": 94475,
+      "sha256": "c5fd9e5db4c90a4b50ecc32648f3dab38d993b5eddefcc337f90d651d510bd55"
+    }
+  },
+  "scientific_scope": "Schema/link/hash validation only; not independent experimental reproduction."
+}

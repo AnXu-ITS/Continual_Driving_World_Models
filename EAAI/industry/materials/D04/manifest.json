@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-14T11:28:41.647Z",
+  "request": {
+    "topic": "",
+    "title": "X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+    "dois": [],
+    "pdf_url": "https://arxiv.org/pdf/2604.20289",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 7.4
+  },
+  "results": [
+    {
+      "title": "X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D04\\PDFs\\X-Cache_Cross-Chunk_Block_Caching_for_Few-Step_Autoregressive_World_Models_Inference.pdf",
+      "bytes": 12339283,
+      "sha256": "2ada551cd2fa9333fe9eb34f2c804ceb268622e61543fb40110002cb90b102a6",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2604.20289",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

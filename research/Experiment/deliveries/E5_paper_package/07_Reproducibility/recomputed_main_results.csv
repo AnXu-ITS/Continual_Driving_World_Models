@@ -1,0 +1,9 @@
+quantity,contrast,n_bundles,mean,sd,boot_lo,boot_hi,n_positive,n_negative,spans_zero,mean_matches_recorded,ci_matches_recorded
+R_N_pred,E-F,23,0.0,0.0,0.0,0.0,0,0,True,True,True
+R_N_pred,P-E,23,0.0039173884003463645,0.010872821727827157,-0.00043289394183691754,0.008394304637761744,15,8,True,True,True
+transfer_S_pred,E-F,23,0.0,0.0,0.0,0.0,0,0,True,True,True
+transfer_S_pred,P-E,23,0.0038348224707474205,0.010487712031696229,-0.00036388950823532893,0.008136208762437529,15,8,True,True,True
+return_N_pred,E-F,23,0.0,0.0,0.0,0.0,0,0,True,True,True
+return_N_pred,P-E,23,-0.0019511734856717774,0.007947030826404383,-0.005249414596302971,0.0011418869426605572,8,15,True,True,True
+R_N_geo,E-F,23,0.0,0.0,0.0,0.0,0,0,True,True,True
+R_N_geo,P-E,23,14.924130315365998,38.32814057755293,1.0875726958979735,31.579348674027813,12,11,False,True,True

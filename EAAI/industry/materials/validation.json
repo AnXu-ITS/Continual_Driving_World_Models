@@ -1,0 +1,22 @@
+{
+  "records": 42,
+  "pdf_documents": 16,
+  "research_papers_including_reused": 10,
+  "pdf_pages": 1075,
+  "papers_with_appendix_marker": 4,
+  "web_sources": 24,
+  "pinned_code_archives": 4,
+  "status": {
+    "downloaded_html": 24,
+    "open_access_downloaded": 11,
+    "official_alternative_pdf_downloaded": 3,
+    "failed_after_attempt": 1,
+    "historical_body_unavailable": 1,
+    "reused_existing_pdf": 2
+  },
+  "assets_hash_checked": 53,
+  "integrity": "PASS",
+  "problems": [],
+  "fulltext_scientific_coding_completed": false,
+  "new_experiments_run": false
+}

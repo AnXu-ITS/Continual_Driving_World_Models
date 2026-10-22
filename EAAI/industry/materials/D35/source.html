@@ -1,0 +1,1764 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models</title>
+    <meta property="og:description" content="Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://www.nvidia.com/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="//assets.adobedtm.com/5d4962a43b79/814eb6e9b4e1/launch-4bc07f1e0b0b.min.js"></script>
+    <style>
+        :root {
+            --header-height: 74px;
+            --dark-background: #0d0d0d;
+            --text-color: #e0e0e0;
+            --heading-color: #f0f0f0;
+            --subtle-text-color: #a0a0a0;
+            --border-color: #333;
+            --nvidia-green: #76B900;
+            --gradient-start: #8a7ff8;
+            --gradient-end: #4d90fe;
+        }
+
+        body {
+            font-family: 'Google Sans', sans-serif;
+            background-color: var(--dark-background);
+            color: var(--text-color);
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0px;
+        }
+
+        main {
+            padding-top: var(--header-height);
+            padding-left: 5px;
+            padding-right: 5px;
+        }
+        
+        /* Header */
+        gemini-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(13, 13, 13, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-color);
+            height: var(--header-height);
+            display: flex;
+            align-items: center;
+            /* padding: 0 40px; */
+            color: #fff;
+        }
+
+        ._content_l9x19_124 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            gap: 60px;
+        }
+
+        ._logo_l9x19_75 svg {
+            height: 28px;
+            fill: #fff;
+        }
+        
+        nav._links_l9x19_177 ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+        nav._links_l9x19_177 a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1em;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav._links_l9x19_177 a:hover {
+            color: #fff;
+        }
+
+        ._button_xe5r4_75 {
+            background: var(--nvidia-green);
+            color: #000;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        ._button_xe5r4_75:hover {
+            background: #fff;
+            color: #000;
+            box-shadow: 0 0 15px rgba(118, 185, 0, 0.5);
+        }
+
+        /* Spacers */
+        ._spacer_8k2eh_74 { height: 80px; }
+        .spacer-large { height: 120px; }
+        .spacer-small { height: 40px; }
+
+
+        /* Typography */
+        h1, h2, h3 {
+            color: var(--heading-color);
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        h1 { font-size: 3.5em; line-height: 1.1; }
+        h2 { font-size: 2.8em; line-height: 1.2; }
+        h3 { font-size: 1.8em; line-height: 1.3; margin-top: 60px; }
+
+        .nvidia-green-text { color: var(--nvidia-green); }
+        .gradient-text {
+            background: -webkit-linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p, .caption-left, .caption-center {
+            font-size: 1.1em;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 15px auto;
+            color: var(--subtle-text-color);
+            text-align: left;
+        }
+        
+        #abstract p { text-align: justify; }
+        .text-center { text-align: center; }
+        .caption-center { text-align: center; }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--border-color);
+            margin: 40px auto;
+            width: 80%;
+        }
+
+        /* Sections */
+        section { padding: 0px 0; }
+        .author-row { display: flex; justify-content: center; gap: 20px; margin-bottom: 10px; }
+        .author-row .col-4 { flex: 1; max-width: 25%; text-align: center; }
+        .author-row a { color: var(--text-color); text-decoration: none; font-weight: 500; }
+        .affil-row { text-align: center; margin-top: 15px; color: var(--subtle-text-color); }
+        .venue { margin-top:20px; font-style: italic; }
+
+        /* Video Display Module */
+        .video-display-module { margin-top: 40px; }
+        .view-toggle { text-align: center; margin-bottom: 20px; }
+        .view-toggle-btn { background: transparent; border: 1px solid var(--border-color); color: var(--subtle-text-color); padding: 8px 16px; margin: 0 5px; border-radius: 20px; cursor: pointer; transition: all 0.3s; }
+        .view-toggle-btn.active { background-color: var(--nvidia-green); color: #000; border-color: var(--nvidia-green); }
+        .view-content { display: none; }
+        .view-content.active { display: block; }
+        .new-video-container { background-color: #000; border-radius: 16px; overflow: hidden; margin: 20px auto; max-width: 900px; }
+        .new-video { width: 100%; display: block; }
+        .new-slide-menu { display: flex; justify-content: center; margin: 20px 0; }
+        .new-dots { display: flex; list-style: none; padding: 0; gap: 15px; align-items: center; flex-wrap: wrap; }
+        .new-scene-pill { cursor: pointer; border: none; background: transparent; padding: 0; }
+        .new-card-img { width: 60px; height: 60px; border: 3px solid var(--border-color); border-radius: 12px; transition: all 0.3s ease; }
+        .new-scene-pill:hover .new-card-img { transform: scale(1.1); border-color: var(--subtle-text-color); }
+        .new-scene-pill.active .new-card-img { width: 75px; height: 75px; border-color: var(--nvidia-green); box-shadow: 0 0 15px rgba(118, 185, 0, 0.6); }
+        
+        .new-center-pills { list-style: none; padding: 0; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+        .new-method-pill a { color: var(--subtle-text-color); background: var(--dark-background); border: 1px solid var(--border-color); padding: 6px 14px; border-radius: 16px; text-decoration: none; display: block; cursor: pointer; transition: all 0.3s; }
+        .new-method-pill.active a { color: #000; background: var(--nvidia-green); border-color: var(--nvidia-green); }
+
+        /* New Scenario Carousel Section */
+        #explore-scenarios {
+            padding: 0;
+        }
+        
+        #explore-scenarios .container {
+            padding: 0 20px;
+            margin: 0;
+        }
+        
+        #explore-scenarios .container-fullwidth {
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+        
+        #explore-scenarios h2 {
+            margin: 0 !important;
+            padding: 0;
+        }
+        
+        #explore-scenarios hr {
+            margin: 0 auto 10px auto !important;
+            padding: 0;
+        }
+
+        .scenario-carousel-container {
+            position: relative;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/5.2;
+            margin: 0;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .scenario-carousel-slide {
+            position: absolute;
+            width: 90%;
+            max-width: 1600px;
+            top: 20px;
+            left: 50%;
+            margin-left: -45%;
+            transition: all 0.5s ease;
+            cursor: pointer;
+        }
+        
+        .scenario-carousel-slide video {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: block;
+        }
+        
+        .scenario-carousel-slide.active {
+            transform: scale(1);
+            opacity: 1;
+            z-index: 10;
+        }
+        
+        .scenario-carousel-slide.prev {
+            transform: translateX(-10%) scale(0.8);
+            transform-origin: left;
+            overflow: hidden;
+            opacity: 0.6;
+            padding-left: 5%;
+            z-index: 5;
+        }
+        
+        .scenario-carousel-slide.next {
+            transform: translateX(5%) scale(0.8);
+            transform-origin: right;
+            overflow: hidden;
+            opacity: 0.6;
+            z-index: 5;
+        }
+        
+        .scenario-carousel-slide.hidden {
+            transform: scale(0.3);
+            opacity: 0;
+            z-index: 1;
+        }
+
+        .video-loading-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 16px;
+            z-index: 5;
+        }
+
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #333;
+            border-top: 4px solid var(--nvidia-green);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .scenario-carousel-caption {
+            text-align: center;
+            margin: 10px 0 0 0;
+            padding: 0;
+            color: var(--subtle-text-color);
+        }
+        
+        .scenario-nav-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #444;
+            color: #fff;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            z-index: 20;
+            font-size: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .scenario-nav-button.prev { left: 5%; }
+        .scenario-nav-button.next { right: 5%; }
+
+        .scenario-dots {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .scenario-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #444;
+            cursor: pointer;
+            border: none;
+            padding: 0;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .scenario-dot.active {
+            background-color: var(--nvidia-green);
+            transform: scale(1.2);
+        }
+
+
+        /* Comparison Module */
+        .comparison-row { display: flex; justify-content: center; gap: 20px; align-items: flex-start; }
+        .comparison-container { width: 45%; max-width: 500px; border-radius: 16px; overflow:hidden; border: 1px solid var(--border-color); }
+        .comparison-wrapper { position: relative; width: 100%; }
+        .comparison-wrapper img, .comparison-wrapper video { max-width: 100%; height: auto; display: block; }
+        .comparison-wrapper .video2 { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+        .comparison-wrapper canvas.slider-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+
+        /* 3D Detection Dot Indicators */
+        .new-scene-pill-3d { margin: 0 6px; cursor: pointer; width: 20px; height: 20px; display: flex; justify-content: center; align-items: center; background: transparent; border: none; padding: 0; }
+        .dot-indicator { width: 8px; height: 8px; border-radius: 50%; background-color: var(--border-color); transition: all 0.3s ease; }
+        .new-scene-pill-3d:hover .dot-indicator { background-color: var(--subtle-text-color); }
+        .new-scene-pill-3d.active .dot-indicator { background-color: var(--nvidia-green); transform: scale(1.5); box-shadow: 0 0 8px rgba(118, 185, 0, 0.6); }
+        
+        /* Footer */
+        footer { padding: 40px 0; border-top: 1px solid var(--border-color); text-align: center; }
+        #disclaimers p { font-size: 0.8em; color: #777; text-align: center; }
+        #disclaimers a { color: #999; }
+        
+        /* Video Optimization Styles */
+        .lazy-video {
+            background-color: #1a1a1a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+        
+        .video-loading {
+            color: var(--subtle-text-color);
+            font-size: 0.9em;
+        }
+        
+        .video-placeholder {
+            background: linear-gradient(45deg, #1a1a1a 25%, transparent 25%), 
+                        linear-gradient(-45deg, #1a1a1a 25%, transparent 25%), 
+                        linear-gradient(45deg, transparent 75%, #1a1a1a 75%), 
+                        linear-gradient(-45deg, transparent 75%, #1a1a1a 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            animation: loading 1s linear infinite;
+        }
+        
+        @keyframes loading {
+            0% { background-position: 0 0, 0 10px, 10px -10px, -10px 0px; }
+            100% { background-position: 20px 20px, 20px 30px, 30px 10px, 10px 20px; }
+        }
+        
+        /* Carousel lazy loading styles */
+        .video-placeholder-container {
+            transition: opacity 0.3s ease;
+        }
+        
+        .play-overlay {
+            transition: all 0.3s ease;
+        }
+        
+        .scenario-carousel-slide:hover .play-overlay {
+            background: rgba(0,0,0,0.8) !important;
+            transform: translate(-50%, -50%) scale(1.1) !important;
+        }
+        
+        .scenario-carousel-slide.active .play-overlay {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        /* Thumbnail transitions */
+        .video-thumbnail {
+            transition: opacity 0.5s ease;
+        }
+        
+        .video-container video {
+            transition: opacity 0.5s ease;
+        }
+        
+        .scenario-carousel-slide:not(.active) .video-thumbnail {
+            opacity: 1;
+        }
+        
+        .scenario-carousel-slide:not(.active) video {
+            opacity: 0;
+        }
+
+        .plot-img {
+            flex: 1;
+            min-width: 350px;
+            text-align: center;
+        }
+
+        .features-container {
+            margin: 30px auto;
+            max-width: 900px;
+            width: 95%;
+        }
+        
+        .features-grid {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            margin: 30px 0;
+            width: 100%;
+        }
+        
+        .feature-card {
+            background-color: rgba(255,255,255,0.05);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Contributors Section */
+        #contributors {
+            background-color: rgba(13, 13, 13, 0.95);
+            padding: 20px 0;
+            border-top: 1px solid var(--border-color);
+            padding-left: 5px;
+            padding-right: 5px;
+        }
+
+        #contributors h2 {
+            text-align: center;
+            color: var(--heading-color);
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        #contributors .contributors-note {
+            text-align: center;
+            font-style: italic;
+            color: var(--subtle-text-color);
+            margin-bottom: 15px;
+            font-size: 0.8em;
+        }
+
+        .contributors-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .contributors-card {
+            background-color: rgba(255,255,255,0.03);
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 3px solid var(--nvidia-green);
+        }
+
+        .contributors-card.secondary {
+            border-left-color: rgba(118, 185, 0, 0.6);
+        }
+
+        .contributors-card h3 {
+            color: var(--nvidia-green);
+            margin: 0 0 10px 0;
+            font-size: 1.1em;
+        }
+
+        .contributors-list {
+            font-size: 0.75em;
+            line-height: 1.3;
+            color: var(--text-color);
+        }
+
+        .contributors-list p {
+            margin: 0 0 4px 0;
+            font-size: inherit;
+            line-height: inherit;
+            color: inherit;
+        }
+
+        .contributors-list p:last-child {
+            margin: 0;
+        }
+
+        .contributors-list strong {
+            color: var(--nvidia-green);
+        }
+
+        @media (max-width: 768px) {
+            .features-grid {
+                flex-direction: column;
+                margin: 0;
+                gap: 15px;
+            }
+
+            .contributors-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gemini-header {
+                align-items: left;
+            }
+
+            ._content_l9x19_124 {
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .plot-img {
+                min-width: 0px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<gemini-header id="header" role="banner">
+    <div class="_content_l9x19_124">
+        <a class="_logo_l9x19_75" href="https://research.nvidia.com/labs/toronto-ai/" aria-label="NVIDIA Home">
+            <img src="assets/nvidia-logo-vert-rgb-wht-for-screen.png" alt="NVIDIA Logo" style="height: 50px; width: auto;">
+        </a>
+        <nav class="_links_l9x19_177">
+            <ul>
+                <li><a href="#abstract">Abstract</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#contributors">Contributors</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</gemini-header>
+
+<main id="main">
+    <section>
+        <div class="container">
+            <h1><span class="nvidia-green-text">Cosmos-Drive-Dreams:</span><br>Scalable Synthetic Driving Data Generation with World Foundation Models</h1>
+            <p style="text-align: center; font-size: 1.4em; color: var(--subtle-text-color); margin: 30px auto 0 auto; max-width: 800px;">
+                Cosmos-Drive-Dreams is a synthetic data generation (SDG) pipeline designed to produce challenging scenarios that enhance downstream tasks for autonomous vehicles.
+            </p>
+            <div class="spacer-small"></div>
+            
+            <div id="authors">
+                 <div class="author-row">
+                    <div class="col-4"><a href="https://xuanchiren.com/">Xuanchi Ren*</a></div>
+                    <div class="col-4"><a href="https://yifanlu0227.github.io/">Yifan Lu*</a></div>
+                    <div class="col-4"><a href="https://scholar.google.ca/citations?user=CZ9wBBoAAAAJ&hl=en">Tianshi Cao*</a></div>
+                    <div class="col-4"><a href="https://gaoruiyuan.com/">Ruiyuan Gao*</a></div>
+                </div>
+                <div class="author-row">
+                    <div class="col-4"><a href="https://shengyuh.github.io/">Shengyu Huang</a></div>
+                    <div class="col-4"><a href="https://scholar.google.com/citations?user=pUEBuscAAAAJ&hl=en">Amirmojtaba Sabour</a></div>
+                    <div class="col-4"><a href="https://www.cs.toronto.edu/~shenti11/">Tianchang Shen</a></div>
+                    <div class="col-4"><a href="https://tobiaspfaff.com/">Tobias Pfaff</a></div>
+                </div>
+                <div class="author-row">
+                    <div class="col-4"><a href="https://zhangjiewu.github.io/">Jay Zhangjie Wu</a></div>
+                    <div class="col-4"><a href="https://www.rjchen.site/">Runjian Chen</a></div>
+                    <div class="col-4"><a href="https://seung-kim.github.io/seungkim/">Seung Wook Kim</a></div>
+                    <div class="col-4"><a href="https://www.cs.toronto.edu/~jungao/">Jun Gao</a></div>
+                </div>
+                <div class="author-row">
+                    <div class="col-4"><a href="https://research.nvidia.com/labs/dvl/author/laura-leal-taixe/">Laura Leal-Taixe</a></div>
+                    <div class="col-4"><a href="https://www.linkedin.com/in/nvidia-mikechen/">Mike Chen</a></div>
+                    <div class="col-4"><a href="https://www.cs.toronto.edu/~fidler/">Sanja Fidler</a></div>
+                    <div class="col-4"><a href="https://www.cs.toronto.edu/~linghuan/">Huan Ling</a></div>
+                </div>
+                <div class="affil-row" style="font-weight: bold; color: var(--nvidia-green);">NVIDIA</div>
+                <div class="affil-row" style="font-style: italic;">* denotes equal contribution</div>
+                <div class="affil-row" style="font-style: italic; margin-top: 10px;">Only the core contributors are listed here. See the full list of contributors in the Contributors section below.</div>
+       
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <!-- NEW Scrollable Scenarios Section -->
+        <section id="explore-scenarios">
+            <div class="container-fullwidth">
+                <div style="text-align: center; margin: 20px 0; display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;">
+                    <a href="https://arxiv.org/abs/2506.09042" class="_button_xe5r4_75" style="display: inline-block; text-decoration: none;">Read Paper</a>
+                    <a href="https://github.com/nv-tlabs/Cosmos-Drive-Dreams" class="_button_xe5r4_75" style="display: inline-block; text-decoration: none;" target="_blank" rel="noopener noreferrer">Models & Code & Toolkit</a>
+                    <a href="https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicle-Cosmos-Drive-Dreams" class="_button_xe5r4_75" style="display: inline-block; text-decoration: none;" target="_blank" rel="noopener noreferrer">Dataset</a>
+                </div>
+                <div class="demo-video-container" style="text-align: center; margin: 40px 0;">
+                    <video loop autoplay muted playsinline preload="metadata" style="width: 100%; max-width: 1350px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                        <source src="assets/optimized/demo_medium.webm" type="video/webm">
+                        <source src="assets/optimized/demo_medium.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+        <section id="abstract">
+            <p>
+                Collecting and annotating real-world data for safety-critical physical AI systems, such as Autonomous
+                Vehicle (AV), is time-consuming and costly. It is especially challenging to capture rare edge cases,
+                which play a critical role in training and testing of an AV system. To address this challenge, we
+                introduce the <b>Cosmos-Drive-Dreams</b> - a synthetic data generation (SDG) pipeline that aims to generate
+                challenging scenarios to facilitate downstream tasks such as perception and driving policy training.
+                Powering this pipeline is <b>Cosmos-Drive</b>, a suite of models specialized from NVIDIA Cosmos-1 world
+                foundation model for the driving domain and are capable of controllable, high-fidelity, multi-view,
+                and spatiotemporally consistent driving video generation. We showcase the utility of these
+                models by applying Cosmos-Drive-Dreams to scale the quantity and diversity of driving datasets with
+                high-fidelity and challenging scenarios. Experimentally, we demonstrate that our generated data
+                helps in mitigating long-tail distribution problems and enhances generalization in downstream tasks
+                such as 3D lane detection, 3D object detection and driving policy learning. We open source our
+                pipeline toolkit, dataset and model weights through the NVIDIA's Cosmos platform. 
+            </p>
+            <br><br><br>
+        </section>
+        
+                                <div class="container" style="padding: 0;">
+                     <h2>Explore Generated Videos by <span class="nvidia-green-text">Cosmos-Drive</span></h2>
+                     <hr>
+                </div>
+                <div class="scenario-carousel-container">
+                    <div id="scenario-carousel-slides-container">
+                        <!-- Slides will be injected here -->
+                    </div>
+                    <button class="scenario-nav-button prev" onclick="navigateCarousel(-1)">&#10094;</button>
+                    <button class="scenario-nav-button next" onclick="navigateCarousel(1)">&#10095;</button>
+                </div>
+                <div class="scenario-carousel-caption" id="scenario-carousel-caption-container">
+                    <!-- Caption will be injected here -->
+                </div>
+                 <div class="scenario-dots" id="scenario-dots-container">
+                    <!-- Dots will be dynamically injected here -->
+                </div>
+            </div>
+        </section>
+
+
+        <section id="results">
+           
+    
+            <!-- In-the-wild Prompts -->
+            <div class="video-display-module">
+                <h3>Diverse Generation with Precise Map Control</h3>
+                <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                    Click "HDMap Condition Input" to view the HDMap input. Click the other options to view the corresponding rendered videos.
+                </p>
+                <p style="text-align: center; font-size: 0.9em; color: var(--subtle-text-color); margin: 0 auto 15px auto; font-style: italic;">
+                    <em>Note: Condition input MAP can range from simple lane boundaries and traffic signs to more complex HDMap representations.</em>
+                </p>
+                
+                <div id="wild-rds-single-view" class="view-content active">
+                    <div class="new-video-container">
+                        <video class="new-video" id="mainVideo" loop playsinline autoplay muted preload="metadata">
+                            <source src="assets/optimized/single_view/11b6e2ea-44f5-11ed-bcd1-00044bcbccac_1665007198995476_1665007218995476_0_Cyberpunk_medium.webm" type="video/webm">
+                            <source src="assets/optimized/single_view/11b6e2ea-44f5-11ed-bcd1-00044bcbccac_1665007198995476_1665007218995476_0_Cyberpunk_medium.mp4" type="video/mp4">
+                            <source src="assets/In-the-wild_RDS-HQ_Single_View/11b6e2ea-44f5-11ed-bcd1-00044bcbccac_1665007198995476_1665007218995476_0_Cyberpunk.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="scene-menu">
+                            <li class="new-scene-pill active" onclick="updateWaymoVideoPlayer(this, null)" data-scene="11b6e2ea-44f5-11ed-bcd1-00044bcbccac_1665007198995476_1665007218995476_0"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Single_View/11b6e2ea-44f5-11ed-bcd1-00044bcbccac_1665007198995476_1665007218995476_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateWaymoVideoPlayer(this, null)" data-scene="14a0f155-52fe-4490-a1b2-b524ed5a3dc5_11505952560_11525952560_0"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Single_View/14a0f155-52fe-4490-a1b2-b524ed5a3dc5_11505952560_11525952560_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateWaymoVideoPlayer(this, null)" data-scene="16e3901e-f501-4de7-b996-37f208b924af_45798701658_45818701658_0"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Single_View/16e3901e-f501-4de7-b996-37f208b924af_45798701658_45818701658_0_thumbnail.png"></li>
+                        </ul>
+                    </div>
+                    <ul class="new-center-pills">
+                        <li class="new-method-pill" onclick="updateWaymoVideoPlayer(null, this)" data-method="original"><a>HDMap Condition Input</a></li>
+                        <li class="new-method-pill active" onclick="updateWaymoVideoPlayer(null, this)" data-method="Cyberpunk"><a>Cyberpunk</a></li>
+                        <li class="new-method-pill" onclick="updateWaymoVideoPlayer(null, this)" data-method="Jungle"><a>Jungle</a></li>
+                        <li class="new-method-pill" onclick="updateWaymoVideoPlayer(null, this)" data-method="New_York"><a>New York</a></li>
+                        <li class="new-method-pill" onclick="updateWaymoVideoPlayer(null, this)" data-method="On_Fire"><a>On Fire</a></li>
+                        <li class="new-method-pill" onclick="updateWaymoVideoPlayer(null, this)" data-method="Sakura"><a>Sakura</a></li>
+                        <li class="new-method-pill" onclick="updateWaymoVideoPlayer(null, this)" data-method="Simpsons"><a>Simpsons</a></li>
+                    </ul>
+                </div>
+                </div>
+                
+            <!-- Multi-View Generation -->
+            <div class="video-display-module">
+                <h3>Multi-View Expansion</h3>
+                <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                    The middle video in the first row is the originally generated single-view output. The surrounding videos are generated by expanding this original view into multi-view perspectives.
+                </p>
+                    <div class="new-video-container">
+                        <video class="new-video" id="wildRdsMultiVideo" loop playsinline autoplay muted>
+                            <source src="assets/optimized/multi_view/sakura_medium.webm" type="video/webm">
+                            <source src="assets/optimized/multi_view/sakura_medium.mp4" type="video/mp4">
+                            <source src="assets/In-the-wild_RDS-HQ_Multi_View/sakura.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="wild-rds-multi-scene-menu">
+                            <li class="new-scene-pill active" onclick="updateWildRdsMultiVideoPlayer(this)" data-scene="sakura"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Multi_View/sakura_thumbnail.png"></li>
+                        <!-- <li class="new-scene-pill" onclick="updateWildRdsMultiVideoPlayer(this)" data-scene="sakura_2"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Multi_View/sakura_2_thumbnail.png"></li> -->
+                        <!-- <li class="new-scene-pill" onclick="updateWildRdsMultiVideoPlayer(this)" data-scene="newyork"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Multi_View/newyork_thumbnail.png"></li> -->
+                            <li class="new-scene-pill" onclick="updateWildRdsMultiVideoPlayer(this)" data-scene="jurassic_park"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Multi_View/jurassic_park_thumbnail.png"></li>
+                        <!-- <li class="new-scene-pill" onclick="updateWildRdsMultiVideoPlayer(this)" data-scene="big_smoke"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Multi_View/big_smoke_thumbnail.png"></li> -->
+                        <li class="new-scene-pill" onclick="updateWildRdsMultiVideoPlayer(this)" data-scene="snow1"><img class="new-card-img" src="assets/In-the-wild_RDS-HQ_Multi_View/snow1_thumbnail.png"></li>
+
+                        </ul>
+                    </div>
+            </div>
+
+            <!-- In-the-wild Video Annotation Model -->
+            <div class="video-display-module">
+                <h3>In-the-wild Video Annotation</h3>
+                <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                    Our annotation model automatically predicts HDMap and depth information from in-the-wild driving videos.
+                </p>
+
+                <p style="text-align: center; font-size: 0.9em; color: var(--subtle-text-color); margin: 0 auto 15px auto; font-style: italic;">
+                    <em>Note: We take dashcam videos from the public <a href="https://www.kaggle.com/competitions/nexar-collision-prediction/data" target="_blank" style="color: white;">Nexar dataset</a> to showcase that we can also generate variations for videos in the wild. </em>
+                </p>
+                
+
+                <div class="new-video-container">
+                    <video class="new-video" id="annotationModelVideo" loop playsinline autoplay muted>
+                        <source src="assets/optimized/captioned/00016_chunk001_collage_weather_rearranged_captioned_medium.webm" type="video/webm">
+                        <source src="assets/optimized/captioned/00016_chunk001_collage_weather_rearranged_captioned_medium.mp4" type="video/mp4">
+                        <source src="assets/output_captioned_videos/00016_chunk001_collage_weather_rearranged_captioned.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="new-slide-menu">
+                    <ul class="new-dots" id="annotation-model-scene-menu">
+                        <button class="new-scene-pill-3d active" onclick="updateAnnotationModelVideo(this)" data-scene="00016_chunk001"><span class="dot-indicator"></span></button>
+                        <button class="new-scene-pill-3d" onclick="updateAnnotationModelVideo(this)" data-scene="00124_chunk003"><span class="dot-indicator"></span></button>
+                        <button class="new-scene-pill-3d" onclick="updateAnnotationModelVideo(this)" data-scene="00132_chunk002"><span class="dot-indicator"></span></button>
+                        <!-- <button class="new-scene-pill-3d" onclick="updateAnnotationModelVideo(this)" data-scene="00144_chunk001"><span class="dot-indicator"></span></button> -->
+                    </ul>
+                </div>
+            </div>
+    
+            <!-- LiDAR Generation from Cosmos-Drive -->
+            <div class="video-display-module">
+                <h3>LiDAR Generation</h3>
+                <div class="view-toggle">
+                    <button class="view-toggle-btn active" data-view="hdmap" onclick="toggleViewType(this, 'lidar-gen')">HDMap2LiDAR</button>
+                    <button class="view-toggle-btn" data-view="rgb" onclick="toggleViewType(this, 'lidar-gen')">RGB2LiDAR</button>
+                </div>
+                
+                <div id="lidar-gen-hdmap-view" class="view-content active">
+                    <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                        <b>Left:</b> Conditional Map Input Visualization  <br> <b>Right:</b> Generated LiDAR point cloud
+                    </p>
+                    <div class="new-video-container">
+                        <video class="new-video" id="lidarHDMapVideo" loop playsinline autoplay muted>
+                            <source src="assets/optimized/hdmap2lidar/ema_ReplicateID0000_Sample_Iter000000008_13e59c1b-f79b-44c9-bad7-0cd6d2718b5d_19218982000_19238982000_000234_pointcloud_medium.webm" type="video/webm">
+                            <source src="assets/optimized/hdmap2lidar/ema_ReplicateID0000_Sample_Iter000000008_13e59c1b-f79b-44c9-bad7-0cd6d2718b5d_19218982000_19238982000_000234_pointcloud_medium.mp4" type="video/mp4">
+                            <source src="assets/HDMap2Lidar_demo/ema_ReplicateID0000_Sample_Iter000000008_13e59c1b-f79b-44c9-bad7-0cd6d2718b5d_19218982000_19238982000_000234_pointcloud.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="lidar-hdmap-scene-menu">
+                            <button class="new-scene-pill-3d active" onclick="updateLidarHDMapVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000008_13e59c1b-f79b-44c9-bad7-0cd6d2718b5d_19218982000_19238982000_000234_pointcloud"><span class="dot-indicator"></span></button>
+                            <button class="new-scene-pill-3d" onclick="updateLidarHDMapVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000015_02d15cbe-04c7-11ee-97df-00044bf65fcb_1686097212895191_1686097232895191_000006_pointcloud"><span class="dot-indicator"></span></button>
+                            <button class="new-scene-pill-3d" onclick="updateLidarHDMapVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000021_2b153107-c77b-40cc-ba18-b1e15cd2301e_5314019405_5334019405_000027_pointcloud"><span class="dot-indicator"></span></button>
+                            <!-- <button class="new-scene-pill-3d" onclick="updateLidarHDMapVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000022_1c9057e4-01ed-11ef-97f9-00044bf65d5c_1713932765883762_1713932785883762_000108_pointcloud"><span class="dot-indicator"></span></button> -->
+                            <!-- <button class="new-scene-pill-3d" onclick="updateLidarHDMapVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000032_29b0f8fd-fca2-4a1a-a6cb-97e513266ed0_15356332862_15376332862_000156_pointcloud"><span class="dot-indicator"></span></button> -->
+                            <!-- <button class="new-scene-pill-3d" onclick="updateLidarHDMapVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000037_2b153107-c77b-40cc-ba18-b1e15cd2301e_5314019405_5334019405_000294_pointcloud"><span class="dot-indicator"></span></button> -->
+                        </ul>
+                    </div>
+                </div>
+                
+                <div id="lidar-gen-rgb-view" class="view-content">
+                    <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                        The generated LiDAR point cloud is rendered by overlaying it onto the RGB input frames for visualization.
+                    </p>
+                    <div class="new-video-container">
+                        <video class="new-video" id="lidarRGBVideo" loop playsinline autoplay muted>
+                            <source src="assets/optimized/rgb2lidar/ema_ReplicateID0000_Sample_Iter000000000_29b0f8fd-fca2-4a1a-a6cb-97e513266ed0_15356332862_15376332862_000000_overlay_medium.webm" type="video/webm">
+                            <source src="assets/optimized/rgb2lidar/ema_ReplicateID0000_Sample_Iter000000000_29b0f8fd-fca2-4a1a-a6cb-97e513266ed0_15356332862_15376332862_000000_overlay_medium.mp4" type="video/mp4">
+                            <source src="assets/RGB2Lida_demo/ema_ReplicateID0000_Sample_Iter000000000_29b0f8fd-fca2-4a1a-a6cb-97e513266ed0_15356332862_15376332862_000000_overlay.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="lidar-rgb-scene-menu">
+                            <button class="new-scene-pill-3d active" onclick="updateLidarRGBVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000000_29b0f8fd-fca2-4a1a-a6cb-97e513266ed0_15356332862_15376332862_000000_overlay"><span class="dot-indicator"></span></button>
+                            <!-- <button class="new-scene-pill-3d" onclick="updateLidarRGBVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000000_29b0f8fd-fca2-4a1a-a6cb-97e513266ed0_15356332862_15376332862_000216_overlay"><span class="dot-indicator"></span></button> -->
+                            <button class="new-scene-pill-3d" onclick="updateLidarRGBVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000000_42e3fc18-e012-48ac-861d-db522851afcf_19996927666_20016927666_000000_overlay"><span class="dot-indicator"></span></button>
+                            <!-- <button class="new-scene-pill-3d" onclick="updateLidarRGBVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000000_455856a4-d038-11ee-90bb-00044bf65cd0_1708465407260097_1708465427260097_000000_overlay"><span class="dot-indicator"></span></button> -->
+                            <!-- <button class="new-scene-pill-3d" onclick="updateLidarRGBVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000000_4f99f3ae-6d9b-4c8b-846e-c35c525a178d_9303925372_9323925372_000000_overlay"><span class="dot-indicator"></span></button> -->
+                            <button class="new-scene-pill-3d" onclick="updateLidarRGBVideo(this)" data-scene="ema_ReplicateID0000_Sample_Iter000000001_4fa8a45d-3cbb-4d1a-afbb-9cca0dc0c23f_1869561754_1889561754_000000_overlay"><span class="dot-indicator"></span></button>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Improve downstream tasks results -->
+            <div class="video-display-module">
+                <h2><span class="nvidia-green-text">Cosmos-Drive-Dreams</span>: Synthetic Data Generation (SDG) Pipeline for Autonomous Vehicle Tasks</h2>
+                <hr>
+                <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                    Our synthetic dataset enhances performance on various downstream autonomous driving tasks by providing diverse and challenging scenarios.
+                </p>
+                <div class="text-center">
+                    <img src="./assets/overview.png" alt="Pipeline diagram" style="width: 100%; max-width: 900px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                    <p style="font-size: 0.9em; text-align: left; max-width: 900px; margin: 10px auto;">
+                        <b>Overview of our <i>Cosmos-Drive-Dreams</i> pipeline.</b> 
+                        Starting from either structured labels or in-the-wild video, we generated pixel-aligned HDMap condition video (Step ①). Then we leverages a prompt rewriter to generate diverse prompts and synthesize single-view videos (Step ②). Each single-view video is then expanded into multiple views (Step ③). Finally, a Vision-Language Model (VLM) filter performs rejection sampling to automatically discard low-quality samples, yielding a high-quality, diverse SDG dataset (Step ④).
+                    </p>
+                                </div>
+                
+                <div style="margin: 40px auto; max-width: 1000px;">
+                    <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; background-color: rgba(255,255,255,0.05); border-radius: 8px; overflow: hidden;">
+                  
+                        <thead>
+                            <tr style="background-color: var(--nvidia-green); color: #000;">
+                                <th rowspan="3" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Dataset</th>
+                                <th colspan="6" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Waymo Open Dataset</th>
+                                <th colspan="8" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">RDS-HQ (2k)</th>
+                            </tr>
+                            <tr style="background-color: rgba(118, 185, 0, 0.8); color: #000;">
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">All</th>
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Extreme Weather</th>
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Night</th>
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">All</th>
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Rainy</th>
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Foggy</th>
+                                <th colspan="2" style="padding: 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Night</th>
+                            </tr>
+                            <tr style="background-color: rgba(118, 185, 0, 0.6); color: #000;">
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">F1</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Cate.<br>Acc.</th>
+                            </tr>
+                        </thead>
+                        <tbody style="color: var(--text-color);">
+                            <tr style="background-color: rgba(255,255,255,0.02);">
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">w/o SDG</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.428</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.847</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.378</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.858</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.402</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.842</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.532</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.852</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.458</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.821</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.524</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.844</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.547</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.867</td>
+                            </tr>
+                
+                
+                            <tr style="background-color: rgba(118, 185, 0, 0.25);">
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">w/ SDG</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.451</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.855</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.404</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.875</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.455</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.878</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.566</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.871</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.506</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.851</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.572</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.867</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.581</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.885</td>
+                            </tr>
+                        </tbody>
+                    </table>      
+                    </div>
+                  
+                    <p style="font-size: 0.9em; color: var(--text-color); margin: 15px auto; text-align: left; max-width: 950px;">
+                        <strong>3D lane detection results with Cosmos-Drive-Dreams on Waymo open dataset and internal RDS-HQ (2k) dataset. </strong> Our pipeline significantly improves the 3D lane detection results over baseline. "Cate. Acc." means category accuracy.
+                    </p>
+                        
+                </div>
+                
+                <div style="margin: 40px auto; max-width: 1000px;">
+                    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                        <div class="plot-img">
+                            <img src="./assets/results/road_all.png" alt="Road All Results" style="width: 100%; max-width: 500px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                        </div>
+                        <div class="plot-img">
+                            <img src="./assets/results/road_corner.png" alt="Road Corner Results" style="width: 100%; max-width: 500px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                        </div>
+                    </div>
+                    <p style="font-size: 0.9em; color: var(--text-color); margin: 15px auto; text-align: left; max-width: 950px;">
+                        <b>Cosmos-Drive-Dreams improves F-score across varying amounts of real-world training data on 3D Lane Detection task.</b> SDG clips are mixed with real clips using ratio of R<sub>s2r</sub> = 0.5. <b>Left:</b> Results on testing dataset. Under all weather conditions, SDG consistently improves detection performance across varying amounts of real-world training data, with the most significant gain (+6.0%) observed in the low-data regime (2k clips). <b>Right:</b> Results on extreme weather subset of testing dataset. In more challenging settings (Rainy and Foggy), the benefits of SDG are even more pronounced—showing gains of up to +9.4% under foggy conditions with only 2k real clips. This highlights SDG's effectiveness in enhancing model robustness, particularly under adverse or underrepresented conditions.
+                    </p>
+                </div>
+                
+                <div style="margin: 40px auto; max-width: 1000px;">
+                    <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; background-color: rgba(255,255,255,0.05); border-radius: 8px; overflow: hidden;">
+                        <thead>
+                            <tr style="background-color: var(--nvidia-green); color: #000;">
+                                <th rowspan="2" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Dataset</th>
+                                <th colspan="4" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">RDS-HQ (2k)</th>
+                                <th colspan="4" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">RDS-HQ (20k)</th>
+                            </tr>
+                            <tr style="background-color: rgba(118, 185, 0, 0.6); color: #000;">
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">All</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Rainy</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Foggy</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Night</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">All</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Rainy</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Foggy</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Night</th>
+                            </tr>
+                        </thead>
+                        <tbody style="color: var(--text-color);">
+                            <tr style="background-color: rgba(255,255,255,0.02);">
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">w/o SDG</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.299</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.280</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.265</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.285</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.459</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.432</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.418</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.448</td>
+                            </tr>
+                           
+                            <tr style="background-color: rgba(118, 185, 0, 0.25);">
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">w/ SDG</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.337</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.323</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.308</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.321</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.489</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.468</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.442</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.478</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </div>
+                    
+                    <p style="font-size: 0.9em; color: var(--text-color); margin: 15px auto; text-align: left; max-width: 950px;">
+                        <strong>3D object detection performance with Cosmos-Drive-Dreams.</strong> When applied to augment training set, Cosmos-Drive-Dreams improves the detection performance in general and extreme weather conditions.
+                    </p>
+                </div>
+
+                <div style="margin: 40px auto; max-width: 1000px;">
+                    <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; background-color: rgba(255,255,255,0.05); border-radius: 8px; overflow: hidden;">
+                        <thead>
+                            <tr style="background-color: var(--nvidia-green); color: #000;">
+                                <th rowspan="2" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">Dataset</th>
+                                <th colspan="4" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">RDS-HQ (1k)</th>
+                                <th colspan="4" style="padding: 12px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">RDS-HQ (2k)</th>
+                            </tr>
+                            <tr style="background-color: rgba(118, 185, 0, 0.6); color: #000;">
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">mAP</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Car</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Bus</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Truck</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">mAP</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Car</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Bus</th>
+                                <th style="padding: 8px; border: 1px solid #333; text-align: center; font-size: 0.85em;">Truck</th>
+                            </tr>
+                        </thead>
+                        <tbody style="color: var(--text-color);">
+                            <tr style="background-color: rgba(255,255,255,0.02);">
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">w/o SDG</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.240</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.371</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.155</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.195</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.289</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.402</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.225</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center;">0.240</td>
+                            </tr>
+                            <tr style="background-color: rgba(118, 185, 0, 0.25);">
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">w/ SDG</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.250</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.366</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.181</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.203</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.297</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.399</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.248</td>
+                                <td style="padding: 10px 8px; border: 1px solid #333; text-align: center; font-weight: bold;">0.246</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    </div>
+                    
+                    <p style="font-size: 0.9em; color: var(--text-color); margin: 15px auto; text-align: left; max-width: 950px;">
+                        <strong>LiDAR-based 3D object detection results with Cosmos-Drive-Dreams.</strong> Cosmos-Drive-Dreams improves the overall detection performance across different vehicle categories and dataset sizes.
+                    </p>
+                </div>
+
+                <div style="margin: 40px auto; max-width: 1200px;">
+                    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                        <div class="plot-img">
+                            <img src="./assets/results/sdg_policy_curves.png" alt="Policy Learning Curves" style="width: 100%; max-width: 400px; height: 300px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                        </div>
+                        <div class="plot-img">
+                            <img src="./assets/results/sdg_policy_ratio.png" alt="Policy Learning Ratio" style="width: 100%; max-width: 400px; height: 300px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                        </div>
+                        <div class="plot-img">
+                            <img src="./assets/results/sdg_policy_corner.png" alt="Policy Learning Corner Cases" style="width: 100%; max-width: 400px; height: 300px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                        </div>
+                    </div>
+                    <p style="font-size: 0.9em; color: var(--text-color); margin: 15px auto; text-align: left; max-width: 1150px;">
+                        <b>Policy learning results with Cosmos-Drive-Dreams.</b> <b>Left:</b> Given an amount of real world clips, adding SDG data improves trajectory prediction accuracy (minADE on RDS-Bench[Policy], lower is better). <b>Center:</b> Less real-world data is needed to reach a target minADE. <b>Right:</b> Adding a small amount of targeted SDG data can improve performance for certain corner cases (RDS-Bench[VRU/left], without hurting overall driving performance.
+                    </p>
+                </div>
+              
+            </div>
+
+                        <!-- Cosmos-Drive-Dreams ToolKit Section -->
+                        <div class="video-display-module">
+                            <h2><span class="nvidia-green-text">Cosmos-Drive-Dreams</span>: Toolkits</h2>
+                            <hr>
+                            <p style="text-align: center; font-size: 1em; color: var(--subtle-text-color); margin: 10px auto 20px auto;">
+                                Explore our comprehensive toolkits for working with Cosmos-Drive models, including dataset conversion tools, rendering scripts, and sample utilities.
+                            </p>
+                                         <!-- ToolKit Demo Video -->
+                                         <div style="text-align: center; margin: 40px auto; max-width: 800px;">
+                                            <video loop autoplay muted playsinline preload="metadata" style="width: 100%; max-width: 700px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);">
+                                                <source src="assets/optimized/toolkit_demo_small.webm" type="video/webm">
+                                                <source src="assets/optimized/toolkit_demo_small.mp4" type="video/mp4">
+                                                <source src="assets/toolkit_demo.MP4" type="video/mp4">
+                                                Your browser does not support the video tag.
+                                            </video>
+                                            <p style="text-align: center; font-size: 0.9em; color: var(--subtle-text-color); margin: 15px auto 0 auto; font-style: italic;">
+                                                Demonstration of the Cosmos-Drive-Dreams Toolkits on Interactive 3D Trajectory Editing.
+                                            </p>
+                                        </div>
+                            <div style="text-align: center; margin: 30px 0;">
+                                <a href="https://github.com/nv-tlabs/Cosmos-Drive-Dreams/tree/main/cosmos-drive-dreams-toolkits" class="_button_xe5r4_75" style="display: inline-block; text-decoration: none; font-size: 1.1em; padding: 12px 24px;" target="_blank" rel="noopener noreferrer">
+                                    View Toolkits on GitHub
+                                </a>
+                            </div>
+                            
+                        
+                            
+                            <div class="features-container">
+                                <div class="features-grid">
+                                    <div class="feature-card">
+                                        <h4 style="color: var(--nvidia-green); margin: 0 0 15px 0; font-size: 1.2em;">Rendering Scripts</h4>
+                                        <p style="margin: 0; font-size: 0.95em; line-height: 1.5;">Generate HD map visualizations and LiDAR point cloud renderings with configurable camera models and intrinsics.</p>
+                                    </div>
+                                    <div class="feature-card">
+                                        <h4 style="color: var(--nvidia-green); margin: 0 0 15px 0; font-size: 1.2em;">Sample Utilities</h4>
+                                        <p style="margin: 0; font-size: 0.95em; line-height: 1.5;">Access tools for prompt modification, trajectory generation, and environment transformation for diverse scenario creation.</p>
+                                    </div>
+                                    <div class="feature-card">
+                                        <h4 style="color: var(--nvidia-green); margin: 0 0 15px 0; font-size: 1.2em;">WebUI based 3D Trajectory Editing Tool</h4>
+                                        <p style="margin: 0; font-size: 0.95em; line-height: 1.5;">Web-based interactive interface for editing 3D trajectories with intuitive controls for scenario customization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                   
+                        </div>
+            
+    
+            <!-- Normal Waymo
+            <div class="video-display-module">
+                <h3>Waymo Open Dataset</h3>
+                <div class="view-toggle">
+                    <button class="view-toggle-btn active" data-view="single" onclick="toggleViewType(this, 'waymo')">Single-View</button>
+                    <button class="view-toggle-btn" data-view="multi" onclick="toggleViewType(this, 'waymo')">Multi-View</button>
+                </div>
+                <div id="waymo-single-view" class="view-content active">
+                    <div class="new-video-container">
+                        <video class="new-video" id="normalWaymoVideo" loop playsinline autoplay muted>
+                            <source src="assets/Normal_Waymo_Single_View_composed/1505698981571943321_grid.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="normal-waymo-scene-menu">
+                            <li class="new-scene-pill active" onclick="updateNormalWaymoVideoPlayer(this)" data-scene="1505698981571943321_1186_773_1206_773_0"><img class="new-card-img" src="assets/Normal_Waymo_Single_View/1505698981571943321_1186_773_1206_773_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoVideoPlayer(this)" data-scene="200287570390499785_2102_000_2122_000_0"><img class="new-card-img" src="assets/Normal_Waymo_Single_View/200287570390499785_2102_000_2122_000_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoVideoPlayer(this)" data-scene="1891390218766838725_4980_000_5000_000_0"><img class="new-card-img" src="assets/Normal_Waymo_Single_View/1891390218766838725_4980_000_5000_000_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoVideoPlayer(this)" data-scene="141184560845819621_10582_560_10602_560_0"><img class="new-card-img" src="assets/Normal_Waymo_Single_View/141184560845819621_10582_560_10602_560_0_thumbnail.png"></li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="waymo-multi-view" class="view-content">
+                    <div class="new-video-container">
+                        <video class="new-video" id="normalWaymoMultiVideo" loop playsinline autoplay muted>
+                            <source src="assets/Normal_Waymo_Multi_View/foggy_0.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="normal-waymo-multi-scene-menu">
+                            <li class="new-scene-pill active" onclick="updateNormalWaymoMultiVideoPlayer(this)" data-scene="foggy_0"><img class="new-card-img" src="assets/Normal_Waymo_Multi_View/foggy_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoMultiVideoPlayer(this)" data-scene="foggy_1"><img class="new-card-img" src="assets/Normal_Waymo_Multi_View/foggy_1_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoMultiVideoPlayer(this)" data-scene="night_0"><img class="new-card-img" src="assets/Normal_Waymo_Multi_View/night_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoMultiVideoPlayer(this)" data-scene="original_0"><img class="new-card-img" src="assets/Normal_Waymo_Multi_View/original_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateNormalWaymoMultiVideoPlayer(this)" data-scene="snowy_0"><img class="new-card-img" src="assets/Normal_Waymo_Multi_View/snowy_0_thumbnail.png"></li>
+                        </ul>
+                    </div>
+                </div>
+            </div> -->
+    
+             <!-- RDS-HQ Dataset -->
+            <!-- <div class="video-display-module">
+                <h3>RDS-HQ Dataset</h3>
+                <div class="view-toggle">
+                    <button class="view-toggle-btn active" data-view="single" onclick="toggleViewType(this, 'rds-hq')">Single-View</button>
+                    <button class="view-toggle-btn" data-view="multi" onclick="toggleViewType(this, 'rds-hq')">Multi-View</button>
+                </div>
+                <div id="rds-hq-single-view" class="view-content active">
+                    <div class="new-video-container">
+                        <video class="new-video" id="rdsHQVideo" loop playsinline autoplay muted>
+                             <source src="assets/Normal_RDS-HQ_Single_View_composed/0f07cd13-be78-473b-91db-356a8795e14f_grid.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="rds-hq-scene-menu">
+                            <li class="new-scene-pill active" onclick="updateRDSHQVideoPlayer(this)" data-scene="0f07cd13-be78-473b-91db-356a8795e14f_2990379461_3010379461_0"><img class="new-card-img" src="assets/Normal_RDS-HQ_Single_View/0f07cd13-be78-473b-91db-356a8795e14f_2990379461_3010379461_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQVideoPlayer(this)" data-scene="070f44be-5b7e-11ed-a1bc-00044bf6618b_16346723009_16366723009_0"><img class="new-card-img" src="assets/Normal_RDS-HQ_Single_View/070f44be-5b7e-11ed-a1bc-00044bf6618b_16346723009_16366723009_0_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQVideoPlayer(this)" data-scene="0c9a5266-5fe8-4205-8342-3d06a25f5382_319521700000_319541700000_2"><img class="new-card-img" src="assets/Normal_RDS-HQ_Single_View/0c9a5266-5fe8-4205-8342-3d06a25f5382_319521700000_319541700000_2_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQVideoPlayer(this)" data-scene="143865cc-2cff-11ef-a887-00044bf65e66_1718669537408274_1718669557408274_2"><img class="new-card-img" src="assets/Normal_RDS-HQ_Single_View/143865cc-2cff-11ef-a887-00044bf65e66_1718669537408274_1718669557408274_2_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQVideoPlayer(this)" data-scene="1b72a9d2-dc24-11ee-bdf8-00044baf694d_1709776221046000_1709776241046000_0"><img class="new-card-img" src="assets/Normal_RDS-HQ_Single_View/1b72a9d2-dc24-11ee-bdf8-00044baf694d_1709776221046000_1709776241046000_0_thumbnail.png"></li>
+                             <li class="new-scene-pill" onclick="updateRDSHQVideoPlayer(this)" data-scene="2082aff5-d7e3-4678-ae27-933edfc29ca5_7903277245_7923277245_1"><img class="new-card-img" src="assets/Normal_RDS-HQ_Single_View/2082aff5-d7e3-4678-ae27-933edfc29ca5_7903277245_7923277245_1_thumbnail.png"></li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="rds-hq-multi-view" class="view-content">
+                    <div class="new-video-container">
+                        <video class="new-video" id="rdsHQMultiVideo" loop playsinline autoplay muted>
+                            <source src="assets/Normal_RDS-HQ_Multi_View/foggy1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="new-slide-menu">
+                        <ul class="new-dots" id="rds-hq-multi-scene-menu">
+                            <li class="new-scene-pill active" onclick="updateRDSHQMultiVideoPlayer(this)" data-scene="foggy1"><img class="new-card-img" src="assets/Normal_RDS-HQ_Multi_View/foggy1_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQMultiVideoPlayer(this)" data-scene="original1"><img class="new-card-img" src="assets/Normal_RDS-HQ_Multi_View/original1_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQMultiVideoPlayer(this)" data-scene="original2"><img class="new-card-img" src="assets/Normal_RDS-HQ_Multi_View/original2_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQMultiVideoPlayer(this)" data-scene="snow1"><img class="new-card-img" src="assets/Normal_RDS-HQ_Multi_View/snow1_thumbnail.png"></li>
+                            <li class="new-scene-pill" onclick="updateRDSHQMultiVideoPlayer(this)" data-scene="snow2"><img class="new-card-img" src="assets/Normal_RDS-HQ_Multi_View/snow2_thumbnail.png"></li>
+                        </ul>
+                    </div>
+                </div>
+            </div> -->
+        </section>
+    
+
+    
+        <section id="pipeline-evaluation">
+           
+        </section>
+    </div>
+</main>
+
+<!-- Contributors and Acknowledgements Section -->
+<section id="contributors">
+    <div class="container">
+        <h2>Contributors</h2>
+        <p class="contributors-note">*: Equal Contribution, †: Corresponding Authors</p>
+        
+        <div class="contributors-grid">
+            <!-- Core Contributors -->
+            <div class="contributors-card">
+                <h3>Core Contributors</h3>
+                
+                <div class="contributors-list">
+                    <p><strong>Model Post-training:</strong> Xuanchi Ren*, Tianshi Cao*, Amirmojtaba Sabour*, Tianchang Shen*, Jun Gao</p>
+                    <p><strong>Pipeline Development:</strong> Xuanchi Ren, Yifan Lu, Tianshi Cao, Jay Zhangjie Wu</p>
+                    <p><strong>Downstream Evaluation:</strong> Yifan Lu*, Ruiyuan Gao*, Tobias Pfaff*, Seung Wook Kim</p>
+                    <p><strong>Toolkit Development:</strong> Yifan Lu, Xuanchi Ren, Tianshi Cao</p>
+                    <p><strong>LiDARGen Post-Training:</strong> Shengyu Huang, Laura Leal-Taixe</p>
+                    <p><strong>LiDARGen Evaluation:</strong> Runjian Chen, Shengyu Huang</p>
+                    <p><strong>Data Curation:</strong> Yifan Lu, Xuanchi Ren, Tianchang Shen, Mike Chen</p>
+                    <p><strong>Architectural Design:</strong> Sanja Fidler†, Huan Ling†</p>
+                </div>
+            </div>
+            
+            <!-- Additional Contributors -->
+            <div class="contributors-card secondary">
+                <h3>Contributors</h3>
+                
+                <div class="contributors-list">
+                    <p><strong>Data Pipeline Support:</strong> Yuchong Ye, Zhuohao (Chris) Zhang</p>
+                    <p><strong>Engineering Support:</strong> Lyne Tchapmi, Mohammad Harrim, Pooya Jannaty</p>
+                    <p><strong>Solution Architect Support:</strong> John Shao, Yu Chen, Summer Xiao</p>
+                    <p><strong>Product Manager:</strong> Aditya Mahajan, Matt Cragun</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="footer">
+    <div class="container">
+        <div id="disclaimers">
+            <p>Results are for illustrative purposes and actual performance may vary.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    let waymoActiveMethodPill = null;
+    let waymoActiveScenePill = null;
+    let carouselCurrentIndex = 0;
+
+    // Data for the new Gemini-style carousel
+    const carouselData = [
+        { id: 'teaser1', src: 'assets/teaser_demo/optimized/1_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/1_medium.webm', prompt: 'A daytime scene at an intersection with heavy snowfall blanketing the environment. A red traffic light is visible, its signal obscured by falling snowflakes, as a red car carefully navigates a left turn across the intersection.' },
+        // { id: 'teaser2', src: 'assets/teaser_demo/optimized/2_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/2_medium.webm', prompt: 'A nighttime drive through an industrial area depicting a quiet street through the harbor in Hong Kong, with containers and warehouses lining the road. Several trucks are parked along the roadside.' },
+        { id: 'teaser3', src: 'assets/teaser_demo/optimized/3_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/3_medium.webm', prompt: 'A street scene with a red pickup truck in the foreground, parked on the side of the road. The thick fog creates a hazy atmosphere, reducing visibility and giving everything a soft, muted appearance.' },
+        { id: 'teaser4', src: 'assets/teaser_demo/optimized/4_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/4_medium.webm', prompt: 'A rainy urban intersection at night, with multiple lanes of traffic halted at a red light. Cars are visible with windshields streaked with raindrops, while traffic lights cast a dim glow onto the wet pavement.' },
+        { id: 'teaser5', src: 'assets/teaser_demo/optimized/5_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/5_medium.webm', prompt: 'A car driving on a two-lane road surrounded by a forested area. A cow is seen running across the road in front of the car during daytime with partly cloudy skies.' },
+        // { id: 'teaser6', src: 'assets/teaser_demo/optimized/6_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/6_medium.webm', prompt: 'A serene residential boulevard in Paris, with the vehicle closely following a yellow police car turning left. Rows of art-deco buildings line the boulevard, alongside densely planted city trees.' },
+        // { id: 'teaser7', src: 'assets/teaser_demo/optimized/7_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/7_medium.webm', prompt: 'A nighttime drive through a suburban area depicting a residential street beautifully lined with blossoming sakura trees. Pink petals gently drift from trees, softly covering the street and parked cars below.' },
+        { id: 'teaser8', src: 'assets/teaser_demo/optimized/8_medium.mp4', srcWebm: 'assets/teaser_demo/optimized/8_medium.webm', prompt: 'A multi-lane highway in Hong Kong during the day with bright sunlight. The large truck with red crane-like machinery is visible alongside other vehicles in steady traffic flow.' }
+    ];
+
+    document.addEventListener('DOMContentLoaded', function() {
+        waymoActiveMethodPill = document.querySelector('.new-center-pills .new-method-pill.active');
+        waymoActiveScenePill = document.querySelector('#scene-menu .new-scene-pill.active');
+        
+        initializeLazyLoading();
+        initializeAllVideos();
+        initializeComparisonSliders();
+        buildScenarioCarousel();
+    });
+
+    function initializeLazyLoading() {
+        // Intersection Observer for lazy loading videos
+        const videoObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const video = entry.target;
+                    const src = video.dataset.src;
+                    if (src && !video.src) {
+                        video.src = src;
+                        video.load();
+                        video.play().catch(e => console.warn("Autoplay prevented"));
+                    }
+                    observer.unobserve(video);
+                }
+            });
+        }, {
+            rootMargin: '50px 0px',
+            threshold: 0.1
+        });
+
+        // Observe videos that are not immediately visible
+        document.querySelectorAll('video[data-src]').forEach(video => {
+            videoObserver.observe(video);
+        });
+    }
+
+    function initializeAllVideos() {
+        document.querySelectorAll('video:not([data-src])').forEach(video => {
+            // Only autoplay videos that are in viewport or in active carousel
+            const isInCarousel = video.closest('.scenario-carousel-slide');
+            const isMainVideo = video.closest('.view-content.active');
+            
+            if (isInCarousel || isMainVideo) {
+            video.play().catch(error => {
+                console.warn('Video autoplay prevented for:', video.src);
+            });
+            }
+        });
+    }
+
+    function buildScenarioCarousel() {
+        const slidesContainer = document.getElementById('scenario-carousel-slides-container');
+        const dotsContainer = document.getElementById('scenario-dots-container');
+        const captionContainer = document.getElementById('scenario-carousel-caption-container');
+        
+        if (!slidesContainer || !dotsContainer) return;
+
+        slidesContainer.innerHTML = '';
+        dotsContainer.innerHTML = '';
+
+        carouselData.forEach((item, index) => {
+            // Create slide
+            const slide = document.createElement('div');
+            slide.className = 'scenario-carousel-slide';
+            slide.dataset.index = index;
+            slide.onclick = () => {
+                if (index !== carouselCurrentIndex) {
+                    setCarouselIndex(index);
+                }
+            };
+            
+            // Create thumbnail path
+            const thumbnailPath = item.src.replace('/optimized/', '/').replace('_medium.mp4', '_thumbnail.jpg');
+            
+            slide.innerHTML = `
+                <div class="video-container" style="position: relative; width: 100%; height: auto;">
+                    <img class="video-thumbnail" src="${thumbnailPath}" alt="Video thumbnail" 
+                         style="width: 100%; height: auto; border-radius: 16px; display: block;">
+                    <video loop muted playsinline preload="none" style="width: 100%; height: auto; border-radius: 16px; position: absolute; top: 0; left: 0; opacity: 0; transition: opacity 0.5s ease;">
+                        <source data-src="${item.srcWebm}" type="video/webm">
+                        <source data-src="${item.src}" type="video/mp4">
+                    </video>
+                    <div class="play-overlay" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); 
+                         background: rgba(0,0,0,0.7); border-radius: 50%; padding: 20px; cursor: pointer; transition: all 0.3s ease;">
+                        <div style="width: 0; height: 0; border-left: 25px solid white; border-top: 15px solid transparent; 
+                             border-bottom: 15px solid transparent; margin-left: 8px;"></div>
+                    </div>
+                    <div class="video-loading-overlay" style="display: none;">
+                        <div class="loading-spinner"></div>
+                    </div>
+                </div>
+            `;
+            slidesContainer.appendChild(slide);
+
+            // Create dot
+            const dot = document.createElement('button');
+            dot.className = 'scenario-dot';
+            dot.dataset.index = index;
+            dot.onclick = () => setCarouselIndex(index);
+            dotsContainer.appendChild(dot);
+        });
+
+        setCarouselIndex(0);
+    }
+
+    function navigateCarousel(direction) {
+        let newIndex = carouselCurrentIndex + direction;
+        if (newIndex < 0) {
+            newIndex = carouselData.length - 1;
+        } else if (newIndex >= carouselData.length) {
+            newIndex = 0;
+        }
+        setCarouselIndex(newIndex);
+    }
+    
+        function loadVideo(video, showLoader = false) {
+        const sources = video.querySelectorAll('source');
+        const slide = video.closest('.scenario-carousel-slide');
+        const loadingOverlay = slide?.querySelector('.video-loading-overlay');
+        let hasLoaded = false;
+        
+        sources.forEach(source => {
+            const dataSrc = source.getAttribute('data-src');
+            if (dataSrc && !source.getAttribute('src')) {
+                source.setAttribute('src', dataSrc);
+                hasLoaded = true;
+            }
+        });
+        
+        if (hasLoaded) {
+            if (showLoader && loadingOverlay) {
+                loadingOverlay.style.display = 'flex';
+            }
+            
+            video.load();
+            
+            video.addEventListener('loadeddata', () => {
+                if (loadingOverlay) {
+                    loadingOverlay.style.display = 'none';
+                }
+            }, { once: true });
+        } else if (loadingOverlay) {
+            loadingOverlay.style.display = 'none';
+        }
+        
+        return hasLoaded;
+    }
+
+    function setCarouselIndex(index) {
+        carouselCurrentIndex = index;
+        const slides = document.querySelectorAll('.scenario-carousel-slide');
+        const dots = document.querySelectorAll('.scenario-dot');
+        const captionContainer = document.getElementById('scenario-carousel-caption-container');
+
+        slides.forEach((slide, i) => {
+            slide.classList.remove('active', 'prev', 'next', 'hidden');
+            const video = slide.querySelector('video');
+            const thumbnail = slide.querySelector('.video-thumbnail');
+            const playOverlay = slide.querySelector('.play-overlay');
+
+            if (i === carouselCurrentIndex) {
+                slide.classList.add('active');
+                
+                // Hide play overlay for active slide
+                if (playOverlay) {
+                    playOverlay.style.opacity = '0';
+                    playOverlay.style.pointerEvents = 'none';
+                }
+                
+                // Load and play the active video immediately
+                const videoLoaded = loadVideo(video, true);
+                if (videoLoaded) {
+                    video.addEventListener('loadeddata', () => {
+                        // Fade out thumbnail and fade in video
+                        if (thumbnail) thumbnail.style.opacity = '0';
+                        video.style.opacity = '1';
+                        video.play().catch(e => console.warn("Autoplay prevented"));
+                    }, { once: true });
+                } else {
+                    // Video already loaded, just show it
+                    if (thumbnail) thumbnail.style.opacity = '0';
+                    video.style.opacity = '1';
+                    video.play().catch(e => console.warn("Autoplay prevented"));
+                }
+                
+                captionContainer.textContent = carouselData[i].prompt;
+                
+                // Preload adjacent videos in background (with delay)
+                setTimeout(() => {
+                    const prevIndex = (i - 1 + carouselData.length) % carouselData.length;
+                    const nextIndex = (i + 1) % carouselData.length;
+                    
+                    const prevSlide = slides[prevIndex];
+                    const nextSlide = slides[nextIndex];
+                    
+                    if (prevSlide) loadVideo(prevSlide.querySelector('video'));
+                    if (nextSlide) loadVideo(nextSlide.querySelector('video'));
+                }, 500);
+                
+            } else {
+                // Show thumbnail for inactive slides
+                if (thumbnail) thumbnail.style.opacity = '1';
+                if (playOverlay) {
+                    playOverlay.style.opacity = '1';
+                    playOverlay.style.pointerEvents = 'auto';
+                }
+                video.style.opacity = '0';
+                video.pause();
+                
+                if (i === (carouselCurrentIndex - 1 + carouselData.length) % carouselData.length) {
+                    slide.classList.add('prev');
+                } else if (i === (carouselCurrentIndex + 1) % carouselData.length) {
+                    slide.classList.add('next');
+                } else {
+                    slide.classList.add('hidden');
+                }
+            }
+        });
+        
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === carouselCurrentIndex);
+        });
+    }
+    
+    function toggleViewType(button, datasetId) {
+        const parent = button.closest('.video-display-module');
+        parent.querySelectorAll('.view-toggle-btn').forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        
+        const viewType = button.getAttribute('data-view');
+        parent.querySelectorAll('.view-content').forEach(content => content.classList.remove('active'));
+        parent.querySelector(`#${datasetId}-${viewType}-view`).classList.add('active');
+    }
+
+    function updateWaymoVideoPlayer(scenePill, methodPill) {
+        if (scenePill) {
+            waymoActiveScenePill = scenePill;
+            document.querySelectorAll("#scene-menu .new-scene-pill").forEach(pill => pill.classList.remove("active"));
+            scenePill.classList.add("active");
+        }
+        if (methodPill) {
+            waymoActiveMethodPill = methodPill;
+            document.querySelectorAll(".new-center-pills .new-method-pill").forEach(pill => pill.classList.remove("active"));
+            methodPill.classList.add("active");
+        }
+
+        const scene = waymoActiveScenePill.getAttribute("data-scene");
+        const method = waymoActiveMethodPill.getAttribute("data-method");
+        const video = document.getElementById("mainVideo");
+        
+        if (video && scene && method) {
+            // Try optimized version first, fallback to original
+            const optimizedWebm = `assets/optimized/single_view/${scene}_${method}_medium.webm`;
+            const optimizedMp4 = `assets/optimized/single_view/${scene}_${method}_medium.mp4`;
+            const originalMp4 = `assets/In-the-wild_RDS-HQ_Single_View/${scene}_${method}.mp4`;
+            
+            // Update video sources
+            video.innerHTML = `
+                <source src="${optimizedWebm}" type="video/webm">
+                <source src="${optimizedMp4}" type="video/mp4">
+                <source src="${originalMp4}" type="video/mp4">
+            `;
+            video.load();
+            video.play().catch(e => console.warn("Autoplay failed"));
+        }
+    }
+
+    function updateWildRdsMultiVideoPlayer(scenePill) {
+        document.querySelectorAll('#wild-rds-multi-scene-menu .new-scene-pill').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene');
+        const video = document.getElementById('wildRdsMultiVideo');
+        
+        // Try optimized version first, fallback to original
+        const optimizedWebm = `assets/optimized/multi_view/${scene}_medium.webm`;
+        const optimizedMp4 = `assets/optimized/multi_view/${scene}_medium.mp4`;
+        const originalMp4 = `assets/In-the-wild_RDS-HQ_Multi_View/${scene}.mp4`;
+        
+        // Update video sources
+        video.innerHTML = `
+            <source src="${optimizedWebm}" type="video/webm">
+            <source src="${optimizedMp4}" type="video/mp4">
+            <source src="${originalMp4}" type="video/mp4">
+        `;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+    
+    function updateNormalWaymoVideoPlayer(scenePill) {
+        document.querySelectorAll('#normal-waymo-scene-menu .new-scene-pill').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene').split('_')[0];
+        const video = document.getElementById('normalWaymoVideo');
+        video.src = `assets/Normal_Waymo_Single_View_composed/${scene}_grid.mp4`;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+
+    function updateNormalWaymoMultiVideoPlayer(scenePill) {
+        document.querySelectorAll('#normal-waymo-multi-scene-menu .new-scene-pill').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene');
+        const video = document.getElementById('normalWaymoMultiVideo');
+        video.src = `assets/Normal_Waymo_Multi_View/${scene}.mp4`;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+    
+    function updateRDSHQVideoPlayer(scenePill) {
+        document.querySelectorAll('#rds-hq-scene-menu .new-scene-pill').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene');
+        const video = document.getElementById('rdsHQVideo');
+        video.src = `assets/Normal_RDS-HQ_Single_View_composed/${scene}_grid.mp4`;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+    
+    function updateRDSHQMultiVideoPlayer(scenePill) {
+        document.querySelectorAll('#rds-hq-multi-scene-menu .new-scene-pill').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene');
+        const video = document.getElementById('rdsHQMultiVideo');
+        video.src = `assets/Normal_RDS-HQ_Multi_View/${scene}.mp4`;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+
+    function updateAnnotationModelVideo(scenePill) {
+        document.querySelectorAll('#annotation-model-scene-menu .new-scene-pill-3d').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene');
+        const video = document.getElementById('annotationModelVideo');
+        
+        // Try optimized version first, fallback to original
+        const optimizedWebm = `assets/optimized/captioned/${scene}_collage_weather_rearranged_captioned_medium.webm`;
+        const optimizedMp4 = `assets/optimized/captioned/${scene}_collage_weather_rearranged_captioned_medium.mp4`;
+        const originalMp4 = `assets/output_captioned_videos/${scene}_collage_weather_rearranged_captioned.mp4`;
+        
+        // Update video sources
+        video.innerHTML = `
+            <source src="${optimizedWebm}" type="video/webm">
+            <source src="${optimizedMp4}" type="video/mp4">
+            <source src="${originalMp4}" type="video/mp4">
+        `;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+
+    function updateLidarHDMapVideo(scenePill) {
+        document.querySelectorAll("#lidar-hdmap-scene-menu .new-scene-pill-3d").forEach(pill => pill.classList.remove("active"));
+        scenePill.classList.add("active");
+        const scene = scenePill.getAttribute("data-scene");
+        const video = document.getElementById("lidarHDMapVideo");
+        
+        // Try optimized version first, fallback to original
+        const optimizedWebm = `assets/optimized/hdmap2lidar/${scene}_medium.webm`;
+        const optimizedMp4 = `assets/optimized/hdmap2lidar/${scene}_medium.mp4`;
+        const originalMp4 = `assets/HDMap2Lidar_demo/${scene}.mp4`;
+        
+        // Update video sources
+        video.innerHTML = `
+            <source src="${optimizedWebm}" type="video/webm">
+            <source src="${optimizedMp4}" type="video/mp4">
+            <source src="${originalMp4}" type="video/mp4">
+        `;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+
+    function updateLidarRGBVideo(scenePill) {
+        document.querySelectorAll("#lidar-rgb-scene-menu .new-scene-pill-3d").forEach(pill => pill.classList.remove("active"));
+        scenePill.classList.add("active");
+        const scene = scenePill.getAttribute("data-scene");
+        const video = document.getElementById("lidarRGBVideo");
+        
+        // Try optimized version first, fallback to original
+        const optimizedWebm = `assets/optimized/rgb2lidar/${scene}_medium.webm`;
+        const optimizedMp4 = `assets/optimized/rgb2lidar/${scene}_medium.mp4`;
+        const originalMp4 = `assets/RGB2Lida_demo/${scene}.mp4`;
+        
+        // Update video sources
+        video.innerHTML = `
+            <source src="${optimizedWebm}" type="video/webm">
+            <source src="${optimizedMp4}" type="video/mp4">
+            <source src="${originalMp4}" type="video/mp4">
+        `;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+
+    function updateDownstreamTasksVideo(scenePill) {
+        document.querySelectorAll('#downstream-tasks-scene-menu .new-scene-pill-3d').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const scene = scenePill.getAttribute('data-scene');
+        const video = document.getElementById('downstreamTasksVideo');
+        video.src = `assets/downstream_tasks/${scene}.mp4`;
+        video.load();
+        video.play().catch(e => console.warn("Autoplay failed"));
+    }
+    
+    function updateLaneDetectionComparison(scenePill) {
+        const container = scenePill.closest('section');
+        container.querySelectorAll('#lane-detection-scene-menu-3d .new-scene-pill-3d').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+        const [dataset, sceneId] = scenePill.getAttribute('data-scene').split('_');
+        
+        const comparisonRow = container.querySelector('h3:first-of-type + .comparison-row');
+        const wrapper = comparisonRow.querySelector('.comparison-wrapper');
+        const gtContainer = comparisonRow.querySelector('.comparison-container:last-child');
+        
+        wrapper.querySelector('.video1').src = `assets/3D_Lane_Detection/lane_detection_${dataset}/${sceneId}_sdg_caption.jpg`;
+        wrapper.querySelector('.video2').src = `assets/3D_Lane_Detection/lane_detection_${dataset}/${sceneId}_baseline_caption.jpg`;
+        gtContainer.querySelector('img').src = `assets/3D_Lane_Detection/lane_detection_${dataset}/${sceneId}_gt_caption.jpg`;
+    }
+    
+    function updateObjectDetectionComparison(scenePill) {
+        const container = scenePill.closest('section');
+        container.querySelectorAll('#object-detection-scene-menu-3d .new-scene-pill-3d').forEach(pill => pill.classList.remove('active'));
+        scenePill.classList.add('active');
+
+        const scene = scenePill.getAttribute('data-scene');
+        const diffValue = scenePill.getAttribute('data-diff');
+        const [dataset, sceneId] = scene.split('_');
+
+        const comparisonRow = container.querySelector('h3:last-of-type + .comparison-row');
+        const wrapper = comparisonRow.querySelector('.comparison-wrapper');
+        const gtContainer = comparisonRow.querySelector('.comparison-container:last-child');
+        
+        wrapper.querySelector('.video1').src = `assets/3D_Object_Detection/object_detection_${dataset}/${sceneId}_pred_sdg.jpg_diff_${diffValue}_sdg_caption.jpg`;
+        wrapper.querySelector('.video2').src = `assets/3D_Object_Detection/object_detection_${dataset}/${sceneId}_pred_base.jpg_diff_${diffValue}_base_caption.jpg`;
+        gtContainer.querySelector('img').src = `assets/3D_Object_Detection/object_detection_${dataset}/${sceneId}_pred_gt.jpg_diff_${diffValue}_gt_caption.jpg`;
+    }
+
+    function initializeComparisonSliders() {
+        document.querySelectorAll('.comparison-wrapper').forEach(wrapper => {
+            const video2 = wrapper.querySelector('.video2');
+            const canvas = wrapper.querySelector('.slider-canvas');
+            if (!video2 || !canvas) return;
+
+            const context = canvas.getContext('2d');
+            let isDown = false;
+            let currentPosition = 0.5;
+
+            const drawSlider = () => {
+                const width = canvas.width;
+                const height = canvas.height;
+                context.clearRect(0, 0, width, height);
+
+                const x = currentPosition * width;
+                
+                context.strokeStyle = "rgba(255, 255, 255, 0.7)";
+                context.lineWidth = 2;
+                context.beginPath();
+                context.moveTo(x, 0);
+                context.lineTo(x, height);
+                context.stroke();
+                
+                context.beginPath();
+                context.arc(x, height / 2, 15, 0, 2 * Math.PI, false);
+                context.fillStyle = 'rgba(255, 255, 255, 0.9)';
+                context.fill();
+
+                context.strokeStyle = 'rgba(0,0,0,0.5)';
+                context.lineWidth = 1.5;
+                context.beginPath();
+                context.moveTo(x - 5, height / 2 - 5);
+                context.lineTo(x + 5, height / 2 + 5);
+                context.moveTo(x + 5, height / 2 - 5);
+                context.lineTo(x - 5, height / 2 + 5);
+                context.stroke();
+            };
+
+            const slide = (xPosition) => {
+                const rect = wrapper.getBoundingClientRect();
+                let position = (xPosition - rect.left) / rect.width;
+                currentPosition = Math.max(0, Math.min(1, position));
+                video2.style.clipPath = `polygon(${currentPosition * 100}% 0, 100% 0, 100% 100%, ${currentPosition * 100}% 100%)`;
+                drawSlider();
+            };
+
+            const resizeHandler = () => {
+                canvas.width = wrapper.offsetWidth;
+                canvas.height = wrapper.offsetHeight;
+                video2.style.clipPath = `polygon(${currentPosition * 100}% 0, 100% 0, 100% 100%, ${currentPosition * 100}% 100%)`;
+                drawSlider();
+            };
+
+            const img = wrapper.querySelector('.video1');
+            if (img.complete) { resizeHandler(); } 
+            else { img.onload = resizeHandler; }
+            
+            window.addEventListener('resize', resizeHandler);
+
+            wrapper.addEventListener('mousedown', () => isDown = true);
+            wrapper.addEventListener('mouseup', () => isDown = false);
+            wrapper.addEventListener('mouseleave', () => isDown = false);
+            wrapper.addEventListener('mousemove', e => { if(isDown) slide(e.pageX); });
+
+            wrapper.addEventListener('touchstart', (e) => { isDown = true; slide(e.touches[0].pageX); });
+            wrapper.addEventListener('touchend', () => isDown = false);
+            wrapper.addEventListener('touchmove', e => { if(isDown) { e.preventDefault(); slide(e.touches[0].pageX); }});
+        });
+    }
+
+</script>
+</body>
+</html>

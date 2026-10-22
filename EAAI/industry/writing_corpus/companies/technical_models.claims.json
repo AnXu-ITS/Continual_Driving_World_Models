@@ -1,0 +1,681 @@
+[
+  {
+    "id": "T001",
+    "entity": "XPENG",
+    "topic": "产品路线与研究模块",
+    "claim_zh": "XPENG 2026-06-03 官方新闻将 X-World 定位为仿真、在线 RL 和合成数据工具，将 X-Foresight 描述为 VLA2.0 内部的未来视觉与动作联合预测模块，将 X-Cache 定位为去噪主干推理加速；新闻中的量产/OTA表述只证明企业公开部署叙事。",
+    "evidence_type": "author_report_official_news",
+    "source_ids": [
+      "materials:D01"
+    ],
+    "source_urls": [
+      "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D01/fulltext.txt:44-60"
+    ],
+    "cl_status": "deployment_claim_not_cl",
+    "limitation": "未提供跨版本遗忘、回归矩阵和多轮更新证据；不能把新闻中的采用率或训练集群效率当作学习性能。",
+    "survey_use": "工业系统分工与数据—模型迭代背景",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T002",
+    "entity": "XPENG X-Foresight",
+    "topic": "预测监督与动作规划耦合",
+    "claim_zh": "作者以 LDM 联合预测即时动作、BEV 和未来相机tokens；1秒chunk保留局部运动线索，跨chunk stride从1秒延展到3秒，扩大视觉预测跨度而维持稠密动作输出；半因果稀疏注意力降低长序列开销。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D02"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D02/fulltext.txt:309-359",
+      "EAAI/industry/materials/D02/fulltext.txt:461-561",
+      "D02 PDF pp5-8"
+    ],
+    "cl_status": "offline_multitask_training",
+    "limitation": "视觉token预测和所谓因果理解主要来自观测预测目标；不等同于干预意义的因果识别。",
+    "survey_use": "模型驱动表征学习与planning-aware world models",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T003",
+    "entity": "XPENG X-Foresight",
+    "topic": "安全相关样本选择",
+    "claim_zh": "Temporal Importance Sampling按近未来、中期和近期历史中的横纵向峰值加速度对chunk打分并进行温度采样，增加显著机动阶段的监督密度。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D02"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D02/fulltext.txt:479-524",
+      "D02 PDF p7"
+    ],
+    "cl_status": "sampling_mechanism_not_retention",
+    "limitation": "高加速度是机动代理指标，可能漏掉静止遮挡、缓慢逼近、语义误判等低加速度危险；这是本文分析推断，原文未做相应遗漏率验证。",
+    "survey_use": "长尾发现机制；建议对比不确定性、TTC、碰撞风险与机动代理",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T004",
+    "entity": "XPENG X-Foresight",
+    "topic": "更新对象与训练推理差异",
+    "claim_zh": "阶段I更新LDM以学习动作/相机/BEV联合目标，阶段II适配renderer，阶段III冻结LDM并仅微调renderer，将条件从真值动作替换为LDM相机tokens；renderer最终不接收动作tokens。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D02",
+      "materials:D05"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4",
+      "https://x-foresight-1.github.io/en/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D02/fulltext.txt:638-648",
+      "EAAI/industry/materials/D02/fulltext.txt:713-768",
+      "D02 PDF pp9-11"
+    ],
+    "cl_status": "staged_adaptation_not_sequential_cl",
+    "limitation": "模块冻结可控制训练干扰，但没有顺序任务流或旧任务保持评测；renderer与LDM的自循环不应当被当成独立环境验证。",
+    "survey_use": "冻结骨干与接口对齐；区分模块适配和持续学习",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T005",
+    "entity": "XPENG X-Foresight",
+    "topic": "量化planning结果",
+    "claim_zh": "同为1024 GPU训练规模的作者内部评估中，完整模型碰撞fail-rate从0.228%降至0.191%（相对下降16.2%，绝对下降0.037个百分点）；横向ADE从0.1675降至0.1567m，CCES总和3.8296降至3.6535。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D02",
+      "materials:D05"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4",
+      "https://x-foresight-1.github.io/en/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D02/fulltext.txt:803-842",
+      "EAAI/industry/materials/D02/fulltext.txt:948-986",
+      "D02 PDF pp12-13"
+    ],
+    "cl_status": "single_model_comparison_no_retention",
+    "limitation": "评估采用single forward step；CCES类别为相对H=1参考行的指标比值均值，总和不是事故率；没有多轮更新或真实道路事故统计。",
+    "survey_use": "说明世界预测监督如何改善当前策略；不可直接与别家碰撞指标排名",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T006",
+    "entity": "XPENG X-Foresight",
+    "topic": "渲染质量和世界模型自验证",
+    "claim_zh": "作者在7相机、4Hz、200k随机测试clips参考下报告renderer的1秒FID/FVD为1.51/11.28，6秒为2.84/29.52；相机latent decoder对应为10.97/135.56与11.82/158.39。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D02"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D02/fulltext.txt:1121-1155",
+      "D02 PDF p16"
+    ],
+    "cl_status": "rollout_stability_not_parameter_retention",
+    "limitation": "低FID/FVD不能单独验证交通规则、稀有危险或counterfactual可信性；p17将基线数误写为减少量，本文只采用Table5原始值。",
+    "survey_use": "区分感知逼真度、动作一致性、风险排序和参数遗忘",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T007",
+    "entity": "XPENG X-World",
+    "topic": "可控多摄生成",
+    "claim_zh": "X-World以历史7摄像头视频和未来速度/曲率/roll/pitch为主要条件，采用WAN2.2 5B衍生的3D causal VAE和DiT；跨视角/时间attention协调观测，动作用adaLN，动态主体/静态道路/文本用分离cross-attention，内外参用加性嵌入。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D03",
+      "materials:D06"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2603.19979v2",
+      "https://x-world-1.github.io/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D03/fulltext.txt:258-320",
+      "EAAI/industry/materials/D03/fulltext.txt:334-379",
+      "D03 PDF pp5-6"
+    ],
+    "cl_status": "world_model_training_infrastructure",
+    "limitation": "分离条件接口提高可编辑性，但几何或因果正确性需要独立定量约束检验；C2V无当前观测，作者自己不将其严格称作状态转移世界模型（pp7）。",
+    "survey_use": "生成仿真器分类、动作条件与场景条件分工",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T008",
+    "entity": "XPENG X-World",
+    "topic": "自回归后训练",
+    "claim_zh": "X-World先训练双向多条件模型，再施加chunk因果mask，以自生成历史作self-forcing并用DMD逼近阶段I teacher分布，执行4步去噪；推理滚动KV cache以FIFO限制内存。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D03"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2603.19979v2"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D03/fulltext.txt:421-530",
+      "D03 PDF pp7-9"
+    ],
+    "cl_status": "offline_distillation_and_online_generation",
+    "limitation": "teacher分布匹配旨在降低生成exposure bias，KV cache保留上下文；都不是跨任务知识保持实验。",
+    "survey_use": "区分exposure bias、rollout drift与catastrophic forgetting",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T009",
+    "entity": "XPENG X-World",
+    "topic": "闭环证据范围",
+    "claim_zh": "报告展示24秒多摄rollout、绕过停放车辆、插入遮挡骑行者后制动等例子，并描述在线RL/海外风格迁移应用；结果部分以可控生成和场景例子为主。",
+    "evidence_type": "author_report_qualitative",
+    "source_ids": [
+      "materials:D03",
+      "materials:D06",
+      "materials:D01"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2603.19979v2",
+      "https://x-world-1.github.io/",
+      "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D03/fulltext.txt:545-602",
+      "EAAI/industry/materials/D03/fulltext.txt:610-681",
+      "D03 PDF pp10-13"
+    ],
+    "cl_status": "enabling_claim_no_longitudinal_retention",
+    "limitation": "未找到明确策略更新前后RL表、跨地区规则迁移成功率或多轮遗忘矩阵。天气/国家外观编辑不能证明当地道路规则理解。",
+    "survey_use": "将可控性列为学习基础设施成熟度，避免把应用描述升级为实测CL",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T010",
+    "entity": "XPENG X-Cache",
+    "topic": "训练无关的推理状态适配",
+    "claim_zh": "X-Cache跨相邻生成chunk缓存同一去噪步/同一block的残差，以稀疏结构采样、全局均值和动作指纹判断重用；双门控为余弦相似度与最大token偏差，EMA调整阈值；KV写入chunk强制完整计算。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D04",
+      "materials:D07"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2604.20289v2",
+      "https://x-cache-1.github.io/en/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D04/fulltext.txt:191-350",
+      "D04 PDF pp4-6"
+    ],
+    "cl_status": "no_weight_update_inference_cache",
+    "limitation": "EMA与残差cache是推理状态更新，不能据此称参数持续学习；动态/静态/文本条件未直接进入全部指纹，依赖级联与anchor传播。",
+    "survey_use": "资源预算与短期记忆安全；缓存误差传播",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T011",
+    "entity": "XPENG X-Cache",
+    "topic": "加速范围",
+    "claim_zh": "作者在单个Zhenwu810E PPU/BF16、7城市+3高速+3掉头片段、每条264帧约22秒条件下报告2.65–2.70倍DiT加速，七摄PSNR约51.37–54.67dB；基线为相同seed/条件/KV状态的完整计算。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D04"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2604.20289v2"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D04/fulltext.txt:363-405",
+      "EAAI/industry/materials/D04/fulltext.txt:519-525",
+      "EAAI/industry/materials/D04/fulltext.txt:921-946",
+      "D04 PDF pp7-8,12"
+    ],
+    "cl_status": "efficiency_not_learning_gain",
+    "limitation": "速度排除VAE/IO/传输；动作由日志逐chunk回放；未覆盖夜间、恶劣天气、持续高速或更长rollout，不能解释为整套实时仿真或安全提升。",
+    "survey_use": "每个有效学习样本的计算成本；受控缓存质量与域移",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T012",
+    "entity": "XPENG X-Cache",
+    "topic": "缓存保护与报告不一致",
+    "claim_zh": "作者单片段消融移除KV保护后PSNR约53.4降至21.5dB，说明持久KV污染会放大生成误差；但方法章节称默认step0全算/阈值0.95，实验默认行却为step0 off/阈值0.97，当前HTML亦保留不一致。",
+    "evidence_type": "observed_report_inconsistency",
+    "source_ids": [
+      "materials:D04"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2604.20289v2"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D04/fulltext.txt:308-350",
+      "EAAI/industry/materials/D04/fulltext.txt:828-891",
+      "D04 PDF pp6,11"
+    ],
+    "cl_status": "persistent_state_integrity_not_cl",
+    "limitation": "可引用机制及Table3具体配置下的结果，不宜把默认实现复现为唯一确定配置；论文称绝对安全保证不等于可证明道路安全。",
+    "survey_use": "报告复现限制；高风险记忆写入应有完整计算保护",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T013",
+    "entity": "Xiaomi WorldRec",
+    "topic": "空间表征机制",
+    "claim_zh": "WorldRec用稀疏3D queries投影采样多尺度图像特征，依可见性/可靠性聚合跨视角与时间信息，经MLP解码位置偏移、颜色、opacity、scale、rotation并以可微Gaussian渲染监督。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D31",
+      "materials:D32"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.18137v5",
+      "https://jointwm.github.io/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D31/fulltext.txt:249-312",
+      "D31 PDF pp5-6"
+    ],
+    "cl_status": "feedforward_representation_learning",
+    "limitation": "稀疏查询避免逐帧Gaussian冗余，但跨时配准、非刚体运动及不可靠新观测仍可能造成冲突；原文未提供持续环境变化下的记忆纠错基准。",
+    "survey_use": "显式空间记忆、几何先验与生成耦合",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T014",
+    "entity": "Xiaomi WorldGen",
+    "topic": "自回归生成机制",
+    "claim_zh": "WorldGen采用双向DiT预训练，再依次以teacher forcing引入因果约束、ODE蒸馏将约50步缩至4步、DMD改用自生成历史降低exposure bias；条件包括ego trajectory、camera参数、layout和文本。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D31",
+      "materials:D32"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.18137v5",
+      "https://jointwm.github.io/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D31/fulltext.txt:313-509",
+      "D31 PDF pp6-9"
+    ],
+    "cl_status": "offline_multistage_training",
+    "limitation": "该训练顺序不是新任务连续到达的CL协议；DMD改善自回归分布失配，但不直接约束旧域规划技能。",
+    "survey_use": "蒸馏的计算目的与持续学习的保持目的区别",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T015",
+    "entity": "Xiaomi JointWM",
+    "topic": "增量场景记忆",
+    "claim_zh": "JointWM通过cross-attention融合新观测tokens与缓存scene tokens来更新/扩展4D Gaussian场景，再将目标位姿下的部分RGB渲染作为WorldGen几何条件；这是场景状态层面的增量记忆。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D31",
+      "materials:D32"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.18137v5",
+      "https://jointwm.github.io/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D31/fulltext.txt:526-558",
+      "EAAI/industry/materials/D31/fulltext.txt:616-632",
+      "D31 PDF pp10-11"
+    ],
+    "cl_status": "incremental_state_not_weight_cl",
+    "limitation": "未证明部署时网络权重持续更新；长期语义保持、回环冲突、新旧几何撤销和生成内容写回可信度均未形成量化CL证据。",
+    "survey_use": "状态适应与参数持续学习分层；记忆溯源和失效机制",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T016",
+    "entity": "Xiaomi WorldRec",
+    "topic": "重建指标",
+    "claim_zh": "作者Table2报告Waymo PSNR/SSIM 28.48/0.861，nuScenes zero-shot 26.54/0.821、fine-tuning 27.50/0.826；DGGT对应27.41/0.846、25.31/0.794、26.63/0.813。约10秒完成10秒clip重建是作者另行报告的效率点。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D31",
+      "materials:D32"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.18137v5",
+      "https://jointwm.github.io/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D31/fulltext.txt:563-649",
+      "D31 PDF p11"
+    ],
+    "cl_status": "cross_dataset_generalization_not_retention",
+    "limitation": "nuScenes fine-tuning后未报告Waymo回测；重建视觉质量不是驾驶闭环指标，速度对照未提供完备硬件/预算匹配。",
+    "survey_use": "跨域泛化证据可用，但需补旧域回测才能论证保持",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T017",
+    "entity": "Xiaomi WorldGen",
+    "topic": "生成质量与吞吐",
+    "claim_zh": "作者nuScenes表报告FID7.04/FVD64.97、81帧；Epona为7.5/82.8、16帧。H20上单视角0.19秒/帧、三视角0.46秒/帧；最长1分钟的10/30Hz视频展示与壁钟吞吐是不同量。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D31",
+      "materials:D32"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.18137v5",
+      "https://jointwm.github.io/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D31/fulltext.txt:675-759",
+      "EAAI/industry/materials/D32/fulltext.txt:111-113",
+      "EAAI/industry/materials/D32/fulltext.txt:174-244",
+      "D31 PDF p15"
+    ],
+    "cl_status": "generation_performance_no_cl",
+    "limitation": "0.19秒/帧仅约5.26fps，不能写实时30fps；不同帧数的FVD比较需统一窗口、样本数及编码器；联合模型稳定性主要为图示而非闭环policy提升表。",
+    "survey_use": "衡量生成器成本及评测可比性",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T018",
+    "entity": "OpenDriveLab World Engine / Huawei ADS collaboration",
+    "topic": "失败发现—仿真—策略更新机制",
+    "claim_zh": "World Engine以当前策略在真实日志上的非反应式3D box/HD-map rollout发现碰撞/出路失败，经3DGS重建为可编辑场景，再以条件扩散行为模型生成多主体轨迹并进行策略RL后训练。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D19"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:175-267",
+      "EAAI/industry/materials/D19/fulltext.txt:430-485",
+      "D19 PDF pp4-5,8-9"
+    ],
+    "cl_status": "failure_driven_single_round_policy_update",
+    "limitation": "OpenDriveLab是研究合作框架，产业验证使用Huawei ADS/AITO M9，不宜归为小鹏或小米量产能力；日志未见过的失败仍无法直接挖掘。",
+    "survey_use": "工业学习闭环的机制型案例",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T019",
+    "entity": "OpenDriveLab World Engine",
+    "topic": "抑制干扰的机制",
+    "claim_zh": "论文RL目标包含相对预训练策略的KL惩罚，经验分布混合真实日志与合成rollout，硬样本挖掘与课程权重集中稀有危险；产业实验混合100万合成clips与500万common clips。",
+    "evidence_type": "author_report_technical_report",
+    "source_ids": [
+      "materials:D19"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:243-266",
+      "EAAI/industry/materials/D19/fulltext.txt:486-534",
+      "EAAI/industry/materials/D19/fulltext.txt:579-586",
+      "EAAI/industry/materials/D19/fulltext.txt:1509-1542",
+      "D19 PDF pp5,9-11,29"
+    ],
+    "cl_status": "retention_mechanisms_with_single_round_evidence",
+    "limitation": "机制意图不等于长期保证；固定reference可能限制必要的新域行为，随轮次更新reference又可能累积漂移，需多轮消融。",
+    "survey_use": "replay/behavior regularization/plasticity-retention权衡",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T020",
+    "entity": "OpenDriveLab World Engine",
+    "topic": "公共基准改善",
+    "claim_zh": "作者在nuPlan/navtest的288个失败倾向场景、4秒闭环窗口中，VADv2基础模型到完整World Engine的rare SR为73.66%→88.89%（+15.23个百分点），PDMS*60.98→70.12，common open-loop PDMS85.64→88.95。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D19",
+      "materials:D20"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1",
+      "https://github.com/OpenDriveLab/WorldEngine"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:555-573",
+      "EAAI/industry/materials/D19/fulltext.txt:594-607",
+      "EAAI/industry/materials/D19/fulltext.txt:737-806",
+      "EAAI/industry/materials/D20/repository_docs/README.md:68-93",
+      "D19 PDF pp10-11,14"
+    ],
+    "cl_status": "positive_single_round_common_case_retention",
+    "limitation": "失败子集与4秒窗口局限外推；common是开环，rare是闭环，不构成统一闭环跨域保持矩阵；未提供长时间多轮统计。",
+    "survey_use": "以双轴收益/保持表报告工业后训练",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T021",
+    "entity": "OpenDriveLab World Engine",
+    "topic": "单一安全指标的误导",
+    "claim_zh": "作者rare synthetic replay消融虽令SR73.66%→87.20%，common PDMS却85.64→82.61、ego progress46.71→32.49；不带BWM的reactive rollouts达到EP56.74，而完整系统EP47.66仍低于该消融。",
+    "evidence_type": "author_report_quantitative",
+    "source_ids": [
+      "materials:D19",
+      "materials:D20"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1",
+      "https://github.com/OpenDriveLab/WorldEngine"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:737-806",
+      "EAAI/industry/materials/D20/repository_docs/README.md:80-88",
+      "D19 PDF p14"
+    ],
+    "cl_status": "observed_single_round_tradeoffs",
+    "limitation": "不同更新策略的收益并非各指标单调；采用表格数字，附近文字存在69.62/69.63等末位差异。",
+    "survey_use": "解释为什么碰撞/SR必须联报进度、舒适、common回归",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T022",
+    "entity": "OpenDriveLab World Engine",
+    "topic": "多轮持续学习直接缺口",
+    "claim_zh": "作者明确说明当前主要验证单轮post-training；在58.3M模型上，多轮后训练倾向于使policy不稳定。作者将容量不足和已有行为干扰作为可能解释，并将更强正则或更大模型列为开放问题。",
+    "evidence_type": "author_report_negative_result",
+    "source_ids": [
+      "materials:D19"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:891-894",
+      "EAAI/industry/materials/D19/fulltext.txt:938-947",
+      "D19 PDF pp16,18"
+    ],
+    "cl_status": "multi_round_instability_reported",
+    "limitation": "不是标准遗忘分数，未量化各轮各域退化；不能据此认定所有规模均不稳定，也不能将容量解释视为已证实因果。",
+    "survey_use": "持续学习章节核心反例：单轮改进不推出稳定反复自改进",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T023",
+    "entity": "OpenDriveLab World Engine / Huawei ADS",
+    "topic": "产业闭环与道路证据",
+    "claim_zh": "作者报告约60小时/3000公里等价硬件在环仿真：643个rare cut-in测试碰撞降45.5%，1206个rare interaction中行人/骑行者碰撞降15.8%；上海约200公里三次路测post-trained模型零接管，baseline出现一次安全关键干预。",
+    "evidence_type": "author_report_industrial_evaluation",
+    "source_ids": [
+      "materials:D19"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:579-593",
+      "EAAI/industry/materials/D19/fulltext.txt:704-732",
+      "EAAI/industry/materials/D19/fulltext.txt:878-889",
+      "D19 PDF pp11,13,16"
+    ],
+    "cl_status": "short_deployment_validation_not_lifetime_cl",
+    "limitation": "3000公里是仿真等价量，不是路测；200公里小样本且非完全可重现交互，路线级训练去重未穷尽；不等于量产车队安全率或L4证明。",
+    "survey_use": "对比学术闭环、工业HIL和真实道路三种证据层",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T024",
+    "entity": "OpenDriveLab World Engine",
+    "topic": "数据效率论断",
+    "claim_zh": "作者50k-scene基础模型经后训练超过约103k预训练数据基线；所谓相当于约10倍真实数据来自已观测12k–103k规模趋势的外推。",
+    "evidence_type": "author_report_with_extrapolation",
+    "source_ids": [
+      "materials:D19"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2606.19836v1"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D19/fulltext.txt:608-621",
+      "D19 PDF p11"
+    ],
+    "cl_status": "data_efficiency_not_continual_guarantee",
+    "limitation": "未直接训练10倍数据基线；后训练另有仿真、重建、RL计算预算，不能将10倍换算为已实测总成本节约。",
+    "survey_use": "区分实测数据扩展、趋势外推与成本分析",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T025",
+    "entity": "OpenDriveLab WorldEngine repository",
+    "topic": "参数高效更新的实现披露",
+    "claim_zh": "冻结D20配置文档描述RLFT冻结image backbone/neck/BN/BEV encoder，在planning transformer decoder使用rank16 LoRA，保留IL loss并启用reward shaping和importance sampling；hard_case_no_imi会将失败样本IL项置零。",
+    "evidence_type": "observed_repository_documentation",
+    "source_ids": [
+      "materials:D20"
+    ],
+    "source_urls": [
+      "https://github.com/OpenDriveLab/WorldEngine"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D20/repository_docs/docs/config_guide.md:95-146",
+      "EAAI/industry/materials/D20/repository_docs/docs/config_guide.md:173-181"
+    ],
+    "cl_status": "parameter_efficient_update_support",
+    "limitation": "文档明确PG/entropy权重尚非完全稳定；本文未执行代码、未逐权重核查工业部署实现，不能将公开LoRA配置认作全部论文实验唯一实现。",
+    "survey_use": "更新对象可审计化；新风险学习与人类先验保持的显式接口",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T026",
+    "entity": "OpenDriveLab WorldEngine repository",
+    "topic": "可复现范围和版本冲突",
+    "claim_zh": "D20固定commit为3eded7e8ac64e5bed817860765089b5914ab698f；README称2026-09-15发布stable checkpoints，installation仍将BWM标为coming soon，测试R模式明确为IDM而NR为日志回放。",
+    "evidence_type": "observed_repository_documentation",
+    "source_ids": [
+      "materials:D20"
+    ],
+    "source_urls": [
+      "https://github.com/OpenDriveLab/WorldEngine"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D20/record.json:pinned_commit",
+      "EAAI/industry/materials/D20/repository_docs/README.md:57-60",
+      "EAAI/industry/materials/D20/repository_docs/docs/installation.md:35-41",
+      "EAAI/industry/materials/D20/repository_docs/docs/simengine_usage.md:138-145"
+    ],
+    "cl_status": "reproducibility_support_not_executed",
+    "limitation": "不能将IDM reactive evaluation写成BWM控制全部测试交通；公开资源存在不代表完整论文流程已独立复现。",
+    "survey_use": "开源可用性和复现覆盖；区分训练增强行为模型与测试交通策略",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T027",
+    "entity": "OpenDriveLab WorldEngine repository",
+    "topic": "仓库新增planner结果",
+    "claim_zh": "当前README补充HydraMDP结果：common PDMS93.86→93.89，rare SR75.15→81.63，PDMS*68.69→74.49；该结果应单列为仓库作者报告。",
+    "evidence_type": "observed_repository_quantitative",
+    "source_ids": [
+      "materials:D20"
+    ],
+    "source_urls": [
+      "https://github.com/OpenDriveLab/WorldEngine"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D20/repository_docs/README.md:95-108"
+    ],
+    "cl_status": "cross_planner_single_round_support",
+    "limitation": "README指称paper Table S1，但冻结D19 PDF Table S1为奖励gate（p29）；版本/表号归因存在不一致，不混入主论文Table1。",
+    "survey_use": "作为跨planner扩展线索，明确来源和冻结版本",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T028",
+    "entity": "Cross-system synthesis",
+    "topic": "survey分类主张",
+    "claim_zh": "应把持续改进分解为场景状态更新、世界模型权重更新、驾驶policy更新和发布版本治理四层；X-Cache的缓存、JointWM的场景融合、X-Foresight的课程训练、World Engine的单轮RL分别落在不同层。",
+    "evidence_type": "survey_inference",
+    "source_ids": [
+      "materials:D02",
+      "materials:D03",
+      "materials:D04",
+      "materials:D19",
+      "materials:D20",
+      "materials:D31"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4",
+      "https://arxiv.org/abs/2603.19979v2",
+      "https://arxiv.org/abs/2604.20289v2",
+      "https://arxiv.org/abs/2606.19836v1",
+      "https://github.com/OpenDriveLab/WorldEngine",
+      "https://arxiv.org/abs/2605.18137v5"
+    ],
+    "local_locators": [
+      "D02 PDF pp10-13",
+      "D03 PDF pp8-9",
+      "D04 PDF pp4-7",
+      "D19 PDF pp16,18",
+      "D31 PDF pp10-11"
+    ],
+    "cl_status": "taxonomy_proposed",
+    "limitation": "这是对已查资料的分析分类，并非各企业自行采用的统一CL定义。",
+    "survey_use": "建立survey贯穿全文的更新对象和证据等级框架",
+    "accessed_date": "2026-10-16"
+  },
+  {
+    "id": "T029",
+    "entity": "Cross-system synthesis",
+    "topic": "持续学习验证建议",
+    "claim_zh": "建议按时间切分地区/天气/道路结构的新域顺序，固定历史回归集并逐轮联报新域收益、旧域最差退化、rare碰撞、progress、世界模型校准和每次安全改进计算成本；需交叉替换simulator与policy排除共同偏差。",
+    "evidence_type": "survey_recommendation",
+    "source_ids": [
+      "materials:D02",
+      "materials:D04",
+      "materials:D19",
+      "materials:D31"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2605.24892v4",
+      "https://arxiv.org/abs/2604.20289v2",
+      "https://arxiv.org/abs/2606.19836v1",
+      "https://arxiv.org/abs/2605.18137v5"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D02/fulltext.txt:1121-1155",
+      "EAAI/industry/materials/D04/fulltext.txt:921-946",
+      "EAAI/industry/materials/D19/fulltext.txt:849-894",
+      "EAAI/industry/materials/D19/fulltext.txt:938-947",
+      "EAAI/industry/materials/D31/fulltext.txt:526-558"
+    ],
+    "cl_status": "evaluation_protocol_recommended",
+    "limitation": "属于survey提出的研究议程，本次未实施，不得表述为企业已完成。",
+    "survey_use": "研究缺口与可执行评测设计",
+    "accessed_date": "2026-10-16"
+  }
+]

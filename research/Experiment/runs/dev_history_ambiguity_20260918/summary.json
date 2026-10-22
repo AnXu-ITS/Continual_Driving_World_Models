@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "matched_origin_pairs": 694,
+  "identical_history_pairs": 160,
+  "identical_history_with_future_gap_difference_ge_025m": 128,
+  "max_future_gap_difference_for_identical_history_m": 2.2132914665600083,
+  "note": "Overlapping origins are dependent examples, not independent sample size or a general Bayes bound"
+}

@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-14T11:28:53.751Z",
+  "request": {
+    "topic": "",
+    "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "dois": [],
+    "pdf_url": "https://arxiv.org/pdf/2605.18137",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 4.3
+  },
+  "results": [
+    {
+      "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D31\\PDFs\\Xiaomi_Auto_World_Model_A_Joint_World_Model_Integrating_Reconstruction_and_Generation_for_Autonomous_Driving.pdf",
+      "bytes": 25735626,
+      "sha256": "490f8ff295c4f478071c4b884e5a9e3db12a5d2b47f7bfa3d877248a9362de3c",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2605.18137",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

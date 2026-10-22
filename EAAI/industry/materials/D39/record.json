@@ -1,0 +1,38 @@
+{
+  "id": "D39",
+  "company": "NVIDIA",
+  "title": "GitHub - nv-tlabs/Cosmos-Drive-Dreams: Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models · GitHub",
+  "url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+  "kind": "repository",
+  "download_url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D39/source.html",
+      "sha256": "0e3dc685a3ebe0c79cbffc06ded8dd9db6d01252535975e0101c0633ad7e3b29",
+      "bytes": 368791,
+      "text_path": "EAAI/industry/materials/D39/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D39/reader.html",
+      "page_title": "GitHub - nv-tlabs/Cosmos-Drive-Dreams: Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models · GitHub",
+      "text_characters": 12632,
+      "final_url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D39/source_915f79f2e34b.zip",
+      "sha256": "30ca4d6272e33c39aa91ac8b41eda80f43013fe16c04aedcecdea73007eb3e27",
+      "bytes": 20964515,
+      "source_url": "https://api.github.com/repos/nv-tlabs/Cosmos-Drive-Dreams/zipball/915f79f2e34b5420c654ca9851e466c823409459",
+      "role": "public_code_and_documentation",
+      "commit": "915f79f2e34b5420c654ca9851e466c823409459",
+      "members": 646,
+      "crc": "PASS"
+    }
+  ],
+  "si_status": "main_appendix_and_public_code_docs_archived",
+  "pinned_commit": "915f79f2e34b5420c654ca9851e466c823409459",
+  "code_executed": false
+}

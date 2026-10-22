@@ -1,0 +1,44 @@
+# E5 obtained artifacts - AdaJEPA / temporal-straightening
+# generated : 2026-10-07T15:05:50+08:00
+# source    : Google Drive, via host VPN proxy (see env-profile/BLOCKERS.md B1)
+#
+# Columns: sha256  bytes  path
+
+ba9e7495f319a2d95f20a6081a9407aa0aedade3815bb2a70a07741a39896b9b      13337163  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states.zip
+5b7435a19655b8cac0f4aa05e976269f02a2bc2fa438a080317b86e4b7ebb5ec       6401180  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/actions.pth
+f144b5cfbeb55f82bf0bae0d63e5cb6dcc3040f2bf640682eae06ab2dd41e4a1           996  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/metadata.pth
+3be33d223f073589202b93676d786aabb07df673b75b8f7568b413891e23ebff         33200  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/seq_lengths.pth
+7461f25ec7a3943b1db49bdf3d23acee87251f43bc99d2941df2882103e6177d      12801111  /opt/e5/data/adajepa/adajepa_mediummaze/point_maze_medium_states/states.pth
+950008c61d6725611b0f05ef523ae9f5cb854ca97706f13cfde4199ac779fe2b     411759035  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift.zip
+628ec6daeddfda8c9c41fdadc023a56fb70d46df1520b52b1ee03b493e2c58b4           276  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift/__MACOSX/diversemaze_layout_shift/._hydra.yaml
+ea178401f573406e91f9df49836c85e9d51726a51756217918c4dcd62ec4e562     458126772  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift/diversemaze_layout_shift/checkpoints/model_latest.pth
+3b8164c1a12d9f9b4837e46de4b163ee4bd6b43ec6da563c0450cdeb44f6ab97          2101  /opt/e5/data/adajepa/adajepa_release/checkpoints/diversemaze_layout_shift/diversemaze_layout_shift/hydra.yaml
+aabeed20d4aa52e0d4b5ce91bfa0ce1f2660e2f703b885ac9389ca21623189d2     403112822  /opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift.zip
+df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528     458127735  /opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift/mediummaze_dynamics_shift/checkpoints/model_latest.pth
+407b2a356fcff07e2888a8f0ba6328fe25c7882ac0065e81d9e29bac31d49c46          2094  /opt/e5/data/adajepa/adajepa_release/checkpoints/mediummaze_dynamics_shift/mediummaze_dynamics_shift/hydra.yaml
+d7dc41750e81dccfb759d40a074bf5a4555a2f95e453ef8a03705eb6799c1f62     382577198  /opt/e5/data/adajepa/adajepa_release/checkpoints/pushobj_shape_shift.zip
+6a0a75a94eefa4ca1e261cd1010c2c886e1465ce77035ec8a802eb75db3ead95     418103400  /opt/e5/data/adajepa/adajepa_release/checkpoints/pushobj_shape_shift/pushobj_shape_shift/checkpoints/model_latest.pth
+f78036e5186f236c37000f52e4532183807bd275ad5e4db1f8a2df7890e90fdd          2084  /opt/e5/data/adajepa/adajepa_release/checkpoints/pushobj_shape_shift/pushobj_shape_shift/hydra.yaml
+d43cedce1729f0c36a5681dab2a06354db68d754e27d3cdc97bb7d45fca9f899     310210277  /opt/e5/data/adajepa/adajepa_release/checkpoints/pusht_visual_shift.zip
+9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32     336945193  /opt/e5/data/adajepa/adajepa_release/checkpoints/pusht_visual_shift/pusht_visual_shift/checkpoints/model_latest.pth
+453b201d220e362fcf5df85b116b0f369419b65fec49951f9678a6856db5053a          2085  /opt/e5/data/adajepa/adajepa_release/checkpoints/pusht_visual_shift/pusht_visual_shift/hydra.yaml
+e2d9fdcdf819d8d655ef623bfb48ed2988dfbfc13fe41910688eb92da885c120        557861  /opt/e5/data/adajepa/adajepa_release/data/diverse_maze.zip
+92c81379bae925726cc8300bcd1da8db62777e39e6b006fc736622d59877f756       4147919  /opt/e5/data/adajepa/adajepa_release/data/pushobj_eval.zip
+47091aee0931528cb377e33f09fa64257c420b04ce4d7d2ba9e35a018cd7d069     265389728  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+9743cc0d26e9c6912602c88ee7a0406162b14bd4292a2d11042a786136c634d3          2642  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+08a2ebdfd24a52f3d9977bd24bd1b3d3c80a0bfdbe29d54bf869a77dfde61423     146948067  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+e0c42dba8acbe751ba49025390abfe22c57a17e51337d25ce6d7775c8dfc9313          2231  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+515d2bf087adf1ac5a4d290df5be271b676f864dee536a8e8eb34b17c5d16114     554311694  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-1_projglobal_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+2a88fe56b9eb3138642b8b703788b3ff1788002722971b191032ed8a55ce2623          2728  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-1_projglobal_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+990edee2e6aa21c87f35a91c464a9e4fbdb097c63b9b75b7df3aa5da05d6d8eb     458130563  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-2_resnet_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+9f6694bd708d4d0937993d6fa423755aaf5addd3e9e171ac600645629925ae2f          2170  /opt/e5/data/adajepa/temporal_straightening_ckpts/medium_cos1e-2_resnet_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+171a1a3d9117e7b5eb5d932f01917fe6cd12a933047c39909051ce6234871b0a     265389728  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+b6b5214381947ccd8cab2ea82bc56749af89030633986d0392c04440e22d08d9          2604  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+30b34eb854cead76287cb3796db22f9d61f725a658527003d65b3b9124634eaa     146948067  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+307b43a7bb72ffef7e2e604fd0d5b73b78cf33ed723990fc612738c48d690d05          2193  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_aggmlpcos1e-1_resnetplus_dim8_hw14_sgTrue_lr1e-5/hydra.yaml
+b5a7f6927a35929ac661018a1b557c2f3390717dc19bc355291b44eca5b7d4f9     418105973  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_gem_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+39694500f347826fe3a190546dc9c9f93b785ff32f4dc249d95cc3f3a0e3c003          2148  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_gem_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+5f5c178ea27f4a1a8088cf9dfb25516bbcb8b46b8bbd95e7c536655be25b8455     554311694  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_projglobal_dim384_hw1_sgTrue_lr1e-6/checkpoints/model_latest.pth
+5bd58796f439c54f2207551dbaeb9c178e71873bfa12fd664ffd603f611e1f9f          2690  /opt/e5/data/adajepa/temporal_straightening_ckpts/pusht_cos1e-2_projglobal_dim384_hw1_sgTrue_lr1e-6/hydra.yaml
+f99ee570f82146ef753e13d737131becf75fd347bf485c1d3c94ce7478f2aa0f     265389728  /opt/e5/data/adajepa/temporal_straightening_ckpts/umaze_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/checkpoints/model_latest.pth
+2634e2888d3d81553e45fa614dc8535844e996a43d75d6f1f8b8423efe8dd89b          2626  /opt/e5/data/adajepa/temporal_straightening_ckpts/umaze_aggmlpcos1e-1_projchannel_dim8_hw14_sgTrue_lr1e-5/hydra.yaml

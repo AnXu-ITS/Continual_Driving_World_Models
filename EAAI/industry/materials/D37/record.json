@@ -1,0 +1,25 @@
+{
+  "id": "D37",
+  "company": "Huawei",
+  "title": "Huawei 2025 Annual Report",
+  "url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+  "kind": "annual_report",
+  "download_url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "open_access_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D37/PDFs/Huawei_2025_Annual_Report.pdf",
+      "sha256": "d2cbf8d87fd39043b87df2df85eed2010b887b2ddba2cb1ff49548330ccb4d49",
+      "bytes": 36313184,
+      "pages": 189,
+      "text_path": "EAAI/industry/materials/D37/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": false
+    }
+  ],
+  "si_status": "separate_si_not_found_on_inspected_page"
+}

@@ -1,0 +1,204 @@
+{
+  "date": "2026-10-14",
+  "scope": "local supplied records and static source audit; no training or remote access",
+  "probe_rows": 3000,
+  "unique_curve_count": 600,
+  "seeds": [
+    81001,
+    81002,
+    81003,
+    81004,
+    81005
+  ],
+  "observed_ages": [
+    4,
+    8,
+    12,
+    20
+  ],
+  "duplicate_keys": [],
+  "nonfinite_or_negative_errors": 0,
+  "incomplete_update_grids": [],
+  "expected_rows_full_age_grid": 3750,
+  "missing_rows": 750,
+  "missing_ages": [
+    0
+  ],
+  "unexpected_keys": [],
+  "executed_20_minus_4": {
+    "per_seed": {
+      "81001": 0.018794376964064385,
+      "81002": -0.09837090513359653,
+      "81003": 0.011158566476636211,
+      "81004": 0.03247004982313362,
+      "81005": -0.07182204347170851
+    },
+    "mean": -0.021553991068294164,
+    "bootstrap_95": [
+      -0.06962807638168675,
+      0.022737484010206442
+    ],
+    "n_seeds": 5
+  },
+  "original_backup_rows": 400,
+  "staging_rows": 2600,
+  "untraced_final_rows": 0,
+  "backup_staging_field_conflicts": [],
+  "fixture_only_rows": 200,
+  "fixture_only_exact_matches_in_final": [],
+  "missing_provenance_fields": {
+    "adapt_data_hash": 3000,
+    "eval_data_hash": 3000,
+    "optimizer_origin": 3000,
+    "main_state_hash_before": 3000,
+    "main_state_hash_after": 3000
+  },
+  "probe_vs_unit_state_hash_mismatch_rows": 200,
+  "probe_vs_unit_state_hash_mismatch_note": "String comparison only. A different hash construction must be evidenced; mismatch alone is not proof of altered weights.",
+  "formal_manifests": {
+    "historical_eval.jsonl": {
+      "rows": 22,
+      "scales": {
+        "DEVELOPMENT_ONLY": 22
+      }
+    },
+    "probe_adapt.jsonl": {
+      "rows": 2,
+      "scales": {
+        "DEVELOPMENT_ONLY": 2
+      }
+    },
+    "probe_eval.jsonl": {
+      "rows": 1,
+      "scales": {
+        "DEVELOPMENT_ONLY": 1
+      }
+    },
+    "train.jsonl": {
+      "rows": 820,
+      "scales": {
+        "DEVELOPMENT_ONLY": 820
+      }
+    }
+  },
+  "checkpoint_index_entries": 60,
+  "checkpoint_bytes": 17046903612,
+  "checkpoint_payload_local_matches": 0,
+  "checkpoint_age0_index_entries": 0,
+  "unit_checkpoint_age_sets": [
+    [
+      4,
+      8,
+      12,
+      20
+    ]
+  ],
+  "checkpoint_timing_checked": 60,
+  "checkpoint_timing_wrong": 60,
+  "checkpoint_timing_examples": [
+    {
+      "unit": "A20_81001",
+      "age_label": 4,
+      "expected_block_end_updates": 2000,
+      "logged_updates": 1525,
+      "shortfall": 475,
+      "inferred_main_transitions": 61000
+    },
+    {
+      "unit": "A20_81001",
+      "age_label": 8,
+      "expected_block_end_updates": 4000,
+      "logged_updates": 3525,
+      "shortfall": 475,
+      "inferred_main_transitions": 141000
+    },
+    {
+      "unit": "A20_81001",
+      "age_label": 12,
+      "expected_block_end_updates": 6000,
+      "logged_updates": 5525,
+      "shortfall": 475,
+      "inferred_main_transitions": 221000
+    },
+    {
+      "unit": "A20_81001",
+      "age_label": 20,
+      "expected_block_end_updates": 10000,
+      "logged_updates": 9525,
+      "shortfall": 475,
+      "inferred_main_transitions": 381000
+    }
+  ],
+  "frozen_analysis_probe_ages": [
+    0,
+    2
+  ],
+  "frozen_source_includes_formal_driver": false,
+  "history_rows": 300,
+  "behavior_rows": 300,
+  "age20_primary_ACD_success": {
+    "Frozen": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Sequential": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Reservoir": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "DualMemoryInspired": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ReservoirCBPInspired": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "data_contamination_proven": false,
+  "formal_acceptance": "NOT_ACCEPTED",
+  "reason": "Checkpoints are saved after the first packet of the labelled block, not its end; missing baseline, conflicting protocol grids, incomplete formal-data provenance and missing local checkpoints. Descriptive comparisons of the delivered states can be reproduced but are not the planned age endpoints."
+}

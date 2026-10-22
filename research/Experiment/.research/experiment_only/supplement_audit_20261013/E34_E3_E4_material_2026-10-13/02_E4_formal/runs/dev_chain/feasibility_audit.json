@@ -1,0 +1,259 @@
+{
+  "task": "feasibility_audit",
+  "phase": "development",
+  "writing_authorized": false,
+  "not_a_result": true,
+  "citation_warning": "DEVELOPMENT artifact. It exists to expose resource risk and to verify recoverability and accounting. It must never be reported as an E4 result.",
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4"
+  },
+  "created_unix": 1789907261.410322,
+  "backends": [
+    "sumo"
+  ],
+  "mechanisms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "control_program": {
+    "target_gap_m": 8.0,
+    "gain_gap": 0.3,
+    "dv_up": 2.5,
+    "dv_down": 3.5,
+    "gain_v": 0.8,
+    "accel_up": 1.5,
+    "accel_down": 4.5,
+    "approach_min_speed": 8.0,
+    "approach_max_speed": 22.0,
+    "max_steps": 220
+  },
+  "program_is_mechanism_blind": true,
+  "safety_contract": {
+    "lane_change_mode": 256,
+    "lane_change_mode_meaning": "SUMO default with the collision-avoidance bit set",
+    "ego_longitudinal": "setSpeed(clip(v + clip(a_req, -4.5, +2.6)*dt, 0, vmax))",
+    "unified": true,
+    "note": "The safety layer is identical for every mechanism. Feasibility is never manufactured by relaxing it; if a mechanism were infeasible inside the main initial-state support the shared scenario definition would have to be fixed first."
+  },
+  "per_backend": {
+    "sumo": {
+      "per_regime": {
+        "A": {
+          "n_steps": 52,
+          "merge_reached": true,
+          "merge_step": 51,
+          "collisions": 0,
+          "tailgates": 0,
+          "timeouts": 0,
+          "abnormal_removals": 0,
+          "termination_reason": "merged",
+          "command_out_of_range_steps": 0,
+          "safety_override_steps": 2,
+          "safety_override_fraction": 0.038461538461538464,
+          "max_abs_residual_mps2": 5.57867307436358,
+          "mean_abs_residual_mps2": 0.19608005721561883,
+          "min_gap_trail_m": -23.44277255255693,
+          "final_gap_trail_m": 16.683500251433713,
+          "final_gap_lead_m": 13.554872815028318,
+          "min_gap_lead_m": 13.554872815028318,
+          "steps_below_7m_gap": 4,
+          "env_audit": {
+            "steps": 52,
+            "plan_requests": 52,
+            "executed_as_planned": 50,
+            "commands_constrained": 2,
+            "commands_rejected": 0,
+            "collisions": 0,
+            "tailgates": 0,
+            "abnormal_removals": 0,
+            "timeouts": 0,
+            "merged": 1,
+            "override_rate": 0.038461538461538436,
+            "mean_abs_accel_residual": 0.19608005721561883,
+            "max_abs_accel_residual": 5.57867307436358
+          },
+          "init_condition": {
+            "initial_gap": 18.0,
+            "relative_speed": -2.0,
+            "main_speed": 14.0,
+            "seed": 81101
+          },
+          "trace": "omitted"
+        },
+        "B": {
+          "n_steps": 150,
+          "merge_reached": false,
+          "merge_step": null,
+          "collisions": 0,
+          "tailgates": 0,
+          "timeouts": 1,
+          "abnormal_removals": 0,
+          "termination_reason": "timeout",
+          "command_out_of_range_steps": 0,
+          "safety_override_steps": 0,
+          "safety_override_fraction": 0.0,
+          "max_abs_residual_mps2": 8.881784197001252e-15,
+          "mean_abs_residual_mps2": 3.2678464245936935e-15,
+          "min_gap_trail_m": -23.44277255255693,
+          "final_gap_trail_m": -8.360340257686403,
+          "final_gap_lead_m": 36.36027274140599,
+          "min_gap_lead_m": -14.331439103346383,
+          "steps_below_7m_gap": 13,
+          "env_audit": {
+            "steps": 150,
+            "plan_requests": 150,
+            "executed_as_planned": 150,
+            "commands_constrained": 0,
+            "commands_rejected": 0,
+            "collisions": 0,
+            "tailgates": 0,
+            "abnormal_removals": 0,
+            "timeouts": 1,
+            "merged": 0,
+            "override_rate": 0.0,
+            "mean_abs_accel_residual": 3.2678464245936935e-15,
+            "max_abs_accel_residual": 8.881784197001252e-15
+          },
+          "init_condition": {
+            "initial_gap": 18.0,
+            "relative_speed": -2.0,
+            "main_speed": 14.0,
+            "seed": 81101
+          },
+          "trace": "omitted"
+        },
+        "C": {
+          "n_steps": 53,
+          "merge_reached": true,
+          "merge_step": 52,
+          "collisions": 0,
+          "tailgates": 0,
+          "timeouts": 0,
+          "abnormal_removals": 0,
+          "termination_reason": "merged",
+          "command_out_of_range_steps": 0,
+          "safety_override_steps": 2,
+          "safety_override_fraction": 0.03773584905660377,
+          "max_abs_residual_mps2": 5.571538286387626,
+          "mean_abs_residual_mps2": 0.19233775435625883,
+          "min_gap_trail_m": -23.44277255255693,
+          "final_gap_trail_m": 17.43760228197567,
+          "final_gap_lead_m": 12.59795876803571,
+          "min_gap_lead_m": 12.59795876803571,
+          "steps_below_7m_gap": 5,
+          "env_audit": {
+            "steps": 53,
+            "plan_requests": 53,
+            "executed_as_planned": 51,
+            "commands_constrained": 2,
+            "commands_rejected": 0,
+            "collisions": 0,
+            "tailgates": 0,
+            "abnormal_removals": 0,
+            "timeouts": 0,
+            "merged": 1,
+            "override_rate": 0.037735849056603765,
+            "mean_abs_accel_residual": 0.19233775435625883,
+            "max_abs_accel_residual": 5.571538286387626
+          },
+          "init_condition": {
+            "initial_gap": 18.0,
+            "relative_speed": -2.0,
+            "main_speed": 14.0,
+            "seed": 81101
+          },
+          "trace": "omitted"
+        },
+        "D": {
+          "n_steps": 50,
+          "merge_reached": true,
+          "merge_step": 49,
+          "collisions": 0,
+          "tailgates": 0,
+          "timeouts": 0,
+          "abnormal_removals": 0,
+          "termination_reason": "merged",
+          "command_out_of_range_steps": 0,
+          "safety_override_steps": 2,
+          "safety_override_fraction": 0.04,
+          "max_abs_residual_mps2": 5.845764008211494,
+          "mean_abs_residual_mps2": 0.21515529919352555,
+          "min_gap_trail_m": -19.79569888390762,
+          "final_gap_trail_m": 16.617780987193953,
+          "final_gap_lead_m": 19.63525585605248,
+          "min_gap_lead_m": 19.63525585605248,
+          "steps_below_7m_gap": 5,
+          "env_audit": {
+            "steps": 50,
+            "plan_requests": 50,
+            "executed_as_planned": 48,
+            "commands_constrained": 2,
+            "commands_rejected": 0,
+            "collisions": 0,
+            "tailgates": 0,
+            "abnormal_removals": 0,
+            "timeouts": 0,
+            "merged": 1,
+            "override_rate": 0.040000000000000036,
+            "mean_abs_accel_residual": 0.21515529919352555,
+            "max_abs_accel_residual": 5.845764008211494
+          },
+          "init_condition": {
+            "initial_gap": 18.0,
+            "relative_speed": -2.0,
+            "main_speed": 14.0,
+            "seed": 81101
+          },
+          "trace": "omitted"
+        }
+      },
+      "execution_constraint_note": "A step whose realised acceleration differs from the clipped request is a SAFETY-LAYER EXECUTION CONSTRAINT (SUMO lane-change collision avoidance while merging into a lane whose lead gap is closing), not model forgetting and not a plasticity effect."
+    }
+  },
+  "rejected_first_attempt": {
+    "approach": "fixed open-loop action program, identical for all mechanisms",
+    "observed": "the ego was driven into a ~2 m trailing gap under A/B/C and terminated as tailgate before merging; D reached merge only through a different acceleration profile",
+    "why_rejected": "that measures the program, not the mechanism. Reporting it would have produced the false finding that A/B/C are infeasible and would have invited relaxing the shared safety contract, which is forbidden. The closed-loop controller replaces it and is still mechanism-blind and identical across mechanisms."
+  },
+  "cross_mechanism": {
+    "min_gap_trail_m": {
+      "A": -23.44277255255693,
+      "B": -23.44277255255693,
+      "C": -23.44277255255693,
+      "D": -19.79569888390762
+    },
+    "distinct_min_gaps": 2,
+    "merge_or_timeout_every_mechanism": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true
+    },
+    "collisions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "safety_override_steps": {
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "D": 2
+    },
+    "steps_below_7m_gap": {
+      "A": 4,
+      "B": 13,
+      "C": 5,
+      "D": 5
+    },
+    "identical_execution_constraints": true
+  },
+  "verdict": "PASS",
+  "wall_seconds": 3.12
+}

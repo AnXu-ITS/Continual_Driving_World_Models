@@ -1,0 +1,20 @@
+[
+  {
+    "source": "research/Experiment/E34_writing_package_2026-10-12.zip",
+    "bytes": 2610416,
+    "sha256": "88d68c8b151c80e6f5400e734c22a985772d65a49640fea2e258dbc22f20a078",
+    "availability": "local_only"
+  },
+  {
+    "source": "research/Experiment/E5_Continual_WM_Research_Paper_Package.zip",
+    "bytes": 46794020,
+    "sha256": "76db2f3c5e5c5a2e7e7cedbf1d3068b1df78ddeff9ba41a64a45d9fb920f7164",
+    "availability": "local_only"
+  },
+  {
+    "source": "research/Experiment/E5_Supplement_Audit_Response.zip",
+    "bytes": 51707,
+    "sha256": "36dc31aa0c4eda5a9515f7e5fbfdb117dbb3814bcfbcbbc063fd3b3d266f35e6",
+    "availability": "local_only"
+  }
+]

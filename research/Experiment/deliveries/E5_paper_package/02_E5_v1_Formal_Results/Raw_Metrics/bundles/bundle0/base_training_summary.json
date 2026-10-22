@@ -1,0 +1,44 @@
+{
+  "n_train_episodes": 24,
+  "n_audit_N": 6,
+  "n_audit_S": 6,
+  "predictor_params": 224576,
+  "readout_params": 131974,
+  "encoder_params": 45584,
+  "adaptable_params": 52240,
+  "adaptable_fraction": 0.23261612995155315,
+  "hist": [
+    {
+      "epoch": 0,
+      "pred": 0.07283222947640029,
+      "readout": 963.9416871544911
+    },
+    {
+      "epoch": 1,
+      "pred": 0.023264467345866544,
+      "readout": 656.1817905359101
+    },
+    {
+      "epoch": 2,
+      "pred": 0.013960938617499948,
+      "readout": 206.1672945524517
+    },
+    {
+      "epoch": 3,
+      "pred": 0.008009929890738942,
+      "readout": 83.5928911800273
+    }
+  ],
+  "pred_reduction_pct": 89.00221790775417,
+  "latent_per_dim_std": 0.15583983063697815,
+  "collapsed": false,
+  "action_conditioned": true,
+  "action_deltas": {
+    "low_mid": 5.301231384277344,
+    "mid_high": 4.1834893226623535,
+    "low_high": 4.5109357833862305
+  },
+  "readout_frozen": true,
+  "encoder_frozen": true,
+  "device": "cuda"
+}

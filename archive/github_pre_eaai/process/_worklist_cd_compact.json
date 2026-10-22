@@ -1,0 +1,738 @@
+[
+{
+"id": "D01",
+"t": "Latent World Models for Automated Driving: A Unified Taxonomy, Evaluation Framework, and Open Challenges",
+"a": "2603.09086",
+"doi": null,
+"cat": "D",
+"n": "与本文的潜在模型、闭环评价和资源讨论高度相邻，必须正面对照而不是仅改标题。 | 局限: 它是范围对照，不是直接证明持续学习有效的实验证据。 | Priority: P0, URL: https://arxiv.org/abs/2603.09086"
+},
+{
+"id": "D02",
+"t": "CLAD: A realistic Continual Learning benchmark for Autonomous Driving",
+"a": "2210.03482",
+"doi": null,
+"cat": "D",
+"n": "补充真实时间顺序驾驶数据流、类别/域变化及评测组织背景。 | 局限: 任务是分类和检测；不是驾驶WM多步预测或驾驶闭环基准。 | Priority: P1, URL: https://arxiv.org/abs/2210.03482"
+},
+{
+"id": "D03",
+"t": "World Models for Autonomous Driving: An Initial Survey",
+"a": "2403.02622",
+"doi": null,
+"cat": "D",
+"n": "完成提案已有综述对照及历史范围，帮助避免从零重复架构目录。 | 局限: 引用作综述范围对照，关键方法结论仍需回到原论文。 | Priority: P1, URL: https://arxiv.org/abs/2403.02622"
+},
+{
+"id": "D04",
+"t": "A Survey of World Models for Autonomous Driving",
+"a": "2501.11260",
+"doi": null,
+"cat": "D",
+"n": "对照场景生成、行为规划及二者关系的既有组织方式。 | 局限: 不能因摘要未出现continual就认定全文未讨论该主题。 | Priority: P1, URL: https://arxiv.org/abs/2501.11260"
+},
+{
+"id": "D05",
+"t": "The Role of World Models in Shaping Autonomous Driving: A Comprehensive Survey",
+"a": "2502.10498",
+"doi": null,
+"cat": "D",
+"n": "对照预测模态、驾驶应用与指标，避免新稿只是换一个分类表。 | 局限: 不是原始持续学习实验证据；采用正式出版版本前核对元数据。 | Priority: P1, URL: https://arxiv.org/abs/2502.10498"
+},
+{
+"id": "D06",
+"t": "Post-Training in End-to-End Autonomous Driving",
+"a": "2607.08072",
+"doi": null,
+"cat": "D",
+"n": "解释策略后训练与预测知识更新的关系；防止叙述扩张为整个E2E后训练领域。 | 局限: 策略持续进步不等于世界模型持续进步。 | Priority: P1, URL: https://arxiv.org/abs/2607.08072"
+},
+{
+"id": "D07",
+"t": "Progressive Robustness-Aware World Models in Autonomous Driving: A Review and Outlook",
+"a": null,
+"doi": "10.36227/techrxiv.176523308.84756413/v1",
+"cat": "D",
+"n": "作者给出的框架已涉及开放世界鲁棒性；必须加入新颖性/范围对照，防止把鲁棒性包装成独有主线。 | 局限: 本轮核验到作者仓库与元数据；正文内容及持续学习覆盖尚未全文核验，不能判定完全撞题。 | Priority: P1, URL: https://github.com/MoyangSensei/AwesomeRobustDWM"
+},
+{
+"id": "D08",
+"t": "LiloDriver: A Lifelong Learning Framework for Closed-loop Motion Planning in Long-tail Autonomous Driving Scenarios",
+"a": 2505.17209,
+"doi": "10.48550/arxiv.2505.17209",
+"cat": "D",
+"n": "用作边界反例：记忆增强规划器可持续适应，但不等于持续训练预测世界模型。 | 局限: 仅在模型/策略/外部记忆区分段落需要时纳入；不要作为直接WM更新核心。 | Priority: P2, URL: https://arxiv.org/abs/2505.17209"
+},
+{
+"id": "C01",
+"t": "One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay",
+"a": 1711.10137,
+"doi": null,
+"cat": "C",
+"n": "Discusses one-shot reinforcement learning for robot navigation using an interactive world model, fitting the embodied AI and online adaptation criteria. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C02",
+"t": "World Models",
+"a": "1803.10122",
+"doi": null,
+"cat": "C",
+"n": "The foundational 'World Models' paper in games/embodied AI, focusing on compressed spatial and temporal representations and memory. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C03",
+"t": "Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL",
+"a": 1812.07671,
+"doi": null,
+"cat": "C",
+"n": "Focuses on continual adaptation for model-based RL, matching the online adaptation and continual learning criteria in robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C04",
+"t": "Efficient transfer learning and online adaptation with latent variable models for continuous control",
+"a": 1812.03399,
+"doi": "10.48550/arxiv.1812.03399",
+"cat": "C",
+"n": "Uses latent variable models (world models) for efficient transfer learning and online adaptation in continuous control and robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C05",
+"t": "Using World Models for Pseudo-Rehearsal in Continual Learning",
+"a": 1903.02647,
+"doi": null,
+"cat": "C",
+"n": "Explicitly addresses continual learning using world models to mitigate catastrophic forgetting through pseudo-rehearsal. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C06",
+"t": "Non-Stationary Markov Decision Processes a Worst-Case Approach using Model-Based Reinforcement Learning",
+"a": 1904.1009,
+"doi": null,
+"cat": "C",
+"n": "Studies non-stationary environments (adaptation) using model-based reinforcement learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C07",
+"t": "Adaptive Online Planning for Continual Lifelong Learning",
+"a": 1912.01188,
+"doi": "10.48550/arxiv.1912.01188",
+"cat": "C",
+"n": "Addresses continual lifelong learning using model-based planning (adaptive online planning), fitting the continual learning and adaptation criteria. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C08",
+"t": "Iterative Model-Based Reinforcement Learning Using Simulations in the Differentiable Neural Computer",
+"a": 1906.07248,
+"doi": null,
+"cat": "C",
+"n": "Proposes a lifelong learning architecture combining RL with a predictive model (world model) learned by a memory-augmented neural network. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C09",
+"t": "A Perspective on Objects and Systematic Generalization in Model-Based RL",
+"a": 1906.01035,
+"doi": null,
+"cat": "C",
+"n": "Discusses modularity and object-centric representations in model-based RL to dynamically construct a model of the environment. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C10",
+"t": "COBRA: Data-Efficient Model-Based RL through Unsupervised Object Discovery and Curiosity-Driven Exploration",
+"a": 1905.09275,
+"doi": null,
+"cat": "C",
+"n": "Explores data-efficient model-based RL using object-based models, fitting the modularity and temporal abstraction criteria. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C11",
+"t": "Action and Perception as Divergence Minimization",
+"a": 2009.01791,
+"doi": null,
+"cat": "C",
+"n": "Discusses world models and predictive latent variables for embodied agents and categorizes objective functions for adaptation. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C12",
+"t": "Deep Reinforcement and InfoMax Learning",
+"a": 2006.07217,
+"doi": null,
+"cat": "C",
+"n": "Proposes predictive representations of future states (model-based predictive modeling) and applies them to continual learning tasks. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C13",
+"t": "Planning to Explore via Self-Supervised World Models",
+"a": 2005.0596,
+"doi": "10.48550/arxiv.2005.05960",
+"cat": "C",
+"n": "Uses self-supervised world models for fast adaptation and exploration in reinforcement learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C14",
+"t": "Trajectory-wise Multiple Choice Learning for Dynamics Generalization in Reinforcement Learning",
+"a": 2010.13303,
+"doi": null,
+"cat": "C",
+"n": "Develops multi-headed dynamics models (world models) for dynamics generalization and adaptation in RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C15",
+"t": "Dynamic Horizon Value Estimation for Model-based Reinforcement Learning",
+"a": 2009.09593,
+"doi": null,
+"cat": "C",
+"n": "Investigates the adaptive use of world models and dynamic rollout horizons in model-based RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C16",
+"t": "Adapting User Interfaces with Model-based Reinforcement Learning",
+"a": 2103.06807,
+"doi": "10.1145/3411764.3445497",
+"cat": "C（条件）/D",
+"n": "Cross-domain transferable world model discussing online adaptation or memory. | 原题名为文件名；用户界面自适应不是驾驶证据。只有明确可迁移的预测/规划机制才保留在正文。"
+},
+{
+"id": "C17",
+"t": "The Effectiveness of World Models for Continual Reinforcement Learning",
+"a": 2211.15944,
+"doi": null,
+"cat": "C",
+"n": "Cross-domain transferable world model discussing online adaptation or memory. | 与原筛选第19行同为arXiv:2211.15944；同一研究单元，保留版本历史，不计两篇独立研究。"
+},
+{
+"id": "C18",
+"t": "Neuro-Symbolic World Models for Adapting to Open World Novelty",
+"a": 2301.06294,
+"doi": "10.48550/arxiv.2301.06294",
+"cat": "C",
+"n": "Cross-domain transferable world model discussing online adaptation or memory. | 原题名为文件名；从总库恢复规范书目信息，并核验神经符号预测接口如何迁移到驾驶。"
+},
+{
+"id": "C19",
+"t": "Data-Efficient Task Generalization via Probabilistic Model-Based Meta Reinforcement Learning",
+"a": 2311.07558,
+"doi": "10.1109/lra.2024.3371260",
+"cat": "C",
+"n": "Discusses model-based meta-reinforcement learning for adapting control policies to changing dynamics in robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C20",
+"t": "Dynamic Update-to-Data Ratio: Minimizing World Model Overfitting",
+"a": 2303.10144,
+"doi": "10.48550/arxiv.2303.10144",
+"cat": "C",
+"n": "Addresses world model training as an evolving dataset problem and dynamically adapts update ratios based on continuously collected experience. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C21",
+"t": "End-to-end Reinforcement Learning for Time-Optimal Quadcopter Flight",
+"a": 2311.16948,
+"doi": "10.1109/icra57147.2024.10611665",
+"cat": "C",
+"n": "Incorporates a learned residual model and an adaptive method to compensate for modeling errors and sim-to-real gaps in quadcopters. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C22",
+"t": "Neuro-Inspired Fragmentation and Recall to Overcome Catastrophic Forgetting in Curiosity",
+"a": 2310.17537,
+"doi": "10.48550/arxiv.2310.17537",
+"cat": "C",
+"n": "Uses forward models (predictive models) for intrinsic rewards and employs memory recall and modular fragmentation to overcome catastrophic forgetting. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C23",
+"t": "Informed POMDP: Leveraging Additional Information in Model-Based RL",
+"a": 2306.11488,
+"doi": "10.48550/arxiv.2306.11488",
+"cat": "C",
+"n": "Adapts the Dreamer world model for POMDPs, highlighting memory and state estimation in model-based RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C24",
+"t": "Hieros: Hierarchical Imagination on Structured State Space Sequence World Models",
+"a": 2310.05167,
+"doi": "10.48550/arxiv.2310.05167",
+"cat": "C",
+"n": "Proposes a world model capable of time abstraction and memory via S5 layers for hierarchical imagination. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C25",
+"t": "Structured World Models from Human Videos",
+"a": null,
+"doi": null,
+"cat": "C",
+"n": "Trains a world model on video and fine-tunes for online adaptation and manipulation skill transfer in robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C26",
+"t": "Harnessing Discrete Representations For Continual Reinforcement Learning",
+"a": 2312.01203,
+"doi": "10.48550/arxiv.2312.01203",
+"cat": "C",
+"n": "Explores discrete representations in world models to accelerate adaptation in continual reinforcement learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C27",
+"t": "Continual Visual Reinforcement Learning with A Life-Long World Model",
+"a": 2303.06572,
+"doi": "10.1007/978-3-032-06106-5_9",
+"cat": "C",
+"n": "Introduces a life-long world model with generative experience replay to mitigate catastrophic forgetting in continual learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C28",
+"t": "Replay Buffer with Local Forgetting for Adapting to Local Environment Changes in Deep Model-Based Reinforcement Learning",
+"a": 2303.0869,
+"doi": null,
+"cat": "C",
+"n": "Addresses catastrophic forgetting and poor adaptation to local environment changes in deep model-based RL using local forgetting. | 与原筛选第33行同arXiv:2303.08690。DOI/文件名导入差异造成重复。"
+},
+{
+"id": "C29",
+"t": "VDFD: Multi-Agent Value Decomposition Framework with Disentangled World Model",
+"a": 2309.04615,
+"doi": null,
+"cat": "C",
+"n": "Proposes a modularized world model for multi-agent reinforcement learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C30",
+"t": "RePo: Resilient Model-Based Reinforcement Learning by Regularizing Posterior Predictability",
+"a": 2309.00082,
+"doi": "10.48550/arxiv.2309.00082",
+"cat": "C",
+"n": "MBRL that discusses adaptation to environmental shifts/distractors. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C31",
+"t": "Unsupervised Meta-Testing With Conditional Neural Processes for Hybrid Meta-Reinforcement Learning",
+"a": 2506.04399,
+"doi": "10.1109/lra.2024.3443496",
+"cat": "C",
+"n": "Meta-RL with conditional neural processes (dynamics model) adapting to unseen tasks. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C32",
+"t": "Zero-shot Model-based Reinforcement Learning using Large Language Models",
+"a": 2410.11711,
+"doi": "10.48550/arxiv.2410.11711",
+"cat": "C（条件）",
+"n": "Zero-shot dynamics forecasting in model-based RL. | LLM零样本模型式控制与持续更新不是一回事；只有预测接口及迁移条件直接服务驾驶论点时展开。"
+},
+{
+"id": "C33",
+"t": "Scaling Offline Model-Based RL via Jointly-Optimized World-Action Model Pretraining",
+"a": 2410.00564,
+"doi": "10.48550/arxiv.2410.00564",
+"cat": "C",
+"n": "World model transferring to novel games in RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C34",
+"t": "Learning World Models for Unconstrained Goal Navigation",
+"a": 2411.02446,
+"doi": "10.48550/arxiv.2411.02446",
+"cat": "C",
+"n": "Learning world models for generalization in robotic goal navigation. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C35",
+"t": "Adaptive World Models: Learning Behaviors by Latent Imagination Under Non-Stationarity",
+"a": 2411.01342,
+"doi": "10.48550/arxiv.2411.01342",
+"cat": "C",
+"n": "Adaptive world models for handling non-stationarity in reinforcement learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C36",
+"t": "Hierarchical World Models as Visual Whole-Body Humanoid Controllers",
+"a": 2405.18418,
+"doi": "10.48550/arxiv.2405.18418",
+"cat": "C",
+"n": "Hierarchical world models for humanoid robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C37",
+"t": "Continual Diffuser (CoD): Mastering Continual Offline Reinforcement Learning with Experience Rehearsal",
+"a": 2409.02512,
+"doi": "10.48550/arxiv.2409.02512",
+"cat": "C",
+"n": "Continual RL with diffuser (predictive generative model). | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C38",
+"t": "VisualPredicator: Learning Abstract World Models with Neuro-Symbolic Predicates for Robot Planning",
+"a": 2410.23156,
+"doi": "10.48550/arxiv.2410.23156",
+"cat": "C",
+"n": "Abstract world models in robot planning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C39",
+"t": "Locality Sensitive Sparse Encoding for Learning World Models Online",
+"a": 2401.13034,
+"doi": "10.48550/arxiv.2401.13034",
+"cat": "C",
+"n": "Online learning of world models. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C40",
+"t": "MOTO: Offline Pre-training to Online Fine-tuning for Model-based Robot Learning",
+"a": 2401.03306,
+"doi": "10.48550/arxiv.2401.03306",
+"cat": "C",
+"n": "Online fine-tuning in model-based RL for robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C41",
+"t": "Exploring the limits of hierarchical world models in reinforcement learning",
+"a": 2406.00483,
+"doi": "10.1038/s41598-024-76719-w",
+"cat": "C",
+"n": "Explores hierarchical world models with temporal abstraction and decision making across levels of abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C42",
+"t": "Multi-world Model in Continual Reinforcement Learning",
+"a": null,
+"doi": "10.1609/aaai.v38i21.30555",
+"cat": "C",
+"n": "Proposes a Multi-world Model for continual reinforcement learning that tackles catastrophic forgetting and generalizes state sequence predictions. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C43",
+"t": "Drama: Mamba-Enabled Model-Based Reinforcement Learning Is Sample and Parameter Efficient",
+"a": 2410.08893,
+"doi": "10.48550/arxiv.2410.08893",
+"cat": "C",
+"n": "Introduces an SSM-based world model using Mamba to effectively capture long-term dependencies and improve sample efficiency in model-based RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C44",
+"t": "Meta-DT: Offline Meta-RL as Conditional Sequence Modeling with World Model Disentanglement",
+"a": 2410.11448,
+"doi": "10.48550/arxiv.2410.11448",
+"cat": "C",
+"n": "Employs a context-aware world model with disentanglement for efficient generalization and task representation in offline meta-RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C45",
+"t": "Augmenting Replay in World Models for Continual Reinforcement Learning",
+"a": 2401.1665,
+"doi": "10.48550/arxiv.2401.16650",
+"cat": "C",
+"n": "Investigates continual reinforcement learning by augmenting a replay buffer within world models to mitigate catastrophic forgetting. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C46",
+"t": "t-DGR: A Trajectory-Based Deep Generative Replay Method for Continual Learning in Decision Making",
+"a": 2401.02576,
+"doi": "10.48550/arxiv.2401.02576",
+"cat": "C",
+"n": "Uses a non-autoregressive deep generative replay method for continual learning in decision-making tasks to prevent catastrophic forgetting. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C47",
+"t": "ADAM: An Embodied Causal Agent in Open-World Environments",
+"a": 2410.22194,
+"doi": "10.48550/arxiv.2410.22194",
+"cat": "C",
+"n": "An embodied causal agent in Minecraft that learns causal world knowledge from scratch through lifelong learning and constructs a causal graph. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C48",
+"t": "Reconciling Spatial and Temporal Abstractions for Goal Representation",
+"a": 2401.0987,
+"doi": "10.48550/arxiv.2401.09870",
+"cat": "C",
+"n": "Explores spatial and temporal goal abstractions that preserve temporally abstract environment dynamics in hierarchical reinforcement learning. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C49",
+"t": "Debiased Offline Representation Learning for Fast Online Adaptation in Non-stationary Dynamics",
+"a": 2402.11317,
+"doi": "10.48550/arxiv.2402.11317",
+"cat": "C",
+"n": "Introduces debiased offline representation learning for fast online adaptation to non-stationary environment dynamics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C50",
+"t": "Decentralized Transformers with Centralized Aggregation are Sample-Efficient Multi-Agent World Models",
+"a": 2406.15836,
+"doi": "10.48550/arxiv.2406.15836",
+"cat": "C",
+"n": "Proposes a Transformer-based world model for multi-agent systems to improve sample efficiency and model complex local dynamics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C51",
+"t": "Training Agents Inside of Scalable World Models",
+"a": 2509.24527,
+"doi": "10.48550/arxiv.2509.24527",
+"cat": "C",
+"n": "Foundation scalable world model (Dreamer 4) in games/embodied AI. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C52",
+"t": "AdaPower: Specializing World Foundation Models for Predictive Manipulation",
+"a": "2512.03538",
+"doi": null,
+"cat": "C",
+"n": "World models in robotics focusing on test-time adaptation and memory persistence for predictive manipulation. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C53",
+"t": "NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards",
+"a": 2511.14659,
+"doi": "10.48550/arxiv.2511.14659",
+"cat": "C（条件）/D",
+"n": "Vision-language-action model in robotics trained using a goal-conditioned world model. | 以世界模型奖励训练VLA策略不自动构成WM自身持续学习；仅在解释模型—策略耦合时引用。"
+},
+{
+"id": "C54",
+"t": "Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization",
+"a": 2508.20294,
+"doi": "10.48550/arxiv.2508.20294",
+"cat": "C",
+"n": "Contextual world models using dynamics-aligned latent imagination for zero-shot generalization. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C55",
+"t": "Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics",
+"a": 2501.101,
+"doi": "10.48550/arxiv.2501.10100",
+"cat": "C",
+"n": "Robotic world model focusing on long-horizon predictive modeling and robust policy optimization. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C56",
+"t": "Uncertainty-Aware Robotic World Model Makes Offline Model-Based Reinforcement Learning Work on Real Robots",
+"a": 2504.1668,
+"doi": null,
+"cat": "C",
+"n": "Robotic world model using uncertainty awareness for offline model-based RL. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C57",
+"t": "Scalable Offline Model-Based RL with Action Chunks",
+"a": 2512.08108,
+"doi": "10.48550/arxiv.2512.08108",
+"cat": "C",
+"n": "Model-based RL focusing on scalable long-horizon predictions using action chunks. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C58",
+"t": "Distilling Reinforcement Learning Algorithms for In-Context Model-Based Planning",
+"a": 2502.19009,
+"doi": "10.48550/arxiv.2502.19009",
+"cat": "C",
+"n": "Explores in-context model-based reinforcement learning where Transformers learn environment dynamics for online adaptation. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C59",
+"t": "SOMBRL: Scalable and Optimistic Model-Based RL",
+"a": 2511.20066,
+"doi": "10.48550/arxiv.2511.20066",
+"cat": "C",
+"n": "Proposes an uncertainty-aware dynamics model for sample-efficient online exploration and adaptation in environments. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C60",
+"t": "Knowledge Retention for Continual Model-Based Reinforcement Learning",
+"a": 2503.04256,
+"doi": "10.48550/arxiv.2503.04256",
+"cat": "C",
+"n": "Introduces an approach for continual model-based reinforcement learning aiming to improve the incremental development of world models and memory retention. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C61",
+"t": "Dreaming Falcon: Physics-Informed Model-Based Reinforcement Learning for Quadcopters",
+"a": 2511.18243,
+"doi": "10.48550/arxiv.2511.18243",
+"cat": "C",
+"n": "Uses online model-based reinforcement learning with a recurrent world model for adapting to dynamic environments in aerial robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C62",
+"t": "Assessing Adaptive World Models in Machines with Novel Games",
+"a": 2507.12821,
+"doi": "10.48550/arxiv.2507.12821",
+"cat": "C",
+"n": "Studies world model induction for online adaptation and refinement of internal representations in game environments. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C63",
+"t": "WMPO: World Model-based Policy Optimization for Vision-Language-Action Models",
+"a": 2511.09515,
+"doi": "10.48550/arxiv.2511.09515",
+"cat": "C",
+"n": "Proposes a world model-based framework for on-policy RL to enable self-correction and adaptation in robotic manipulation. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C64",
+"t": "ARROW: Augmented Replay for RObust World models",
+"a": 2603.11395,
+"doi": "10.48550/arxiv.2603.11395",
+"cat": "C",
+"n": "Addresses continual reinforcement learning by using robust world models to retain previously learned skills while adapting to new tasks. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C65",
+"t": "Non-Stationary Functional Bilevel Optimization",
+"a": 2601.15363,
+"doi": "10.48550/arxiv.2601.15363",
+"cat": "C",
+"n": "Applies a non-stationary framework for hyperparameter optimization and model-based reinforcement learning to enable online adaptation. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C66",
+"t": "WCM: World-Cognition Model for Generalizable Human-Robot Interaction",
+"a": 2607.22999,
+"doi": "10.48550/arxiv.2607.22999",
+"cat": "C",
+"n": "Presents a world-model-based agent using memory and reasoning for continual interaction and adaptation in embodied robotics. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C67",
+"t": "Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control",
+"a": 2607.03964,
+"doi": "10.48550/arxiv.2607.03964",
+"cat": "C",
+"n": "Introduces a mixture-of-experts world model that incorporates modularity to absorb heterogeneous action supervision in embodied AI. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C68",
+"t": "Model-Based Reinforcement Learning for Control under Time-Varying Dynamics",
+"a": 2604.0226,
+"doi": null,
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C69",
+"t": "Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation",
+"a": 2603.15759,
+"doi": "10.48550/arxiv.2603.15759",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C70",
+"t": "World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy",
+"a": 2602.06508,
+"doi": "10.48550/arxiv.2602.06508",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C71",
+"t": "Measuring the Value of World-Model Updates: A Counterfactual Utility Protocol for Continual Adaptation",
+"a": 2609.10954,
+"doi": "10.48550/arxiv.2609.10954",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C72",
+"t": "Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics",
+"a": 2601.16985,
+"doi": "10.48550/arxiv.2601.16985",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C73",
+"t": "In-Context Planning with Latent Temporal Abstractions",
+"a": 2602.18694,
+"doi": "10.48550/arxiv.2602.18694",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C74",
+"t": "Reward-Free Continual Adaptation for Resilient Space Robots",
+"a": 2608.23452,
+"doi": null,
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C75",
+"t": "verdi: retrieval is not transfer for continual world model optimization",
+"a": 2608.09537,
+"doi": "10.48550/arxiv.2608.09537",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C76",
+"t": "RISE: Self-Improving Robot Policy with Compositional World Model",
+"a": 2602.11075,
+"doi": "10.48550/arxiv.2602.11075",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C77",
+"t": "Hierarchical Planning with Latent World Models",
+"a": 2604.03208,
+"doi": "10.48550/arxiv.2604.03208",
+"cat": "C",
+"n": "World model in embodied AI/robotics dealing with continual learning, adaptation, or temporal abstraction. | 跨领域文献需回答驾驶问题、迁移模块、接口、假设冲突和待补驾驶证据五问；不以此行表示全文通过。"
+},
+{
+"id": "C78",
+"t": "Iso-Dream: Isolating and Leveraging Noncontrollable Visual Dynamics in World Models",
+"a": null,
+"doi": null,
+"cat": "C",
+"n": "为自车影响与外生视觉变化的分解提供机制；可联系VDD与观测失配定位。 | 局限: 互动周车不一定独立于自车动作，不能把所有他车统一当作非可控背景；驾驶证据强度需按全文任务编码。 | Priority: P1, URL: https://proceedings.neurips.cc/paper_files/paper/2022/hash/9316769afaaeeaad42a9e3633b14e801-Abstract-Conference.html"
+},
+{
+"id": "C79",
+"t": "Continual Reinforcement Learning by Planning with Online World Models",
+"a": 2507.09177,
+"doi": "10.48550/arxiv.2507.09177",
+"cat": "C",
+"n": "FTL在线世界模型是回放/深度参数更新以外的重要机制；可迁移到紧凑车辆预测模块。 | 局限: 无遗忘与regret论证有模型/特征等假设，不能直接套到视觉驾驶基础WM。 | Priority: P1, URL: https://proceedings.mlr.press/v267/liu25p.html"
+},
+{
+"id": "C80",
+"t": "AdaJEPA: An Adaptive Latent World Model",
+"a": "2606.32026",
+"doi": null,
+"cat": "C",
+"n": "提供预测—执行—观察转移—更新—重规划的具体轻量机制；与驾驶在线MPC接口相接。 | 局限: 原实验非驾驶；单段测试时适应不等于历史保持；需明确是否episode重置。 | Priority: P1, URL: https://arxiv.org/abs/2606.32026"
+},
+{
+"id": "C81",
+"t": "Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments",
+"a": "2601.22647",
+"doi": null,
+"cat": "C",
+"n": "TMoW将测试时路由、既有模型重组与新增专家具体化；与驾驶情境切换及DEITP形成跨领域对照。 | 局限: 原基准含语言式具身接口；实时几何精度、驾驶风险及长期容量边界尚需迁移验证。 | Priority: P1, URL: https://arxiv.org/abs/2601.22647"
+},
+{
+"id": "C82",
+"t": "Joint Learning of Hierarchical Neural Options and Abstract World Model",
+"a": "2602.02799",
+"doi": null,
+"cat": "C",
+"n": "AgentOWL是options与abstract WM的直接近邻；避免将两者结合作为作者原创缺口。 | 局限: Object-Centric Atari证据；不能直接证明驾驶机动抽象、持续有界库或自动安全保持。 | Priority: P1, URL: https://arxiv.org/abs/2602.02799"
+},
+{
+"id": "C83",
+"t": "The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL",
+"a": "2607.19749",
+"doi": null,
+"cat": "C",
+"n": "为模型知识、actor行为与恢复渠道分开评价提供干预式研究示例，与AdaWM相互补充。 | 局限: 结论限于never-clear回放、少量种子；不是驾驶结论，也不代表所有世界模型都不遗忘。 | Priority: P1, URL: https://arxiv.org/abs/2607.19749"
+},
+{
+"id": "C84",
+"t": "Continual learning-based trajectory prediction with memory augmented networks",
+"a": null,
+"doi": "10.1016/j.knosys.2022.110022",
+"cat": "C",
+"n": "CLTP-MAN为行人预测的持续学习和记忆组织提供较早相关机制；仅补充与H2C/DEITP不同的点。 | 局限: 行人轨迹基准不等于完整驾驶WM；原出版全文本轮403，方法和实验细节需再核验。 | Priority: P2, URL: https://www.sciencedirect.com/science/article/pii/S0950705122011157"
+}
+]

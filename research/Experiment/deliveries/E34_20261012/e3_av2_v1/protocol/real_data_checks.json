@@ -1,0 +1,45 @@
+{
+  "script": "scripts/real_data_checks.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "n_scenarios": 300,
+  "map_id_populated": 0,
+  "slice_id_populated": 0,
+  "map_id_slice_id_conclusion": "absent from the published parquet schema; map resolution must use the log_map_archive_<scenario_id>.json companion and must never fabricate ids",
+  "unique_map_files": 300,
+  "maps_shared_by_multiple_scenarios": 0,
+  "max_scenarios_sharing_one_map": 1,
+  "city_strings": {
+    "austin": 66,
+    "miami": 80,
+    "pittsburgh": 69,
+    "palo-alto": 17,
+    "washington-dc": 34,
+    "dearborn": 34
+  },
+  "code_to_name_mapping": {
+    "PIT": "pittsburgh",
+    "MIA": "miami",
+    "ATX": "austin",
+    "DTW": "dearborn",
+    "PAO": "palo-alto",
+    "WDC": "washington-dc"
+  },
+  "unmapped_city_strings": {},
+  "tracks_total": 17695,
+  "tracks_with_110_timesteps": 3265,
+  "track_length_histogram_top": {
+    "110": 3265,
+    "11": 634,
+    "10": 594,
+    "12": 547,
+    "15": 475,
+    "14": 470,
+    "13": 464,
+    "17": 432
+  },
+  "focal_qualified": 263,
+  "focal_qualification_rate": 0.8767,
+  "focal_failure_reasons": {
+    "focal_not_vehicle": 37
+  }
+}

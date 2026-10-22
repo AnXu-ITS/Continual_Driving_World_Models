@@ -1,0 +1,50 @@
+{
+  "id": "D31",
+  "company": "Xiaomi",
+  "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+  "url": "https://arxiv.org/abs/2605.18137",
+  "kind": "paper",
+  "download_url": "https://arxiv.org/pdf/2605.18137",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "open_access_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D31/source.html",
+      "sha256": "0ce9263447da41d8da52028d24c47d3581f8615a679dae5ac02a6458a5fa9de6",
+      "bytes": 47327,
+      "text_path": "EAAI/industry/materials/D31/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D31/reader.html",
+      "page_title": "[2605.18137] Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+      "text_characters": 5479,
+      "final_url": "https://arxiv.org/abs/2605.18137",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D31/PDFs/Xiaomi_Auto_World_Model_A_Joint_World_Model_Integrating_Reconstruction_and_Generation_for_Autonomous_Driving.pdf",
+      "sha256": "490f8ff295c4f478071c4b884e5a9e3db12a5d2b47f7bfa3d877248a9362de3c",
+      "bytes": 25735626,
+      "pages": 21,
+      "text_path": "EAAI/industry/materials/D31/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": false,
+      "appendix_keyword_pdf_pages": []
+    }
+  ],
+  "publisher_title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+  "si_status": "separate_si_not_found_on_inspected_page",
+  "si_inspected_project_records": [
+    "D32"
+  ],
+  "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+  "observed_arxiv_versions": [
+    "2605.18137v1",
+    "2605.18137v2",
+    "2605.18137v3",
+    "2605.18137v4",
+    "2605.18137v5"
+  ],
+  "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+}

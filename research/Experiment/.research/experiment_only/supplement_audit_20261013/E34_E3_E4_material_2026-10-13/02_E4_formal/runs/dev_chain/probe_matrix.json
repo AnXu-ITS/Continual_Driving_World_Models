@@ -1,0 +1,605 @@
+{
+  "task": "probe_matrix",
+  "phase": "development",
+  "writing_authorized": false,
+  "not_a_result": true,
+  "citation_warning": "DEVELOPMENT artifact. It exists to expose resource risk and to verify recoverability and accounting. It must never be reported as an E4 result.",
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4"
+  },
+  "created_unix": 1789923166.6085327,
+  "orders": [
+    "O1",
+    "O2"
+  ],
+  "checkpoint_dirs": {
+    "O1": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\runs\\dev_chain\\checkpoints\\dev_O1_81101",
+    "O2": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\runs\\dev_chain\\checkpoints\\dev_O2_81101"
+  },
+  "probes": {
+    "adapt_audit": {
+      "Pdev": {
+        "probe_id": "Pdev",
+        "backend": "sumo",
+        "seed": 81101,
+        "requested_transitions": 600,
+        "collected_valid_transitions": 600,
+        "n_segments": 19,
+        "n_episodes": 10,
+        "termination_reasons": {
+          "running": 9,
+          "done": 9,
+          "probe_budget_cutoff": 1
+        },
+        "segments_hash": "369aca268fe0567f1dfe47c105db8a651943e4ec829b83fe874a684d402de143"
+      }
+    },
+    "panel": {
+      "n_origins": 10,
+      "probe_id": "Pdev"
+    },
+    "main_stream_disjointness": {
+      "O1": "not_recorded",
+      "O2": "not_recorded"
+    },
+    "curves": {
+      "O1|Sequential|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.1392857307361233,
+          0.8491501334847675,
+          0.9533051288272771
+        ],
+        "E_start": 1.1392857307361233,
+        "E_end": 0.9533051288272771,
+        "absolute_improvement": 0.18598060190884613,
+        "aulc": 0.93222439814083,
+        "n_points": 3
+      },
+      "O1|Reservoir|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.210143293812871,
+          1.0334488584763473,
+          1.3053176982949175
+        ],
+        "E_start": 1.210143293812871,
+        "E_end": 1.3053176982949175,
+        "absolute_improvement": -0.09517440448204662,
+        "aulc": 1.1535208776386245,
+        "n_points": 3
+      },
+      "O1|DualMemoryInspired|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.210143293812871,
+          1.0334488584763473,
+          1.3053176982949175
+        ],
+        "E_start": 1.210143293812871,
+        "E_end": 1.3053176982949175,
+        "absolute_improvement": -0.09517440448204662,
+        "aulc": 1.1535208776386245,
+        "n_points": 3
+      },
+      "O1|ReservoirCBPInspired|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.210143293812871,
+          1.0334488584763473,
+          1.3053176982949175
+        ],
+        "E_start": 1.210143293812871,
+        "E_end": 1.3053176982949175,
+        "absolute_improvement": -0.09517440448204662,
+        "aulc": 1.1535208776386245,
+        "n_points": 3
+      },
+      "O1|Sequential|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.9744471905546057,
+          0.9550224086683659,
+          0.9593271283639802
+        ],
+        "E_start": 0.9744471905546057,
+        "E_end": 0.9593271283639802,
+        "absolute_improvement": 0.01512006219062556,
+        "aulc": 0.9596947788812772,
+        "n_points": 3
+      },
+      "O1|Reservoir|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0984568728547957,
+          1.0417235750911964,
+          1.0757226805513103
+        ],
+        "E_start": 1.0984568728547957,
+        "E_end": 1.0757226805513103,
+        "absolute_improvement": 0.02273419230348539,
+        "aulc": 1.0625121598718341,
+        "n_points": 3
+      },
+      "O1|DualMemoryInspired|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0777063383617336,
+          1.0253914511038198,
+          1.2034290242733228
+        ],
+        "E_start": 1.0777063383617336,
+        "E_end": 1.2034290242733228,
+        "absolute_improvement": -0.1257226859115892,
+        "aulc": 1.0934564567033065,
+        "n_points": 3
+      },
+      "O1|ReservoirCBPInspired|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.2428546472763022,
+          1.0318044384372316,
+          0.8863495206667318
+        ],
+        "E_start": 1.2428546472763022,
+        "E_end": 0.8863495206667318,
+        "absolute_improvement": 0.35650512660957046,
+        "aulc": 1.0184945006535768,
+        "n_points": 3
+      },
+      "O1|Sequential|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.9621487046902378,
+          0.637165549542341,
+          0.7465210762702756
+        ],
+        "E_start": 0.9621487046902378,
+        "E_end": 0.7465210762702756,
+        "absolute_improvement": 0.2156276284199622,
+        "aulc": 0.727781250976302,
+        "n_points": 3
+      },
+      "O1|Reservoir|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.1694354129334292,
+          0.7207345817755495,
+          0.9802171551932892
+        ],
+        "E_start": 1.1694354129334292,
+        "E_end": 0.9802171551932892,
+        "absolute_improvement": 0.18921825774014,
+        "aulc": 0.8820122447744427,
+        "n_points": 3
+      },
+      "O1|DualMemoryInspired|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.8736942000894083,
+          1.2098451072557106,
+          0.7310639341775742
+        ],
+        "E_start": 0.8736942000894083,
+        "E_end": 0.7310639341775742,
+        "absolute_improvement": 0.14263026591183414,
+        "aulc": 0.9942262317019481,
+        "n_points": 3
+      },
+      "O1|ReservoirCBPInspired|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.9518150341283116,
+          0.9805060620665447,
+          1.1635720557015805
+        ],
+        "E_start": 0.9518150341283116,
+        "E_end": 1.1635720557015805,
+        "absolute_improvement": -0.21175702157326892,
+        "aulc": 1.0367462219551844,
+        "n_points": 3
+      },
+      "O1|Sequential|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.7670906309245362,
+          1.0790093558943932,
+          0.8503394404840138
+        ],
+        "E_start": 0.7670906309245362,
+        "E_end": 0.8503394404840138,
+        "absolute_improvement": -0.08324880955947755,
+        "aulc": 0.950799596595957,
+        "n_points": 3
+      },
+      "O1|Reservoir|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0466727338110406,
+          0.7966018634330896,
+          1.0756137024404275
+        ],
+        "E_start": 1.0466727338110406,
+        "E_end": 1.0756137024404275,
+        "absolute_improvement": -0.028940968629386887,
+        "aulc": 0.9312842881651942,
+        "n_points": 3
+      },
+      "O1|DualMemoryInspired|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0552244270013438,
+          0.7264537454366089,
+          1.025252974147184
+        ],
+        "E_start": 1.0552244270013438,
+        "E_end": 1.025252974147184,
+        "absolute_improvement": 0.029971452854159697,
+        "aulc": 0.8808486019342564,
+        "n_points": 3
+      },
+      "O1|ReservoirCBPInspired|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.9704674776643514,
+          1.0476132315893967,
+          0.8185210925009516
+        ],
+        "E_start": 0.9704674776643514,
+        "E_end": 0.8185210925009516,
+        "absolute_improvement": 0.15194638516339976,
+        "aulc": 0.9583915595724074,
+        "n_points": 3
+      },
+      "O2|Sequential|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.286989953004134,
+          0.7349056139588356,
+          0.8952998041589227
+        ],
+        "E_start": 1.286989953004134,
+        "E_end": 0.8952998041589227,
+        "absolute_improvement": 0.39169014884521125,
+        "aulc": 0.880384400533081,
+        "n_points": 3
+      },
+      "O2|Reservoir|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.1996398096697196,
+          0.7977952247582532,
+          1.5107410251266429
+        ],
+        "E_start": 1.1996398096697196,
+        "E_end": 1.5107410251266429,
+        "absolute_improvement": -0.31110121545692326,
+        "aulc": 1.102417922366294,
+        "n_points": 3
+      },
+      "O2|DualMemoryInspired|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.1996398096697196,
+          0.7977952247582532,
+          1.5107410251266429
+        ],
+        "E_start": 1.1996398096697196,
+        "E_end": 1.5107410251266429,
+        "absolute_improvement": -0.31110121545692326,
+        "aulc": 1.102417922366294,
+        "n_points": 3
+      },
+      "O2|ReservoirCBPInspired|5": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.1996398096697196,
+          0.7977952247582532,
+          1.5107410251266429
+        ],
+        "E_start": 1.1996398096697196,
+        "E_end": 1.5107410251266429,
+        "absolute_improvement": -0.31110121545692326,
+        "aulc": 1.102417922366294,
+        "n_points": 3
+      },
+      "O2|Sequential|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.6534659839338726,
+          1.534761402135094,
+          1.1431592956314691
+        ],
+        "E_start": 0.6534659839338726,
+        "E_end": 1.1431592956314691,
+        "absolute_improvement": -0.48969331169759656,
+        "aulc": 1.2573447969336822,
+        "n_points": 3
+      },
+      "O2|Reservoir|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.9431063241014876,
+          0.9358902634845838,
+          0.9810263935890463
+        ],
+        "E_start": 0.9431063241014876,
+        "E_end": 0.9810263935890463,
+        "absolute_improvement": -0.03792006948755866,
+        "aulc": 0.9521383169555553,
+        "n_points": 3
+      },
+      "O2|DualMemoryInspired|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0665559716108772,
+          0.6989669729438093,
+          0.7072222034757336
+        ],
+        "E_start": 1.0665559716108772,
+        "E_end": 0.7072222034757336,
+        "absolute_improvement": 0.3593337681351436,
+        "aulc": 0.7629835495656287,
+        "n_points": 3
+      },
+      "O2|ReservoirCBPInspired|10": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.7921732296960222,
+          1.3847662510143386,
+          0.9326838365859456
+        ],
+        "E_start": 0.7921732296960222,
+        "E_end": 0.9326838365859456,
+        "absolute_improvement": -0.14051060688992334,
+        "aulc": 1.1353066093184883,
+        "n_points": 3
+      },
+      "O2|Sequential|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.8362644215631816,
+          0.9632382196270757,
+          1.0153457385170945
+        ],
+        "E_start": 0.8362644215631816,
+        "E_end": 1.0153457385170945,
+        "absolute_improvement": -0.17908131695391294,
+        "aulc": 0.9594450929130997,
+        "n_points": 3
+      },
+      "O2|Reservoir|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0956665236916807,
+          1.289017247569023,
+          0.7797541665120258
+        ],
+        "E_start": 1.0956665236916807,
+        "E_end": 0.7797541665120258,
+        "absolute_improvement": 0.31591235717965493,
+        "aulc": 1.087037766570467,
+        "n_points": 3
+      },
+      "O2|DualMemoryInspired|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.80161294579092,
+          1.41873547869424,
+          1.0531296055557
+        ],
+        "E_start": 0.80161294579092,
+        "E_end": 1.0531296055557,
+        "absolute_improvement": -0.25151665976478,
+        "aulc": 1.1940130988308402,
+        "n_points": 3
+      },
+      "O2|ReservoirCBPInspired|15": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.8763517155829403,
+          0.8882952787809901,
+          0.7360900087851203
+        ],
+        "E_start": 0.8763517155829403,
+        "E_end": 0.7360900087851203,
+        "absolute_improvement": 0.14026170679782002,
+        "aulc": 0.8355695949160252,
+        "n_points": 3
+      },
+      "O2|Sequential|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.6759898047894239,
+          1.057848094155391,
+          0.7706051466986539
+        ],
+        "E_start": 0.6759898047894239,
+        "E_end": 0.7706051466986539,
+        "absolute_improvement": -0.09461534190922993,
+        "aulc": 0.8984573967754841,
+        "n_points": 3
+      },
+      "O2|Reservoir|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0499203087555036,
+          0.9086116068065166,
+          0.811766419476933
+        ],
+        "E_start": 1.0499203087555036,
+        "E_end": 0.811766419476933,
+        "absolute_improvement": 0.23815388927857062,
+        "aulc": 0.8998813280214866,
+        "n_points": 3
+      },
+      "O2|DualMemoryInspired|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.8020617080231507,
+          1.2592435667912165,
+          0.8151432835186523
+        ],
+        "E_start": 0.8020617080231507,
+        "E_end": 0.8151432835186523,
+        "absolute_improvement": -0.013081575495501596,
+        "aulc": 1.0350131625723509,
+        "n_points": 3
+      },
+      "O2|ReservoirCBPInspired|20": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.9766476322379378,
+          1.2880056261602375,
+          1.1367126169304052
+        ],
+        "E_start": 0.9766476322379378,
+        "E_end": 1.1367126169304052,
+        "absolute_improvement": -0.16006498469246733,
+        "aulc": 1.1856816240965768,
+        "n_points": 3
+      }
+    },
+    "wall_seconds": 310.06,
+    "note": "Development probe matrix. AULC is reported with E(0), E(U) and the absolute improvement; it is never read alone (protocol section 9.5)."
+  },
+  "checkpoint_ages_probed": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "verdict": "PASS",
+  "wall_seconds": 310.11
+}

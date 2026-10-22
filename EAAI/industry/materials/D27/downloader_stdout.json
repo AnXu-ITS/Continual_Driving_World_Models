@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 1.6
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D27\\manifest.json",
+  "results": [
+    {
+      "title": "GAIA-1: A Generative World Model for Autonomous Driving",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D27\\PDFs\\GAIA-1_A_Generative_World_Model_for_Autonomous_Driving.pdf",
+      "bytes": 16421557,
+      "sha256": "ecde6dba2886066af5d1c6ec26d46de0375d5f1d9495373e6a4f3cba4a9025ae",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2309.17080",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

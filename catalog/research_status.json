@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-22",
+  "scope": "Evidence reconciliation, not new experiment execution",
+  "components": [
+    {
+      "id": "E1",
+      "status": "HISTORICALLY_ACCEPTED",
+      "supported_scope": "局部受控预测与决策诊断；5个训练种子。",
+      "limitations": "不支持等效、道路安全或真实道路泛化。",
+      "evidence_paths": [
+        "research/Experiment/results/charter_v1/RESULTS.md"
+      ]
+    },
+    {
+      "id": "E2",
+      "status": "HISTORICALLY_ACCEPTED_WITH_LIMITS",
+      "supported_scope": "两组预算对照，各5个与E1共享的种子。",
+      "limitations": "4 MB在M1未触发容量约束，不能称纯粹有效预算对照。",
+      "evidence_paths": [
+        "research/Experiment/results/charter_v1/tables/buffer_ledger.csv"
+      ]
+    },
+    {
+      "id": "E3_AV2",
+      "status": "OFFLINE_RESULTS_WITH_PROVENANCE_GAPS",
+      "supported_scope": "已有离线跨城预测与历史统计复算。",
+      "limitations": "许可/来源与部分交付源码版本链仍缺；区间跨零。",
+      "evidence_paths": [
+        "research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt"
+      ]
+    },
+    {
+      "id": "E4_v1",
+      "status": "NOT_ACCEPTED",
+      "supported_scope": "历史数值可复算，但不符合冻结的正式协议。",
+      "limitations": "缺age0；60个检查点提前475次主更新；正式数据来源不完整。",
+      "evidence_paths": [
+        "EAAI/E4_AUDIT_AND_REBUILD.md",
+        "project_admin/e4_audit_20261014/checkpoint_timing.json"
+      ]
+    },
+    {
+      "id": "E4_v2",
+      "status": "DESIGN_NOT_EXECUTED",
+      "supported_scope": "独立重做与验收设计。",
+      "limitations": "没有v2正式训练或台架结果。",
+      "evidence_paths": [
+        "EAAI/E4_V2_DESIGN.md"
+      ]
+    },
+    {
+      "id": "E5_v1",
+      "status": "LIMITED_DIAGNOSTIC",
+      "supported_scope": "23个部署种子包，3种方法共69个单元，共享1个基础模型。",
+      "limitations": "读出与规划耦合受限；事后身份映射不能证明事前冻结。",
+      "evidence_paths": [
+        "research/Experiment/deliveries/E5_supplement/04_Status/E5_FINAL_STATUS_SUMMARY.md",
+        "research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt"
+      ]
+    },
+    {
+      "id": "E5_v2",
+      "status": "NO_GO_FORMAL",
+      "supported_scope": "Gate B失败，按停止规则结束。",
+      "limitations": "没有v2正式矩阵，不构成驾驶或安全效用证明。",
+      "evidence_paths": [
+        "research/Experiment/deliveries/E5_paper_package/03_E5_v2_Development/Gate_B_FAIL/gate_b_planner.json"
+      ]
+    },
+    {
+      "id": "HIL_v1",
+      "status": "PREFORMAL_INCOMPLETE",
+      "supported_scope": "有主机模拟与单目标合置监督的开发记录。",
+      "limitations": "双独立目标集成尚未通过；正式实验未启动。",
+      "evidence_paths": [
+        "hil_v1/STATE.json",
+        "hil_v1/evidence/hardware_single_wm_batch_01/wm_normal_01/analysis.json",
+        "hil_v1/evidence/live_session_01/session_final.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XiaomiAuto WorldModel — Joint World Model for Autonomous Driving</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                   "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 17px; line-height: 1.85; color: #1e293b; background: #fff;
+    }
+
+    /* ── Nav ── */
+    .site-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; background: rgba(6,8,28,0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .nav-inner { max-width: 1100px; margin: 0 auto; padding: 0 32px; height: 62px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { font-size: 0.92rem; font-weight: 600; letter-spacing: 0.01em; color: rgba(255,255,255,0.9); }
+    .nav-right { display: flex; align-items: center; gap: 16px; }
+    .nav-tag { font-size: 0.78rem; color: rgba(255,255,255,0.45); letter-spacing: 0.04em; text-transform: uppercase; }
+    #lang-btn { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.85); border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; padding: 5px 18px; font-size: 0.83rem; font-family: inherit; cursor: pointer; transition: background 0.18s, color 0.18s; letter-spacing: 0.01em; }
+    #lang-btn:hover { background: rgba(255,255,255,0.18); color: #fff; }
+
+    /* ── Hero ── */
+    .hero { background: linear-gradient(160deg, #06081c 0%, #0c1a42 45%, #153064 75%, #1d4380 100%); min-height: 82vh; display: flex; align-items: center; justify-content: center; padding: 130px 32px 90px; text-align: center; }
+    .hero-inner { max-width: 860px; }
+    .hero-eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 1.4em; }
+    .hero h1 { font-size: clamp(1.6rem, 3.5vw, 2.5rem); font-weight: 700; line-height: 1.28; color: #fff; margin-bottom: 2rem; letter-spacing: -0.01em; }
+    .hero-authors { margin-bottom: 2rem; }
+    .hero-affil { font-size: 0.85rem; color: rgba(255,255,255,0.52); letter-spacing: 0.02em; margin-bottom: 0.5em; }
+    .hero-abstract { max-width: 760px; margin: 0 auto; text-align: left; font-size: 0.96rem; line-height: 1.9; color: rgba(255,255,255,0.72); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 24px 28px; }
+    .hero-abstract strong { color: rgba(255,255,255,0.95); }
+
+    /* ── Article ── */
+    article { max-width: 920px; margin: 0 auto; padding: 88px 32px 100px; }
+
+    /* ── Section blocks ── */
+    .sec { margin-bottom: 80px; }
+    .sec-header { display: flex; align-items: baseline; gap: 16px; margin-bottom: 1.4em; padding-bottom: 0.6em; border-bottom: 1.5px solid #e2e8f0; }
+    .sec-num { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; color: #94a3b8; text-transform: uppercase; flex-shrink: 0; padding-top: 4px; }
+    h2 { font-size: 1.75rem; font-weight: 700; color: #0f172a; letter-spacing: -0.02em; line-height: 1.2; }
+    h3 { font-size: 1.15rem; font-weight: 600; color: #1e293b; margin: 2em 0 0.7em; padding-bottom: 0.3em; border-bottom: 1px solid #f1f5f9; }
+    h4 { font-size: 1rem; font-weight: 600; color: #334155; margin: 1.6em 0 0.5em; }
+    p { margin-bottom: 1.1em; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { margin: 0.8em 0 1em 1.5em; }
+    li { margin-bottom: 0.5em; }
+    strong { color: #0f172a; font-weight: 600; }
+
+    /* ── Figures ── */
+    .figure { margin: 2.4em 0 2.8em; }
+    .figure img { width: 100%; display: block; border-radius: 10px; box-shadow: 0 4px 24px rgba(0,0,0,0.09), 0 1px 4px rgba(0,0,0,0.06); }
+    figcaption, .cap { display: block; text-align: center; font-size: 0.85rem; color: #64748b; font-style: italic; margin-top: 12px; line-height: 1.55; }
+
+    /* ── Side-by-side figure grid ── */
+    .fig-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 2em 0 2.4em; }
+    .fig-grid .figure { margin: 0; }
+    .fig-grid figcaption { font-size: 0.8rem; }
+
+    /* ── Tables ── */
+    .table-wrap { margin: 2em 0 2.4em; overflow-x: auto; }
+    .table-caption { font-size: 0.88rem; font-weight: 600; color: #0f172a; margin-bottom: 0.7em; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    thead tr { background: #0f172a; color: #fff; }
+    thead th { padding: 10px 14px; text-align: center; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap; }
+    thead th:first-child { text-align: left; }
+    tbody tr { border-bottom: 1px solid #e2e8f0; }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    tbody tr.ours { background: #eff6ff; font-weight: 700; }
+    tbody tr.ours td { color: #1d4ed8; }
+    tbody td { padding: 9px 14px; text-align: center; color: #334155; }
+    tbody td:first-child { text-align: left; color: #0f172a; }
+    .thead-group th { background: #334155; font-size: 0.78rem; padding: 6px 14px; }
+
+    /* ── Image placeholder ── */
+    .img-placeholder { margin: 2em 0 2.4em; border: 2px dashed #cbd5e1; border-radius: 10px; padding: 48px 24px; text-align: center; background: #f8fafc; color: #94a3b8; }
+    .img-placeholder .ph-icon { font-size: 2rem; margin-bottom: 0.5em; opacity: 0.5; }
+    .img-placeholder .ph-text { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .img-placeholder .ph-desc { font-size: 0.8rem; margin-top: 0.4em; font-style: italic; }
+
+    /* ── Tab group ── */
+    .tab-group { margin: 1.6em 0 2.6em; border-radius: 12px; overflow: hidden; background: #07091c; border: 1px solid rgba(59,130,246,0.2); box-shadow: 0 0 0 1px rgba(59,130,246,0.05), 0 12px 48px rgba(0,0,0,0.3); position: relative; }
+    .tab-group::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent 0%, rgba(59,130,246,0.6) 25%, rgba(6,182,212,1) 50%, rgba(59,130,246,0.6) 75%, transparent 100%); z-index: 3; pointer-events: none; }
+    .tab-bar { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 5px; padding: 14px 24px 12px; background: #07091c; border-bottom: 1px solid rgba(59,130,246,0.12); }
+    .tab-btn { display: inline-flex; align-items: center; gap: 8px; padding: 6px 15px 6px 8px; border-radius: 7px; border: 1px solid rgba(255,255,255,0.07); background: rgba(255,255,255,0.035); color: rgba(255,255,255,0.38); font-size: 0.78rem; font-weight: 500; font-family: inherit; cursor: pointer; transition: background 0.18s, border-color 0.18s, color 0.18s, box-shadow 0.18s; white-space: nowrap; letter-spacing: 0.01em; }
+    .tab-btn::before { content: attr(data-idx); display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 5px; background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.28); font-size: 0.65rem; font-weight: 700; font-family: 'SF Mono', 'Consolas', monospace; flex-shrink: 0; transition: background 0.18s, color 0.18s, box-shadow 0.18s; }
+    .tab-btn:hover { background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.32); color: rgba(255,255,255,0.78); }
+    .tab-btn:hover::before { background: rgba(59,130,246,0.22); color: rgba(255,255,255,0.6); }
+    .tab-btn.active { background: rgba(59,130,246,0.15); border-color: rgba(59,130,246,0.6); color: #bfdbfe; box-shadow: 0 0 18px rgba(59,130,246,0.15), inset 0 0 10px rgba(59,130,246,0.06); }
+    .tab-btn.active::before { background: #2563eb; color: #fff; box-shadow: 0 0 10px rgba(59,130,246,0.85); }
+    .tab-panel { display: none; background: #000; }
+    .tab-panel.active { display: block; }
+    .tab-panel video { width: 100%; display: block; max-height: 500px; object-fit: contain; }
+    .tab-cap { padding: 10px 18px 12px; background: #07091c; border-top: 1px solid rgba(59,130,246,0.1); font-size: 0.79rem; color: rgba(255,255,255,0.38); font-family: 'SF Mono', 'Consolas', 'Monaco', monospace; letter-spacing: 0.012em; line-height: 1.5; display: flex; align-items: center; gap: 9px; }
+    .tab-cap::before { content: '▶'; color: #3b82f6; font-size: 0.55rem; flex-shrink: 0; }
+
+    /* ── Results label ── */
+    .rlabel { display: flex; align-items: center; gap: 10px; font-size: 0.95rem; font-weight: 600; color: #1e293b; margin: 2.2em 0 0.8em; }
+    .rlabel::before { content: ''; width: 3px; height: 1.1em; border-radius: 2px; background: #3b82f6; flex-shrink: 0; }
+
+    /* ── Perf note ── */
+    .perf-note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 9px; padding: 14px 20px; font-size: 0.92em; margin: 1.4em 0; line-height: 1.75; }
+
+    /* ── Contribution cards ── */
+    .contrib-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; margin: 1.4em 0 1.8em; }
+    .contrib-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; }
+    .contrib-card h4 { margin-top: 0; margin-bottom: 0.5em; color: #2563eb; font-size: 0.93rem; border: none; padding: 0; }
+    .contrib-card p { font-size: 0.9em; color: #475569; line-height: 1.7; }
+
+    /* ── Gain list ── */
+    .gain-list { list-style: none; padding: 0; margin: 1em 0 1.4em; }
+    .gain-list li { padding: 11px 16px; margin-bottom: 8px; background: #f8fafc; border-radius: 8px; border-left: 3px solid #3b82f6; font-size: 0.94em; line-height: 1.7; }
+
+    /* ── Summary box ── */
+    .summary-box { background: #f0f7ff; border-radius: 10px; padding: 26px 30px; margin-top: 1em; font-size: 0.96em; line-height: 1.9; }
+    .summary-box p { margin-bottom: 0.85em; }
+    .summary-box p:last-child { margin-bottom: 0; }
+
+    /* ── Footer ── */
+    footer { text-align: center; padding: 32px; font-size: 0.82rem; color: #94a3b8; border-top: 1px solid #f1f5f9; }
+
+    /* ── Contributors / Ack ── */
+    .contrib-section { display: flex; flex-direction: column; gap: 0.75em; margin-top: 1.2em; }
+    .contrib-group { font-size: 0.91rem; color: #475569; line-height: 1.65; }
+    .contrib-group strong { color: #0f172a; font-weight: 700; margin-right: 0.5em; }
+    .ack-intro { font-size: 0.92rem; color: #475569; margin-bottom: 0.6em; }
+
+    /* ── Hero resource links ── */
+    .hero-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .hero-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.88);
+      font-size: 0.83rem;
+      font-family: inherit;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      transition: background 0.18s, border-color 0.18s;
+    }
+    .hero-link-btn:hover {
+      background: rgba(255,255,255,0.18);
+      border-color: rgba(255,255,255,0.5);
+      color: #fff;
+    }
+    .hero-link-btn svg { flex-shrink: 0; }
+
+    /* ── Language ── */
+    [data-lang="en"] .lang-zh { display: none !important; }
+    [data-lang="zh"] .lang-en { display: none !important; }
+
+    /* ── Responsive ── */
+    @media (max-width: 680px) {
+      .nav-inner { padding: 0 18px; }
+      .hero { padding: 110px 20px 70px; }
+      .hero h1 { font-size: 1.5rem; }
+      .hero-abstract { padding: 18px 20px; font-size: 0.91rem; }
+      article { padding: 60px 20px 80px; }
+      h2 { font-size: 1.4rem; }
+      .tab-btn { padding: 10px 16px; font-size: 0.82rem; }
+      .contrib-grid { grid-template-columns: 1fr; }
+      .fig-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <span class="nav-logo">XiaomAuto WorldModel</span>
+    <div class="nav-right">
+      <span class="nav-tag lang-en">Technical Report</span>
+      <span class="nav-tag lang-zh">技术报告</span>
+      <button id="lang-btn" onclick="toggleLang()">
+        <span class="lang-en">中文</span>
+        <span class="lang-zh">English</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="hero-eyebrow lang-en">Autonomous Driving · World Model</span>
+    <span class="hero-eyebrow lang-zh">自动驾驶 · 世界模型</span>
+    <h1>Xiaomi Auto WorldModel: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving</h1>
+    <div class="hero-authors">
+      <p class="hero-affil lang-en">Xiaomi Auto WorldModel Team</p>
+      <p class="hero-affil lang-zh">小米汽车世界模型团队</p>
+    </div>
+
+    <!-- Resource links -->
+    <div class="hero-links">
+      <a class="hero-link-btn" href="https://arxiv.org/pdf/2605.18137" target="_blank" rel="noopener">
+        <!-- arxiv icon -->
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Technical Report
+      </a>
+    </div>
+    <div class="hero-abstract lang-en">
+      <strong>Abstract:</strong> This report presents a unified technical system addressing the two core capabilities of world models for autonomous driving: world representation and world generation. For world representation, we propose <strong>WorldRec</strong>, a feed-forward reconstruction architecture driven by sparse scene queries that initializes structured queries in 3D space, aggregates cross-view and cross-temporal features, and yields compact yet high-fidelity 3D Gaussian scene representations. For world generation, we propose <strong>WorldGen</strong>, a two-stage training framework of bidirectional pretraining followed by causal fine-tuning through three progressive stages (Teacher Forcing, ODE distillation, and DMD), enabling high-quality online causal video generation in as few as 4 denoising steps. Building on both modules, we further introduce the <strong>Joint World Model</strong>, which deeply integrates WorldRec and WorldGen to achieve synergistic gains in generation stability, cross-frame consistency, and visual fidelity, providing a solid foundation for closed-loop simulation, data synthesis, and end-to-end training in autonomous driving.
+    </div>
+    <div class="hero-abstract lang-zh">
+      <strong>摘要：</strong>本报告聚焦自动驾驶世界模型的两项核心能力——世界表征与世界生成，系统介绍我们在这两个方向上的技术方案与实验结果。在世界表征方面，我们提出基于稀疏场景查询的前馈重建架构 <strong>WorldRec</strong>，在三维空间中初始化结构化查询，聚合跨视角、跨时刻特征，生成紧凑且高保真的 3D Gaussian 场景表征。在世界生成方面，我们提出 <strong>WorldGen</strong>，采用"双向预训练 → 因果微调"的两阶段训练策略（Teacher Forcing、ODE 蒸馏与 DMD 三阶段递进），实现仅需 4 步去噪的高质量在线因果视频生成。在此基础上，我们进一步提出<strong>联合世界模型（Joint World Model）</strong>框架，将两者深度融合，在生成稳定性、跨帧一致性与视觉真实性三个维度上实现协同增益，为自动驾驶闭环仿真、数据合成与端到端训练提供坚实基础。
+    </div>
+  </div>
+</header>
+
+<article>
+
+  <!-- ── 01 Overview ──────────────────────────────────────── -->
+  <section class="sec" id="sec1">
+    <div class="sec-header">
+      <span class="sec-num">01</span>
+      <h2><span class="lang-en">Overview</span><span class="lang-zh">概述</span></h2>
+    </div>
+
+    <div class="lang-en">
+      <p>World models have emerged as a foundational paradigm for autonomous driving, enabling data synthesis, closed-loop training, and closed-loop simulation. Recent work has converged toward a hybrid reconstruction-generation paradigm that first constructs a 3D scene representation from multi-view observations, then leverages the geometric prior to condition video generation. Despite promising results, existing methods face three persistent bottlenecks: per-scene 3D Gaussian optimization requires multi-hour training and produces ghosting artifacts at scale; causal generation models lack strong scene priors and require hundreds of denoising steps; and reconstruction and generation remain loosely coupled, making it difficult to reconcile geometric fidelity with generative diversity.</p>
+      <p>This report presents a unified framework that addresses all three challenges. <strong>WorldRec</strong> replaces costly per-scene optimization with sparse-query aggregation, completing reconstruction in ~10 seconds while eliminating ghosting artifacts. <strong>WorldGen</strong> combines bidirectional pretraining with progressive causal fine-tuning (Teacher Forcing → ODE distillation → DMD) to achieve stable generation of up to one-minute videos at 0.19s/frame. The <strong>Joint World Model</strong> tightly couples both modules through incremental scene fusion and ego-projected rendered-prior conditioning, yielding synergistic gains in temporal stability, cross-view consistency, and visual fidelity.</p>
+    </div>
+
+    <div class="lang-zh">
+      <p>世界模型已成为自动驾驶的基础范式，支撑数据合成、闭环训练与闭环仿真三类核心应用。近年来，该领域逐步汇聚为"重建-生成"混合范式：先从多视角观测重建 3D 场景，再以几何先验条件化视频生成。然而，现有方法仍面临三大瓶颈：逐场景 3D Gaussian 优化耗时数小时且存在重影伪影；因果生成模型缺乏场景先验且推理步数过多；重建与生成耦合过浅，难以兼顾几何保真度与生成多样性。</p>
+      <p>本报告提出一个系统解决上述挑战的统一框架。<strong>WorldRec</strong> 以稀疏查询聚合替代逐场景优化，约 10 秒完成重建并消除重影伪影。<strong>WorldGen</strong> 通过双向预训练与递进因果微调（Teacher Forcing → ODE 蒸馏 → DMD）实现以 0.19 秒/帧生成最长 1 分钟的稳定视频。<strong>联合世界模型</strong>通过增量场景融合与自车投影渲染先验条件将两者紧密耦合，在时序稳定性、跨视角一致性和视觉保真度三个维度上实现协同增益。</p>
+    </div>
+
+    <div class="figure">
+      <img src="assets/teaser.png" alt="Comparison of world modeling paradigms">
+      <figcaption>
+        <span class="lang-en">Figure 1: Comparison of reconstruction-only, generation-only, and our Joint World Model.</span>
+        <span class="lang-zh">图1：重建模型、生成模型与联合世界模型的对比。</span>
+      </figcaption>
+    </div>
+
+    <div class="table-wrap">
+      <p class="table-caption lang-en">Table 1: Comparison of different world modeling paradigms</p>
+      <p class="table-caption lang-zh">表1：不同世界建模范式对比</p>
+      <table>
+        <thead>
+          <tr>
+            <th style="text-align:left;min-width:180px"><span class="lang-en">Capability</span><span class="lang-zh">能力</span></th>
+            <th><span class="lang-en">Recon-only</span><span class="lang-zh">仅重建</span></th>
+            <th><span class="lang-en">Gen-only</span><span class="lang-zh">仅生成</span></th>
+            <th>NeoVerse</th>
+            <th>AlpaDreams</th>
+            <th><span class="lang-en">Ours</span><span class="lang-zh">Ours</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="lang-en">Explicit 3D Scene</span><span class="lang-zh">显式 3D 场景</span></td><td>✓</td><td>✗</td><td>✓</td><td>✗</td><td><strong>✓</strong></td></tr>
+          <tr><td><span class="lang-en">Generative Capability</span><span class="lang-zh">生成能力</span></td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td><strong>✓</strong></td></tr>
+          <tr><td><span class="lang-en">Novel View Synthesis</span><span class="lang-zh">新视角合成</span></td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td><strong>✓</strong></td></tr>
+          <tr><td><span class="lang-en">Future Prediction</span><span class="lang-zh">未来预测</span></td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td><strong>✓</strong></td></tr>
+          <tr><td><span class="lang-en">Geometry Consistency</span><span class="lang-zh">几何一致性</span></td><td><span class="lang-en">Strong</span><span class="lang-zh">强</span></td><td><span class="lang-en">Weak</span><span class="lang-zh">弱</span></td><td><span class="lang-en">Medium</span><span class="lang-zh">中</span></td><td><span class="lang-en">Weak</span><span class="lang-zh">弱</span></td><td><strong><span class="lang-en">Strong</span><span class="lang-zh">强</span></strong></td></tr>
+          <tr><td><span class="lang-en">Long-horizon Stability</span><span class="lang-zh">长时序稳定性</span></td><td><span class="lang-en">Static</span><span class="lang-zh">静态</span></td><td><span class="lang-en">Drift</span><span class="lang-zh">漂移</span></td><td><span class="lang-en">Medium</span><span class="lang-zh">中</span></td><td><span class="lang-en">Medium</span><span class="lang-zh">中</span></td><td><strong><span class="lang-en">Stable</span><span class="lang-zh">稳定</span></strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 02 Method ────────────────────────────────────────── -->
+  <section class="sec" id="sec2">
+    <div class="sec-header">
+      <span class="sec-num">02</span>
+      <h2><span class="lang-en">Method</span><span class="lang-zh">方法</span></h2>
+    </div>
+
+    <!-- 2.1 WorldRec -->
+    <h3>2.1 WorldRec</h3>
+
+    <div class="lang-en">
+      <p>Most existing feedforward methods predict pixel-aligned 3D Gaussians via a DPT head, causing ghosting artifacts and Gaussian primitive explosion. <strong>WorldRec</strong> instead represents scenes as compact sparse tokens: each token aggregates features from multi-view, multi-temporal observations through a visibility-aware attention mechanism, explicitly enforcing multi-view consistency and yielding compact high-fidelity 3D Gaussian representations. Scene reconstruction from a 10-second clip is accomplished in ~10 seconds — versus ~4 hours for per-scene optimization baselines.</p>
+    </div>
+    <div class="lang-zh">
+      <p>现有前馈方法通过 DPT 头预测像素对齐的 3D Gaussian，导致重影伪影与基元数量爆炸。<strong>WorldRec</strong> 通过稀疏 token 表示场景：每个 token 通过可见性感知注意力机制聚合多视角、多时刻特征，天然保证跨视角一致性，输出紧凑的高保真 3D Gaussian 表征。10 秒视频片段的场景重建仅需约 10 秒，而逐场景优化基线需要约 4 小时。</p>
+    </div>
+
+    <div class="figure">
+      <img src="assets/worldrep.png" alt="WorldRec Architecture">
+      <figcaption>
+        <span class="lang-en">Figure 2: WorldRec architecture — sparse query-driven feed-forward reconstruction pipeline.</span>
+        <span class="lang-zh">图2：WorldRec 架构——稀疏查询驱动的前馈重建流程。</span>
+      </figcaption>
+    </div>
+
+    <!-- 2.2 WorldGen -->
+    <h3>2.2 WorldGen</h3>
+
+    <div class="lang-en">
+      <p><strong>WorldGen</strong> adopts a Diffusion Transformer (DiT) backbone and a <strong>two-stage training framework: bidirectional pretraining → causal fine-tuning</strong>. Stage 1 trains with full bidirectional temporal attention to learn global spatiotemporal distributions. Stage 2 introduces a causal mask and progressively refines the model through Teacher Forcing (causal constraint), ODE distillation (<strong>50 steps → 4 steps</strong>, 12× speedup), and DMD (closes train-inference distribution gap) — achieving high-quality real-time causal video generation.</p>
+    </div>
+    <div class="lang-zh">
+      <p><strong>WorldGen</strong> 采用 Diffusion Transformer（DiT）骨干网络与<strong>两阶段训练框架：双向预训练 → 因果微调</strong>。第一阶段以全双向时序注意力训练，学习全局时空分布。第二阶段引入因果掩码，通过 Teacher Forcing（因果约束）、ODE 蒸馏（<strong>50 步 → 4 步</strong>，提速约 12 倍）、DMD（消除暴露偏差）三阶段递进微调，实现高质量实时因果视频生成。</p>
+    </div>
+
+    <div class="figure">
+      <img src="assets/worldgen-training-stage.png" alt="WorldGen Training Framework">
+      <figcaption>
+        <span class="lang-en">Figure 3: WorldGen architecture and two-stage training framework (bidirectional pretraining → causal fine-tuning).</span>
+        <span class="lang-zh">图3：WorldGen 架构与两阶段训练框架（双向预训练 → 因果微调）。</span>
+      </figcaption>
+    </div>
+
+    <!-- 2.3 Joint World Model -->
+    <h3>2.3 <span class="lang-en">Joint World Model</span><span class="lang-zh">联合世界模型</span></h3>
+
+    <div class="lang-en">
+      <p>The <strong>Joint World Model</strong> deeply integrates WorldRec and WorldGen so that each module's strengths compensate for the other's limitations. WorldRec provides reliable 4D spatial anchors that prevent geometric drift during generation; WorldGen fills unseen regions with coherent content that reconstruction alone cannot synthesize.</p>
+    </div>
+    <div class="lang-zh">
+      <p><strong>联合世界模型</strong>将 WorldRec 与 WorldGen 深度融合，使两个模块的优势相互补充。WorldRec 提供可靠的 4D 空间锚点，防止生成过程中的几何漂移；WorldGen 在重建无法覆盖的未观测区域生成一致内容。</p>
+    </div>
+
+    <div class="figure">
+      <img src="assets/JointWM.png" alt="Joint World Model Architecture">
+      <figcaption>
+        <span class="lang-en">Figure 4: Joint World Model architecture.</span>
+        <span class="lang-zh">图4：联合世界模型架构图。</span>
+      </figcaption>
+    </div>
+
+    <div class="lang-en">
+      <p>To enable tight coupling, both modules are adapted: <strong>WorldRec</strong> gains incremental reconstruction via scene fusion — new observations update and extend the existing Gaussian representation, enabling larger scenes as the vehicle moves. <strong>WorldGen</strong> gains rendered-RGB conditioning — scene tokens are rasterized to target views, producing partial reference images that are injected as additional conditioning, guiding synthesis in unobserved regions.</p>
+    </div>
+    <div class="lang-zh">
+      <p>为实现紧密耦合，两个模块各自适配：<strong>WorldRec</strong> 通过场景融合支持增量式重建——新帧到来时更新并扩展已有高斯表征，支持更大范围场景重建。<strong>WorldGen</strong> 支持渲染 RGB 条件——场景 token 被光栅化为目标视角的参考图像，作为额外条件注入 DiT，引导未观测区域的生成。</p>
+    </div>
+
+    <div class="fig-grid">
+      <div class="figure">
+        <img src="assets/JointWM-WorldRec.png" alt="JointWM-WorldRec adaptation">
+        <figcaption>
+          <span class="lang-en">Figure 5(a) JointWM-WorldRec: incremental reconstruction via scene fusion.</span>
+          <span class="lang-zh">图5（a）JointWM-WorldRec：通过场景融合实现增量式重建。</span>
+        </figcaption>
+      </div>
+      <div class="figure">
+        <img src="assets/JointWM-WorldGen.png" alt="JointWM-WorldGen adaptation">
+        <figcaption>
+          <span class="lang-en">Figure 5(b) JointWM-WorldGen: RGB conditioning from ego-projected rendered priors.</span>
+          <span class="lang-zh">图5（b）JointWM-WorldGen：基于自车投影渲染先验的 RGB 条件输入。</span>
+        </figcaption>
+      </div>
+    </div>
+
+    <ul class="gain-list">
+      <li><strong><span class="lang-en">High stability</span><span class="lang-zh">高稳定性</span></strong><span class="lang-en">: Deterministic geometric constraints from WorldRec suppress error accumulation and content drift during long-horizon autoregressive generation.</span><span class="lang-zh">：WorldRec 的确定性几何约束，有效抑制长时自回归中的误差累积与内容漂移。</span></li>
+      <li><strong><span class="lang-en">High consistency</span><span class="lang-zh">高一致性</span></strong><span class="lang-en">: The 4D scene representation acts as shared cross-frame memory, ensuring global consistency of object positions, lighting, and textures.</span><span class="lang-zh">：4D 场景表征作为跨帧共享记忆，确保不同时刻、不同视角下场景内容的全局一致性。</span></li>
+      <li><strong><span class="lang-en">High fidelity</span><span class="lang-zh">高真实性</span></strong><span class="lang-en">: Rich conditioning signals from WorldGen combined with reconstruction supervision bring synthesized content closer to real sensor observations.</span><span class="lang-zh">：WorldGen 丰富的条件信号结合重建模块的强监督，使合成内容更贴近真实传感器观测。</span></li>
+    </ul>
+
+    <div class="perf-note lang-en">
+      On H20 GPUs, <strong>WorldRec</strong> reconstructs a 10-second clip in ~10 seconds; <strong>WorldGen</strong> generates at <em>0.19s/frame (single view)</em> and <em>0.46s/frame (three views)</em>.
+    </div>
+    <div class="perf-note lang-zh">
+      在 H20 GPU 上，<strong>WorldRec</strong> 重建 10 秒片段约需 10 秒；<strong>WorldGen</strong> 的生成速度为单视角 <em>0.19 秒/帧</em>、三视角 <em>0.46 秒/帧</em>。
+    </div>
+  </section>
+
+  <!-- ── 03 Results ───────────────────────────────────────── -->
+  <section class="sec" id="sec3">
+    <div class="sec-header">
+      <span class="sec-num">03</span>
+      <h2><span class="lang-en">Results</span><span class="lang-zh">实验结果</span></h2>
+    </div>
+
+    <!-- 3.1 WorldRec -->
+    <h3>3.1 WorldRec</h3>
+
+    <div class="lang-en">
+      <p>Table 2 presents quantitative comparisons on Waymo and nuScenes. Our method achieves state-of-the-art performance across all settings. Reconstruction from a 10-second clip completes in ~10 seconds vs. ~4 hours for per-scene optimization.</p>
+    </div>
+    <div class="lang-zh">
+      <p>表2展示了在 Waymo 和 nuScenes 上的定量对比，我们的方法在所有设置下均达到最优性能。10 秒片段重建约需 10 秒，而逐场景优化约需 4 小时。</p>
+    </div>
+
+    <div class="table-wrap">
+      <p class="table-caption lang-en">Table 2: Quantitative results on Waymo and nuScenes (PSNR↑ / SSIM↑).</p>
+      <p class="table-caption lang-zh">表2：Waymo 与 nuScenes 数据集定量结果（PSNR↑ / SSIM↑）。</p>
+      <table>
+        <thead>
+          <tr>
+            <th rowspan="2" style="text-align:left">Method</th>
+            <th colspan="2">Waymo</th>
+            <th colspan="2">NuScenes Zero-Shot</th>
+            <th colspan="2">NuScenes Fine-Tuning</th>
+          </tr>
+          <tr class="thead-group">
+            <th>PSNR↑</th><th>SSIM↑</th>
+            <th>PSNR↑</th><th>SSIM↑</th>
+            <th>PSNR↑</th><th>SSIM↑</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>MVSSplat</td><td>20.56</td><td>0.697</td><td>17.84</td><td>0.563</td><td>—</td><td>—</td></tr>
+          <tr><td>NoPoSplat</td><td>24.31</td><td>0.751</td><td>19.75</td><td>0.545</td><td>—</td><td>—</td></tr>
+          <tr><td>DepthSplat</td><td>23.26</td><td>0.696</td><td>19.52</td><td>0.601</td><td>—</td><td>—</td></tr>
+          <tr><td>STORM</td><td>26.38</td><td>0.794</td><td>17.77</td><td>0.669</td><td>24.54</td><td>0.784</td></tr>
+          <tr><td>DGGT</td><td>27.41</td><td>0.846</td><td>25.31</td><td>0.794</td><td>26.63</td><td>0.813</td></tr>
+          <tr class="ours"><td><strong>Ours</strong></td><td><strong>28.48</strong></td><td><strong>0.861</strong></td><td><strong>26.54</strong></td><td><strong>0.821</strong></td><td><strong>27.50</strong></td><td><strong>0.826</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Driving-view reconstruction quality</span><span class="lang-zh">驾驶视角重建效果</span></p>
+    <div class="tab-group">
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(this)"><span class="lang-en">Example 1</span><span class="lang-zh">示例一</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 2</span><span class="lang-zh">示例二</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 3</span><span class="lang-zh">示例三</span></button>
+      </div>
+      <div class="tab-panel active"><video src="assets/worldrec_replay_waymo1.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 1: Driving-view reconstruction (example 1)</span><span class="lang-zh">视频1：驾驶视角效果展示（示例一）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldrec_replay_waymo2.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 2: Driving-view reconstruction (example 2)</span><span class="lang-zh">视频2：驾驶视角效果展示（示例二）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldrec_replay_waymo3.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 3: Driving-view reconstruction (example 3)</span><span class="lang-zh">视频3：驾驶视角效果展示（示例三）</span></div></div>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Bird's-eye view reconstruction quality</span><span class="lang-zh">鸟瞰视角重建效果</span></p>
+    <div class="tab-group">
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(this)"><span class="lang-en">Example 1</span><span class="lang-zh">示例一</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 2</span><span class="lang-zh">示例二</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 3</span><span class="lang-zh">示例三</span></button>
+      </div>
+      <div class="tab-panel active"><video src="assets/worldrec-rep1-new.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 4: Bird's-eye view reconstruction (example 1)</span><span class="lang-zh">视频4：鸟瞰视角效果展示（示例一）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldrec-rep2-new.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 5: Bird's-eye view reconstruction (example 2)</span><span class="lang-zh">视频5：鸟瞰视角效果展示（示例二）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldrec-rep3-new.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 6: Bird's-eye view reconstruction (example 3)</span><span class="lang-zh">视频6：鸟瞰视角效果展示（示例三）</span></div></div>
+    </div>
+
+    <!-- 3.2 WorldGen -->
+    <h3>3.2 WorldGen</h3>
+
+    <div class="lang-en">
+      <p>Table 3 compares WorldGen against leading driving world models on nuScenes. As an autoregressive (AR) model, WorldGen achieves FID 7.04 and FVD 64.97, outperforming all listed models in FVD. It generates 81-frame sequences (far exceeding 8–16 frames of most baselines) at 0.19s/frame — 5.6× faster than the only other AR method (Epona at 1.06s/frame).</p>
+    </div>
+    <div class="lang-zh">
+      <p>表3将 WorldGen 与主流驾驶世界模型在 nuScenes 上进行对比。作为自回归（AR）模型，WorldGen 实现 FID 7.04、FVD 64.97，在 FVD 上超越所有列出的模型。生成 81 帧序列（远超多数基线的 8-16 帧），推理速度 0.19 秒/帧，比唯一另一个 AR 方法 Epona（1.06 秒/帧）快 5.6 倍。</p>
+    </div>
+
+    <div class="table-wrap">
+      <p class="table-caption lang-en">Table 3: Comparison of driving world models on nuScenes dataset.</p>
+      <p class="table-caption lang-zh">表3：驾驶世界模型在 nuScenes 数据集上的对比。</p>
+      <table>
+        <thead>
+          <tr>
+            <th style="text-align:left">Model</th>
+            <th><span class="lang-en">Bi / AR</span><span class="lang-zh">双向 / 自回归</span></th>
+            <th>Venue</th>
+            <th>FID↓</th>
+            <th>FVD↓</th>
+            <th>Frames</th>
+            <th><span class="lang-en">Infer. Time</span><span class="lang-zh">推理时间</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>MagicDrive</td><td>Bi</td><td>ICLR'24</td><td>16.20</td><td>—</td><td>1</td><td>—</td></tr>
+          <tr><td>MagicDrive-V2</td><td>Bi</td><td>ICCV'25</td><td>20.91</td><td>94.84</td><td>16</td><td>—</td></tr>
+          <tr><td>Vista</td><td>Bi</td><td>NeurIPS'24</td><td>6.9</td><td>89.4</td><td>16</td><td>—</td></tr>
+          <tr><td>DiVE</td><td>Bi</td><td>arXiv'25</td><td>7.14</td><td>68.4</td><td>8</td><td>—</td></tr>
+          <tr><td>Delphi</td><td>Bi</td><td>arXiv'24</td><td>15.08</td><td>113.5</td><td>8</td><td>—</td></tr>
+          <tr><td>UniScene</td><td>Bi</td><td>CVPR'25</td><td>6.12</td><td>70.52</td><td>8</td><td>—</td></tr>
+          <tr><td>Genesis</td><td>Bi</td><td>NeurIPS'25</td><td>6.45</td><td>67.87</td><td>16</td><td>—</td></tr>
+          <tr><td>Epona</td><td>AR</td><td>ICCV'25</td><td>7.5</td><td>82.8</td><td>16</td><td>1.06s</td></tr>
+          <tr class="ours"><td><strong>WorldGen (Ours)</strong></td><td><strong>AR</strong></td><td>—</td><td><strong>7.04</strong></td><td><strong>64.97</strong></td><td><strong>81</strong></td><td><strong>0.19s</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Long-tail animal scene generation</span><span class="lang-zh">长尾动物场景生成</span></p>
+    <div class="tab-group">
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(this)"><span class="lang-en">Example 1</span><span class="lang-zh">示例一</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 2</span><span class="lang-zh">示例二</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 3</span><span class="lang-zh">示例三</span></button>
+      </div>
+      <div class="tab-panel active"><video src="assets/worldgen_horse2.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 7: Long-tail — horse entering the roadway (1)</span><span class="lang-zh">视频7：长尾场景——马匹闯入路面（示例一）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldgen_horse1.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 8: Long-tail — horse entering the roadway (2)</span><span class="lang-zh">视频8：长尾场景——马匹闯入路面（示例二）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldgen_tiger.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 9: Long-tail — tiger intruding on the road</span><span class="lang-zh">视频9：长尾场景——老虎入侵道路</span></div></div>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Extreme weather scene generation</span><span class="lang-zh">极端天气场景生成</span></p>
+    <div class="tab-group">
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(this)"><span class="lang-en">Example 1</span><span class="lang-zh">示例一</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 2</span><span class="lang-zh">示例二</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 3</span><span class="lang-zh">示例三</span></button>
+      </div>
+      <div class="tab-panel active"><video src="assets/worldgen_weather1.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 10: Extreme weather (example 1)</span><span class="lang-zh">视频10：极端天气场景生成（示例一）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldgen_weather2.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 11: Extreme weather (example 2)</span><span class="lang-zh">视频11：极端天气场景生成（示例二）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldgen_weather3.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 12: Extreme weather (example 3)</span><span class="lang-zh">视频12：极端天气场景生成（示例三）</span></div></div>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Controllable long-horizon video generation (10Hz/30Hz, up to 1 minute)</span><span class="lang-zh">可控长时序视频生成（10Hz/30Hz，时长可达 1 分钟）</span></p>
+    <div class="tab-group">
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(this)"><span class="lang-en">Example 1</span><span class="lang-zh">示例一</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 2</span><span class="lang-zh">示例二</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 3</span><span class="lang-zh">示例三</span></button>
+      </div>
+      <div class="tab-panel active"><video src="assets/worldgen_control1.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 18: Controllable long-horizon, 10Hz, ≤1 min (1)</span><span class="lang-zh">视频18：可控长时序，10Hz，时长可达 1 分钟（示例一）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldgen_control2.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 19: Controllable long-horizon, 10Hz, ≤1 min (2)</span><span class="lang-zh">视频19：可控长时序，10Hz，时长可达 1 分钟（示例二）</span></div></div>
+      <div class="tab-panel"><video src="assets/worldgen_control3.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 20: Controllable long-horizon, 30Hz, ≤1 min (3)</span><span class="lang-zh">视频20：可控长时序，30Hz，时长可达 1 分钟（示例三）</span></div></div>
+    </div>
+
+    <!-- 3.3 Joint World Model -->
+    <h3>3.3 <span class="lang-en">Joint World Model</span><span class="lang-zh">联合世界模型</span></h3>
+
+    <div class="lang-en">
+      <p>We evaluate the Joint World Model along three dimensions: long-horizon temporal consistency, multi-view spatial consistency, and multi-run stability. The geometric prior from WorldRec anchors the generative process, preventing drift and hallucination while maintaining globally coherent scene content.</p>
+    </div>
+    <div class="lang-zh">
+      <p>我们从三个维度评估联合世界模型：长时序一致性、多视角空间一致性和多趟稳定性。WorldRec 的几何先验锚定生成过程，防止漂移和幻觉，保持全局一致的场景内容。</p>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Long-horizon temporal consistency</span><span class="lang-zh">长时序一致性</span></p>
+    <div class="tab-group">
+      <div class="tab-bar">
+        <button class="tab-btn active" onclick="switchTab(this)"><span class="lang-en">Example 1</span><span class="lang-zh">示例一</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 2</span><span class="lang-zh">示例二</span></button>
+        <button class="tab-btn" onclick="switchTab(this)"><span class="lang-en">Example 3</span><span class="lang-zh">示例三</span></button>
+      </div>
+      <div class="tab-panel active"><video src="assets/JWM-1.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 21: Long-horizon consistency — scene geometry and dynamic content remain stable without drift</span><span class="lang-zh">视频21：长时序一致性——场景几何与动态内容保持稳定，无漂移</span></div></div>
+      <div class="tab-panel"><video src="assets/JWM-2.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 22: Long-horizon consistency — WorldRec's geometric prior preserves structural coherence throughout</span><span class="lang-zh">视频22：长时序一致性——WorldRec 的几何先验全程保持结构连贯性</span></div></div>
+      <div class="tab-panel"><video src="assets/JWM-3.mp4" controls></video><div class="tab-cap"><span class="lang-en">Video 23: Long-horizon consistency — road structure, lighting, and dynamic actors maintained</span><span class="lang-zh">视频23：长时序一致性——道路结构、光照和动态主体保持稳定</span></div></div>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Multi-view spatial consistency</span><span class="lang-zh">多视角空间一致性</span></p>
+    <div class="figure">
+      <img src="assets/JWM-Multi-view.png" alt="Multi-view spatial consistency">
+      <figcaption>
+        <span class="lang-en">Figure 6: Multi-view spatial consistency — the 4D scene prior from WorldRec ensures globally coherent object positions, lighting, and surface textures across the full camera rig.</span>
+        <span class="lang-zh">图 6：多视角空间一致性——WorldRec 的 4D 场景先验确保全摄像头阵列下物体位置、光照与表面纹理全局一致。</span>
+      </figcaption>
+    </div>
+
+    <p class="rlabel"><span class="lang-en">Multi-run stability</span><span class="lang-zh">多趟稳定性</span></p>
+    <div class="figure">
+      <img src="assets/JWM-Multi-run.png" alt="Multi-run stability">
+      <figcaption>
+        <span class="lang-en">Figure 7: Multi-run stability — repeated inference under identical conditions yields structurally consistent outputs.</span>
+        <span class="lang-zh">图 7：多趟稳定性——相同条件下重复推理，输出结构保持一致。</span>
+      </figcaption>
+    </div>
+  </section>
+
+  <!-- ── 04 Conclusion ─────────────────────────────────────── -->
+  <section class="sec" id="sec4">
+    <div class="sec-header">
+      <span class="sec-num">04</span>
+      <h2><span class="lang-en">Conclusion</span><span class="lang-zh">总结</span></h2>
+    </div>
+
+    <div class="summary-box lang-en">
+      <p>This report has systematically presented the technical designs and experimental results of <strong>WorldRec</strong>, <strong>WorldGen</strong>, and the <strong>Joint World Model</strong>.</p>
+      <p><strong>WorldRec</strong> breaks through two long-standing bottlenecks — multi-hour per-scene optimization and Gaussian primitive explosion — by adopting a sparse-query-driven feed-forward paradigm, compressing reconstruction time from hours to seconds. <strong>WorldGen</strong> achieves high-quality long-horizon video generation with only 4 denoising steps through bidirectional pretraining followed by causal fine-tuning (Teacher Forcing → ODE distillation → DMD), while setting state-of-the-art FVD of 64.97 on nuScenes at 0.19s/frame inference speed. The <strong>Joint World Model</strong> organically integrates both: WorldRec's deterministic geometric constraints suppress generative drift, while WorldGen's rich imagination compensates for reconstruction limitations in unseen regions, achieving synergistic gains in stability, consistency, and fidelity.</p>
+      <p>The technical system presented in this report provides a complete solution for constructing high-quality autonomous driving world models suitable for closed-loop simulation, data synthesis, and end-to-end training.</p>
+    </div>
+
+    <div class="summary-box lang-zh">
+      <p>本报告系统阐述了 <strong>WorldRec</strong>、<strong>WorldGen</strong> 及<strong>联合世界模型</strong>的技术方案与实验结果。</p>
+      <p><strong>WorldRec</strong> 通过稀疏查询驱动的前馈重建范式，突破了逐场景优化耗时长、高斯基元数量爆炸的双重瓶颈，将重建时间从数小时压缩至秒级。<strong>WorldGen</strong> 通过"双向预训练 → 因果微调"的两阶段策略，仅用 4 步去噪实现高质量长时序视频生成，同时在 nuScenes 上以 0.19 秒/帧的推理速度达到 FVD 64.97 的最优性能。<strong>联合世界模型</strong>有机整合两者，在稳定性、一致性与保真度三个维度上实现协同增益。</p>
+      <p>本报告提出的技术体系为构建可用于闭环仿真、数据合成与端到端训练的高质量自动驾驶世界模型提供了完整解决方案。</p>
+    </div>
+  </section>
+
+</article>
+
+<footer>
+  <span class="lang-en">XiaomiAuto WorldModel · Technical Report · May 2026</span>
+  <span class="lang-zh">XiaomiAuto WorldModel · 技术报告 · 2026年5月</span>
+</footer>
+
+<script>
+  document.querySelectorAll('.tab-group').forEach(group => {
+    group.querySelectorAll('.tab-btn').forEach((btn, i) => {
+      btn.setAttribute('data-idx', String(i + 1).padStart(2, '0'));
+    });
+  });
+
+  function toggleLang() {
+    const html = document.documentElement;
+    const isEn = html.dataset.lang === 'en';
+    html.dataset.lang = isEn ? 'zh' : 'en';
+    html.lang = isEn ? 'zh' : 'en';
+  }
+
+  function switchTab(clickedBtn) {
+    const tabGroup = clickedBtn.closest('.tab-group');
+    const buttons  = tabGroup.querySelectorAll('.tab-btn');
+    const panels   = tabGroup.querySelectorAll('.tab-panel');
+    const idx      = Array.from(buttons).indexOf(clickedBtn);
+    buttons.forEach((btn, i) => btn.classList.toggle('active', i === idx));
+    panels.forEach((panel, i) => {
+      const wasActive = panel.classList.contains('active');
+      panel.classList.toggle('active', i === idx);
+      if (wasActive && i !== idx) { const v = panel.querySelector('video'); if (v) v.pause(); }
+    });
+  }
+</script>
+</body>
+</html>

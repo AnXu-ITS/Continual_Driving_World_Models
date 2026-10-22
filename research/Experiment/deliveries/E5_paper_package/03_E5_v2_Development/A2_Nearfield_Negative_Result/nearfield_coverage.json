@@ -1,0 +1,61 @@
+{
+  "episodes": 8,
+  "seed0": 910000,
+  "policies": [
+    "idm",
+    "gap_keeping"
+  ],
+  "n_steps": 1920,
+  "n_with_leader": 1380,
+  "clearance_min": 15.42757432776716,
+  "clearance_p01": 23.857364895481382,
+  "clearance_median": 122.668901249692,
+  "frac_below_3": 0.0,
+  "frac_below_8": 0.0,
+  "frac_below_20": 0.004347826086956522,
+  "rel_speed_min": -3.806574877838141,
+  "rel_speed_max": 5.746273743567677,
+  "n_judged": 1372,
+  "n_violate": 0,
+  "ttc_min": 37.6423870803721,
+  "per_cell": {
+    "idm:N": {
+      "n_with_leader": 344,
+      "min_gap": 15.42757432776716,
+      "p05": 29.404952999079367,
+      "median": 133.36813791285135,
+      "frac_below_20": 0.00872093023255814,
+      "frac_below_8": 0.0,
+      "frac_below_3": 0.0
+    },
+    "idm:S": {
+      "n_with_leader": 344,
+      "min_gap": 25.02497260602513,
+      "p05": 56.74185667683794,
+      "median": 136.9543618411251,
+      "frac_below_20": 0.0,
+      "frac_below_8": 0.0,
+      "frac_below_3": 0.0
+    },
+    "gap_keeping:N": {
+      "n_with_leader": 346,
+      "min_gap": 15.42757432776716,
+      "p05": 28.07693595840908,
+      "median": 99.59583365732851,
+      "frac_below_20": 0.008670520231213872,
+      "frac_below_8": 0.0,
+      "frac_below_3": 0.0
+    },
+    "gap_keeping:S": {
+      "n_with_leader": 346,
+      "min_gap": 25.02497260602513,
+      "p05": 45.99157309093823,
+      "median": 101.96620237776756,
+      "frac_below_20": 0.0,
+      "frac_below_8": 0.0,
+      "frac_below_3": 0.0
+    }
+  },
+  "verdict": "partial near-field coverage",
+  "coverage_is_not_an_error_rate": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "D13",
+  "company": "Momenta",
+  "title": "技术路线",
+  "url": "https://momenta.cn/technology.html",
+  "kind": "webpage",
+  "download_url": "https://momenta.cn/technology.html",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D13/source.html",
+      "sha256": "e0b5b9f50a9bfa9ba5cf19cdeeaf24c9ba77efc54d177d74d9fba28b71c51061",
+      "bytes": 32283,
+      "text_path": "EAAI/industry/materials/D13/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D13/reader.html",
+      "page_title": "技术路线",
+      "text_characters": 2454,
+      "final_url": "https://momenta.cn/technology.html",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

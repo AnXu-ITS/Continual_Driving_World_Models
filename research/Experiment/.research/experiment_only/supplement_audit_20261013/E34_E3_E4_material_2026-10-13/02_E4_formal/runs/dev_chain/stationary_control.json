@@ -1,0 +1,2144 @@
+{
+  "task": "stationary_control",
+  "phase": "development",
+  "writing_authorized": false,
+  "not_a_result": true,
+  "citation_warning": "DEVELOPMENT artifact. It exists to expose resource risk and to verify recoverability and accounting. It must never be reported as an E4 result.",
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4"
+  },
+  "created_unix": 1789927178.8940704,
+  "sequence": "A20",
+  "chain": {
+    "order": "A20",
+    "seed": 81101,
+    "backend": "sumo",
+    "schedule": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "blocks": 20,
+    "transitions_per_block": 2000,
+    "updates_trigger_every": 100,
+    "updates_per_trigger": 5,
+    "updates_per_method": {
+      "Frozen": 0,
+      "Sequential": 2000,
+      "Reservoir": 2000,
+      "DualMemoryInspired": 2000,
+      "ReservoirCBPInspired": 2000
+    },
+    "m0_audit": {
+      "transitions_collected": 2000,
+      "segments_available": 61,
+      "updates": 200,
+      "valid_optimizer_updates": 200,
+      "final_loss_terms": {
+        "total": -5.387221813201904,
+        "posterior_reconstruction": -3.6496901512145996,
+        "kl": 0.025655722245573997,
+        "prior_rollout": -1.7400972843170166,
+        "prior_rollout_gap_mae_m": 19.99993896484375,
+        "rollout_targets": 750.0,
+        "valid_targets": 1530.0
+      },
+      "param_count": {
+        "encoder": 68096,
+        "gru": 3253248,
+        "prior_net": 557632,
+        "post_net": 688704,
+        "speed_hidden": 541184,
+        "speed_out": 2052,
+        "total": 5110916
+      }
+    },
+    "m0_state_hashes": {
+      "Frozen": "f098e85f8638b6366a650c0ea2cd422aedb5f72b0f1ebf8f654169c6e13a99d9",
+      "Sequential": "f098e85f8638b6366a650c0ea2cd422aedb5f72b0f1ebf8f654169c6e13a99d9",
+      "Reservoir": "5e6ce8dd5cfe1efdd7a58bc9a97156ba275cb8d7438d168e198aa9089decd387",
+      "DualMemoryInspired": "f652554803c965775c2ccc177f7b4709ec93a9938acc02379301e243f980bc3b",
+      "ReservoirCBPInspired": "f8dad312d053cd261db05a5d51c819397384f58d003bb8182b915ad6a744b548"
+    },
+    "m0_core_state_hashes": {
+      "Frozen": "39094f7c3b6e2ef3f528738c34b223b471ca110e5855ebcb683d4013a1cd2b1c",
+      "Sequential": "39094f7c3b6e2ef3f528738c34b223b471ca110e5855ebcb683d4013a1cd2b1c",
+      "Reservoir": "39094f7c3b6e2ef3f528738c34b223b471ca110e5855ebcb683d4013a1cd2b1c",
+      "DualMemoryInspired": "39094f7c3b6e2ef3f528738c34b223b471ca110e5855ebcb683d4013a1cd2b1c",
+      "ReservoirCBPInspired": "39094f7c3b6e2ef3f528738c34b223b471ca110e5855ebcb683d4013a1cd2b1c"
+    },
+    "frozen_never_changed": true,
+    "stream_audit": {
+      "n_transitions": 40000,
+      "n_episodes": 659,
+      "n_segments": 1246,
+      "n_packets": 400,
+      "n_cutoffs": 20,
+      "n_segments_with_cutoff": 20,
+      "reason_counts": {
+        "running": 39341,
+        "merged": 639,
+        "collector_cutoff": 20
+      },
+      "blocks": [
+        {
+          "block_index": 0,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 61,
+          "packets": 20
+        },
+        {
+          "block_index": 1,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 34,
+          "episodes_ended_naturally": 33,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1966,
+            "merged": 33,
+            "collector_cutoff": 1
+          },
+          "segments_released": 63,
+          "packets": 20
+        },
+        {
+          "block_index": 2,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 34,
+          "episodes_ended_naturally": 33,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1966,
+            "merged": 33,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        },
+        {
+          "block_index": 3,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 64,
+          "packets": 20
+        },
+        {
+          "block_index": 4,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        },
+        {
+          "block_index": 5,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 34,
+          "episodes_ended_naturally": 33,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1966,
+            "merged": 33,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        },
+        {
+          "block_index": 6,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 60,
+          "packets": 20
+        },
+        {
+          "block_index": 7,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 34,
+          "episodes_ended_naturally": 33,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1966,
+            "merged": 33,
+            "collector_cutoff": 1
+          },
+          "segments_released": 65,
+          "packets": 20
+        },
+        {
+          "block_index": 8,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        },
+        {
+          "block_index": 9,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        },
+        {
+          "block_index": 10,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 63,
+          "packets": 20
+        },
+        {
+          "block_index": 11,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 61,
+          "packets": 20
+        },
+        {
+          "block_index": 12,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 61,
+          "packets": 20
+        },
+        {
+          "block_index": 13,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 61,
+          "packets": 20
+        },
+        {
+          "block_index": 14,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        },
+        {
+          "block_index": 15,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 35,
+          "episodes_ended_naturally": 34,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1965,
+            "merged": 34,
+            "collector_cutoff": 1
+          },
+          "segments_released": 64,
+          "packets": 20
+        },
+        {
+          "block_index": 16,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 61,
+          "packets": 20
+        },
+        {
+          "block_index": 17,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 64,
+          "packets": 20
+        },
+        {
+          "block_index": 18,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 33,
+          "episodes_ended_naturally": 32,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1967,
+            "merged": 32,
+            "collector_cutoff": 1
+          },
+          "segments_released": 64,
+          "packets": 20
+        },
+        {
+          "block_index": 19,
+          "regime_audit_only": "A",
+          "transitions": 2000,
+          "episodes_started": 32,
+          "episodes_ended_naturally": 31,
+          "collector_cutoffs": 1,
+          "reason_counts": {
+            "running": 1968,
+            "merged": 31,
+            "collector_cutoff": 1
+          },
+          "segments_released": 62,
+          "packets": 20
+        }
+      ],
+      "update_batches": 0,
+      "max_episode_len_seen": 86,
+      "min_episode_len_seen": 1
+    },
+    "per_block": [
+      {
+        "block": 0,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 5,
+          "Reservoir": 5,
+          "DualMemoryInspired": 5,
+          "ReservoirCBPInspired": 5
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.36191463470459,
+          "Reservoir": -3.0513710975646973,
+          "DualMemoryInspired": -3.0513710975646973,
+          "ReservoirCBPInspired": -3.0513710975646973
+        }
+      },
+      {
+        "block": 1,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 105,
+          "Reservoir": 105,
+          "DualMemoryInspired": 105,
+          "ReservoirCBPInspired": 105
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -3.6706106662750244,
+          "Reservoir": -4.604898452758789,
+          "DualMemoryInspired": -4.604898452758789,
+          "ReservoirCBPInspired": -4.604898452758789
+        }
+      },
+      {
+        "block": 2,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 205,
+          "Reservoir": 205,
+          "DualMemoryInspired": 205,
+          "ReservoirCBPInspired": 205
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.725929260253906,
+          "Reservoir": -5.786672592163086,
+          "DualMemoryInspired": -5.786672592163086,
+          "ReservoirCBPInspired": -5.786672592163086
+        }
+      },
+      {
+        "block": 3,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 305,
+          "Reservoir": 305,
+          "DualMemoryInspired": 305,
+          "ReservoirCBPInspired": 305
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.134419918060303,
+          "Reservoir": -5.8232550621032715,
+          "DualMemoryInspired": -5.8232550621032715,
+          "ReservoirCBPInspired": -5.8232550621032715
+        }
+      },
+      {
+        "block": 4,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 405,
+          "Reservoir": 405,
+          "DualMemoryInspired": 405,
+          "ReservoirCBPInspired": 405
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.6694793701171875,
+          "Reservoir": -5.967811107635498,
+          "DualMemoryInspired": -5.967811107635498,
+          "ReservoirCBPInspired": -5.967811107635498
+        }
+      },
+      {
+        "block": 5,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 505,
+          "Reservoir": 505,
+          "DualMemoryInspired": 505,
+          "ReservoirCBPInspired": 505
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.896993160247803,
+          "Reservoir": -6.015609264373779,
+          "DualMemoryInspired": -6.015609264373779,
+          "ReservoirCBPInspired": -6.015609264373779
+        }
+      },
+      {
+        "block": 6,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 605,
+          "Reservoir": 605,
+          "DualMemoryInspired": 605,
+          "ReservoirCBPInspired": 605
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.389880180358887,
+          "Reservoir": -5.824641227722168,
+          "DualMemoryInspired": -5.824641227722168,
+          "ReservoirCBPInspired": -5.824641227722168
+        }
+      },
+      {
+        "block": 7,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 705,
+          "Reservoir": 705,
+          "DualMemoryInspired": 705,
+          "ReservoirCBPInspired": 705
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -4.67983865737915,
+          "Reservoir": -5.451338291168213,
+          "DualMemoryInspired": -5.451338291168213,
+          "ReservoirCBPInspired": -5.450795650482178
+        }
+      },
+      {
+        "block": 8,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 805,
+          "Reservoir": 805,
+          "DualMemoryInspired": 805,
+          "ReservoirCBPInspired": 805
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -6.00125789642334,
+          "Reservoir": -5.81351900100708,
+          "DualMemoryInspired": -5.976821422576904,
+          "ReservoirCBPInspired": -5.794897079467773
+        }
+      },
+      {
+        "block": 9,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 905,
+          "Reservoir": 905,
+          "DualMemoryInspired": 905,
+          "ReservoirCBPInspired": 905
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.766822814941406,
+          "Reservoir": -5.956409454345703,
+          "DualMemoryInspired": -5.803569316864014,
+          "ReservoirCBPInspired": -5.94858455657959
+        }
+      },
+      {
+        "block": 10,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1005,
+          "Reservoir": 1005,
+          "DualMemoryInspired": 1005,
+          "ReservoirCBPInspired": 1005
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -4.834593772888184,
+          "Reservoir": -5.41055965423584,
+          "DualMemoryInspired": -5.454150199890137,
+          "ReservoirCBPInspired": -5.434199333190918
+        }
+      },
+      {
+        "block": 11,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1105,
+          "Reservoir": 1105,
+          "DualMemoryInspired": 1105,
+          "ReservoirCBPInspired": 1105
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.870380401611328,
+          "Reservoir": -5.742190361022949,
+          "DualMemoryInspired": -5.940799236297607,
+          "ReservoirCBPInspired": -5.832892417907715
+        }
+      },
+      {
+        "block": 12,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1205,
+          "Reservoir": 1205,
+          "DualMemoryInspired": 1205,
+          "ReservoirCBPInspired": 1205
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -4.353155136108398,
+          "Reservoir": -5.43862771987915,
+          "DualMemoryInspired": -5.36402702331543,
+          "ReservoirCBPInspired": -5.30668306350708
+        }
+      },
+      {
+        "block": 13,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1305,
+          "Reservoir": 1305,
+          "DualMemoryInspired": 1305,
+          "ReservoirCBPInspired": 1305
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -4.5092597007751465,
+          "Reservoir": -5.2106218338012695,
+          "DualMemoryInspired": -5.281776428222656,
+          "ReservoirCBPInspired": -5.002460479736328
+        }
+      },
+      {
+        "block": 14,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1405,
+          "Reservoir": 1405,
+          "DualMemoryInspired": 1405,
+          "ReservoirCBPInspired": 1405
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.564504146575928,
+          "Reservoir": -6.02963924407959,
+          "DualMemoryInspired": -5.9424591064453125,
+          "ReservoirCBPInspired": -6.062689781188965
+        }
+      },
+      {
+        "block": 15,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1505,
+          "Reservoir": 1505,
+          "DualMemoryInspired": 1505,
+          "ReservoirCBPInspired": 1505
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.400777816772461,
+          "Reservoir": -5.893486499786377,
+          "DualMemoryInspired": -5.9053120613098145,
+          "ReservoirCBPInspired": -6.091709136962891
+        }
+      },
+      {
+        "block": 16,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1605,
+          "Reservoir": 1605,
+          "DualMemoryInspired": 1605,
+          "ReservoirCBPInspired": 1605
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -6.012707233428955,
+          "Reservoir": -5.901607513427734,
+          "DualMemoryInspired": -5.927788734436035,
+          "ReservoirCBPInspired": -5.9579572677612305
+        }
+      },
+      {
+        "block": 17,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1705,
+          "Reservoir": 1705,
+          "DualMemoryInspired": 1705,
+          "ReservoirCBPInspired": 1705
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.737211227416992,
+          "Reservoir": -5.902740478515625,
+          "DualMemoryInspired": -5.9355878829956055,
+          "ReservoirCBPInspired": -5.9665327072143555
+        }
+      },
+      {
+        "block": 18,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1805,
+          "Reservoir": 1805,
+          "DualMemoryInspired": 1805,
+          "ReservoirCBPInspired": 1805
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -3.8591055870056152,
+          "Reservoir": -5.966561317443848,
+          "DualMemoryInspired": -5.990164279937744,
+          "ReservoirCBPInspired": -5.78098201751709
+        }
+      },
+      {
+        "block": 19,
+        "regime": "A",
+        "valid_optimizer_updates": {
+          "Frozen": 0,
+          "Sequential": 1905,
+          "Reservoir": 1905,
+          "DualMemoryInspired": 1905,
+          "ReservoirCBPInspired": 1905
+        },
+        "loss": {
+          "Frozen": null,
+          "Sequential": -5.3700032234191895,
+          "Reservoir": -5.992383003234863,
+          "DualMemoryInspired": -5.984635353088379,
+          "ReservoirCBPInspired": -5.90181827545166
+        }
+      }
+    ],
+    "memory_accounting": [
+      {
+        "block": 0,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 124013,
+            "capacity_bytes": 4000000,
+            "slots": 61,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 248026,
+            "capacity_bytes": 4000000,
+            "slots": 122,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 124013,
+            "capacity_bytes": 4000000,
+            "slots": 61,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 701512192,
+          "cuda_peak_reserved_bytes": 738197504,
+          "cuda_free_bytes": 23282581504,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 1,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 128079,
+            "capacity_bytes": 4000000,
+            "slots": 63,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 256158,
+            "capacity_bytes": 4000000,
+            "slots": 126,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 128079,
+            "capacity_bytes": 4000000,
+            "slots": 63,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 701839872,
+          "cuda_peak_reserved_bytes": 752877568,
+          "cuda_free_bytes": 23267901440,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 2,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 256158,
+            "capacity_bytes": 4000000,
+            "slots": 126,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 512316,
+            "capacity_bytes": 4000000,
+            "slots": 252,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 256158,
+            "capacity_bytes": 4000000,
+            "slots": 126,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 727276544,
+          "cuda_peak_reserved_bytes": 778043392,
+          "cuda_free_bytes": 23242735616,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 3,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 382204,
+            "capacity_bytes": 4000000,
+            "slots": 188,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 764408,
+            "capacity_bytes": 4000000,
+            "slots": 376,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 382204,
+            "capacity_bytes": 4000000,
+            "slots": 188,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 727276544,
+          "cuda_peak_reserved_bytes": 778043392,
+          "cuda_free_bytes": 23242735616,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 4,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 512316,
+            "capacity_bytes": 4000000,
+            "slots": 252,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 1024632,
+            "capacity_bytes": 4000000,
+            "slots": 504,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 512316,
+            "capacity_bytes": 4000000,
+            "slots": 252,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 752778752,
+          "cuda_peak_reserved_bytes": 929038336,
+          "cuda_free_bytes": 23091740672,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 5,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 638362,
+            "capacity_bytes": 4000000,
+            "slots": 314,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 1276724,
+            "capacity_bytes": 4000000,
+            "slots": 628,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 638362,
+            "capacity_bytes": 4000000,
+            "slots": 314,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 915680768,
+          "cuda_peak_reserved_bytes": 962592768,
+          "cuda_free_bytes": 23058186240,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 6,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 764408,
+            "capacity_bytes": 4000000,
+            "slots": 376,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 1528816,
+            "capacity_bytes": 4000000,
+            "slots": 752,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 764408,
+            "capacity_bytes": 4000000,
+            "slots": 376,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 915680768,
+          "cuda_peak_reserved_bytes": 962592768,
+          "cuda_free_bytes": 23058186240,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 7,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 886388,
+            "capacity_bytes": 4000000,
+            "slots": 436,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 1772776,
+            "capacity_bytes": 4000000,
+            "slots": 872,
+            "evictions": 0
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 886388,
+            "capacity_bytes": 4000000,
+            "slots": 436,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 915680768,
+          "cuda_peak_reserved_bytes": 962592768,
+          "cuda_free_bytes": 23058186240,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 8,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1018533,
+            "capacity_bytes": 4000000,
+            "slots": 501,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2016736,
+            "capacity_bytes": 4000000,
+            "slots": 992,
+            "evictions": 10
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1018533,
+            "capacity_bytes": 4000000,
+            "slots": 501,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 915680768,
+          "cuda_peak_reserved_bytes": 962592768,
+          "cuda_free_bytes": 23058186240,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 9,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1144579,
+            "capacity_bytes": 4000000,
+            "slots": 563,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2142782,
+            "capacity_bytes": 4000000,
+            "slots": 1054,
+            "evictions": 72
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1144579,
+            "capacity_bytes": 4000000,
+            "slots": 563,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 915680768,
+          "cuda_peak_reserved_bytes": 1096810496,
+          "cuda_free_bytes": 22923968512,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 10,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1270625,
+            "capacity_bytes": 4000000,
+            "slots": 625,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2268828,
+            "capacity_bytes": 4000000,
+            "slots": 1116,
+            "evictions": 134
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1270625,
+            "capacity_bytes": 4000000,
+            "slots": 625,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1081662976,
+          "cuda_peak_reserved_bytes": 1142947840,
+          "cuda_free_bytes": 22877831168,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 11,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1398704,
+            "capacity_bytes": 4000000,
+            "slots": 688,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2396907,
+            "capacity_bytes": 4000000,
+            "slots": 1179,
+            "evictions": 197
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1398704,
+            "capacity_bytes": 4000000,
+            "slots": 688,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1083825664,
+          "cuda_peak_reserved_bytes": 1142947840,
+          "cuda_free_bytes": 22877831168,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 12,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1522717,
+            "capacity_bytes": 4000000,
+            "slots": 749,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2520920,
+            "capacity_bytes": 4000000,
+            "slots": 1240,
+            "evictions": 258
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1522717,
+            "capacity_bytes": 4000000,
+            "slots": 749,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1083825664,
+          "cuda_peak_reserved_bytes": 1142947840,
+          "cuda_free_bytes": 22877831168,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 13,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1646730,
+            "capacity_bytes": 4000000,
+            "slots": 810,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2644933,
+            "capacity_bytes": 4000000,
+            "slots": 1301,
+            "evictions": 319
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1646730,
+            "capacity_bytes": 4000000,
+            "slots": 810,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1083825664,
+          "cuda_peak_reserved_bytes": 1142947840,
+          "cuda_free_bytes": 22877831168,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 14,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1770743,
+            "capacity_bytes": 4000000,
+            "slots": 871,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2768946,
+            "capacity_bytes": 4000000,
+            "slots": 1362,
+            "evictions": 380
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1770743,
+            "capacity_bytes": 4000000,
+            "slots": 871,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1083825664,
+          "cuda_peak_reserved_bytes": 1268776960,
+          "cuda_free_bytes": 22752002048,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 15,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 1896789,
+            "capacity_bytes": 4000000,
+            "slots": 933,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 2894992,
+            "capacity_bytes": 4000000,
+            "slots": 1424,
+            "evictions": 442
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 1896789,
+            "capacity_bytes": 4000000,
+            "slots": 933,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1246400000,
+          "cuda_peak_reserved_bytes": 1312817152,
+          "cuda_free_bytes": 22707961856,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 16,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 2026901,
+            "capacity_bytes": 4000000,
+            "slots": 997,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 3025104,
+            "capacity_bytes": 4000000,
+            "slots": 1488,
+            "evictions": 506
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 2026901,
+            "capacity_bytes": 4000000,
+            "slots": 997,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1246727680,
+          "cuda_peak_reserved_bytes": 1312817152,
+          "cuda_free_bytes": 22707961856,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 17,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 2150914,
+            "capacity_bytes": 4000000,
+            "slots": 1058,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 3149117,
+            "capacity_bytes": 4000000,
+            "slots": 1549,
+            "evictions": 567
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 2150914,
+            "capacity_bytes": 4000000,
+            "slots": 1058,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1246727680,
+          "cuda_peak_reserved_bytes": 1312817152,
+          "cuda_free_bytes": 22707961856,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 18,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 2281026,
+            "capacity_bytes": 4000000,
+            "slots": 1122,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 3279229,
+            "capacity_bytes": 4000000,
+            "slots": 1613,
+            "evictions": 631
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 2281026,
+            "capacity_bytes": 4000000,
+            "slots": 1122,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1246727680,
+          "cuda_peak_reserved_bytes": 1314914304,
+          "cuda_free_bytes": 22705864704,
+          "cuda_total_bytes": 25756696576
+        }
+      },
+      {
+        "block": 19,
+        "per_method": {
+          "Frozen": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Sequential": {
+            "payload_bytes": 0,
+            "capacity_bytes": 0,
+            "slots": 0,
+            "evictions": 0
+          },
+          "Reservoir": {
+            "payload_bytes": 2411138,
+            "capacity_bytes": 4000000,
+            "slots": 1186,
+            "evictions": 0
+          },
+          "DualMemoryInspired": {
+            "payload_bytes": 3409341,
+            "capacity_bytes": 4000000,
+            "slots": 1677,
+            "evictions": 695
+          },
+          "ReservoirCBPInspired": {
+            "payload_bytes": 2411138,
+            "capacity_bytes": 4000000,
+            "slots": 1186,
+            "evictions": 0
+          }
+        },
+        "resources": {
+          "rss_bytes": 0,
+          "rss_peak_bytes": 0,
+          "cuda_peak_allocated_bytes": 1246727680,
+          "cuda_peak_reserved_bytes": 1440743424,
+          "cuda_free_bytes": 22580035584,
+          "cuda_total_bytes": 25756696576
+        }
+      }
+    ],
+    "checkpoint_ages": [
+      5,
+      10,
+      15,
+      19,
+      20
+    ],
+    "checkpoint_payload_bytes": 278682964,
+    "recovery": {
+      "checkpoint_age": 20,
+      "blocks_replayed": 1,
+      "packets_replayed": 20,
+      "restored_state_hash_matches_checkpoint": {
+        "Sequential": true,
+        "Reservoir": true,
+        "DualMemoryInspired": true,
+        "ReservoirCBPInspired": true
+      },
+      "restore_is_deterministic": {
+        "Sequential": true,
+        "Reservoir": true,
+        "DualMemoryInspired": true,
+        "ReservoirCBPInspired": true
+      },
+      "distinct_post_hashes": 4,
+      "verdict": "PASS"
+    },
+    "final_audit": {
+      "Frozen": {
+        "method": "Frozen",
+        "seed": 81101,
+        "updates_requested": 2000,
+        "valid_optimizer_updates": 0,
+        "microsteps_seen": 0,
+        "skipped_optimizer_steps": 0,
+        "skipped_updates_no_data": 0,
+        "current_draws": 0,
+        "current_shortfall": 0,
+        "current_empty_fallback": 0,
+        "valid_targets_total": 0,
+        "buffer_source_counts": {},
+        "draw_source_counts": {}
+      },
+      "Sequential": {
+        "method": "Sequential",
+        "seed": 81101,
+        "updates_requested": 2000,
+        "valid_optimizer_updates": 2000,
+        "microsteps_seen": 2000,
+        "skipped_optimizer_steps": 0,
+        "skipped_updates_no_data": 0,
+        "current_draws": 64000,
+        "current_shortfall": 0,
+        "current_empty_fallback": 0,
+        "valid_targets_total": 2984748,
+        "buffer_source_counts": {},
+        "draw_source_counts": {}
+      },
+      "Reservoir": {
+        "method": "Reservoir",
+        "seed": 81101,
+        "updates_requested": 2000,
+        "valid_optimizer_updates": 2000,
+        "microsteps_seen": 2000,
+        "skipped_optimizer_steps": 0,
+        "skipped_updates_no_data": 0,
+        "current_draws": 32000,
+        "current_shortfall": 0,
+        "current_empty_fallback": 0,
+        "valid_targets_total": 2991542,
+        "buffer_source_counts": {
+          "M0": 61,
+          "packet": 1185
+        },
+        "draw_source_counts": {},
+        "memory": {
+          "kind": "reservoir",
+          "capacity_bytes": 4000000,
+          "slots": 1246,
+          "capacity_slots": 1967,
+          "payload_bytes": 2533118,
+          "unique_segments_seen": 1246,
+          "admissions": 1307,
+          "duplicates_rejected": 61,
+          "evictions": 0,
+          "replacements": 0,
+          "oversized_rejected": 0,
+          "first_eviction_at": null,
+          "first_replacement_at": null,
+          "source_tag_counts": {
+            "M0": 61,
+            "blk0": 61,
+            "blk1": 63,
+            "blk2": 62,
+            "blk3": 64,
+            "blk4": 62,
+            "blk5": 62,
+            "blk6": 60,
+            "blk7": 65,
+            "blk8": 62,
+            "blk9": 62,
+            "blk10": 63,
+            "blk11": 61,
+            "blk12": 61,
+            "blk13": 61,
+            "blk14": 62,
+            "blk15": 64,
+            "blk16": 61,
+            "blk17": 64,
+            "blk18": 64,
+            "blk19": 62
+          },
+          "draw_tag_counts": {
+            "M0": 6246,
+            "blk1": 4265,
+            "blk2": 3341,
+            "blk3": 2889,
+            "blk4": 2412,
+            "blk5": 2053,
+            "blk6": 1760,
+            "blk7": 1594,
+            "blk8": 1390,
+            "blk9": 1202,
+            "blk10": 1037,
+            "blk11": 862,
+            "blk12": 716,
+            "blk13": 618,
+            "blk14": 480,
+            "blk15": 417,
+            "blk16": 319,
+            "blk17": 221,
+            "blk18": 139,
+            "blk19": 39
+          },
+          "content_hash": "6e34bb4c36c20a3e1d1b1e926629be0b7c3981437a81e2a0a6bfd81db8cba143"
+        }
+      },
+      "DualMemoryInspired": {
+        "method": "DualMemoryInspired",
+        "seed": 81101,
+        "updates_requested": 2000,
+        "valid_optimizer_updates": 2000,
+        "microsteps_seen": 2000,
+        "skipped_optimizer_steps": 0,
+        "skipped_updates_no_data": 0,
+        "current_draws": 32000,
+        "current_shortfall": 0,
+        "current_empty_fallback": 0,
+        "valid_targets_total": 2990658,
+        "buffer_source_counts": {
+          "M0": 61,
+          "packet": 1185
+        },
+        "draw_source_counts": {},
+        "memory": {
+          "kind": "dual",
+          "capacity_bytes": 4000000,
+          "slots": 1737,
+          "capacity_slots": 1967,
+          "payload_bytes": 3531321,
+          "unique_segments_seen": 1246,
+          "admissions": 1307,
+          "duplicates_rejected": 61,
+          "evictions": 755,
+          "replacements": 0,
+          "oversized_rejected": 0,
+          "first_eviction_at": 492,
+          "first_replacement_at": null,
+          "source_tag_counts": {
+            "M0": 122,
+            "blk1": 126,
+            "blk2": 124,
+            "blk3": 128,
+            "blk4": 124,
+            "blk5": 124,
+            "blk6": 120,
+            "blk7": 130,
+            "blk8": 124,
+            "blk9": 124,
+            "blk10": 126,
+            "blk11": 122,
+            "blk12": 122,
+            "blk13": 122,
+            "blk14": 124,
+            "blk15": 128,
+            "blk16": 122,
+            "blk17": 128,
+            "blk18": 128,
+            "blk19": 124
+          },
+          "draw_tag_counts": {
+            "M0": 5572,
+            "blk1": 3675,
+            "blk2": 2863,
+            "blk3": 2484,
+            "blk4": 2158,
+            "blk5": 1771,
+            "blk6": 1684,
+            "blk7": 1642,
+            "blk8": 1470,
+            "blk9": 1413,
+            "blk10": 1361,
+            "blk11": 1182,
+            "blk12": 1161,
+            "blk13": 965,
+            "blk14": 741,
+            "blk15": 659,
+            "blk16": 507,
+            "blk17": 388,
+            "blk18": 230,
+            "blk19": 74
+          },
+          "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "memory_sub": {
+          "short": {
+            "kind": "fifo",
+            "capacity_bytes": 1000000,
+            "slots": 491,
+            "capacity_slots": 491,
+            "payload_bytes": 998203,
+            "unique_segments_seen": 1246,
+            "admissions": 1246,
+            "duplicates_rejected": 0,
+            "evictions": 755,
+            "replacements": 0,
+            "oversized_rejected": 0,
+            "first_eviction_at": 492,
+            "first_replacement_at": null,
+            "source_tag_counts": {
+              "M0": 61,
+              "blk1": 63,
+              "blk2": 62,
+              "blk3": 64,
+              "blk4": 62,
+              "blk5": 62,
+              "blk6": 60,
+              "blk7": 65,
+              "blk8": 62,
+              "blk9": 62,
+              "blk10": 63,
+              "blk11": 61,
+              "blk12": 61,
+              "blk13": 61,
+              "blk14": 62,
+              "blk15": 64,
+              "blk16": 61,
+              "blk17": 64,
+              "blk18": 64,
+              "blk19": 62
+            },
+            "draw_tag_counts": {
+              "M0": 2455,
+              "blk1": 1505,
+              "blk2": 1147,
+              "blk3": 1062,
+              "blk4": 946,
+              "blk5": 777,
+              "blk6": 803,
+              "blk7": 854,
+              "blk8": 789,
+              "blk9": 813,
+              "blk10": 820,
+              "blk11": 776,
+              "blk12": 789,
+              "blk13": 656,
+              "blk14": 513,
+              "blk15": 450,
+              "blk16": 346,
+              "blk17": 270,
+              "blk18": 171,
+              "blk19": 58
+            },
+            "content_hash": "810bfe6e94ba1e305632a0f0e3e5a33d31ee16ca56918ddad3a747504f1fe1e0"
+          },
+          "long": {
+            "kind": "reservoir",
+            "capacity_bytes": 3000000,
+            "slots": 1246,
+            "capacity_slots": 1475,
+            "payload_bytes": 2533118,
+            "unique_segments_seen": 1246,
+            "admissions": 1246,
+            "duplicates_rejected": 0,
+            "evictions": 0,
+            "replacements": 0,
+            "oversized_rejected": 0,
+            "first_eviction_at": null,
+            "first_replacement_at": null,
+            "source_tag_counts": {
+              "M0": 61,
+              "blk1": 63,
+              "blk2": 62,
+              "blk3": 64,
+              "blk4": 62,
+              "blk5": 62,
+              "blk6": 60,
+              "blk7": 65,
+              "blk8": 62,
+              "blk9": 62,
+              "blk10": 63,
+              "blk11": 61,
+              "blk12": 61,
+              "blk13": 61,
+              "blk14": 62,
+              "blk15": 64,
+              "blk16": 61,
+              "blk17": 64,
+              "blk18": 64,
+              "blk19": 62
+            },
+            "draw_tag_counts": {
+              "M0": 3117,
+              "blk1": 2170,
+              "blk2": 1716,
+              "blk3": 1422,
+              "blk4": 1212,
+              "blk5": 994,
+              "blk6": 881,
+              "blk7": 788,
+              "blk8": 681,
+              "blk9": 600,
+              "blk10": 541,
+              "blk11": 406,
+              "blk12": 372,
+              "blk13": 309,
+              "blk14": 228,
+              "blk15": 209,
+              "blk16": 161,
+              "blk17": 118,
+              "blk18": 59,
+              "blk19": 16
+            },
+            "content_hash": "6e34bb4c36c20a3e1d1b1e926629be0b7c3981437a81e2a0a6bfd81db8cba143"
+          }
+        },
+        "replay_payload_bytes_total": 3531321
+      },
+      "ReservoirCBPInspired": {
+        "method": "ReservoirCBPInspired",
+        "seed": 81101,
+        "updates_requested": 2000,
+        "valid_optimizer_updates": 2000,
+        "microsteps_seen": 2000,
+        "skipped_optimizer_steps": 0,
+        "skipped_updates_no_data": 0,
+        "current_draws": 32000,
+        "current_shortfall": 0,
+        "current_empty_fallback": 0,
+        "valid_targets_total": 2991542,
+        "buffer_source_counts": {
+          "M0": 61,
+          "packet": 1185
+        },
+        "draw_source_counts": {},
+        "memory": {
+          "kind": "reservoir",
+          "capacity_bytes": 4000000,
+          "slots": 1246,
+          "capacity_slots": 1967,
+          "payload_bytes": 2533118,
+          "unique_segments_seen": 1246,
+          "admissions": 1307,
+          "duplicates_rejected": 61,
+          "evictions": 0,
+          "replacements": 0,
+          "oversized_rejected": 0,
+          "first_eviction_at": null,
+          "first_replacement_at": null,
+          "source_tag_counts": {
+            "M0": 61,
+            "blk0": 61,
+            "blk1": 63,
+            "blk2": 62,
+            "blk3": 64,
+            "blk4": 62,
+            "blk5": 62,
+            "blk6": 60,
+            "blk7": 65,
+            "blk8": 62,
+            "blk9": 62,
+            "blk10": 63,
+            "blk11": 61,
+            "blk12": 61,
+            "blk13": 61,
+            "blk14": 62,
+            "blk15": 64,
+            "blk16": 61,
+            "blk17": 64,
+            "blk18": 64,
+            "blk19": 62
+          },
+          "draw_tag_counts": {
+            "M0": 6246,
+            "blk1": 4265,
+            "blk2": 3341,
+            "blk3": 2889,
+            "blk4": 2412,
+            "blk5": 2053,
+            "blk6": 1760,
+            "blk7": 1594,
+            "blk8": 1390,
+            "blk9": 1202,
+            "blk10": 1037,
+            "blk11": 862,
+            "blk12": 716,
+            "blk13": 618,
+            "blk14": 480,
+            "blk15": 417,
+            "blk16": 319,
+            "blk17": 221,
+            "blk18": 139,
+            "blk19": 39
+          },
+          "content_hash": "6e34bb4c36c20a3e1d1b1e926629be0b7c3981437a81e2a0a6bfd81db8cba143"
+        },
+        "cbp": {
+          "enabled": true,
+          "n_units": 512,
+          "update_index": 2000,
+          "replacements": 7,
+          "credit": 0.6556399999999928,
+          "mature_units": 510,
+          "min_corrected_utility": 1.5490030319618292e-14,
+          "max_corrected_utility": 0.22912800312042236,
+          "mean_age": 1982.45703125,
+          "last_events": [
+            {
+              "update_index": 1087,
+              "unit_id": 439,
+              "age_at_replacement": 1087,
+              "raw_utility": 3.1889262064321855e-11,
+              "corrected_utility": 3.188983452306893e-11,
+              "replacement_credit_before": 1.0046799999999962,
+              "incoming_hash_before": "5162d28830b21e18a6fa8c4ad2b75099",
+              "incoming_hash_after": "bd64406ae84a79af9d38332d33ebf86e",
+              "outgoing_hash_before": "c629e20e9979ffdaa1903db534f5148e",
+              "outgoing_hash_after": "374708fff7719dd5979ec875d56cd228",
+              "moment_reset_scope": "selected_rows_and_cols_only_tensor_step_kept"
+            },
+            {
+              "update_index": 1283,
+              "unit_id": 338,
+              "age_at_replacement": 1283,
+              "raw_utility": 7.0416910150084e-12,
+              "corrected_utility": 7.041708795924029e-12,
+              "replacement_credit_before": 1.0032099999999955,
+              "incoming_hash_before": "da09c42ab8fe6894c955e76c43ea9fb3",
+              "incoming_hash_after": "18a7b33cd7ae63b6ac31d7d201da63d6",
+              "outgoing_hash_before": "a8aad126fa855c3204d9845936c30b4a",
+              "outgoing_hash_after": "374708fff7719dd5979ec875d56cd228",
+              "moment_reset_scope": "selected_rows_and_cols_only_tensor_step_kept"
+            },
+            {
+              "update_index": 1479,
+              "unit_id": 17,
+              "age_at_replacement": 1479,
+              "raw_utility": 1.1064582410014179e-12,
+              "corrected_utility": 1.1064586746822869e-12,
+              "replacement_credit_before": 1.0017399999999947,
+              "incoming_hash_before": "b1add8cfdcbc1b2598606b0d77fbc5c7",
+              "incoming_hash_after": "5158190edbf8157abc9588696fc13112",
+              "outgoing_hash_before": "cfac1e3b49a52e0d68bdd2ce8e9d32e6",
+              "outgoing_hash_after": "374708fff7719dd5979ec875d56cd228",
+              "moment_reset_scope": "selected_rows_and_cols_only_tensor_step_kept"
+            },
+            {
+              "update_index": 1675,
+              "unit_id": 442,
+              "age_at_replacement": 1675,
+              "raw_utility": 1.702655215169574e-13,
+              "corrected_utility": 1.7026553506948455e-13,
+              "replacement_credit_before": 1.000269999999994,
+              "incoming_hash_before": "c01e0aa5755a14661b133bc4f90d1f5a",
+              "incoming_hash_after": "17fa7ed223a7a5d9693f789f29c30f94",
+              "outgoing_hash_before": "47289db6efe1cd1e41f0a3a44a98c22b",
+              "outgoing_hash_after": "374708fff7719dd5979ec875d56cd228",
+              "moment_reset_scope": "selected_rows_and_cols_only_tensor_step_kept"
+            },
+            {
+              "update_index": 1872,
+              "unit_id": 173,
+              "age_at_replacement": 1872,
+              "raw_utility": 2.749414906085424e-14,
+              "corrected_utility": 2.749414906085424e-14,
+              "replacement_credit_before": 1.0038999999999931,
+              "incoming_hash_before": "efd53070f32a6248d31b8d880c38117c",
+              "incoming_hash_after": "05a77a8255432c94b7ff396e3bbd5c45",
+              "outgoing_hash_before": "bdab97a2f9c50864b181838cc69bd298",
+              "outgoing_hash_after": "374708fff7719dd5979ec875d56cd228",
+              "moment_reset_scope": "selected_rows_and_cols_only_tensor_step_kept"
+            }
+          ]
+        }
+      }
+    },
+    "resources": {
+      "rss_bytes": 0,
+      "rss_peak_bytes": 0,
+      "cuda_peak_allocated_bytes": 2240417280,
+      "cuda_peak_reserved_bytes": 2321547264,
+      "cuda_free_bytes": 21699231744,
+      "cuda_total_bytes": 25756696576
+    },
+    "train_seconds": 2657.94,
+    "checkpoint_dir": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\runs\\dev_chain\\checkpoints\\dev_A20_81101",
+    "checkpoint_note": "Checkpoints hold the complete learner state: weights, optimizer moments, all three RNG streams, CBP adapter state and the full memory contents. Recovery therefore needs no re-ingest and no re-count."
+  },
+  "purpose": "Separate 'training age' from 'continual non-stationarity'. Both arms see the same total transitions, the same number of updates, the same optimizer protocol and the same M0 fork; only the mechanism schedule differs. It is a plasticity DIAGNOSTIC, never a fifth method.",
+  "verdict": "PASS",
+  "wall_seconds": 2919.58
+}

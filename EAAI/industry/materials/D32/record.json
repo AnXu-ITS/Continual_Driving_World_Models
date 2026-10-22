@@ -1,0 +1,26 @@
+{
+  "id": "D32",
+  "company": "Xiaomi",
+  "title": "XiaomiAuto WorldModel — Joint World Model for Autonomous Driving",
+  "url": "https://jointwm.github.io/",
+  "kind": "webpage",
+  "download_url": "https://jointwm.github.io/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D32/source.html",
+      "sha256": "c289956857fd1b3c901e5a5a6e12be76f95cfc806d5d299e8f13d88097264f68",
+      "bytes": 51136,
+      "text_path": "EAAI/industry/materials/D32/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D32/reader.html",
+      "page_title": "XiaomiAuto WorldModel — Joint World Model for Autonomous Driving",
+      "text_characters": 14420,
+      "final_url": "https://jointwm.github.io/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

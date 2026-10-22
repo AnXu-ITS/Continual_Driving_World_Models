@@ -1,0 +1,1058 @@
+=== PDF PAGE 1 ===
+           CausalVAE as a Plug-in for World Models: Towards
+                      Reliable Counterfactual Dynamics
+
+
+
+
+                                                                Ziyi Ding
+                                 Tsinghua Shenzhen International Graduate School, Tsinghua University
+                                         dingzy25@mails.tsinghua.edu.cn
+
+
+                                      Xianxin Lai                        Weiyu Chen
+                             The University of Hong Kong           The University of Hong Kong
+                           xianxin.lai@connect.hku.hk           weiyuc@connect.hku.hk2026
+
+                                                       Xiao-Ping ZhangApr                           Tsinghua Shenzhen International Graduate School, Tsinghua University
+                                                xpzhang@ieee.org9
+
+                                                          Jiayu Chen∗
+                                              The University of Hong Kong
+                                       INFIFORCE Intelligent Technology
+                                                  jiayuc@hku.hk[cs.LG]
+
+                                                 Abstract
+
+                               In this work, CausalVAE is introduced as a plug-in structural module for latent
+                             world models and is attached to diverse encoder-transition backbones. Across the
+                                reported benchmarks, competitive factual prediction is preserved and intervention-
+                            aware counterfactual retrieval is improved after the plug-in is added, suggesting
+                                stronger robustness under distribution shift and interventions. The largest gains
+                                are observed on the Physics benchmark: when averaged over 8 paired baselines,
+                     CF-H@1 is improved by +102.5%. In a representative GNN-NLL setting on
+                                Physics, CF-H@1 is increased from 11.0 to 41.0 (+272.7%). Through causal
+                                  analysis, learned structural dependencies are shown to recover meaningful first-
+                               order physical interaction trends, supporting the interpretability of the learned
+                                    latent causal structure.arXiv:2604.07712v1
+                1  Introduction
+
+                       Generalization under distribution shifts, interventions, and mechanism changes remains a central
+                       challenge for visual model-based learning [18]. World models achieve strong predictive performance
+                   by compressing observations into latent states and rolling them forward under actions [5, 6, 8], but
+                        predictive latents are often entangled and weakly aligned with underlying causal factors, limiting
+                         out-of-distribution robustness.
+
+                     Recent work on causal representation learning argues that discovering high-level causal variables
+                    from low-level sensory inputs is essential for robust generalization and transfer [18]. In parallel,
+                         object-centric representation learning provides a compositional inductive bias by decomposing scenes
+                         into sets of object slots, improving systematic generalization [14, 4, 3]. However, neither standard
+
+                          ∗Corresponding author.
+
+
+                            Preprint. Under review.
+
+=== PDF PAGE 2 ===
+world models nor generic object-centric models explicitly enforce that latent factors obey a directed
+acyclic graph (DAG) causal structure. This limitation is critical: without an explicit structural causal
+model, latent interventions are not identifiable, so counterfactual rollouts can deviate from physically
+valid alternative trajectories.
+
+To address this, we integrate a structured causal disentanglement module into a world-model pipeline.
+Our structural branch adopts the CausalVAE causal layer and mask mechanism to map independent
+exogenous factors into causally related endogenous variables, while learning a DAG over the latent
+factors [20]. We enforce acyclicity via a differentiable DAG constraint inspired by continuous
+optimization approaches for structure learning [21]. Because our setting is sequential and action-
+conditioned, existing static causal representation methods (e.g., CausalVAE in i.i.d. settings) cannot
+be directly applied for stable multi-step dynamics. Therefore, we introduce a staged training strategy
+that first learns predictive dynamics and then progressively activates structural regularization, while
+using alignment-only weak supervision to anchor latent coordinates (instead of the auxiliary-variable
+conditional prior used in identifiable VAE analyses [10]). This design yields an interpretable causal
+state space that supports intervention-style reasoning and improves robustness in model-based
+prediction.
+
+Our contributions are: (i) a plug-in causal structural module for latent world models, which can
+be combined with diverse representative world-modeling baselines used in our experiments; (ii) a
+latent world-model formulation that explicitly captures causal relationships among latent elements,
+rather than treating latent dimensions as purely predictive features;  (iii) a staged optimization
+scheme for stable sequential training, together with an alignment-anchored identifiability analysis that
+characterizes what becomes identifiable under this training setup, and empirical gains in generalization
+and counterfactual consistency over non-causal world-modelling baselines.
+
+
+2  Related Work
+
+2.1  Structured World Models and Latent Dynamics.
+
+World models learn compact latent states to support multi-step prediction and visual planning [5, 7].
+To improve compositionality in physical domains, structured variants introduce object- or relation-
+centric inductive biases, utilizing graph networks (e.g., NRI, GNS) [11, 17] or object-centric visual
+slots (e.g., C-SWM, Slot Attention) [12, 14]. While these models, including standard GNN-based
+dynamics, achieve strong factual rollout accuracy, their latent representations are optimized purely
+as predictive features. Without learning an explicit Structural Causal Model (SCM) [16], the model
+does not capture the causal relationships among variables. As a result, it may perform well on factual
+prediction, but can break down under interventions or counterfactual tasks.
+
+
+2.2  Causal Representations and Counterfactual Dynamics.
+
+Causal representation learning grounds latents in SCMs to enable interpretable interventions. Meth-
+ods such as CausalVAE [20] are mainly developed for static i.i.d. observations, where supervision
+and identifiability assumptions do not directly match action-conditioned sequential rollouts. In
+multi-step visual dynamics, this mismatch can manifest as compounding one-step errors and latent
+drift under temporal distribution shift. Our method therefore does not directly apply a static causal
+model: we introduce staged optimization and alignment-anchored supervision to stabilize sequential
+training while preserving a structured causal latent space. Conversely, recent counterfactual dynamics
+models (e.g., CWM, Causal-JEPA) [13, 19, 15] emphasize learning and evaluation under counterfac-
+tual/interventional settings in visual environments, but many approaches rely on masking/prompting
+heuristics instead of explicitly integrating an intervention-ready causal factorization into the transition
+dynamics.
+
+
+2.3  Causal evaluation in dynamical systems.
+
+Prior work stresses that predictive accuracy is insufficient to evaluate causal correctness from pixels,
+requiring rigorous intervention-centric metrics [9]. Counterfactual dynamics models further argue
+that counterfactual capability should be treated as a first-class objective beyond factual prediction
+[13, 19]. Motivated by these findings, we evaluate world models using intervention-centric protocols
+
+
+                                       2
+
+=== PDF PAGE 3 ===
+                                                                 at
+Figure 1: Overview of our framework. Top: ot →zt →˜zt −→ˆzt+1. Bottom: the CausalVAE branch
+imposes DAG-structured causal constraints in latent space before decoding back to ˜zt.
+
+
+
+that probe interventional faithfulness and multi-step counterfactual consistency in addition to factual
+forecasting.
+
+
+3  Method
+
+
+3.1  Problem Setup
+
+We study world modelling from visual observations under both factual and counterfactual settings.
+Following structured world-model formulations [12, 9], we adopt an object-centric latent dynamics
+pipeline and augment it with a causal structural branch inspired by CausalVAE [20].
+Given. We are given transition tuples D = {(ot, at, ot+1)}Tt=1, with optional simulator state st ∈Rds
+used only for training-time alignment when available.  Counterfactual queries are specified by
+intervention metadata (i, j, ∆) and implemented as do(s(i,j)t   ) := s(i,j)t  +∆, producing counterfactual
+targets such as ocft+1 (or latent counterparts)[16].
+
+Unknowns and learning goal. We learn three coupled functions (with parameters (θ, ψ, ϕ)): encoder
+Eθ (observation →object-centric latent), causal branch Cψ (latent →causally regularized latent),
+and action-conditioned transition Fϕ (latent/action →next latent). The learning goal is to obtain
+representations and dynamics that are accurate on factual transitions and remain reliable under
+interventions, i.e., strong counterfactual performance under do-queries with causal selectivity rather
+than diffuse latent changes.
+
+Evaluation target. We evaluate with retrieval metrics H@1, MRR, CF-H@1, and CF-MRR (formal
+definitions are given in Sec. 4.3); factual H@1/MRR are reported at 1/5/10-step horizons.
+
+
+3.2  Method Overview
+
+Figure 1 presents the overall architecture, including the main prediction pipeline and the internal
+structure of the CausalVAE branch. At a high level, the model maps visual observations to object-
+centric latent states, refines these states with a causal structural module, and predicts future dynamics
+conditioned on actions.
+
+Given an input observation ot, the encoder produces an object-centric latent representation
+
+                    z _t = E_   \t h eta    (o_t),\quadz_t\in\mathbb{R}^{K\timesd},\label{eq:overview_encoder}                                (1)
+
+
+                                       3
+
+=== PDF PAGE 4 ===
+where K denotes the number of object slots and d is the latent dimension per slot. This latent state is
+then processed by a causal branch to obtain a structurally regularized latent representation
+
+                                                           \ t ilde  {z}_tC_\psi(z_t),\label{eq:overview_causal_refine}                                        (2)
+
+where Cψ(·) corresponds to the CausalVAE-inspired transformation shown in Fig. 1.
+
+To couple predictive accuracy with causal structure, the transition module takes action-conditioned
+latent input and predicts the next latent state:
+
+                                      \ha t   {z}_{t +1}   F_\phi(\tilde{z}_t,a_t).\label{eq:overview_transition}                                     (3)
+
+Here ˜zt denotes the latent representation fed into the transition model. Its concrete instantiation is
+specified later in the training strategy section.
+
+Figure 1 contains two complementary views. The first view shows the end-to-end inference pipeline
+
+                                                           gh
+                o _t      \ri ta row  z_t\rightarrow\tilde{z}_t\xrightarrow[]{a_t}\hat{z}_{t+1},\label{eq:overview_pipeline}                                   (4)
+
+which is the path used for factual and counterfactual prediction. The second view expands the
+CausalVAE branch, where latent variables are encoded into a structured causal space and decoded
+back to latent dynamics space under structural regularization constraints.
+
+This design combines two strengths from prior lines of work. From structured world models [12, 9],
+it inherits action-conditioned latent transition modeling and retrieval-oriented dynamics evaluation.
+From CausalVAE-style modeling [20], it inherits structural causal regularization that encourages
+interpretable and intervention-sensitive representations. As a result, the framework jointly targets
+factual prediction quality and counterfactual robustness within a unified latent dynamics architecture.
+
+3.3  CausalVAE Branch
+
+Given the encoder latent zt (Eq. (1)), our CausalVAE branch produces a structurally regularized latent
+˜zt (Eq. (2)), which is then used by the transition model in Eq. (3). The overall forward relation is
+consistent with Fig. 1:
+                                                   \rightar      ri
+               o _t row z_t \x gh tarrow{\text{CausalVAE}}\tilde{z}_t\xrightarrow[]{a_t}\hat{z}_{t+1}.\label{eq:cvae_forward_chain}                               (5)
+
+The branch follows the CausalVAE principle [20]: latent factors are organized through a structural
+causal transformation parameterized by a DAG matrix A, and then mapped back to latent dynamics
+space. In our implementation, DAG/masking-style structural constraints are applied inside the branch
+to encourage causally meaningful factorization before decoding to ˜zt. Importantly, this causal branch
+is a plug-in module: it operates on latent representations and can be attached to different latent world-
+model backbones (e.g., C-SWM-style, GNN-style, or other encoder–transition pipelines) without
+changing their base transition architecture.
+
+The training objective of this branch is
+
+                      \math c al  {L} _ {\mat h rm  {stag e 2}} = \ lambda    _1\mathcal{L}_{\mathrm{rec}}+\lambda_2\mathcal{L}_{\mathrm{KL}}+\lambda_3\mathcal{L}_{\mathrm{align}}+\lambda_4\mathcal{L}_{\mathrm{DAG}}+\lambda_5\mathcal{L}_{\mathrm{Mask}},\label{eq:cvae_stage2_obj}              (6)
+
+where Lrec reconstructs latent representation, LKL regularizes the variational posterior, Lalign aligns
+to available state supervision (when st is available), and LDAG enforces acyclicity of A.
+
+When simulator states are available, we impose an auxiliary alignment objective to map latent
+dynamics to physically meaningful state variables. Let galign(·) denote the alignment head and st the
+ground-truth state. Given the CausalVAE output latent ˜zt, we define
+
+                                               \mat h cal {L}_{\ma t hrm {  align}}\leftg_{\mathrm{align}}(\tilde{z}_t)-s_t\right\label{eq:cvae_align}                                (7)
+This term is only used during training and is weighted by λ3 in Eq. (6). At inference time, the
+model does not require st. When st (or concept labels) is unavailable, we set λ3 = 0 and drop the
+state-conditioned terms in LKL/LMask, optimizing only the unsupervised structural terms.
+
+For the DAG constraint we use the standard smooth acyclicity penalty:
+
+                         \m a thcal {L } _{\ m athrm{DAG}}\mathrm{tr}\!\left(\exp(A\odotA)\right)-d,\label{eq:cvae_dag}                               (8)
+
+with d the structural latent dimension [21].
+
+
+                                       4
+
+=== PDF PAGE 5 ===
+Following the CausalVAE formulation [20], we instantiate the remaining terms as:
+
+               \m a thca l  {L}_ {     \ma th rm {rec                                               }}
+              e                                 \                     z
+       &= \ l ft \| \til d e { z }_t- z_t r t \|_2^ 2 , \ qua d  \t i lde {   }    _t:=
+                                                   igh
+              ( z                                         m
+       C_\ps i _  \label  {eq :c vae_lr e c}  \ \ \ma t hcal {L}_{ \ mathr      {KL}}\mathbb{E}\!\left\alpha_{\mathrm{KL}}\,\mathrm{KL}\!\left(q_\psi(\cdot\midz_t)\,\|\,\mathcalN(0,I)\right+\sum_{i=1}^{d}\mathrm{KL}\!\left(q_\psi(\cdot\midz_t,A)_i\,\|\,p(\cdot\mids_t)_i\right\right\label{eq:cvae_lkl}\mathcal{L}_{\mathrm{Mask}}\mathbb{E}\!\left\sum_{i=1}^{d}\mathrm{KL}\!\left(q_\psi(\cdot\midz_t,A,\mathrm{mask})_i\,\|\,p(\cdot\mids_t)_i\right+\left\|g_{\mathrm{mask}}(z_t)-y_t\right\right\label{eq:cvae_lmask}       (11)
+                    t),
+
+where qψ(· | zt) is the approximate posterior induced by the CausalVAE branch from encoder latent
+zt, qψ(· | zt, A)i and qψ(· | zt, A, mask)i denote its i-th concept component after DAG and mask
+transformations, and p(· | st)i is the corresponding state-conditioned prior component (when st is
+available). Here A is the learned DAG matrix, d is the structural latent dimension (consistent with
+Eq. (8)), KL(·∥·) is the Kullback–Leibler divergence, gmask(·) is the mask-branch predictor, and yt
+is concept-level supervision derived from available state labels. Following CausalVAE [20], we set
+αKL = 0.3 in our implementation.
+
+
+Identifiability of the Causal Branch.  We analyze identifiability for the Stage-2 structural learner,
+where the world-model backbone (encoder/transition) is frozen and the CausalVAE branch is opti-
+mized with
+
+             \   stage2_ o bj} \m i n _{\ p si  ,A,g_ { \mathr m   {align}}}\;\mathcal{L}_{\mathrm{stage2}}=\lambda_1\mathcal{L}_{\mathrm{rec}}+\lambda_2\mathcal{L}_{\mathrm{KL}}+\lambda_3\mathcal{L}_{\mathrm{align}}+\lambda_4\mathcal{L}_{\mathrm{DAG}}+\lambda_5\mathcal{L}_{\mathrm{Mask}}       (12)
+             label {eq:
+
+with ˜zt = Cψ(zt) and LDAG enforcing acyclicity. [20]
+
+Assumptions. (I1) Stage-2 decoupling: during Stage-2, transition/backbone parameters are frozen,
+so (12) is the only objective governing (ψ, A, galign).  (I2) Latent invertibility: there exists an
+invertible map g such that zt = g(vt) for underlying causal state vt ∈Rd. (I3) Realizability + DAG:
+there exists a ground-truth DAG adjacency A⋆(acyclic) and parameters (ψ⋆, g⋆align) attaining the
+population-risk minimum of (12), and LDAG(A) = 0 iff A is acyclic. (I4) Alignment anchoring +
+scale normalization: at the population optimum,
+
+                                           \label{e q :a      lign_anchor}g_{\mathrm{align}}(\tilde{z}_t)=s_t\quad\text{a.s.},                                (13)
+
+and the coordinate system of ˜zt is fixed by scale normalization (e.g., per-dimension zero-mean/unit-
+variance). Moreover, anchoring is axis-fixing: if an invertible T  : Rd →Rd satisfies galign(T(˜zt)) =
+galign(˜zt) a.s. under the same normalization, then T must be the identity. (I5) Population/global
+optimum: infinite-sample and exact optimization. Why these assumptions are reasonable in our
+setting (and when they may fail) is discussed in App. B.
+
+Theorem 1 (Alignment-anchored identifiability). Under (I1)–(I5), the Stage-2 optimizer identifies
+an adjacency ˆA that matches A⋆in the alignment-anchored coordinate system, i.e., ˆA = A⋆in that
+coordinate frame.
+
+This statement is conditional on (I1)–(I5) and should be interpreted as a population-level characteri-
+zation, not a finite-sample optimization guarantee.
+
+Proof. See App. D.
+
+Relation to CausalVAE identifiability theorem in the original paper [20]. The identifiability
+proof in CausalVAE relies on an auxiliary variable u through a conditional prior p(z | u), leading
+to ∼-identifiability of the generative parameters under that training setting. In our model, we do
+not assume access to u nor optimize a conditional prior; instead, we use only the alignment loss
+Lalign = ∥galign(˜zt) −st∥22 as weak supervision to anchor the latent coordinates. Therefore, our
+identifiability argument does not directly invoke CausalVAE’s Theorem 1; it follows a different
+route in which alignment eliminates the permutation/scale (and more generally reparameterization)
+ambiguities, after which the DAG-constrained structural learner identifies the adjacency in the
+anchored coordinate system. We cite CausalVAE for (i) the formal ambiguity class captured by
+∼-identifiability and (ii) its discussion on identifiability of the causal graph in the causal layer [20].
+
+
+                                       5
+
+=== PDF PAGE 6 ===
+                            Figure 2: Three-stage training strategy.
+
+
+3.4  Transition Modeling
+
+The transition module models action-conditioned dynamics in latent space. Following Sec. 3.2, the
+encoder latent and causal-refined latent are defined in Eq. (1) and Eq. (2), respectively. Next-state
+prediction then follows Eq. (3).
+
+The supervision target is the latent encoding of the next-step observation:
+
+                                  z_ { t+1} =   E_{\theta}(o_{t+1}).\label{eq:trans_target}                                  (14)
+
+To stabilize long-horizon prediction, we use residual dynamics parameterization:
+
+                                           \ D eltaz_ t =       f_{\p h i} ( \tilde{z}_t,a_t),\qquad\hat{z}_{t+1}\tilde{z}_t\Deltaz_t.\label{eq:trans_residual}                       (15)
+
+For multi-step rollout, predictions are generated recursively:
+
+                           \hat { z}_{t+k+1 } = F_  { \ phi}(\hat{z}_{t+k},a_{t+k}),\quadk\ge\label{eq:trans_rollout}                         (16)
+
+with ˆzt ←˜zt, and targets
+                                 z_ { t+k} =    E_{\theta}(o_{t+k}).\label{eq:trans_rollout_target}                                  (17)
+
+The rollout objective is
+                              }
+                                     {
+                                           \mathcal              _ athrm  {m ultis tep}}\frac{1}{H}\sum_{k=1}^{H}\ell\!\left(\hat{z}_{t+k},z_{t+k}\right\label{eq:multistep_loss}                         (18)
+                      L
+                                        {\m
+
+
+                                       6
+
+=== PDF PAGE 7 ===
+where H is the rollout horizon, and ℓ(·, ·) is instantiated as either a contrastive objective (as in C-SWM-
+style latent energy matching [12]) or a latent negative log-likelihood objective (as in likelihood-based
+world models [5, 6]). For the contrastive case, let z−t+k denote a negative latent target at step t+k
+(sampled from non-matching futures in the candidate pool/batch), and let m > 0 be the margin. We
+use
+                                            {     \                  z z
+                      \ell_ {\ m ath r m c o n}}  !\ l e ft( \ hat,      \right\left\|\hatz-z\right\max\!\left(0,\;m-\left\|\hatz-z^-\right\|_2^2\right\label{eq:contrastive_latent_loss}                 (19)
+For the NLL case, assuming an isotropic Gaussian decoder in latent space,
+                  \ell_ {\ m a thr m {N L L}} \  !\le f t( \ h a t  z,z \ri g ht-\logp_\phi\!\left(z\mid\hatz\right),\quadp_\phi\!\left(z\mid\hatz\right)=\mathcalN\!\left(z;\hatz,\sigmaI\right\label{eq:nll_latent_loss}              (20)
+
+which is equivalent (up to constants) to a scaled squared-error term.
+
+3.5  Training Strategy
+
+We adopt a three-stage training pipeline (Fig. 2) to decouple (i) backbone dynamics pretraining, (ii)
+causal structure learning, and (iii) long-horizon transition refinement.
+
+Stage 1 (Backbone pretraining). We optimize the encoder-transition backbone using one-step
+supervision defined in Sec. 3.2, i.e., zt = Eθ(ot) and ˆzt+1 = Fϕ(zt, at).
+
+Stage 2 (Causal branch training). With backbone modules frozen, we train the CausalVAE branch
+in Sec. 3.3 using Eq. (6), including reconstruction, KL, alignment (when supervision is available),
+DAG, and mask terms. Details on how supervision is obtained and how objective slots are selected
+for each benchmark are provided in App. C.
+
+Stage 3 (Transition Refinement with Alpha-Gated Fusion). We freeze the encoder and CausalVAE,
+and fine-tune the transition model with
+                                  z_t { \m a thrm { gate}}     =( 1 -\a lpha_t)z_t+\alpha_t\tilde{z}_t,\qquad\alpha_t\in\label{eq:alpha_gated_fusion}                     (21)                                      ^
+In implementation, we use an exponentially decayed mixing coefficient (αt = α0 exp(−kαt)), where
+α0 is the initial fusion weight and kα controls decay speed. We optionally apply an additional
+data-dependent gate with αefft = gtαt and gt = σ((τ −δt) γ), where δt = ∥˜zt −zt∥2 and (τ, γ)
+are gate hyperparameters. The transition update is ˆzt+1 = Fϕ(zgatet     , at), and multi-step training
+follows Sec. 3.4 (Eq. (16) and Eq. (18)). We report an ablation over gate on/off in Sec. 4.6 (Tab. 3).
+The rationale for using a three-stage schedule is also empirically validated in Sec. 4.6 via explicit
+w/3-stage vs. w/o-3-stage comparisons.
+
+4  Experiments
+
+We evaluate whether injecting an explicit causal factorization via CausalVAE improves counterfactual
+reliability while preserving factual predictive performance.
+
+4.1  Benchmarks
+
+We evaluate on a suite of environments spanning object-centric physics and perceptual manipulation
+in the causal discovery evaluation framework[9]. All benchmarks are evaluated under both factual and
+interventional (counterfactual) protocols, when ground-truth counterfactual rollouts are available. As
+illustrated in Fig. 3, counterfactual tasks are constructed by starting from factual tuples (ot, at, ot+1),
+applying a do-intervention to selected state variables at time t, re-simulating the next observation
+under the intervened state to obtain ocft+1, and then evaluating retrieval on paired factual/counterfactual
+futures. We evaluate four benchmark domains: Physics (3-body gravitation), 2D Shapes, 3D Cubes,
+and Chemistry. Physics supports clean state-level interventions (e.g., position/velocity), Shapes/Cubes
+provide object-level manipulation interventions (e.g., pose/push), and Chemistry provides mechanism-
+level interventions when available. Detailed counterfactual benchmark construction (query-group
+counts, intervention variables, magnitude settings, and candidate-set protocol) is provided in App. A.
+
+4.2  Baselines
+
+Eight baselines (paired with +CausalVAE).  We compare eight standard world-model baselines
+against matched Baseline + CausalVAE counterparts:
+
+
+                                       7
+
+=== PDF PAGE 8 ===
+Figure 3: Counterfactual task construction and evaluation pipeline. From factual tuples (ot, at, ot+1),
+we apply interventions do(s(i,j)t   ):=s(i,j)t  + ∆, re-simulate to obtain ocft+1, and evaluate retrieval on
+paired factual/counterfactual futures using H@1, MRR, CF-H@1, and CF-MRR (factual H@1/MRR
+at 1/5/10-step horizons).
+
+
+
+AE-based: AE_NLL, AE_Contrastive.
+VAE-based: VAE_NLL, VAE_Contrastive.
+Structured latent dynamics: Modular_NLL, Modular_Contrastive.
+Graph dynamics: GNN_NLL, GNN_Contrastive. Detailed baseline network architectures and
+objective definitions (NLL/contrastive) are provided in App. A.
+
+
+Our model.   Starting from each baseline backbone, we insert a latent CausalVAE structural layer
+and train with three stages (S1/S2/S3) for factual dynamics, structural constraint learning, and
+counterfactual refinement. This S1/S2/S3 schedule applies to Baseline+CausalVAE models; pure
+baselines follow the baseline objective settings (NLL, contrastive) described in App. A.
+
+
+Training protocol. We use a unified training protocol for fair paired comparison (Baseline vs.
+Baseline+CausalVAE): same data splits, seeds, optimizer family, and rollout settings. The full
+hyperparameter and configuration details, together with benchmark-specific settings, are provided
+in App. A, including detailed AE/VAE/GNN/Modular architecture and loss-function specifications
+aligned with the reference baseline protocol.
+
+
+Intervention and retrieval protocols.  We evaluate counterfactual reasoning via controlled inter-
+ventions at time t0 and retrieval over factual/counterfactual future candidates under a shared protocol.
+Detailed intervention construction (single/multi-target, magnitude sweeps, candidate sampling, and
+horizon settings) is deferred to App. A.
+
+
+4.3  Metrics
+
+We report four retrieval metrics: H@1, MRR, CF-H@1, and CF-MRR. For query i with factual
+rank ri and counterfactual rank rcfi  , we use H@1 = M1 PMi=1 1[ri = 1], MRR = M1 PMi=1 ri1 ,
+CF-H@1 = M1 PMi=1 1[rcfi = 1], and CF-MRR = M1 PMi=1 rcfi1  . Factual H@1/MRR are reported
+at 1/5/10-step horizons using the same definitions on each horizon-specific retrieval task. CF-
+H@1/CF-MRR are reported for the counterfactual step.
+
+
+                                       8
+
+=== PDF PAGE 9 ===
+4.4  Benchmarking Results
+
+Factual retrieval comparison.  Tab. 1 reports the factual retrieval performance (H@1 and MRR)
+of all baseline families and their +CausalVAE variants across all benchmarks.
+
+
+Table 1: Comparison on factual retrieval metrics. Each cell reports Baseline/+CausalVAE. Bold
+indicates the best value in each column.
+
+                                           1 Step                     5 Steps                    10 Steps
+
+ Benchmark    Method           H@1 ↑     MRR ↑     H@1 ↑     MRR ↑     H@1 ↑     MRR ↑
+
+                AE_Contrastive      89.00/98.00  94.25/99.00   10.00/9.00   27.91/25.72   1.00/3.00    6.59/9.31
+            AE_NLL           92.00/94.00  95.67/96.83   4.00/4.00   16.58/16.39   0.00/1.00    8.93/9.04
+                VAE_Contrastive     70.00/91.00  83.09/95.33   1.00/3.00    4.96/10.44    2.00/2.00    5.74/5.73
+            VAE_NLL          92.00/94.00  95.83/97.00   1.00/2.00    10.19/9.46    0.00/0.00    3.61/3.64
+  Physics 3-body                 Modular_Contrastive  90.00/86.00  94.42/92.33   20.00/8.00   36.31/21.23   3.00/2.00    10.44/6.37
+              Modular_NLL       96.00/95.00  97.83/97.50  11.00/11.00  30.28/28.36   1.00/3.00    9.38/9.99
+                GNN_Contrastive    88.00/99.00 93.37/99.50 25.00/36.00 37.77/54.58   3.00/7.00  11.89/17.00
+           GNN_NLL         98.00/99.00  99.00/99.50   9.00/17.00   29.36/33.32   7.00/5.00   15.27/12.57
+
+                AE_Contrastive      99.91/99.90  99.95/99.95  99.84/99.81  99.92/99.91  99.92/99.33 99.96/99.66
+            AE_NLL           99.86/99.89  99.93/99.94  98.17/96.77  98.98/98.07  93.24/85.73  95.70/90.13
+                VAE_Contrastive     99.95/99.96  99.98/99.98  99.94/99.73  99.97/99.87  99.92/98.60 99.96/99.30
+            VAE_NLL          96.03/97.47  97.65/98.65  88.50/74.59  92.69/82.31  78.20/25.32  85.05/36.50
+ Chemistry                 Modular_Contrastive  99.50/16.03  99.75/33.95   77.97/6.48   88.06/17.97   30.50/3.76   53.24/11.83
+              Modular_NLL      99.97/99.99 99.98/99.99  99.43/98.63  99.69/99.24  95.74/67.20  97.18/76.73
+                GNN_Contrastive    99.95/99.95  99.98/99.98  99.96/99.74 99.98/99.87  99.86/99.48  99.93/99.74
+           GNN_NLL         99.95/99.91  99.98/99.95  99.94/99.38  99.97/99.66  99.91/89.28  99.95/92.74
+
+                AE_Contrastive      94.01/94.03  96.58/96.75  58.84/58.16  71.95/71.43  28.34/27.44  43.42/42.79
+            AE_NLL           99.42/98.83  99.60/99.25  81.31/77.28  86.45/83.26  42.57/40.37  52.23/50.06
+                VAE_Contrastive     76.51/87.70  84.81/93.35   20.30/1.75   34.95/7.11    5.58/0.29    13.67/1.37
+            VAE_NLL          59.45/60.37  66.39/67.29   9.84/10.82   14.11/14.93   2.00/2.14    3.55/3.72
+ 2D Shapes                 Modular_Contrastive   3.25/2.16    14.23/9.06    0.73/0.19    4.42/1.63    0.33/0.08    2.48/0.80
+              Modular_NLL       99.80/99.62  99.89/99.78  85.69/83.88  90.43/88.25  43.04/47.10  53.76/56.21
+                GNN_Contrastive    99.91/99.90 99.95/99.95 98.89/97.60 99.40/98.60 96.11/86.02 97.52/90.72
+           GNN_NLL         94.42/95.73  96.90/97.73  43.77/48.58  54.75/60.43  17.14/20.79  25.67/30.64
+
+                AE_Contrastive      68.37/69.69  76.65/78.64  19.49/18.79  31.29/31.00   7.35/5.72   15.50/13.61
+            AE_NLL          78.90/79.64 85.18/85.79 26.45/27.42 36.38/37.44   7.54/8.23   13.04/13.82
+                VAE_Contrastive     65.25/66.09  74.08/74.73  14.72/17.49  25.15/28.54   4.36/6.71    9.88/13.87
+            VAE_NLL          55.44/52.58  61.86/58.36   10.69/9.36   15.21/12.97   2.27/1.45    4.19/2.85
+ 3D Cubes                 Modular_Contrastive  3.18/11.32   9.06/23.37    0.39/0.42    1.78/2.12    0.21/0.13    1.09/0.78
+              Modular_NLL       64.77/65.09  73.26/73.52  14.94/15.88  23.17/24.33   2.95/3.49    6.52/7.76
+                GNN_Contrastive    60.88/59.38  69.17/68.34   15.71/2.67   24.89/7.67    5.45/0.13    11.09/0.86
+           GNN_NLL         59.61/60.13  67.00/67.44  12.23/13.34  19.04/20.39   2.66/3.06    5.71/6.59
+
+
+Counterfactual retrieval comparison.  Tab. 2 reports the counterfactual retrieval performance (CF-
+H@1 and CF-MRR) of all baseline families and their +CausalVAE variants across all benchmarks.
+
+Results analysis.  Across benchmarks (Tabs. 1 and 2), CausalVAE usually preserves factual retrieval
+while improving counterfactual retrieval. The strongest evidence is on Physics: CF-H@1 jumps
+from 11.0 to 41.0 for GNN_NLL, and AE_NLL gains +30.5. On Chemistry and 2D/3D, multiple
+backbones (VAE, Modular, GNN_Contrastive) still gain roughly +9 to +21 CF-H@1 points.
+
+The pattern is therefore not a small average effect; it is a large improvement on intervention-focused
+metrics in several settings. At the same time, gains are not universal: some factual and counterfactual
+cells drop (e.g. Chemistry Modular_Contrastive in factual metrics), showing a clear backbone-
+domain interaction. This sharpens the takeaway: the plug-in is most valuable when baseline dynamics
+are intervention-fragile, but it should be selected per backbone rather than assumed to dominate
+uniformly.
+
+4.5  Causal Analysis (Causal Discovery Results)
+
+We report causal discovery results by comparing learned structural dependencies against physics-
+derived first-order interaction templates in the Physics benchmark. A key takeaway is that the
+learned structural matrix is not only predictive, but also recovers physically meaningful interaction
+patterns: it captures who influences whom and with what relative strength, consistent with the local
+first-order dynamics implied by the underlying system equations. Let the continuous-time system be
+˙s(t) = f(s(t)). Using one-step Euler discretization with step size ∆t, we write
+                                     s_{ } ^{\mathrm   {t r ue }}=F_{\mathrm{true}}(s_t)\approxs_t+\Deltat\,f(s_t).                          (22)                              t+1
+
+
+                                       9
+
+=== PDF PAGE 10 ===
+To obtain a local first-order form, we linearize Ftrue around a reference state s⋆: Ftrue(st) =
+Ftrue(s⋆) + ∂Ftrue∂s   s⋆(st −s⋆) + O ∥st −s⋆∥2  . Define the local Jacobian as J(s⋆) := ∂Ftrue∂s   s⋆;
+
+                                                           ∂sfrom Euler form, J(s⋆) ≈I + ∆t ∂f∂s s⋆and J(s⋆) −I ≈∆t ∂f                                                                        s⋆. For visualization of interaction
+strength (excluding identity carry-over), we define AGT := |J(s⋆) −I| (element-wise absolute
+value), and compare ALearned with AGT at the mechanism-trend level (global coupling/channel
+pattern), rather than enforcing strict element-wise equality. This provides evidence that the model
+discovers an interpretable first-order physical law in latent space: dominant interaction channels and
+their relative ordering are aligned with the local linearized dynamics.
+
+
+Table 2: Comparison on counterfactual retrieval metrics. Each cell reports Baseline/+CausalVAE. ∆
+indicates the absolute improvement over the baseline.
+
+    Benchmark    Method          CF-H@1 ↑ ∆H@1 ↑ CF-MRR ↑ ∆MRR ↑
+
+                    AE_Contrastive       10.00/24.00   +14.00   49.33/51.77    +2.44
+              AE_NLL             10.50/41.00   +30.50   52.25/66.92   +14.67
+                   VAE_Contrastive       8.50/8.50      –      46.00/45.40     –
+              VAE_NLL           10.50/13.00    +2.50    51.75/51.00     –
+     Physics 3-body
+                    Modular_Contrastive  22.50/25.00    +2.50    59.83/50.62     –
+                 Modular_NLL        14.50/22.00    +7.50    55.83/57.50    +1.67
+                   GNN_Contrastive     11.50/15.00    +3.50    52.96/53.17    +0.21
+              GNN_NLL           11.00/41.00   +30.00   53.50/68.88   +15.38
+
+                    AE_Contrastive       52.61/35.87     –      59.47/55.81     –
+              AE_NLL             35.91/34.34     –      55.82/54.12     –
+                   VAE_Contrastive     15.38/24.61    +9.23    33.53/48.24   +14.71
+              VAE_NLL           15.50/25.26    +9.76    33.62/45.80   +12.18
+    Chemistry
+                    Modular_Contrastive  13.05/27.49   +14.44   33.22/48.67   +15.45
+                 Modular_NLL        28.30/29.56    +1.26    50.46/51.09    +0.63
+                   GNN_Contrastive     13.54/25.76   +12.22   32.96/47.66   +14.70
+              GNN_NLL           25.96/23.70     –      48.44/45.20     –
+
+                    AE_Contrastive       53.10/52.53     –      70.97/70.86     –
+              AE_NLL             65.75/67.82    +2.07    80.22/81.64    +1.42
+                   VAE_Contrastive     46.97/45.31     –      66.15/65.74     –
+              VAE_NLL           19.70/19.40     –      41.76/43.11    +1.35
+   2D Shapes
+                    Modular_Contrastive  13.85/8.55      –      32.39/22.92     –
+                 Modular_NLL        62.80/68.35    +5.55    78.46/81.88    +3.42
+                   GNN_Contrastive     67.06/68.50    +1.44    81.11/81.94    +0.83
+              GNN_NLL           33.00/54.75   +21.75   58.81/74.00   +15.19
+
+                    AE_Contrastive       29.90/33.20    +3.30    53.02/55.40    +2.38
+              AE_NLL             39.90/41.65    +1.75    60.41/63.11    +2.70
+                   VAE_Contrastive     27.15/27.65    +0.50    50.08/51.01    +0.93
+              VAE_NLL           22.15/20.35     –      38.32/41.01    +2.69
+   3D Cubes
+                    Modular_Contrastive  7.90/16.75    +8.85    19.07/33.80   +14.73
+                 Modular_NLL        30.60/30.90    +0.30    53.74/54.83    +1.09
+                   GNN_Contrastive     20.05/18.50     –      44.28/42.57     –
+              GNN_NLL           28.45/25.90     –      48.15/48.73    +0.58
+
+
+Limitation. The above correspondence is inherently local and first-order. Higher-order nonlinear
+terms in the Taylor expansion are not captured by the linear structural matrix.  Therefore, the
+discovered law is a first-order approximation rather than a full nonlinear governing equation.
+
+Visualization note. To make this comparison explicit, we visualize the learned and reference
+interaction patterns in Fig. 4. We place this figure after the analytical discussion so that it serves as
+supporting evidence rather than interrupting the flow of the result narrative.
+
+
+
+
+
+                                       10
+
+=== PDF PAGE 11 ===
+Figure 4: Comparison between learned structure and first-order physical template. The physical
+reference matrix is defined as AGT = |J −I| from local linearization. The alignment indicates
+that the model recovers physically meaningful interaction trends in latent space, while remaining a
+first-order approximation rather than an exact nonlinear law.
+
+
+4.6  Ablation Results
+
+As summarized in Tab. 3, we ablate components that correspond directly to our staged design and
+rollout training choices on the Physics benchmark. Concretely, we compare three-stage training
+(S1+S2+S3) against joint training (w/o stage split), and include the corresponding backbone
+baseline (GNN_Contrastive) as a reference point. We further remove key ingredients one at a time:
+CausalVAE branch (bypassing the structural module), state alignment loss in Stage-2, multi-step
+rollout supervision (single-step only), and the contrastive objective. Finally, we test alpha-gated
+fusion by turning the gate off, and report sensitivity to stage split schedules and rollout policies
+(curriculum vs. mixed).
+
+Note. Unless otherwise specified, each ablation changes only one factor relative to three-stage
+training (ours) (Ours setting: stage1=20 epochs, stage2=80 epochs, late-mixed rollout, contrastive
+loss, gate on). Abbreviations: w/o = without; state align = state alignment loss; s1/s2 = stage1/stage2
+epoch counts (e.g. s1_8_s2_40 means stage1 8, stage2 40 epochs); CF = counterfactual (CF-H@1/CF-
+MRR defined in Sec. 4.3).
+
+Overall, three-stage optimization yields consistently better counterfactual retrieval than joint training
+while maintaining factual accuracy. Notably, removing the alignment objective or disabling the fusion
+gate can severely degrade factual retrieval, indicating that anchoring and controlled fusion are critical
+for stabilizing the learned causal latent space in sequential rollouts.
+
+5  Discussion
+
+The plug-in causal layer improves counterfactual reliability while keeping factual retrieval competi-
+tive across matched backbones, suggesting that gains come from structural constraints rather than
+architecture replacement. From a broader perspective, this supports a modular path for robust world
+modeling: causal structure can be added to existing predictive systems without redesigning the full
+backbone. Current limitations remain in strong nonlinear regimes and long-horizon drift; extending
+this approach to larger JEPA-style predictive architectures is a natural next step [1, 2, 15].
+
+6  Conclusion
+
+We presented a plug-in CausalVAE enhancement for latent world models that improves intervention-
+aware counterfactual behavior while keeping factual performance competitive.  Across diverse
+backbones and benchmarks, the results show that explicit latent causal factorization can deliver
+practical gains beyond standard predictive training, especially on intervention-focused metrics. The
+
+
+                                       11
+
+=== PDF PAGE 12 ===
+Table 3: Ablations of training strategy, module removal, and hyperparameter sensitivity in the Physics
+benchmark.
+
+           Variant              H@1 ↑ MRR ↑  CF-H@1 ↑  CF-MRR ↑
+
+           three-stage training (ours)     91.00    95.16    31.00     52.15
+            joint training (w/o stage split)  90.33  94.75    28.00     51.05
+           Baseline (GNN_Contrastive)  88.00  93.37    11.50       52.96
+
+         w/o CausalVAE branch      80.00  89.55    27.67     50.06
+         w/o state align loss           9.00  28.02    26.67     50.57
+            single-step rollout          90.67  94.91    30.67     52.31
+         w/o contrastive loss         89.33  94.36    29.67     51.79
+
+           gate off                   1.33   5.71    13.67     28.09
+           stage split: s1_8_s2_40         91.00   95.08    28.67     51.45
+           stage split: s1_12_s2_48     90.67  94.90    27.33     50.71
+            rollout policy: curriculum      91.00   95.06     31.33      52.32
+            rollout policy: mixed        90.00  94.75    29.67     51.88
+
+
+
+observed first-order structural alignment further suggests that predictive latent spaces can be made
+more interpretable without sacrificing core forecasting ability.
+
+
+
+
+
+                                       12
+
+=== PDF PAGE 13 ===
+References
+
+ [1] Mahmoud Assran, Quentin Duval, Ishan Misra, Piotr Bojanowski, Pascal Vincent, Michael
+     Rabbat, Yann LeCun, and Nicolas Ballas. Self-supervised learning from images with a joint-
+    embedding predictive architecture. In Proceedings of the IEEE/CVF conference on computer
+     vision and pattern recognition, pages 15619–15629, 2023.
+
+ [2] Adrien Bardes, Quentin Garrido, Jean Ponce, Xinlei Chen, Michael Rabbat, Yann LeCun, Mido
+     Assran, and Nicolas Ballas. Revisiting feature prediction for learning visual representations
+    from video. Transactions on Machine Learning Research, 2024. ISSN 2835-8856. URL
+    https://openreview.net/forum?id=QaCCuDfBk2.
+
+ [3] Christopher P Burgess, Loic Matthey, Nicholas Watters, Rishabh Kabra, Irina Higgins, Matt
+     Botvinick, and Alexander Lerchner. Monet: Unsupervised scene decomposition and representa-
+      tion. arXiv preprint arXiv:1901.11390, 2019.
+
+ [4] Klaus Greff, Raphaël Lopez Kaufman, Rishabh Kabra, Nick Watters, Christopher Burgess,
+     Daniel Zoran, Loic Matthey, Matthew Botvinick, and Alexander Lerchner. Multi-object repre-
+     sentation learning with iterative variational inference. In International conference on machine
+     learning, pages 2424–2433. PMLR, 2019.
+
+ [5] David Ha and Juergen Schmidhuber. World models. arXiv preprint arXiv:1803.10122, 2018.
+
+ [6] Danijar Hafner, Timothy Lillicrap, Jimmy Ba, and Mohammad Norouzi. Dream to control:
+     Learning behaviors by latent imagination. arXiv preprint arXiv:1912.01603, 2019.
+
+ [7] Danijar Hafner, Timothy Lillicrap, Mohammad Norouzi, and Jimmy Ba. Mastering atari with
+      discrete world models. In International Conference on Learning Representations (ICLR), 2021.
+     arXiv:2010.02193.
+
+ [8] Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, and Timothy Lillicrap. Mastering diverse domains
+     through world models. arXiv preprint arXiv:2301.04104, 2023.
+
+ [9] Nan Rosemary Ke, Aniket Didolkar, Sarthak Mittal, Anirudh Goyal, Guillaume Lajoie, Stefan
+     Bauer, Danilo Rezende, Yoshua Bengio, Michael Mozer, and Christopher Pal. Systematic
+     evaluation of causal discovery in visual model based reinforcement learning. arXiv preprint
+     arXiv:2107.00848, 2021.
+
+[10] Ilyes Khemakhem, Diederik Kingma, Ricardo Monti, and Aapo Hyvarinen. Variational au-
+     toencoders and nonlinear ica: A unifying framework. In Silvia Chiappa and Roberto Calandra,
+      editors, Proceedings of the Twenty Third International Conference on Artificial Intelligence
+    and Statistics, volume 108 of Proceedings of Machine Learning Research, pages 2207–2217.
+    PMLR, 2020. URL https://proceedings.mlr.press/v108/khemakhem20a.html.
+
+[11] Thomas Kipf, Ethan Fetaya, Kuan-Chieh Wang, Max Welling, and Richard Zemel. Neural
+      relational inference for interacting systems. In International conference on machine learning,
+     pages 2688–2697. Pmlr, 2018.
+
+[12] Thomas Kipf, Elise van der Pol, and Max Welling. Contrastive structured world models. In
+     International Conference on Learning Representations (ICLR), 2020. arXiv:1911.12247.
+
+[13] Minne Li, Mengyue Yang, Furui Liu, Xu Chen, Zhitang Chen, and Jun Wang. Causal world
+     models by unsupervised deconfounding of physical dynamics. arXiv preprint arXiv:2012.14228,
+     2020.
+
+[14] Francesco Locatello, Dirk Weissenborn, Thomas Unterthiner, Aravindh Mahendran, Georg
+     Heigold, Jakob Uszkoreit, Alexey Dosovitskiy, and Thomas Kipf. Object-centric learning with
+      slot attention. Advances in neural information processing systems, 33:11525–11538, 2020.
+
+[15] Heejeong Nam, Quentin Le Lidec, Lucas Maes, Yann LeCun, and Randall Balestriero.
+     Causal-jepa: Learning world models through object-level latent interventions. arXiv preprint
+     arXiv:2602.11389, 2026.
+
+[16] Judea Pearl. Causality. Cambridge university press, 2009.
+
+
+                                       13
+
+=== PDF PAGE 14 ===
+[17] Alvaro Sanchez-Gonzalez, Jonathan Godwin, Tobias Pfaff, Rex Ying, Jure Leskovec, and
+     Peter Battaglia. Learning to simulate complex physics with graph networks. In International
+     conference on machine learning, pages 8459–8468. PMLR, 2020.
+
+[18] Bernhard Schölkopf, Francesco Locatello, Stefan Bauer, Nan Rosemary Ke, Nal Kalchbrenner,
+     Anirudh Goyal, and Yoshua Bengio. Toward causal representation learning. Proceedings of the
+    IEEE, 109(5):612–634, 2021.
+
+[19] Rahul Venkatesh, Honglin Chen, Kevin Feigelis, Daniel M Bear, Khaled Jedoui, Klemen Kotar,
+     Felix Binder, Wanhee Lee, Sherry Liu, Kevin A Smith, et al. Understanding physical dynamics
+     with counterfactual world modeling.  In European Conference on Computer Vision, pages
+     368–387. Springer, 2024.
+
+[20] Mengyue Yang, Furui Liu, Zhitang Chen, Xinwei Shen, Jianye Hao, and Jun Wang. Causalvae:
+     Disentangled representation learning via neural structural causal models. In Proceedings of the
+    IEEE/CVF conference on computer vision and pattern recognition, pages 9593–9602, 2021.
+
+[21] Xun Zheng, Bryon Aragam, Pradeep K Ravikumar, and Eric P Xing. Dags with no tears:
+     Continuous optimization for structure learning. Advances in neural information processing
+     systems, 31, 2018.
+
+
+
+
+
+                                       14
+
+=== PDF PAGE 15 ===
+A  Experimental Protocol Details
+
+Fair comparison setup.  Across all baselines and domains, we enforce paired, matched runs: each
+Baseline model and its Baseline+CausalVAE counterpart use the same train/validation/test split, the
+same seed index, and the same data ordering. When official splits are provided by a benchmark, we
+use them directly; otherwise we create one fixed split per domain and reuse it for all methods. For
+every paired comparison, we keep optimizer family, learning-rate schedule, number of updates/epochs,
+and rollout horizon settings identical, so the only intended change is whether the causal structural
+branch is enabled.
+
+Concrete defaults used in our implementation.  Tab. 4 lists the concrete defaults used in paired
+comparisons.
+
+
+                Table 4: Concrete training defaults used for paired comparisons.
+Setting                Default                                                  Scope
+
+Baseline script       train_baselines.py                                                      all baseline / +CausalVAE paired runs
+Seed               42                                                             shared within each paired comparison
+Optimizer         Adam                                                         shared within each paired comparison
+Batch size           1024                                                train_baselines.py default
+Learning rates       slr=lr=transit-lr=finetune-lr=5e-4                   train_baselines.py default
+Epoch settings       epochs=100, pretrain-epochs=100, finetune-epochs=100  train_baselines.py default
+Stage-3 script        train_stage3_three_suggestions.py                           transition refinement runs
+Stage-3 batch size     256                                                           Stage-3 default
+Stage-3 learning rate   1e-4                                                           Stage-3 default
+Stage-3 epochs       60                                                            Stage-3 default
+Train rollout length   5 (non-mixed), up to 10 (mixed / late-mixed)                         rollout schedule configuration
+
+
+Baseline model configurations (with reference protocol).  To make baseline comparisons fully
+reproducible, we explicitly document both (i) the reference baseline protocol from Ke et al. [9]
+and (ii) the exact defaults used in our codebase for AE/VAE/GNN/Modular baselines. As in the
+reference protocol, we keep model family, objective type, and rollout evaluation horizons aligned
+across methods, and only change the intended method component in paired comparisons. An itemized
+reference-vs-implementation summary is provided in Tab. 5.
+
+
+    Table 5: Baseline configuration details: reference protocol vs. our implementation defaults.
+
+Component        Ke et al. [9] reference setup             Our implementation defaults
+
+Baseline families     AE, VAE, GNN, Modular              AE, VAE, GNN, Modular (same family
+                                                                                split)
+Encoder/decoder      Kipf-style CNN + MLP encoder/decoder;  encoder=small;  shared  world-model
+backbone          medium setting; object-wise latents for   backbone in train_baselines.py.
+                       structured models [12].
+Latent  representa-   Fixed per-object embedding (reported as   embedding-dim-per-object=5,
+tion               32 per object in reference setup).         num-objects=5 (domain-adjusted when
+                                                                needed).
+Transition parame-  AE/VAE: MLP transition; GNN: pairwise   Model-type-specific transitions selected by
+terization           message passing; Modular: object-wise   –vae, –gnn, –modular.
+                   modular transition.
+Training objectives   NLL and contrastive settings; ranking met-  NLL  (default)  and  contrastive  route
+                          rics at 1/5/10-step horizons.              (–contrastive); factual metrics reported
+                                                                            at h ∈{1, 5, 10}.
+NLL-type optimiza-  Adam, lr = 5 \ times10^{-4}, batch size 512, 100-  pretrain-epochs=100,  epochs=100,
+tion budget          epoch settings (reported).                finetune-epochs=100.
+Optimizer  / LR  /  Adam, lr = 5 \ times10^{-4}, batch size 512 (re-  Adam; lr=slr=transit-lr=finetune-lr=5e-
+batch size              ported).                                      4; batch-size=1024.
+Action/state   inter-   Action-conditioned transition and object-  action-dim=5 with one-hot action encod-
+face                    centric intervention setting.                 ing over object-action slots.
+
+
+Detailed baseline architectures and loss functions.  We provide a detailed, implementation-level
+specification for AE/VAE/GNN/Modular baselines in this section, aligned with the reference baseline
+
+
+                                       15
+
+=== PDF PAGE 16 ===
+protocol in Ke et al. [9]. The alignment is at the level of model family split and objective settings (NLL,
+contrastive). The architecture-level mapping is summarized in Tab. 6, and concrete optimization
+defaults are listed in Tab. 7.
+
+Shared notation.  Given (ot, at, ot+1), each baseline maps observations to latent states zt =
+Eθ(ot) and zt+1 = Eθ(ot+1), predicts next latent ˆzt+1 = Fϕ(zt, at), and optionally reconstructs
+observations by ˆot = Dη(zt) and ˆot+1 = Dη(ˆzt+1).
+
+
+Table 6: Baseline backbone details used in this work (corresponding to the AE/VAE/GNN/Modular
+split in Ke et al. [9]).
+
+Model        Latent structure             Transition module           Key implementation defaults
+
+AE           Monolithic latent vector.  MLP transition over latent +  hidden-dim=512,
+                                              action.                    embedding-dim-per-object=5,
+                                                             num-objects=5.
+VAE         Monolithic  latent  with  Same as AE for transition;  –vae flag; same transition width and
+                posterior (µ, log σ2).        stochastic latent sampling.       action interface as AE.
+GNN         Object-wise factored la-  Graph message passing tran-  –gnn   flag;    action-conditioned
+                 tents.                         sition  (pairwise  interaction   transition      with       optional
+                                                bias).                      –ignore-action/–copy-action.
+Modular      Object-wise factored la-   Object-wise modular  transi-  –modular flag; per-object embed-
+                 tents.                        tion (higher-order interaction   ding and shared action interface.
+                                             capacity).
+
+
+Baseline objectives in our notation.  Following the baseline definitions in Ke et al. [9], we use the
+following loss settings with symbols matched to this paper:
+
+                          \m a thcal  {L }_{\ m athrm {NLL } &= \ell_{\mathrm{rec}}(o_t,\hat{o}_t)+\ell_{\mathrm{dyn}}(z_{t+1},\hat{z}_{t+1}).                        (23)
+
+In Ke et al. [9], reconstruction terms are written as BCE and transition terms as MSE. In our
+implementation, reconstruction and transition are optimized with MSE-style regression losses.
+
+Contrastive-route objective.  For decoder-free training, we optimize encoder and transition jointly:
+
+
+                        \m a thcal  {L }_{\m a thrm  { c o n}}&=  d \!\left(\hat{z}_{t+1},z_{t+1}\right)+\max\!\left(0,\\gammad\!\left(\tilde{z}_{t+1},z_{t+1}\right)\right) ,                  (24)
+
+where ˜zt+1 is a negative latent sampled by batch shuffling and d(·, ·) is Euclidean/MSE distance in
+latent space. This matches the contrastive structure used in the reference protocol (positive transition
+matching plus hinge-separated negatives).
+
+
+               Table 7: Baseline loss/optimization defaults in our implementation.
+
+Item                  Default value                          Where used
+
+Optimizer         Adam                                                   all baseline runs
+Base learning rates   slr=lr=transit-lr=finetune-lr=5e-4    baseline NLL and contrastive routes
+Batch size          1024                                 train_baselines.py
+Epoch setting A     100                                            baseline NLL-type training budget
+Epoch setting C      100                                        implementation default retained for reproducibility
+Contrastive hinge    1.0 (–hinge)                                 decoder-free contrastive route
+Energy scale        0.5 (–sigma)                                   contrastive route
+Random seed       42                                            paired baseline vs.+CausalVAE comparison
+
+
+Three-stage schedule for +CausalVAE (not pure baselines).  Our S1/S2/S3 schedule is used only
+for Baseline+CausalVAE models: S1 optimizes factual reconstruction/prediction for the encoder-
+transition backbone; S2 freezes the backbone and optimizes the CausalVAE structural objective
+(reconstruction, KL, DAG, mask, and alignment when supervision exists); S3 freezes encoder/causal
+branch and fine-tunes transition dynamics for counterfactual stability using late-mixed rollouts. Pure
+baselines (without CausalVAE) are reported with baseline objective settings (NLL, contrastive) rather
+than this causal-branch schedule.
+
+
+                                       16
+
+=== PDF PAGE 17 ===
+Intervention construction.  Given a factual prefix x0:t0 (and state prefix s0:t0 when available), we
+apply interventions on selected targets:
+
+                                do\ ! \l e ft     (  s_i  \ l ef t ar rows_i\Delta\right\quad\text{or}\quaddo\!\left(v_i\leftarrowv_i\Delta\right(25)
+We evaluate both single-target and multi-target interventions. The intervention time t0 is sampled
+from a valid prefix window to ensure sufficient history and future context. Intervention magnitudes are
+evaluated by small/medium/large sweeps (domain-normalized within each benchmark). Ground-truth
+counterfactual futures are obtained by re-simulating from the intervened state whenever simulator/state
+access is available.
+
+Counterfactual benchmark construction details.  We define one counterfactual query group as
+(x0:t0, intervention spec, xcft0+1:t0+H, candidate set). The intervention spec includes target index
+(object/variable), axis or factor id when applicable, and magnitude ∆. In default evaluator settings,
+we use up to 2000 query groups per run (evaluator argument max-samples=2000). Each query uses
+one ground-truth counterfactual future. Negatives are sampled from non-matching episodes under the
+same benchmark protocol.
+
+
+              Table 8: Detailed construction of counterfactual benchmark queries.
+
+Benchmark          Query groups (de-   Intervention variables      Notes
+                           fault)
+
+Physics (3-body)     Up to 2000 per run.   Object id  i,  axis (x/y),   Evaluator default includes obj-idx=0,
+                                        magnitude ∆.            axis=x, delta=3.0; axis/magnitude
+                                                               sweeps follow protocol settings.
+2D  Shapes   / 3D  Up to 2000 per run.   Object-level  pose/push-   Single- and multi-target variants; inter-
+Cubes                                         related factors.             vention index maps to object-slot meta-
+                                                                               data.
+Chemistry         Up to 2000 per run.   Mechanism/factor id and   Mechanism-level intervention metadata
+                                        magnitude ∆.           when available; otherwise use global
+                                                                                structural protocol.
+
+Retrieval protocol.  For each query, we construct a candidate set {x(j)t0+1:t0+H}Nj=1 with one ground-
+truth future and N −1 negatives sampled from non-matching episodes under the same benchmark
+protocol. Candidates are scored by model likelihood/similarity. We report factual retrieval with H@1
+and MRR at horizons h ∈{1, 5, 10} (evaluated separately per horizon), and counterfactual retrieval
+with CF-H@1 and CF-MRR on the counterfactual step under the same candidate-set construction.
+The full protocol choices are summarized in Tab. 9; detailed counterfactual query construction is
+given in Tab. 8.
+
+
+                            Table 9: Evaluation protocol summary.
+Component       Choice            Variants                    Notes
+
+Intervention time   t0               sampled over prefix window   consistent across methods
+Targets             object / variable    single, multi                  physics: pos/vel; pushing: pose/push
+Magnitude     ∆                small/med/large               robustness check under intervention strength
+Rollout horizon  H                 short/long                         drift stress-test at long H
+Retrieval set     N, h               fixed per benchmark           negatives from other episodes; h ∈{1, 5, 10} for factual metrics
+Scoring        NLL / similarity   model-dependent             paired comparison protocol
+
+
+B  Reasonableness of Identifiability Assumptions
+
+This section explains why assumptions (I1)–(I5) used for the identifiability analysis in the main paper
+are reasonable for our training setup.
+
+(I1) Stage-2 decoupling. This is enforced by design: in Stage-2 we freeze the world-model backbone
+(encoder/transition) and optimize only the causal branch parameters. Hence the structural objective is
+the active objective for (ψ, A, galign).
+
+(I2) Latent invertibility. We treat invertibility as a local regularity assumption: in neighborhoods
+used for training/evaluation, encoder latents preserve sufficient information about the underlying
+
+
+                                       17
+
+=== PDF PAGE 18 ===
+state manifold. This is standard in identifiability analyses and is empirically supported when factual
+retrieval remains strong.
+
+(I3) Realizability + DAG. The realizability part is the usual population-level assumption that model
+class and optimization can represent the target mechanism. The acyclicity characterization is enforced
+through the differentiable DAG penalty in the main paper, which rules out cyclic solutions in the
+structural layer.
+
+(I4) Alignment anchoring + scale normalization. This is justified by our supervision protocol: when
+simulator states are available, the alignment head constrains latent coordinates to physically grounded
+targets, and normalization fixes scale degrees of freedom. Together they reduce permutation/scale
+ambiguity to a fixed coordinate frame.
+
+(I5) Population/global optimum. This is a theoretical idealization used for identifiability statements.
+In finite-sample SGD training, exact global optimality is not guaranteed; therefore the theorem should
+be interpreted as explaining the target solution structure rather than guaranteeing exact recovery in
+every run.
+
+Scope and boundary. The theorem claims identifiability in the anchored coordinate system induced
+by alignment, not under arbitrary unconstrained reparameterizations. When alignment is weak/noisy,
+dynamics are strongly non-stationary, or optimization is far from optimum, adjacency recovery may
+be only approximate.
+
+C  Supervision Sources and Objective Slot Selection
+
+This section specifies, per benchmark family, (i) how Stage-2 supervision targets are obtained and (ii)
+how objective slots (the latent slots receiving intervention/alignment objectives) are determined.
+
+Physics (3-body gravitation). When simulator states are available, supervision is derived from
+physical state variables (e.g., position/velocity coordinates). Objective slots are assigned according to
+intervened object identity from simulator metadata; slot-level losses are applied to the corresponding
+latent slots, while non-target slots are treated as context.
+
+2D Shapes / 3D Cubes (block pushing). Supervision uses object-level annotations available from
+simulator or logged trajectory states (e.g., pose/push-related variables). Objective slots follow object-
+level intervention indices; if multiple objects are intervened, all corresponding slots are supervised
+jointly.
+
+Chemistry. When mechanism/factor labels are available, they are used as weak supervision targets
+for corresponding latent factors. Objective slots are mapped from mechanism-level intervention
+metadata when provided; otherwise, only globally defined structural objectives are applied.
+
+General rule used in this work. If benchmark metadata provides a direct intervention target index,
+we map it to the corresponding latent slot(s) and apply slot-aware objectives; if such metadata is
+unavailable, we do not enforce hard slot supervision and optimize only globally defined structural
+terms.
+
+D  Proof of the Identifiability Theorem (Main Text)
+
+Proof. By (I1), Stage-2 optimizes only the structural objective, hence identifiability of A is deter-
+mined solely by the structural learner. By (I2), zt = g(vt) with invertible g, so optimizing over
+(Cψ, galign) on inputs zt is equivalent (via reparameterization) to optimizing over (Cψ◦g, galign) on
+inputs vt; thus we may work in the true causal coordinate domain without loss of generality. Let
+(ˆψ, ˆA, ˆg) and (ψ′, A′, g′) be two population-risk global minimizers, producing  ˆ˜zt = Cψ(zt)ˆ    and
+˜z′t = Cψ′(zt). By (I4), both minimizers satisfy ˆg(ˆ˜zt) = st a.s. and g′(˜z′t) = st a.s. Define the (a.s.)
+invertible change of coordinates T by ˜z′t = T(ˆ˜zt). Then ˆg(T(ˆ˜zt)) = st = ˆg(ˆ˜zt) a.s. under the same
+normalization, so by the axis-fixing part of (I4) we have T = I and hence ˜z′t =  ˆ˜zt a.s. Therefore
+all global minima share the same anchored latent ˜zt, and by (I3) the structural-consistency terms
+(Lrec, LMask, LKL) together with acyclicity enforce that the minimizing adjacency is unique in this
+coordinate system, yielding A′ = ˆA = A⋆.
+
+
+
+                                       18

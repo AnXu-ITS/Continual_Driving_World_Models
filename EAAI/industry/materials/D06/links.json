@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://x-world-1.github.io/",
+    "label": ""
+  },
+  {
+    "url": "https://x-world-1.github.io/#intro",
+    "label": "简介"
+  },
+  {
+    "url": "https://x-world-1.github.io/#pillars",
+    "label": "核心技术"
+  },
+  {
+    "url": "https://x-world-1.github.io/#architecture",
+    "label": "工作原理"
+  },
+  {
+    "url": "https://x-world-1.github.io/#data",
+    "label": "数据"
+  },
+  {
+    "url": "https://x-world-1.github.io/#demos",
+    "label": "演示"
+  },
+  {
+    "url": "https://x-world-1.github.io/#intro",
+    "label": "了解更多"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2603.19979",
+    "label": "技术报告"
+  }
+]

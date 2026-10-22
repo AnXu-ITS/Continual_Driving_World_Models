@@ -1,0 +1,25 @@
+{
+  "artifact": "E3 formal matrix attempt - INVALIDATED",
+  "status": "invalidated_by_source_revision",
+  "invalidated_at_local": "2026-09-21T23:04:43+0800",
+  "reason": "scripts/run_preformal.py is imported by scripts/run_formal.py for ten symbols, all of which are used on the formal path (evaluate_and_capture, load_manifest, pooled_dataset, and the four checks plus the two samplers). That file is the only frozen-listed file whose modification time is later than the freeze instant (22:12:44 vs 22:12:36), and the recomputed source-tree hash does not match the frozen one. A formal seed therefore ran under a source revision that cannot be certified as the frozen one, so its units cannot enter the formal record.",
+  "classification": "B_scientific_execution_dependency",
+  "evidence": [
+    "protocol/source_delta_classification.json",
+    "results/formal_matrix_invalidated_by_source_revision/freeze_verification.json"
+  ],
+  "preserved_not_overwritten": true,
+  "units_present": [
+    "forward_then_first_city_return_seed71001.csv",
+    "forward_then_first_city_return_seed71001.json",
+    "forward_then_first_city_return_seed71002.csv",
+    "forward_then_first_city_return_seed71002.json",
+    "reverse_then_first_city_return_seed71001.csv",
+    "reverse_then_first_city_return_seed71001.json"
+  ],
+  "files_preserved": 48,
+  "bytes_preserved": 2477592116,
+  "not_a_result": true,
+  "writing_authorized": false,
+  "note": "the artifacts are kept so the invalidated attempt remains auditable. They must never be cited as E3 formal results, and no seed from this attempt may be mixed with the re-frozen run."
+}

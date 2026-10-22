@@ -1,0 +1,26 @@
+{
+  "id": "D40",
+  "company": "Wayve",
+  "title": "GAIA-4 World Model - Wayve",
+  "url": "https://wayve.ai/thinking/gaia-4/",
+  "kind": "webpage",
+  "download_url": "https://wayve.ai/thinking/gaia-4/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D40/source.html",
+      "sha256": "ab48c6f4a6679c6bd99966a4ad0142efedd443c784ddb0cc7eef044611fc3921",
+      "bytes": 97993,
+      "text_path": "EAAI/industry/materials/D40/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D40/reader.html",
+      "page_title": "GAIA-4 World Model - Wayve",
+      "text_characters": 23403,
+      "final_url": "https://wayve.ai/thinking/gaia-4/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

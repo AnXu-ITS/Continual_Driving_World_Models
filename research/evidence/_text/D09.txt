@@ -1,0 +1,401 @@
+=== PDF PAGE 1 ===
+              What Should World Models Forget?
+                 Stratified Retention for Continual Adaptation
+
+
+
+
+                                     Nishit Anand  Ramani Duraiswami†   Dinesh Manocha†
+                                               University of Maryland, College Park, USA
+                                               nishit@umd.edu
+
+
+                                               Abstract2026
+                            Continual learning treats degradation on previously seen data as evidence of failure,
+                           a convention inherited from settings with a stationary prediction target, where aOct                         correct label remains correct indefinitely. World models do not satisfy this condi-
+                                  tion. Their prediction target is the environment, which changes, so knowledge that
+2                       was accurate when acquired may later become false, and discarding it is required
+                           behavior rather than a defect. Non-stationary ground truth is well studied in the
+                           concept drift literature and in the temporal factuality of language models, but has
+                            not been formulated for world models, which are distinctive in that they also en-
+                          code knowledge that must never be revised. We argue that continual world models
+                             require retention stratified by invariance timescale, separating invariants such as[cs.LG]                       physics and object permanence, which must never be revised, from instance-level
+                                 facts that should be revised as soon as the environment changes. Standard forgetting
+                             metrics cannot distinguish a world model that has correctly revised outdated knowl-
+                         edge from one that has suffered catastrophic forgetting, and consequently rank
+                           a frozen model highest, while existing physical-reasoning benchmarks evaluate
+                           only frozen checkpoints. We propose differential retention, which reports invariant
+                              regression testing across the adaptation stream jointly with revision latency, without
+                             aggregation.
+
+
+              1  Introduction
+
+                 World models learn an executable approximation of environment dynamics, mapping a state and an
+                    action to a distribution over successor states, and are used to plan, to train policies in imagination,
+                 and to synthesize experience that would otherwise be costly or unsafe to collect. Recent systems
+                   have scaled this formulation considerably. Dreamer 4 trains agents entirely within a learned model ofarXiv:2610.03713v1               Minecraft from offline data alone [10], while V-JEPA 2 pretrains on over one million hours of video
+                 and transfers to zero-shot robot manipulation by planning in a learned latent space [2]. Pretraining
+                      efficiency has improved in parallel, with LeVJEPA matching V-JEPA 2 at between 5.6× and 20.8×
+                      less total pretraining compute [14]. In each case the resulting model is trained once and deployed
+                   without further modification.
+
+                The environments these models operate in do not stay fixed. A deployed system must detect when
+                          its predictions fail, absorb new evidence, and revise its account of the world. Continual learning
+                     supplies the tools for that revision, but rests on an assumption that world models do not satisfy: that
+                     the prediction target is stationary, so any decline in performance on previously learned material is a
+                     defect. That convention derives from supervised classification. An image of a cat continues to be
+                  an image of a cat, so a model that becomes less accurate on it has degraded. A world model instead
+                  approximates the dynamics and configuration of an environment, p(st+1 | st, at), the distribution
+                   over the next state st+1 given the current state st and the action at taken at time t. That environment
+
+                          †Equal advising.
+
+
+                        40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshop: Continual World Models.
+
+=== PDF PAGE 2 ===
+(a) Protection should be monotone in τ                                (b) What the pair of measurements separates
+
+
+
+
+
+Figure 1: (a) World-model knowledge stratified by invariance timescale τ. Existing consolidation
+methods choose what to protect by importance to past performance, which is unrelated to τ, whereas
+we argue protection (bar width) should increase with τ. (b) Reporting invariant retention and revision
+latency jointly helps separate a model that has adapted correctly from one that is merely frozen.
+Standard forgetting metrics reward both high retention and slow revision, and are therefore maximized
+by the frozen model in the top-right quadrant.
+
+
+
+is not fixed. When a road is reconstructed, an object is relocated, or a scene is rearranged, knowledge
+that was accurate at acquisition becomes false, and a model that continues to assert it is stale rather
+than faithful. This separates three phenomena that current practice reports as one. Catastrophic
+forgetting is the loss of knowledge that remains true, and is a defect. Deliberate unlearning is the
+removal of knowledge that remains true but is unwanted, and is well studied. Obsolescence is the
+retention of knowledge that has become false, where revision is mandatory.
+
+The concept drift literature is built on the premise that ground truth can change. Ashrafee et al. [1]
+observe that continual learning methods implicitly treat the data of earlier tasks as static. In language-
+model factuality, Jiang et al. [11] propose the Evaluation Misleading Rate, which counts how often a
+model gives an up-to-date answer and is marked wrong against an outdated benchmark label. The
+problem has not, however, been posed for world models, and does not carry over unchanged. In
+both settings above, nothing the model knows is permanently true, so any fact may be revised. A
+world model is different: the physical, geometric and causal structure it encodes should survive every
+update. World models are therefore the case where obsolescence coexists with hard invariants, and
+that combination changes what must be protected and what must be measured (Figure 1).
+
+Contributions. We argue that obsolescence is a failure mode of continual world models distinct from
+catastrophic forgetting, and one that invariants make unavoidable (Sec. 2). We propose stratifying
+world-model knowledge by invariance timescale τ, with protection increasing in τ (Sec. 3). We
+then identify what current evaluation cannot measure (Sec. 4) and propose differential retention as a
+protocol that addresses it (Sec. 5).
+
+
+2  World models break the stationary-target assumption
+
+A world model can be wrong about the past for two reasons, and its behavior alone will not tell you
+which. It never acquired the relevant knowledge, or it acquired that knowledge and the environment
+subsequently changed. Only the first constitutes a learning failure, yet the two are reported identically.
+
+The continual world-model literature has largely not been required to confront this, because its
+benchmarks are constructed such that the second case cannot arise. Kessler et al. [12] evaluate
+Continual-Dreamer on sequences of Minigrid and Minihack tasks, and Yang et al. [23] evaluate
+WMAR (World Models with Augmented Replay) on Procgen and Atari sequences. In both cases
+ground truth within a task is fixed throughout, so any subsequent degradation is genuinely forgetting.
+Sometimes the assumption is explicit. DRAGO [9] studies task sequences that share the same
+dynamics and differ only in reward. This is a reasonable simplification, but it is also exactly the
+setting in which knowledge can never go out of date.
+
+Where environments do change, world models accommodate the change poorly. Wan et al. [21]
+report that PlaNet and DreamerV2 adapt poorly to local changes in the environment. Nijjer [18]
+
+
+                                       2
+
+=== PDF PAGE 3 ===
+          Table 1: Strata of world-model knowledge ordered by invariance timescale τ.
+
+Stratum             τ          Examples                                 Required behavior
+
+Invariants     ∞            gravity, object permanence, impenetrability,       never revised, as any change is a
+                                  geometric consistency, action–effect structure      defect
+Environment          long       room layout, road network, how other agents       revised slowly, on accumulated
+regularities                           typically behave                                evidence
+Instance                short       where objects are, which door is open, current     revised promptly
+configuration                         lighting
+Transient state        immediate  who is moving where, momentary occlusion      no retention expected
+
+
+
+observes that in DreamerV3 with an unbounded replay buffer the world model retains essentially all
+measurable knowledge of earlier tasks while the policy degrades regardless, suggesting that where
+a world model fails to update, the mechanism need not be loss of stored information. The gap is
+therefore structural rather than accidental: the setting where obsolescence matters most is the one our
+benchmarks leave out.
+
+
+3  Stratification by invariance timescale
+
+We propose organizing world-model knowledge not by task or by modality but by τ, the timescale
+over which a given piece of knowledge remains true. τ is a property of the environment, not of the
+model or its update schedule.
+
+Table 1 expresses a claim that is not reflected in current practice. Elastic weight consolidation [13],
+replay [19], and distillation-based consolidation [15] do decide what to protect, but they decide on
+the wrong basis: what was important for past performance, rather than how long that knowledge stays
+true. The two are unrelated. A parameter can be important for an earlier task while encoding a fact
+the environment has since invalidated, and these methods respond by protecting it most strongly.
+
+The result fails in both directions. Nothing in a standard continual pipeline checks that physical or
+geometric invariants survived an update, so the top stratum is under-protected. Meanwhile a replay
+buffer that faithfully stores the old layout of a room keeps reasserting it after the room has changed,
+so the lower strata are over-protected. Ashrafee et al. [1] fix the second problem in classification by
+evicting outdated exemplars. The world-model case also needs the first, which has no counterpart in
+their setting.
+
+LeJEPA [3] identifies the isotropic Gaussian as the embedding distribution that minimizes downstream
+prediction risk and enforces it with a regularizer that provably rules out representational collapse,
+an objective LeVJEPA extends to video [14]. No comparable proof exists that a representation
+will preserve a physical or geometric invariant once it starts updating. The available formal results
+describe what a representation must not do, but none describes what it must retain.
+
+This stratification is also distinct from multi-timescale memory. The Continuum Memory System of
+Behrouz et al. [4], building on Titans [5], stratifies memory modules by update frequency, whereas
+ours stratifies by the rate at which ground truth moves. Only the latter tells you whether a change was
+correct: a fast-updating module that revises a physical invariant is behaving exactly as designed, and
+is still wrong, because the invariant it revised did not change. The top stratum is not only physics.
+Object permanence, geometric consistency, causal action–effect structure, and the agent’s model of
+its own body are all knowledge that should not be altered. Physics is simply the part for which probes
+already exist.
+
+
+4  What current evaluation cannot measure
+
+
+Standard continual-learning metrics such as backward transfer and the forgetting measure compute
+performance on an earlier task before and after subsequent learning and interpret any decrease as
+forgetting. They cannot see the distinction drawn in Sec. 2. A model that degrades because it
+has broken and a model that degrades because it correctly revised knowledge the environment has
+since invalidated produce the same number. Díaz-Rodríguez et al. [7] argued that forgetting alone
+
+
+                                       3
+
+=== PDF PAGE 4 ===
+is insufficient for evaluating continual learners and proposed axes covering transfer, memory and
+efficiency. None of them asks whether a degradation was warranted.
+
+This creates a perverse optimum: the best possible forgetting score belongs to a model that never
+updates at all. In a stationary benchmark this is harmless, since such a model also performs poorly
+on subsequent tasks. In a changing environment it is not, because the frozen model is precisely the
+failure mode continual adaptation is intended to remedy. A second gap follows. In classification
+and textual factuality the metric can be repaired by refreshing the labels, but in world models this is
+insufficient, because matching a refreshed target says nothing about whether the invariants survived
+the update. A model that accommodates a rearranged scene by degrading its representation of object
+permanence would score well under any updated-target metric.
+
+5  Differential Retention
+
+We propose evaluating a continual world model on two quantities, reported separately.
+
+(a) Invariant regression testing. We fix a probe set drawn from the τ = ∞stratum, held out from
+the adaptation data, and re-run it after every adaptation round. A single evaluation at the end cannot
+show which update damaged an invariant. Concept-isolated physical probes already exist and are
+directly reusable. WorldBench [20] disentangles individual physical concepts to support per-concept
+diagnosis, and PhyGround [16] covers thirteen physical laws spanning solid-body mechanics, fluid
+dynamics and optics. Both, as published, evaluate frozen models. Applying them as a regression
+suite across an adaptation stream is, to our knowledge, not done in the literature, and requires no new
+data, only a change in when the probes are run.
+
+(b) Revision latency. We measure how many observations the model needs before its predictions
+reflect a fact that has changed, and count separately the facts it never revises at all.
+
+Neither quantity is informative on its own, as Figure 1(b) shows. A frozen model scores well on
+invariant retention and fails on revision latency, while a model that adapts by overwriting scores well
+on revision latency and fails on invariant retention. Only a model that satisfies both is doing what
+continual adaptation is meant to achieve, and no single number can capture that.
+
+Maes et al. [17] report that recoloring the background in Push-T reduces planning success from
+50.8% to 6.0% for both LeWM and PLDM, and conclude that current world models remain brittle
+under distribution shift. Were such a model permitted to adapt online and observed to recover, current
+evaluation cannot determine whether recovery occurred through correct revision of an appearance
+prior or through degradation of the dynamics model into a form that happens to score well on the task
+at hand. We note that (a) is implementable today only for the physical sub-case, since comparable
+probes for geometric consistency and causal structure do not yet exist.
+
+6  Related Work
+
+Continual world models. Kessler et al. [12] find that reservoir sampling over past experience
+robustly mitigates forgetting, and adopt it as the replay strategy of Continual-Dreamer. Yang et al.
+[23] make the buffer memory-efficient by matching the distribution of past experience, and Fu et al.
+[9] avoid storing data at all by rehearsing synthetic trajectories. All three assume a fixed target.
+Non-stationary ground truth. The concept drift literature supplies the framing we adopt [1, 6], and
+Jiang et al. [11] build the closest existing metric, though for language-model factuality. Evaluating
+world models. Upadhyay et al. [20] and Lin et al. [16] isolate individual physical concepts so that
+failures can be attributed to specific laws, Maes et al. [17] document how sharply performance falls
+outside the training distribution, and Xing et al. [22] argue more broadly about what a world model is
+for. Memory and plasticity. Behrouz et al. [4, 5] stratify memory by update frequency, which we
+contrast with ours in Sec. 3. Dohare et al. [8] show that networks lose the capacity to learn over long
+streams, a constraint on any continual scheme.
+
+7  Limitations and open questions
+
+As a position paper, this work contributes a framing and an evaluation protocol rather than experimen-
+tal results, and we identify three questions that the framing raises. First, the strata in Table 1 are a
+
+
+                                       4
+
+=== PDF PAGE 5 ===
+starting proposal, their boundaries are likely domain-dependent, and whether τ can be estimated from
+observation or must be supplied as domain knowledge remains unclear. Second, probes of sufficient
+rigor exist today only for physical invariants, so realizing the protocol in full requires comparable
+probes for geometric consistency and causal structure. Finally, whether invariants are localized in a
+learned world model is not yet known, and if they are entangled with its other knowledge, stratified
+retention may need architectural support.
+
+Acknowledgments and Disclosure of Funding
+
+This research is partially supported by Adobe, Amazon, NVIDIA and Sesame.
+
+References
+
+ [1] Alif Ashrafee, J˛edrzej Kozal, Michał Wo´zniak, and Bartosz Krawczyk.  Holistic continual
+     learning under concept drift with adaptive memory realignment. Transactions on Machine
+     Learning Research, 2026. ISSN 2835-8856. URL https://openreview.net/forum?id=
+    1drDlt0CLM.
+
+ [2] Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Russell Howes, Mojtaba Komeili,
+    Matthew Muckley, Ammar Rizvi, Claire Roberts, Koustuv Sinha, Artem Zholus, Sergio Arnaud,
+    Abha Gejji, Ada Martin, Francois Robert Hogan, Daniel Dugas, Piotr Bojanowski, Vasil
+     Khalidov, Patrick Labatut, Francisco Massa, Marc Szafraniec, Kapil Krishnakumar, Yong Li,
+    Xiaodong Ma, Sarath Chandar, Franziska Meier, Yann LeCun, Michael Rabbat, and Nicolas
+      Ballas. V-JEPA 2: Self-supervised video models enable understanding, prediction and planning,
+     2025. URL https://arxiv.org/abs/2506.09985.
+
+ [3] Randall Balestriero and Yann LeCun. LeJEPA: Provable and scalable self-supervised learning
+     without the heuristics, 2025. URL https://arxiv.org/abs/2511.08544.
+
+ [4] Ali Behrouz, Meisam Razaviyayn, Peilin Zhong, and Vahab Mirrokni. Nested learning: The
+      illusion of deep learning architectures. In D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz,
+    M. Ghassemi, and N. Chen, editors, Advances in Neural Information Processing Systems,
+    volume 38, pages 46968–47002. Curran Associates, Inc., 2025. doi: 10.52202/085713-1565.
+   URL https://openreview.net/forum?id=nbMeRvNb7A.
+
+ [5] Ali Behrouz, Peilin Zhong, and Vahab Mirrokni. Titans: Learning to memorize at test time. In
+    D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, and N. Chen, editors,
+     Advances in Neural Information Processing Systems, volume 38, pages 113506–113543. Curran
+     Associates, Inc., 2025. doi: 10.52202/085713-3786. URL https://openreview.net/for
+    um?id=8GjSf9Rh7Z.
+
+ [6] Ignacio Cabrera Martin, Subhaditya Mukherjee, Almas Baimagambetov, Joaquin Vanschoren,
+     and Nikolaos Polatidis. Evolving machine learning in non-stationary environments: A unified
+     survey of drift, forgetting, and adaptation. Applied Artificial Intelligence, 40(1):2707047, 2026.
+      doi: 10.1080/08839514.2026.2707047. URL https://doi.org/10.1080/08839514.2026.
+    2707047.
+
+ [7] Natalia Díaz-Rodríguez, Vincenzo Lomonaco, David Filliat, and Davide Maltoni. Don’t forget,
+     there is more than forgetting: new metrics for continual learning. In Workshop on Continual
+     Learning, Conference on Neural Information Processing Systems (NeurIPS), Montréal, Canada,
+    December 2018. URL https://arxiv.org/abs/1810.13166.
+
+ [8] Shibhansh Dohare, J. Fernando Hernandez-Garcia, Qingfeng Lan, Parash Rahman, A. Rupam
+    Mahmood, and Richard S. Sutton.  Loss of plasticity in deep continual learning.  Nature,
+     632(8026):768–774, 2024. ISSN 1476-4687.  doi: 10.1038/s41586-024-07711-7. URL
+    https://doi.org/10.1038/s41586-024-07711-7.
+
+ [9] Haotian Fu, Yixiang Sun, Michael Littman, and George Konidaris. Knowledge retention
+      in continual model-based reinforcement learning.  In Aarti Singh, Maryam Fazel, Daniel
+     Hsu, Simon Lacoste-Julien, Felix Berkenkamp, Tegan Maharaj, Kiri Wagstaff, and Jerry Zhu,
+      editors, Proceedings of the 42nd International Conference on Machine Learning, volume 267
+
+
+                                       5
+
+=== PDF PAGE 6 ===
+     of Proceedings of Machine Learning Research, pages 17832–17851. PMLR, 13–19 Jul 2025.
+   URL https://proceedings.mlr.press/v267/fu25f.html.
+
+[10] Danijar Hafner, Wilson Yan, and Timothy Lillicrap. Training agents inside of scalable world
+     models, 2025. URL https://arxiv.org/abs/2509.24527.
+
+[11] Xunyi Jiang, Dingyi Chang, Julian McAuley, and Xin Xu. When benchmarks age: Temporal
+     misalignment through large language model factuality evaluation. In Vera Demberg, Kentaro
+      Inui, and Lluís Màrquez, editors, Proceedings of the 19th Conference of the European Chapter
+     of the Association for Computational Linguistics (Volume 2: Short Papers), pages 500–512,
+     Rabat, Morocco, March 2026. Association for Computational Linguistics. ISBN 979-8-89176-
+     381-4. doi: 10.18653/v1/2026.eacl-short.37. URL https://aclanthology.org/2026.ea
+    cl-short.37/.
+
+[12] Samuel Kessler, Mateusz Ostaszewski, Michał Paweł Bortkiewicz, Mateusz ˙Zarski, Maciej
+    Wołczyk, Jack Parker-Holder, Stephen J. Roberts, and Piotr Miło´s. The effectiveness of world
+     models for continual reinforcement learning. In Sarath Chandar, Razvan Pascanu, Hanie Sedghi,
+    and Doina Precup, editors, Proceedings of The 2nd Conference on Lifelong Learning Agents,
+    volume 232 of Proceedings of Machine Learning Research, pages 184–204. PMLR, 22–25 Aug
+     2023. URL https://proceedings.mlr.press/v232/kessler23a.html.
+
+[13] James Kirkpatrick, Razvan Pascanu, Neil Rabinowitz, Joel Veness, Guillaume Desjardins, An-
+     drei A. Rusu, Kieran Milan, John Quan, Tiago Ramalho, Agnieszka Grabska-Barwi´nska,
+    Demis Hassabis, Claudia Clopath, Dharshan Kumaran, and Raia Hadsell.  Overcoming
+     catastrophic forgetting in neural networks.  Proceedings of the National Academy of Sci-
+     ences, 114(13):3521–3526, 2017.   doi: 10.1073/pnas.1611835114.  URL https:
+    //www.pnas.org/doi/abs/10.1073/pnas.1611835114.
+
+[14] Lukas Kuhn, Lucas Maes, Giuseppe Serra, Quentin Le Lidec, Yann LeCun, Randall Balestriero,
+    and Florian Buettner. LeVJEPA: Efficient & scalable video pretraining without the heuristics,
+     2026. URL https://arxiv.org/abs/2608.27395.
+
+[15] Zhizhong Li and Derek Hoiem. Learning without forgetting. IEEE Transactions on Pattern
+     Analysis and Machine Intelligence, 40(12):2935–2947, December 2018. ISSN 0162-8828. doi:
+    10.1109/TPAMI.2017.2773081. URL https://doi.org/10.1109/TPAMI.2017.2773081.
+
+[16] Juyi Lin, Arash Akbari, Yumei He, Lin Zhao, Haichao Zhang, Arman Akbari, Xingchen Xu,
+    Zoe Y. Lu, Enfu Nan, Hokin Deng, Edmund Yeh, Sarah Ostadabbas, Yun Fu, Jennifer Dy,
+    Pu Zhao, and Yanzhi Wang. PhyGround: Benchmarking physical reasoning in generative world
+     models, 2026. URL https://arxiv.org/abs/2605.10806.
+
+[17] Lucas Maes, Quentin Le Lidec, Luiz Facury, Nassim Massaudi, Ayush Chaurasia, Francesco
+    Capuano, Richard Gao, Taj Gillin, Dan Haramati, Damien Scieur, Yann LeCun, and Randall
+     Balestriero. stable-worldmodel: A platform for reproducible world modeling research and
+     evaluation, 2026. URL https://arxiv.org/abs/2605.21800.
+
+[18] Gurp Nijjer. The world model remembers, the actor forgets: Dream rehearsal for continual
+     model-based RL, 2026. URL https://arxiv.org/abs/2607.19749.
+
+[19] David Rolnick, Arun Ahuja, Jonathan Schwarz, Timothy Lillicrap, and Gregory Wayne. Experi-
+     ence replay for continual learning. In H. Wallach, H. Larochelle, A. Beygelzimer, F. d’Alché-
+     Buc, E. Fox, and R. Garnett, editors, Advances in Neural Information Processing Systems,
+    volume 32. Curran Associates, Inc., 2019. URL https://proceedings.neurips.cc/pap
+    er_files/paper/2019/file/fa7cdfad1a5aaf8370ebeda47a1ff1c3-Paper.pdf.
+
+[20] Rishi Upadhyay, Howard Zhang, Jim Solomon, Ayush Agrawal, Yunhao Ba, Alex Wong,
+     Celso M de Melo, and Achuta Kadambi. WorldBench: Benchmarking physical understanding
+     of world models by isolating physics concepts, 2026. URL https://arxiv.org/abs/2601
+    .21282v2.
+
+[21] Yi Wan, Ali Rahimi-Kalahroudi, Janarthanan Rajendran, Ida Momennejad, Sarath Chandar,
+    and Harm van Seijen. Towards evaluating adaptivity of model-based reinforcement learning
+     methods. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvári, Gang Niu, and
+
+
+                                       6
+
+=== PDF PAGE 7 ===
+     Sivan Sabato, editors, Proceedings of the 39th International Conference on Machine Learning,
+    volume 162 of Proceedings of Machine Learning Research, pages 22536–22561. PMLR, 17–23
+      Jul 2022. URL https://proceedings.mlr.press/v162/wan22d.html.
+
+[22] Eric Xing, Mingkai Deng, and Jinyu Hou.  Critique of world model, 2026. URL https:
+    //arxiv.org/abs/2507.05169v5.
+
+[23] Luke Yang, Levin Kuhlmann, and Gideon Kowadlo. Augmenting replay in world models for
+     continual reinforcement learning, 2024. URL https://arxiv.org/abs/2401.16650.
+
+
+
+
+
+                                       7

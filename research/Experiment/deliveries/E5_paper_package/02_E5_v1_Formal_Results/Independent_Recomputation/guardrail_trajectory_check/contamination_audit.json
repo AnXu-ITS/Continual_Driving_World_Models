@@ -1,0 +1,52 @@
+{
+  "threshold_gap_min_m": 8.0,
+  "threshold_ttc_min_s": 1.5,
+  "implausible_closing_ms": 35.0,
+  "gap_is_centre_to_centre": true,
+  "centre_to_centre_note": "the recorded gap is centre-to-centre, so true bumper clearance is about 5 m larger; e.g. a recorded 2.70 m corresponds to roughly -2.30 m of clearance, which is physically impossible, confirming the reading is an artefact rather than a near-miss",
+  "episodes_scanned": 2484,
+  "below_threshold_readings": [
+    {
+      "method": "P",
+      "bundle": 9,
+      "block": "N",
+      "episode": 9,
+      "seed": 709009,
+      "step": 3,
+      "gap_m": 7.929999828338623,
+      "clearance_if_bumper_m": 2.929999828338623,
+      "at_discontinuity": true,
+      "implied_closing_here": 104.14000034332275
+    },
+    {
+      "method": "P",
+      "bundle": 20,
+      "block": "S",
+      "episode": 11,
+      "seed": 720511,
+      "step": 23,
+      "gap_m": 2.699103355407715,
+      "clearance_if_bumper_m": -2.300896644592285,
+      "at_discontinuity": true,
+      "implied_closing_here": 114.60179328918457
+    },
+    {
+      "method": "P",
+      "bundle": 20,
+      "block": "S",
+      "episode": 11,
+      "seed": 720511,
+      "step": 24,
+      "gap_m": 7.948586940765381,
+      "clearance_if_bumper_m": 2.948586940765381,
+      "at_discontinuity": false,
+      "implied_closing_here": -10.498967170715332
+    }
+  ],
+  "n_below_readings": 3,
+  "n_below_at_discontinuity": 2,
+  "n_below_in_clean_stretch": 1,
+  "n_episodes_with_discontinuity": 750,
+  "frac_episodes_with_discontinuity": 0.30193236714975846,
+  "constraint": "computed from EXISTING formal records only; no simulator, no training, no new E5 experiment; original records preserved"
+}

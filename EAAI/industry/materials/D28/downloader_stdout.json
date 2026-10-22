@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 3.4
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D28\\manifest.json",
+  "results": [
+    {
+      "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D28\\PDFs\\GAIA-2_A_Controllable_Multi-View_Generative_World_Model_for_Autonomous_Driving.pdf",
+      "bytes": 29380353,
+      "sha256": "f09e203c36ea055b90ff1d7cf65df7807ccb0aba48f418966adc7477af3dceb1",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2503.20523",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

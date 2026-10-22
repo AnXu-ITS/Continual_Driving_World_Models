@@ -1,0 +1,430 @@
+Dreaming about driving - autonomous vehicles
+
+ We use necessary cookies to make our site work and if you agree,
+ analytics cookies to analyse our website traffic and LinkedIn
+ tracking. The optional cookies are from Google.
+ For more detail, please see our
+ Cookies Policy
+
+ Essential only
+ Accept all
+ Settings
+
+ Necessary
+ These cookies are necessary for the website to
+ function and cannot be switched off
+
+Analytics
+ These cookies allow us to count visits and traffic
+ sources so we can measure and improve the performance of our site
+
+Embedded
+ These cookies are set when external content is embedded
+ in the site, for example videos that are hosted by third parties such as YouTube
+
+ Save settings
+ Accept all
+
+Rides
+
+Product
+
+Technology
+
+Wayve Labs
+
+Careers
+
+Company
+
+News
+
+Rides
+
+Wayve X Uber
+
+Wayve supervised autonomous rides. Now on Uber.
+
+Now on Uber
+
+Uber rides powered by Wayve. Now available in London.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Product
+
+Advanced AI technology for safer, smarter driving
+
+Wayve AI Driver
+
+Enabling automakers to unlock all levels of driving automation at scale.
+
+Global Road Trip
+
+See how Wayve is testing the generalization of its AI Driver worldwide.
+
+Wayve AI Driver
+
+Redefining all levels of assisted and self-driving technology.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology
+
+Pioneering Embodied AI for Autonomy
+
+AV2.0
+
+Next-gen autonomous driving technology based on end-to-end AI.
+
+Fleet learning loop
+
+Training, evaluating and deploying foundation models for autonomy.
+
+Safety 2.0 framework
+
+Embracing a new paradigm in AV safety
+
+AV2.0
+
+Pioneering a new way to solve self-driving with Embodied AI.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Wayve Labs
+
+Advancing embodied AI for the real world.
+
+GAIA
+
+Generative AI world model that can generate realistic driving videos from text
+
+LINGO
+
+Using natural language to train and explain AI driving models.
+
+WayveScenes101
+
+Publicly available benchmark dataset to support advancing novel view synthesis models
+
+GAIA
+
+Explore generative AI for autonomy: video generation models as world simulators.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Careers
+
+Wayve is a place where you can shape the future of autonomous mobility
+
+Our people
+
+Learn more about our team and why they joined Wayve.
+
+Our journey
+
+How we started and where we are today.
+
+Diversity, Equity, Inclusion & Belonging
+
+Learn more about our commitments to create a culture of inclusion and belonging.
+
+Join us
+
+All of our current open roles.
+
+Our People
+
+Pioneering the future of autonomous mobility.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Company
+
+We are proudly reimagining autonomous mobility.
+
+Leadership
+
+Meet the people leading Wayve.
+
+Locations
+
+See where Wayve operates
+
+Investors
+
+We’re proud to be backed by investors who share our vision
+
+Data Privacy
+
+How we protect individuals’ data
+
+Investors
+
+Scaling the global embodied AI platform.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+News
+
+Keep up to date with what’s new at Wayve.
+
+News
+
+Our latest news and announcements.
+
+Blog
+
+Insights. Ideas. Research.
+
+Press kit
+
+Access branding elements, images and videos for press
+
+Wayve and Mercedes-Benz
+
+Wayve and Mercedes-Benz sign definitive production agreement.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+5 September 2018  |  Research
+
+Dreaming about driving
+
+During day-dreams, humans are thought to simulate possible future experiences, by recombining elements from the past. This is known as imagination. Imagination is not an exact replay of past experiences, but a simulation of something which is new and feasible given our model of how the world works. In neuroscience, this hypothesis is known as constructive episodic simulation (Schacter & Addis, 2007) and is believed to play an important role for learning new skills. A key piece of machinery in this process is our internal prediction model of the world. From a young age, humans learn an internal simulator (prediction model) of the world from real data. Our brains then use this simulator to learn to perform all sorts of tasks, from catching a ball to intricately knitting a sweater.
+
+In this post, we show how to use these ideas of prediction and imagination to teach a car to autonomously drive.
+
+What about driving a car?
+
+Have a look at this scene above. Based on this still image, how would you accelerate and brake in this moment? It’s almost impossible to say! Is the car in front speeding up? Slowing down? Let’s add some temporal information.
+
+ A short sequence of driving up to the scene
+
+Now our prediction models really kick in. We observe the motion of the relevant other agents in the scene, predict where they are headed and make an informed driving decision. Notice we do not need to worry about the cars in the distance; they do not affect our short term decisions. What makes humans so good at driving in complicated urban scenes, is our ability to predict motion, focus on what is relevant and ignore what is not.
+
+Despite being trained with only sunny weather data, the same system can successfully drive in the rain (note: we tripped a safety limit on the steering motor torque while crossing the cattle grate, requiring intervention).
+
+By focusing on what is relevant to the driving decision making, our system is not distracted by the reflections produced by puddles, or the droplets of water on the camera lens. In fact, we believe focusing solely on what is relevant for driving is what will make our approach transferable to new situations unseen during training.
+
+Here is an overview of how we trained our system. First we train the prediction model on collected data.
+
+We trained a car to drive in its dreams
+
+ Please change your cookie settings to view embedded content, 
+ or view this video on YouTube.
+
+A reinforcement learning system which was trained entirely in imagination drives a car in the real world
+
+The car is being driven by a model-based deep reinforcement learning system. This algorithm learns a prediction model from real-world data which was collected offline. This allows the model to learn to drive using new scenarios which have been imagined by the prediction model. The training pipeline we followed was based on World Models (Ha & Schmidhuber, 2018), using monocular camera input on our autonomous vehicle.
+
+We trained our system with data collected on sunny, bright days during this summer’s heat wave in Cambridge, UK. Here are examples of random driving episodes we collected.
+
+ Examples of the real-world data used to train the prediction model.
+
+Our model had never seen rain before
+
+Nevertheless, the system worked just fine during the recent summer rain storms.
+
+ Please change your cookie settings to view embedded content, 
+ or view this video on YouTube.
+
+Despite being trained with only sunny weather data, the same system can successfully drive in the rain (note: we tripped a safety limit on the steering motor torque while crossing the cattle grate, requiring intervention).
+
+By focusing on what is relevant to the driving decision making, our system is not distracted by the reflections produced by puddles, or the droplets of water on the camera lens. In fact, we believe focusing solely on what is relevant for driving is what will make our approach transferable to new situations unseen during training.
+
+Here is an overview of how we trained our system. First we train the prediction model on collected data
+
+This is a sequence modelling task. We use a variational auto encoder to encode the images into a low dimensional state. We then train a probabilistic recurrent neural network which forms the prediction model – estimating the next probabilistic state given the current state and action. We train the encoder and prediction model on real-world data.
+
+Next we initialise a driving policy, and assess how it would perform using the prediction model in simulated experiences.
+
+We can train over many simulated sequences, by imagining experiences. During training, we can also visualise the imagined sequences to observe the learned policy.
+
+ Imagining an untrained control policy driving off the road
+
+ Imagining a fully trained control policy driving around a bend
+
+The first animation shows an untrained policy imagining to drive. You can observe that the prediction model imagines that this untrained policy will veer off the road. In contrast, the second animation shows a fully trained policy which is able to successfully imagine and drive around a bend in the road.
+
+We improve the policy by dreaming to drive – getting better and better over many imagined driving sequences.
+
+ Examples of the model dreaming about driving down a road during training
+
+Our algorithm dreams about driving, getting better with every dream
+
+Learning a data-driven simulator is both computationally and statistically more scalable than hand-engineering one. In our ‘Learning to drive in a day’ work, we iterated between exploration and optimisation using the limited on-board computation of a single robotic car. However, using a prediction model, we can dream to drive on a massively parallel server, independent of the robotic vehicle. Furthermore, traditional simulation approaches require people to hand-engineer individual situations to cover a wide variety of driving scenarios. Our approach of learning a prediction model from data automates the process of scenario generation, taking the human engineer out of the loop.
+
+Typically there are deviations in appearance and behaviour between simulator solutions and the real world, which makes it challenging to directly leverage knowledge acquired in simulation. Our system does not have this limitation. Since we have trained directly on real-world data, there is close to no difference between the simulation and the real world.
+
+Finally, since the learned simulator is differentiable, we can directly optimise a driving policy using gradient descent.
+
+The framework outlined in this post requires powerful temporal prediction models. So far, computer vision research has only scratched the surface but has an exciting road ahead.
+
+Here is an example of a model predicting how the appearance, semantics and geometry of a driving scene may evolve over 3 seconds.
+
+ Predicting appearance, semantic segmentation and depth of an urban road scene three seconds into the future.
+
+Wayve is committed to developing richer and more robust temporal prediction models and believe this is key to building intelligent and safe autonomous vehicles.
+
+Special thanks
+
+We would like to thank StreetDrone for building us an awesome robotic vehicle, Admiral for insuring our vehicle trials and the Cambridge Polo Club for granting us access to their private land for our autonomous driving research.
+
+3 August 2026  |  Research
+
+GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy
+
+The latest evolution of GAIA, GAIA-4, puts the Wayve AI Driver in the loop, transforming world modeling from scene generation into a way to measure end-to-end safety at scale.
+ Read more
+
+1 July 2026  |  Life at Wayve
+
+Wayve Announces $85M Employee Tender Offer
+
+Wayve is offering an $85 million employee tender to give current employees liquidity, as we continue executing on our ambitious long-term roadmap. 
+ Read more
+
+29 May 2026  |  Research
+
+Building Intelligence That Can Act in the World
+
+Frontier AI has made extraordinary progress by scaling digital intelligence. Much of the field is focused on making these systems more general-purpose, autonomous and useful across the digital world. Wayve Labs is focused on a different frontier: embodied AI.
+
+ Read more
+
+ Contact
+
+Headquarters, UK
+
+230-238 York Way
+
+London, N7 9AG
+
+United Kingdom
+
++44 20 4574 5971
+
+[email protected]
+
+ Newsletter
+
+ Careers
+
+Careers
+
+Jobs at Wayve
+
+Our people
+
+ Company
+
+Technology
+
+Product
+
+Leadership
+
+Investors
+
+News
+
+Responsible business
+
+Contact
+
+ © Wayve 2026. All rights reserved
+
+ Wayve Technologies Ltd. 
+
+ Registered in England Number: 10924127
+
+ twitter
+linkedin
+youtube
+
+Terms of use
+
+Privacy & Cookies

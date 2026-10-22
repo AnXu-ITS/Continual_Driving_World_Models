@@ -1,0 +1,165 @@
+{
+  "history_E_gap": {
+    "per_method_age20": {
+      "Frozen": {
+        "E_gap_mean": 1.2515365914855827,
+        "per_mechanism": {
+          "A": 1.207164668677901,
+          "B": 1.3216293146055114,
+          "C": 1.2341679112910924,
+          "D": 1.2431844713678257
+        }
+      },
+      "Sequential": {
+        "E_gap_mean": 1.2587697225395982,
+        "per_mechanism": {
+          "A": 1.1701604279689886,
+          "B": 1.4624157843676688,
+          "C": 1.1999403513818103,
+          "D": 1.2025623264399252
+        }
+      },
+      "Reservoir": {
+        "E_gap_mean": 1.2032254585236735,
+        "per_mechanism": {
+          "A": 1.0995519571124754,
+          "B": 1.4082203626722563,
+          "C": 1.1210365625413563,
+          "D": 1.184092951768605
+        }
+      },
+      "DualMemoryInspired": {
+        "E_gap_mean": 1.279483191961136,
+        "per_mechanism": {
+          "A": 1.180025752848495,
+          "B": 1.456776732450319,
+          "C": 1.1982890476557815,
+          "D": 1.2828412348899476
+        }
+      },
+      "ReservoirCBPInspired": {
+        "E_gap_mean": 1.2200456523028815,
+        "per_mechanism": {
+          "A": 1.1126002375576234,
+          "B": 1.4147824750051863,
+          "C": 1.1357899826037616,
+          "D": 1.2170099140449546
+        }
+      }
+    },
+    "pooled_mixture_age20": {}
+  },
+  "behavioral": {
+    "Frozen": {
+      "primary_pooled_success_ratio": 1.0,
+      "primary_pooled_mechanisms": [
+        "A",
+        "C",
+        "D"
+      ],
+      "per_mechanism_success_ratio": {
+        "A": 1.0,
+        "B": 0.18666666666666668,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "mechanism_B_success_ratio": 0.18666666666666668,
+      "pooled_all_four_mixture": 0.7966666666666666,
+      "n_records_per_mechanism": {
+        "A": 10.0,
+        "B": 10.0,
+        "C": 10.0,
+        "D": 10.0
+      }
+    },
+    "Sequential": {
+      "primary_pooled_success_ratio": 1.0,
+      "primary_pooled_mechanisms": [
+        "A",
+        "C",
+        "D"
+      ],
+      "per_mechanism_success_ratio": {
+        "A": 1.0,
+        "B": 0.16666666666666669,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "mechanism_B_success_ratio": 0.16666666666666669,
+      "pooled_all_four_mixture": 0.7916666666666667,
+      "n_records_per_mechanism": {
+        "A": 10.0,
+        "B": 10.0,
+        "C": 10.0,
+        "D": 10.0
+      }
+    },
+    "Reservoir": {
+      "primary_pooled_success_ratio": 1.0,
+      "primary_pooled_mechanisms": [
+        "A",
+        "C",
+        "D"
+      ],
+      "per_mechanism_success_ratio": {
+        "A": 1.0,
+        "B": 0.17333333333333334,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "mechanism_B_success_ratio": 0.17333333333333334,
+      "pooled_all_four_mixture": 0.7933333333333333,
+      "n_records_per_mechanism": {
+        "A": 10.0,
+        "B": 10.0,
+        "C": 10.0,
+        "D": 10.0
+      }
+    },
+    "DualMemoryInspired": {
+      "primary_pooled_success_ratio": 1.0,
+      "primary_pooled_mechanisms": [
+        "A",
+        "C",
+        "D"
+      ],
+      "per_mechanism_success_ratio": {
+        "A": 1.0,
+        "B": 0.13333333333333336,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "mechanism_B_success_ratio": 0.13333333333333336,
+      "pooled_all_four_mixture": 0.7833333333333333,
+      "n_records_per_mechanism": {
+        "A": 10.0,
+        "B": 10.0,
+        "C": 10.0,
+        "D": 10.0
+      }
+    },
+    "ReservoirCBPInspired": {
+      "primary_pooled_success_ratio": 1.0,
+      "primary_pooled_mechanisms": [
+        "A",
+        "C",
+        "D"
+      ],
+      "per_mechanism_success_ratio": {
+        "A": 1.0,
+        "B": 0.16,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "mechanism_B_success_ratio": 0.16,
+      "pooled_all_four_mixture": 0.7899999999999999,
+      "n_records_per_mechanism": {
+        "A": 10.0,
+        "B": 10.0,
+        "C": 10.0,
+        "D": 10.0
+      }
+    }
+  },
+  "behavioral_reading": "The primary pooled behavioural metric is the mean success ratio over ['A', 'C', 'D']. Mechanism B is reported separately: its trailing vehicle has yield_gain = 0, so it never merges within the decision budget for the action regime the models occupy, and pooling it in would add a mechanism constant rather than model information (freeze revision 3)."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "D09",
+  "company": "NIO",
+  "title": "NIO 20250525001",
+  "url": "https://www.nio.com/news/20250525001",
+  "kind": "webpage",
+  "download_url": "https://www.nio.com/news/20250525001",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "failed_after_attempt",
+  "assets": [],
+  "error": "567 Server Error: Unknown Status for url: https://www.nio.com/news/20250525001",
+  "browser_check": "2026-10-14: browser rendered NIO site navigation and footer, but did not expose the requested historical article body.",
+  "alternative_evidence": [
+    "D08",
+    "D10",
+    "D11",
+    "D12"
+  ]
+}

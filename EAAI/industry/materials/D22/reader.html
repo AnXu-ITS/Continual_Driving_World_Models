@@ -1,0 +1,207 @@
+<!doctype html><meta charset="utf-8"><title>Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research</title><style>body{max-width:950px;margin:40px auto;font:18px/1.7 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research</h1><p>Archived 2026-10-14 · <a href="https://waymo.com/intl/zh-cn/research/waymax/">Original source</a> · Text snapshot; online video and interactive content are not embedded.</p><pre>Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research
+跳至主要内容
+
+出行
+
+出行
+
+全球首款自动驾驶约车服务
+
+我们的服务
+Where we operate
+How it works
+
+技术
+
+Waymo Driver
+
+全球标杆级驾驶技术体系
+
+Our Technology
+
+关于我们
+
+公司
+
+我们的使命：成为最值得信赖的驾驶技术体系
+
+我们的历史
+最新动态
+新闻资源
+Waymo 领导团队
+
+安全
+
+安全
+
+因为安全刻不容缓
+
+Waymo 的安全理念
+安全研究
+安全影响力
+
+社区
+
+社区
+
+友爱社区，相互赋能
+
+社区之声
+社区合作伙伴
+社区影响力
+
+招贤纳士
+
+招贤纳士
+
+找到心仪的车辆
+
+为何选择 Waymo
+在 Waymo 工作
+团队
+实习机会
+福利
+空缺职位
+
+Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research
+Authors
+
+Cole Gulino
+
+Justin Fu
+
+Wenjie Luo
+
+George Tucker
+
+Eli Bronstein
+
+Yiren Lu
+
+Jean Harb
+
+Xinlei Pan
+
+Yan Wang
+
+Xiangyu Chen
+
+JD Co-Reyes
+
+Rishabh Agarwal
+
+Becca Roelofs
+
+Yao Lu
+
+Nico Montali
+
+Paul Mougin
+
+Zoey Yang
+
+Brandyn White
+
+Aleksandra Faust
+
+Ben Sapp
+
+Dragomir Anguelov
+
+Overview
+Waymax is a library for simulating and evaluating agents using scenarios instantiated from the Waymo Open Motion Dataset. It is designed to support behavioral research (single and multi-agent planning, behavior prediction, sim agents) using the minimal representation of objects and bounding boxes adopted by the Waymo Open Motion Dataset, without the need for users to run their own perception system from raw sensor data.
+Waymax is entirely written using JAX, allowing users to easily run simulations on hardware accelerators, write programs in a single computation graph, and take advantage of JAX’s functional transforms such as JIT compilation.
+All software, tutorials, and documentation can be found at https://github.com/waymo-research/waymax.
+Features
+Data Management
+Waymax supports loading data from the Waymo Open Motion Dataset, either locally from disk or streaming remotely through Google Cloud. This requires users to register for access to the Open Motion Dataset through the Waymo website (https://waymo.com/open/data/motion/).
+Metrics
+Waymax implements a number of metrics used to evaluate behavior, including:
+
+Log Divergence: L2 distance between simulated and logged poses.
+
+Collision: An indicator metric determining whether the vehicle collides with another object.
+
+Offroad: An indicator metric on whether the vehicle drives off the road.
+
+Wrong-Way: An indicator metric on whether the vehicle is driving on the wrong side of the road.
+
+Kinematics Infeasibility: An indicator metric on whether the vehicle’s action results in a kinematically infeasible transition.
+Dynamics Models
+Waymax supports two models for vehicle simulation - direct state-based control, and control via the kinematic bicycle model. Simulation is by default assumed to occur at 10Hz (the same as used by the Waymo Open Motion Dataset), although this can be adjusted. The bicycle model is controlled via acceleration and steering, and simulates the vehicle as a frictionless, rigid body. The state-based control model allows users to directly set the position, orientation, and/or velocity regardless of kinematic constraints.
+Sim Agents
+Waymax supports two modes of operation for simulating the behavior of uncontrolled objects in the scene - log playback and an IDM-based route-following model. Log playback replays the behavior of objects as they are recorded in the logged dataset, without regard to the actual states realized in a closed-loop rollout. The IDM-based model assumes vehicles follow the same path as recorded in the logged dataset, but adjusts the speed profile based on the Intelligent Driver Model (IDM) to speed up/slow down based on the positions of surrounding vehicles. Users can additionally plug in their own models into simulation to control arbitrary objects in the scene.
+RL Interfaces
+Waymax provides adapters to commonly used interfaces for Reinforcement Learning training. This includes a stateless simulation interface similar to the Brax API, as well as a stateful interface implementing the dm-env API.
+Examples
+
+Demonstration of log-playback sim agents driving through a stopped vehicle (unrealistic).
+
+Demonstration of IDM sim agents stopping for a stopped vehicle (more realistic).
+
+Demonstration of IDM sim agents moving slowly behind another moving vehicle (more realistic).
+
+Share
+在 Twitter 上分享
+在 LinkedIn 上分享
+在 Facebook 上分享
+
+Links
+下载 PDF
+ArXiv
+Copy BibTeXCopied!
+
+Publication
+NeurIPS 2023, Datasets and Benchmarks
+
+主题
+2023
+Planning
+Simulation
+Behavior Prediction
+NeurIPS
+
+常见问题解答
+Waymo for Business
+博客
+隐私权政策
+研究
+条款
+Legal and Regulatory Requests
+零容忍
+应急第一响应人
+安全文献
+Waymo 社区
+联系我们
+Waymo Help Center
+可持续发展
+Waymo Shop
+Cookie Settings
+
+注册即可接收更新，了解 Waymo 最新动态。
+注册
+Select languageEnglishEspañolFilipinoItaliano日本語中文（简体中文）中文（繁體中文）
+
+© 2019-2026 Waymo LLC
+
+We value your privacy
+
+Waymo and our third-party partners use cookies and similar technologies to ensure our website functions correctly, to analyze site traffic and performance, and to deliver personalized marketing and content. Essential cookies are automatically active to keep our site running safely and reliably. For non-essential cookies, below you can choose to accept all of them, reject all of them, or customize your preferences. You can change your preferences or withdraw your consent at any time by clicking &quot;Cookie Settings&quot; in the website footer. For more detailed information, please review our Privacy Policy.
+Accept AllReject AllManage Preferences
+
+Manage Preferences
+
+绝对必要的 Cookie
+These cookies are essential for the website to function properly, enabling core features like network security, load balancing, and remembering your privacy preferences. They cannot be switched off in our systems.
+
+Analytics Cookies
+These cookies allow us and our analytics partners to count visits and traffic sources so we can measure and improve the performance of waymo.com. They help us understand which pages are most and least popular and see how visitors move around the site.
+
+Marketing &amp; Advertising Cookies
+These cookies may be set through our site by us and our advertising partners. They may be used by us and those companies to build a profile of your interests and show you relevant advertisements on other websites and platforms.
+
+Functional &amp; Personalization Cookies
+These cookies enable the website to provide enhanced functionality and personalization, such as remembering your language preferences or regional settings. If you do not allow these cookies, some or all of these services may not function properly.
+
+If you choose to &quot;Reject All&quot;, we will only use strictly necessary cookies.
+Accept AllReject AllSave Preferences</pre>

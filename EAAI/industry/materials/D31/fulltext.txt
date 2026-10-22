@@ -1,0 +1,963 @@
+===== PDF PAGE 1 =====
+Xiaomi Auto World Model: A Joint World Model
+Integrating Reconstruction and Generation for
+Autonomous Driving
+Xiaomi Auto World Model Team
+This report presents a unified technical system addressing the two core capabilities of world models for
+autonomous driving: world representation and world generation. For world representation, we propose
+WorldRec, a feed-forward reconstruction architecture driven by sparse scene queries. WorldRec
+initializes structured queries in 3D space, leveraging them to aggregate cross-view, cross-temporal
+features, thereby naturally enforcing spatial consistency across frames and yielding compact yet
+high-fidelity 3D Gaussian scene representations. For world generation, we propose WorldGen, a
+two-stage training framework of bidirectional pretraining followed by causal fine-tuning through three
+progressive stages (Teacher Forcing, ODE distillation, and DMD), enabling high-quality online causal
+video generation in as few as 4 denoising steps. Building on both modules, we further introduce the
+Joint World Model, which deeply integrates WorldRec and WorldGen to achieve synergistic gains
+in generation stability, cross-frame consistency, and visual fidelity, providing a solid foundation for
+closed-loop simulation, data synthesis, and end-to-end training in autonomous driving.
+Date: May 2026
+Project: https://JointWM.github.io
+1
+Overview
+World models (Ha and Schmidhuber, 2018) have emerged as a foundational paradigm for autonomous driving,
+enabling critical capabilities including data synthesis (Zeng et al., 2025; Guo et al., 2025) that alleviates
+the scarcity of long-tail driving scenarios, closed-loop training (Gao et al., 2025) that facilitates end-to-end
+policy optimization within differentiable environments, and closed-loop simulation (Yan et al., 2024) that
+provides high-fidelity virtual evaluation through photorealistic scene rendering. Recent literature has witnessed
+substantial progress from both the reconstruction perspective (Yan et al., 2024; Chen et al., 2025b; Yang
+et al., 2025; Chen et al., 2025a; Tan et al., 2026) and the generation side (Hu et al., 2023; Wang et al., 2024a;
+Gao et al., 2024b; Russell et al., 2025; Guo et al., 2025), converging toward a hybrid reconstruction-generation
+paradigm. This paradigm typically proceeds in two stages: first constructing a 3D scene representation (Kerbl
+et al., 2023) from multi-view observations, then leveraging the resulting geometric prior to condition video
+generation models (Ho et al., 2020; Peebles and Xie, 2023). While such an approach has demonstrated
+promising properties—notably spatiotemporal consistency and precise viewpoint controllability—current
+instantiations remain limited in scalability, real-time applicability, and the depth of integration between the
+two stages.
+We identify three principal bottlenecks. First, on the representation side, conventional per-scene optimization
+of 3D Gaussian primitives entails multi-hour training per sequence and exhibits poor generalization to
+novel viewpoints. Although recent feed-forward methods (Yang et al., 2025; Chen et al., 2025a; Tan et al.,
+2026) mitigate the optimization cost, their reliance on Dense Prediction Transformer (DPT) heads for pixel-
+aligned Gaussian prediction introduces systematic deficiencies: independently predicted per-frame Gaussians
+inevitably produce ghosting artifacts and layered surface duplications upon concatenation in 3D space, while
+the primitive count scales to hundreds of millions per clip, imposing prohibitive rendering overhead. Second, on
+the generation side, causal diffusion models trained ab initio lack the expressive scene priors necessary for high-
+fidelity synthesis; the requirement of hundreds of denoising steps at inference precludes real-time deployment;
+and the well-documented exposure bias (Ranzato et al., 2016) inherent to autoregressive generation induces
+progressive content drift over extended horizons. Third, the coupling between reconstruction and generation
+arXiv:2605.18137v5  [cs.CV]  27 May 2026
+
+
+===== PDF PAGE 2 =====
+Figure 1 Comparison of reconstruction-only, generation-only, and our joint world model.
+in existing systems remains superficial—most approaches treat the two as disjoint modules, rendering it
+difficult to reconcile the geometric fidelity demanded by precise scene representation with the distributional
+diversity essential to generative prediction. Moreover, recent hybrid efforts such as NeoVerse (Yang et al.,
+2026), while demonstrating compelling results for general 4D scene understanding from monocular videos,
+lack the domain-specific architectural considerations required by autonomous driving, including multi-camera
+geometric consistency, ego-motion conditioning, and structured layout control.
+This report presents a unified technical framework that systematically addresses the aforementioned challenges
+through three tightly integrated components. WorldRec formulates scene reconstruction as a sparse-query
+aggregation problem: a compact set of learnable 3D queries are initialized in world space and progressively
+enriched via cross-view, cross-temporal feature fusion with visibility-aware weighting, yielding geometrically
+consistent Gaussian scene representations that reduce reconstruction time from hours to approximately 10
+seconds per clip while eliminating the ghosting and redundancy artifacts of prior feed-forward approaches.
+WorldGen introduces a two-stage training curriculum built upon a Diffusion Transformer (DiT) backbone
+conditioned on heterogeneous signals including ego trajectory, camera parameters, layout maps, and free-form
+text. Bidirectional pretraining with unrestricted temporal attention first acquires rich spatiotemporal scene
+priors; the model is subsequently converted to an autoregressive generator through progressive causal fine-
+tuning comprising Teacher Forcing for causal adaptation, ODE distillation for step reduction (50 →4 steps,
+yielding ∼12× inference acceleration), and Distribution Matching Distillation (DMD) for mitigating exposure
+bias—collectively enabling stable generation of up to one-minute driving videos at 0.19 s/frame. The Joint
+World Model achieves deep integration of both modules through complementary architectural extensions:
+an incremental scene fusion mechanism allows WorldRec to maintain and progressively expand a globally
+consistent 4D Gaussian representation as new observations arrive, while WorldGen is augmented with an
+ego-projected rendered-prior conditioning pathway that provides a coarse geometric scaffold for generation in
+unobserved regions while preserving photometric consistency where reconstruction coverage exists. Within this
+tightly coupled framework, the deterministic geometric constraints from WorldRec suppress error accumulation
+2
+
+
+===== PDF PAGE 3 =====
+Table 1 Comparison of different world modeling paradigms.
+Recon-only
+Gen-only
+Neoverse
+AlpaDreams
+Ours
+Explicit 3D Scene
+✓
+✗
+✓
+✗
+✓
+Generative Capability
+✗
+✓
+✓
+✓
+✓
+Novel View Synthesis
+✓
+✓
+✓
+✓
+✓
+Future Prediction
+✗
+✓
+✓
+✓
+✓
+Geometry Consistency
+Strong
+Weak
+Medium
+Weak
+Strong
+Long-horizon Stability
+Static
+Drift
+Medium
+Medium
+Stable
+and content drift during long-horizon autoregressive generation, while the generative capacity of WorldGen
+compensates for spatially and temporally unreconstructed regions, yielding synergistic improvements along
+three axes: temporal stability, cross-view consistency, and visual fidelity.
+As illustrated in Figure 1, reconstruction-only methods achieve geometrically precise scene recovery yet remain
+fundamentally confined to observed data, lacking the capacity to synthesize future or unseen viewpoints.
+Conversely, generation-only approaches model scene dynamics and afford controllable prediction, but the
+absence of an explicit 3D representation leads to weak geometric consistency and accumulated drift over long
+horizons. Our joint formulation unifies the complementary strengths of both paradigms: a compact 3D scene
+state serves as a structured geometric anchor for the generative process, while the generation model extends
+predictive capability beyond the observation boundary. The resulting closed-loop architecture establishes
+a principled foundation for closed-loop simulation, synthetic data generation, and end-to-end training in
+autonomous driving.
+2
+Related Work
+2.1
+3D Scene Reconstruction.
+3D scene reconstruction aims to recover accurate geometric structures and achieve photorealistic appearance
+rendering from multi-view observations. Early approaches relied on explicit representations such as point
+clouds and meshes, which struggle to capture fine surface details and view-dependent appearance. 3D Gaussian
+Splatting (3DGS) (Kerbl et al., 2023) has since emerged as the dominant paradigm, representing scenes as
+collections of explicit 3D Gaussian primitives rendered via efficient differentiable rasterization, offering a
+compelling combination of geometric expressiveness, rendering speed, and visual fidelity.
+Early work adapts 3DGS to driving scenes through iterative per-scene fitting. StreetGaussians (Yan et al.,
+2024) decomposes the scene into a static background and dynamic foreground vehicles, modeling each dynamic
+actor as a rigid group of Gaussian primitives with optimizable poses and 4D spherical harmonics to capture
+appearance variation across frames. DrivingGaussian (Zhou et al., 2024) extends this with composite dynamic
+Gaussian graphs for multi-object modeling. To address non-rigid actors overlooked by prior work, OmniRe
+(Chen et al., 2025b) builds dynamic neural scene graphs on 3DGS and constructs multiple canonical-space
+Gaussian representations covering vehicles, pedestrians, and cyclists, including skinned LBS models for
+deformable bodies, enabling holistic reconstruction of all dynamic actors at 60Hz simulation throughput.
+S³Gaussian (Huang et al., 2024) further explores self-supervised static-dynamic decomposition without
+requiring costly 3D bounding box annotations. Uni-Gaussians (Yuan et al., 2025) unifies camera and LiDAR
+rendering within a single 3DGS framework, enabling joint optimization across heterogeneous sensor modalities.
+ExtraGS (Tan et al., 2025) introduces Difix3D (Wu et al., 2025) as a novel-view data augmentation strategy,
+substantially improving rendering quality across lane changes and large viewpoint shifts. 3DGUT (Wu et al.,
+2024) and ParkGaussian (Wei et al., 2025) address the specific challenge of fisheye camera reconstruction in
+autonomous driving, extending 3DGS to handle severe radial distortion inherent to wide field-of-view optics.
+Despite achieving high reconstruction quality, these per-scene optimization methods suffer from prohibitive
+training costs that require tens of minutes to hours per new sequence, and struggle to generalize to novel
+viewpoints, fundamentally limiting their scalability.
+To overcome these limitations, feedforward models learn generalizable priors from large-scale data and infer
+3
+
+
+===== PDF PAGE 4 =====
+Gaussian representations in a single forward pass. PixelSplat (Charatan et al., 2024) and MVSplat (Chen et al.,
+2024) pioneer this paradigm with epipolar and cost-volume based depth estimation, but struggle with the low
+camera overlap and unbounded dynamics of driving environments. STORM (Yang et al., 2025) is the first
+feedforward 3DGS framework targeting large-scale outdoor dynamic scenes, predicting per-frame Gaussians
+and scene flows from sparse context frames via learnable motion tokens, recovering scene dynamics without
+explicit motion supervision. UFO (Tan et al., 2026) builds upon STORM by incorporating a temporal fusion
+module that aggregates multi-frame context representations, further improving reconstruction consistency over
+longer sequences. DGGT (Chen et al., 2025a) further removes the dependency on known camera calibration,
+reformulating pose as a model output for pose-free dynamic reconstruction from unposed images, while
+introducing a lifespan head to modulate Gaussian visibility for temporal consistency across long sequences.
+2.2
+Video Generation for Autonomous Driving
+Recent advances in generative world models have demonstrated the feasibility of synthesizing realistic driving
+videos from large-scale real-world data. GAIA-1 (Hu et al., 2023) pioneered this direction by combining a
+world-model backbone with a video diffusion decoder. Subsequent works have improved controllability and
+scalability along multiple axes. DriveDreamer (Wang et al., 2024a) introduces structured layout conditioning,
+while Drive-WM (Wang et al., 2024b) incorporates multi-view forecasting for planning-aware generation.
+MagicDrive (Gao et al., 2024b) and its extension MagicDrive-V2 (Gao et al., 2024a) enable controllable 3D
+geometry and long-form high-resolution synthesis. Panacea (Wen et al., 2024) focuses on panoramic multi-view
+consistency, and GAIA-2 (Russell et al., 2025) unifies fine-grained conditioning and cross-camera consistency
+within a latent diffusion framework.
+Recent works move beyond RGB video synthesis to explore richer world representations and scalable training
+paradigms. WorldSplat (Zhu et al., 2025) adopts feed-forward 3D Gaussian representations for multi-view
+generation, while OccWorld (Zheng et al., 2024) models dynamic scenes in 3D occupancy space. GenAD (Yang
+et al., 2024) and Cosmos-Drive-Dreams (Ren et al., 2025) leverage large-scale driving corpora to pre-train
+generative models, and Dream4Drive (Zeng et al., 2025) demonstrates the effectiveness of synthetic data f or
+closed-loop training.
+Despite this progress, three key challenges remain. First, training causal diffusion models from scratch often
+lacks strong generative priors, limiting sample quality. Second, the reliance on hundreds of denoising steps
+prevents real-time deployment. Third, exposure bias in autoregressive generation leads to long-horizon drift
+and hallucination. To address these issues, we propose WorldGen, a two-stage framework that combines
+bidirectional pre-training with progressive causal fine-tuning (Teacher Forcing →ODE distillation →DMD),
+enabling stable and high-quality online video generation with as few as four denoising steps.
+2.3
+Joint Reconstruction and Generation
+Reconstruction and generation are two complementary pillars of world models, yet most existing systems treat
+them as separate modules. Reconstruction-only methods, such as per-scene 3DGS optimization (Yan et al.,
+2024; Chen et al., 2025b), excel at geometrically precise scene rendering but lack the ability to synthesize
+unseen regions. Conversely, generation-only methods like GAIA-2 (Russell et al., 2025) can imagine beyond
+observed data but often suffer from geometric drift and cross-frame inconsistency.
+Recent efforts have begun to bridge this gap. WorldSplat (Zhu et al., 2025) generates multi-view scenes
+with feed-forward 3D Gaussian representations, while GAIA-2 (Russell et al., 2025) unifies reconstruction
+and generation within a single latent diffusion framework. More recently, NeoVerse (Yang et al., 2026)
+proposes a reconstruction-generation hybrid architecture trained on one million in-the-wild monocular videos,
+achieving impressive generalization across diverse domains. However, existing approaches including NeoVerse
+primarily focus on static scene reconstruction or unbounded trajectory generation, lacking dedicated designs
+for autonomous driving’s unique requirements: multi-camera rigs with fixed extrinsic calibration, ego-motion
+awareness, and the need for long-horizon causal prediction under structured layout conditions.
+To address these domain-specific challenges, we propose a Joint World Model that deeply integrates WorldRec
+and WorldGen. Within this framework, the deterministic geometric constraints from WorldRec suppress
+generative drift in long-horizon autoregressive generation, while the rich imagination of WorldGen compensates
+4
+
+
+===== PDF PAGE 5 =====
+for unreconstructed regions. Unlike NeoVerse which targets general 4D scene understanding from arbitrary
+monocular videos, our system is specifically architected for autonomous driving, leveraging multi-view temporal
+consistency, layout conditioning, and efficient 4-step causal generation to achieve synergistic gains in stability,
+consistency, and fidelity for closed-loop simulation and end-to-end training.
+3
+Method
+Figure 2 WorldRec Network Architecture
+3.1
+World Representation
+World representation is a cornerstone of world modeling, among which 3D Gaussian Splatting (3DGS) (Kerbl
+et al., 2023) has become a prevailing choice owing to its explicit geometry and real-time rendering capability.
+Traditional 3DGS reconstruction, however, depends on per-scene optimization that is time-consuming and
+difficult to scale. To overcome this limitation, feedforward 3DGS has rapidly emerged as the mainstream
+paradigm. Nevertheless, most existing feedforward approaches (Yang et al., 2025; Chen et al., 2025a; Tan et al.,
+2026) rely on a Dense Prediction Transformer (DPT) head to predict pixel-aligned 3D Gaussians, a design
+that suffers from several fundamental limitations. Since each input image independently produces its own set
+of Gaussians, naive concatenation of per-frame predictions in 3D space inevitably results in ghosting artifacts
+and layered duplications along object surfaces. Moreover, each frame generates hundreds of thousands of
+Gaussians, accumulating to potentially hundreds of millions across a single clip, imposing severe redundancy
+and rendering overhead that scales poorly with sequence length. Motivated by these observations, we propose
+to represent the scene using a compact set of sparse tokens rather than dense, pixel-aligned primitives. Each
+token aggregates features from multi-view, multi-temporal image observations through feature fusion, enabling
+the model to learn holistic, view-consistent scene representations. By grounding each Gaussian in information
+observed across multiple viewpoints and timestamps, our formulation explicitly enforces multi-view consistency,
+substantially mitigating the ghosting and layering artifacts inherent to per-frame pixel-aligned prediction
+paradigms.
+3.1.1
+Network Architecture
+As shown in Figure 2, given a multi-camera, multi-temporal image sequence {It
+c} from a driving scene (where c
+is the camera index and t is the time index), WorldRec builds a sparse Gaussian scene representation through
+the following pipeline.
+Multi-scale feature extraction.
+All input images are processed by a shared-weight visual backbone to extract
+multi-scale feature maps {Ft
+c,l}, where l denotes the feature scale. The multi-scale design enables the network
+to jointly perceive fine-grained texture details and large-scale semantic structures, providing a rich feature
+basis for subsequent cross-view aggregation.
+5
+
+
+===== PDF PAGE 6 =====
+3D query initialization and projection sampling.
+We initialize N sparse 3D queries in world space, each
+representing a reference coordinate p = [X, Y, Z]⊤that encodes a query for Gaussian primitive attributes at
+that spatial location. For each query, the reference point is projected onto the feature map of the c-th view at
+scale l using calibrated intrinsics and extrinsics, yielding the 2D sampling coordinate:
+uc,l = πc(p).
+(1)
+Local image features are then extracted via bilinear interpolation:
+f c,l = BilinearInterp
+ Ft
+c,l, uc,l
+.
+(2)
+Each 3D query thus corresponds to a set of sampled features {f c,l} across all visible views and feature scales.
+Cross-view cross-temporal feature aggregation.
+Since the same spatial location may be observed simultaneously
+by multiple cameras and is subject to motion and occlusion changes across frames, effective fusion across views
+and time steps is critical. We employ a visibility-aware weighted aggregation module to fuse the sampled
+multi-view features {f c,l}. Concretely, a lightweight network predicts a normalized weight wc,l for each
+sampled feature based on its visibility and reliability, and the final scene token for query i is obtained via
+weighted average:
+qi =
+X
+c,l
+wc,l f c,l
+i
+(3)
+The fusion weights are determined by the estimated visibility and feature quality of each view, enabling the
+model to adaptively emphasize informative, less-occluded observations and suppress noisy features caused by
+occlusion or surface reflections. In the temporal dimension, features from adjacent frames are aligned before
+aggregation, further enhancing consistency in dynamic scenes.
+Gaussian attribute decoding.
+A lightweight MLP head maps each aggregated scene token qi to the full
+attribute set of the corresponding 3D Gaussian primitive—spatial position offset ∆p, color c (RGB), opacity
+α, covariance scale s, and rotation quaternion r:
+(∆pi, ci, αi, si, ri) = MLP(qi).
+(4)
+The final Gaussian center is given by ˆpi = pi + ∆pi, allowing the model to retain the prior spatial layout
+while enabling fine-grained localization.
+Rendering and supervision.
+Based on all 3D Gaussian primitives, differentiable Gaussian rasterization (Kerbl
+et al., 2023) renders arbitrary target views, producing rendered images ˆIc. During training, rendered results
+and corresponding ground-truth images Ic jointly form the supervision signal; the loss function combines
+pixel-level reconstruction accuracy and perceptual quality:
+L = Lpixel + λ Lperceptual.
+(5)
+Applying rendering supervision across all camera views simultaneously explicitly guides the model to learn cross-
+view-consistent scene geometry and appearance, reinforcing the spatial coherence of the sparse representation.
+3.2
+World Generation
+We adopt the Diffusion Transformer (DiT) (Peebles and Xie, 2023) as the backbone of our world generation
+module. DiT partitions video frame sequences into patch-level tokens and models their joint spatiotemporal
+dynamics through Transformer self-attention. Compared with U-Net-based diffusion architectures, DiT offers
+superior long-sequence modeling capacity, more flexible multi-modal conditioning, and favorable scaling
+behavior, making it the prevailing paradigm in high-fidelity video generation and a common choice in recent
+driving scene generators (Guo et al., 2025; Xia et al., 2025; Zeng et al., 2025).
+As illustrated in Figure 3, the proposed architecture integrates heterogeneous conditioning signals to ensure
+fine-grained controllability over the generation process. Concretely, the multi-view first frame and layout
+6
+
+
+===== PDF PAGE 7 =====
+Figure 3 WorldGen architecture and two-stage training framework: Top left: Transformer blocks of the causal DiT.
+Top right: multi-view frames, layout conditions, and text prompts are encoded into a shared latent space using
+modality-specific encoders (VAE for vision, umT5 for language). The fused representations are iteratively denoised by
+a causal DiT to generate multi-view video outputs. Bottom: bidirectional pre-training followed by causal fine-tuning.
+condition are projected into clean and conditional latent representations, respectively, via a Variational
+Autoencoder (VAE), while free-form textual descriptions are embedded using a pre-trained multilingual
+language model (umT5). These multi-modal features are concatenated along the token dimension and injected
+into the Causal DiT, which performs iterative latent-space denoising to synthesize temporally coherent,
+high-fidelity multi-view videos. Our training strategy, termed WorldGen, follows a bidirectional pre-training
+→causal fine-tuning curriculum (Figure 3):
+• Stage 1 — Bidirectional pre-training. We first train a DiT with full bidirectional temporal attention under
+the standard denoising diffusion objective. Unrestricted access to the complete temporal context allows the
+model to capture the global spatiotemporal distribution of driving scenes, thereby establishing a strong
+generative prior.
+• Stage 2 — Causal fine-tuning. We subsequently impose a causal attention mask to convert the model
+into an autoregressive generator suitable for streaming inference. The causal model is then progressively
+refined through three stages—Teacher Forcing, ODE distillation, and Distribution Matching Distillation
+(DMD)—to achieve high-quality, low-latency online generation.
+The rationale underlying this two-stage design is twofold. First, bidirectional models—having access to the
+full temporal context—learn data distributions more sample-efficiently and develop richer scene priors than
+their causal counterparts trained from scratch. Second, causal models are inherently suited to streaming
+generation and long-horizon temporal extrapolation, properties that are indispensable for real-time simulation.
+By initializing the causal model from a converged bidirectional checkpoint, we circumvent the well-documented
+optimization difficulties of training causal diffusion models ab initio, while fully inheriting the expressive scene
+priors accumulated during pre-training.
+3.2.1
+Bidirectional Model Training
+The first stage aims to establish a base model with strong scene generation capability. The model employs full
+bidirectional temporal attention, in which every token attends freely to all tokens across the entire temporal
+extent without any causal masking. This unrestricted attention pattern enables the model to exploit both
+past and future context simultaneously, leading to more sample-efficient learning of the joint spatiotemporal
+distribution of driving scenes.
+The model is conditioned on ego trajectory, camera intrinsics, and camera extrinsics, which are encoded and
+injected into each DiT layer as control signals. Instead of diffusion-based denoising, we adopt a rectified flow
+formulation to model the continuous transformation from noise to data. Specifically, we construct a linear
+7
+
+
+===== PDF PAGE 8 =====
+interpolation between a noise sample z ∼N(0, I) and a data sample x0:
+xt = (1 −t) z + t x0,
+t ∼U(0, 1),
+(6)
+and train a velocity field vθ to match the ground-truth flow:
+v∗(xt, t) = dxt
+dt = x0 −z.
+(7)
+The model is optimized via the flow matching objective:
+Lrf = Et, x0, z
+h
+∥vθ(xt, t, c) −(x0 −z)∥2
+2
+i
+,
+(8)
+where c denotes the aggregated conditioning signals. At inference time, generation is performed by integrating
+the learned velocity field from noise to data along the rectified flow trajectory.
+3.2.2
+Causal Model Training
+The bidirectional model requires processing all frames simultaneously at inference and therefore cannot support
+frame-by-frame autoregressive generation, failing to meet the demands of online streaming inference and
+long-horizon extrapolation in closed-loop simulation. We migrate the bidirectional model to a causal generator
+through three progressive training stages (Zhu et al., 2026), each targeting a distinct challenge.
+Teacher Forcing.
+Teacher Forcing replaces the bidirectional model’s full temporal attention with a causal
+attention mask, enforcing that each frame can only attend to current noisy frame and past clean frames:
+Mij =
+(
+0
+if j ≤i,
+−∞
+if j > i,
+(9)
+where i, j are the temporal indices of the query and key frames. Model parameters are warm-started from the
+pretrained bidirectional model. During training, ground-truth frames serve as historical context, and the
+model learns to predict the current frame conditioned on the true past:
+LTF = Et, ϵ
+ϵθ
+
+x(i)
+t , t, c, x(<i)
+GT
+
+−ϵ
+
+2
+2
+
+,
+(10)
+where x(<i)
+GT denotes the ground-truth context before frame i. This strategy is training-stable and converges
+rapidly because the context is always drawn from clean ground truth, avoiding error propagation. However,
+Teacher Forcing introduces the classical exposure bias problem (Ranzato et al., 2016): at inference time the
+model must condition on its own previously generated frames rather than ground truth, and this train–inference
+distribution mismatch accumulates with autoregressive steps, causing quality degradation and content drift in
+long-horizon generation.
+ODE Distillation.
+After Teacher Forcing, the model still requires approximately 50 denoising steps at
+inference, incurring high computational cost that is incompatible with real-time simulation. ODE distillation
+leverages the trajectory consistency of deterministic ODE solvers (Song et al., 2021) to train a student
+model to match 50-step sampling quality with only 4 steps, improving inference efficiency by ∼12×. The
+probability-flow ODE corresponding to the diffusion model is:
+dxt
+dt = fθ(xt, t, c).
+(11)
+The teacher model obtains high-quality samples via N =50 steps: ˆxteacher
+0
+= ODESolve(xT , fθ, N =50). The
+distillation objective trains the student fϕ with K =4 steps:
+LODE = ExT
+hfϕ(xT , K =4) −sg
+
+ˆxteacher
+0
+2
+2
+i
+,
+(12)
+where sg[·] denotes the stop-gradient operation. The deterministic, unique nature of probability-flow ODE
+trajectories provides stable and consistent supervision signals, making them more suitable for distillation than
+stochastic SDE-based sampling. This efficiency gain is critical for real-world deployment, enabling the causal
+generation model to approach real-time frame rates.
+8
+
+
+===== PDF PAGE 9 =====
+DMD.
+DMD (Distribution Matching Distillation) (Yin et al., 2024) directly addresses the exposure bias
+introduced by Teacher Forcing. In the DMD stage, historical context frames are replaced by the model’s own
+generated outputs during training, exposing the model to its own generation distribution and substantially
+closing the train–inference distribution gap. Specifically, historical context is first generated by the model
+itself:
+ˆx(<i) = Gϕ(ϵ, c),
+ϵ ∼N(0, I).
+(13)
+The DMD training objective combines a denoising regression loss and a distribution matching loss:
+LDMD = Et, ϵ
+ϵϕ
+
+x(i)
+t , t, c, ˆx(<i)
+−ϵ
+
+2
+2
+
+|
+{z
+}
+Lreg: denoising regression
++λ
+DKL(pϕ ∥pdata)
+|
+{z
+}
+Ldist: distribution matching
+,
+(14)
+where ˆx(<i) is the model’s own generated preceding frames (replacing ground truth) and λ is a balancing
+coefficient. Compared to sample-level regression losses, distribution matching more effectively captures
+the global characteristics of the generation distribution, avoiding the blurring associated with per-frame
+alignment. After DMD training, the causal model achieves significantly improved temporal stability and
+content consistency in long-horizon autoregressive generation, effectively suppressing error accumulation and
+content drift. Combined with 4-step efficient sampling from ODE distillation, this achieves a favorable balance
+among generation quality, temporal stability, and inference speed.
+3.3
+Joint World Model
+Figure 4 Joint World Model Architecture
+High-quality world modeling requires two complementary capabilities: precise understanding and compact
+representation of observed scenes, and generative prediction of unobserved states. Neither capability alone is
+sufficient—reconstruction-only methods lack the imagination to synthesize unseen regions, while generation-
+only methods cannot guarantee consistency with known scene content. We therefore propose the Joint World
+Model, which deeply integrates WorldRec and WorldGen to achieve synergistic gains across both dimensions.
+Contribution of world representation.
+The sparse scene tokens produced by WorldRec capture scene geometry,
+appearance texture, and temporal dynamics with minimal redundancy, forming a compact yet information-rich
+scene prior. This structured 4D representation provides WorldGen with reliable spatial anchors, effectively
+preventing geometric drift and cross-frame inconsistency during generation.
+9
+
+
+===== PDF PAGE 10 =====
+(a) JointWM-WorldRec: incremental scene reconstruc-
+tion via scene fusion.
+(b) JointWM-WorldGen: RGB conditioning from ego-
+projected rendered priors.
+Figure 5 Targeted adaptations of WorldRec and WorldGen for the Joint World Model (JointWM). (a) WorldRec fuses
+newly observed tokens with cached scene tokens to support incremental reconstruction. (b) WorldGen accepts an
+additional Prior Image Condition rendered via ego projection from the reconstructed scene, providing a geometric
+scaffold for generation in unobserved regions.
+Contribution of world generation.
+The causal generation model, conditioned on the sparse scene representation,
+performs reasonable extrapolation and inpainting of viewpoints, occluded regions, and future time steps
+beyond the observation boundary, endowing the world model with genuine generative imagination.
+To realize this tight coupling in practice, both WorldRec and WorldGen are extended with targeted mod-
+ifications that align their interfaces and enable their cooperative operation within the Joint World Model.
+Figure 5 illustrates the two adapted modules.
+WorldRec: incremental scene reconstruction.
+Standard feedforward reconstruction treats each input clip
+as an independent unit, which limits the spatial extent of the recovered scene. To better support the Joint
+World Model, we introduce a scene fusion mechanism that enables incremental reconstruction: given a scene
+already reconstructed from an initial set of frames, WorldRec can ingest newly arriving images and selectively
+update or extend the existing Gaussian representation. Specifically, newly observed tokens are fused with the
+cached scene tokens via a cross-attention fusion layer, allowing the model to expand coverage into previously
+unobserved regions, refine existing Gaussians with richer multi-view evidence, and maintain a growing, globally
+consistent 4D scene representation as the ego-vehicle traverses longer routes. This incremental design is
+essential for closed-loop simulation, where the scene must be continually extended as the vehicle enters new
+areas.
+WorldGen: RGB conditioning from rendered priors.
+The original WorldGen conditions on ego trajectory and
+camera parameters. Within the Joint World Model, we additionally introduce rendered-RGB conditioning:
+before generation, the scene tokens maintained by WorldRec are rasterized into the target camera views,
+producing partial reference images that may contain empty or occluded regions where the scene has not yet
+been observed. These rendered priors are injected into the WorldGen DiT as an additional conditioning
+10
+
+
+===== PDF PAGE 11 =====
+Table 2 Quantitative results on Waymo and nuScenes.
+Method
+Waymo
+NuScenes Zero-Shot
+NuScenes Fine-Tuning
+PSNR↑
+SSIM↑
+PSNR↑
+SSIM↑
+PSNR↑
+SSIM↑
+MVSSplat (Chen et al., 2024)
+20.56
+0.697
+17.84
+0.563
+-
+-
+NoPoSplat (Ye et al., 2025)
+24.31
+0.751
+19.75
+0.545
+-
+-
+DepthSplat (Xu et al., 2025)
+23.26
+0.696
+19.52
+0.601
+-
+-
+STORM (Yang et al., 2025)
+26.38
+0.794
+17.77
+0.669
+24.54
+0.784
+DGGT (Chen et al., 2025a)
+27.41
+0.846
+25.31
+0.794
+26.63
+0.813
+Ours
+28.48
+0.861
+26.54
+0.821
+27.50
+0.826
+modality, providing a coarse geometric scaffold that guides synthesis in unobserved areas while preserving
+photometric consistency in regions already covered by the reconstruction. To support this conditioning scheme,
+we construct a dedicated training dataset in which reference images are rendered from reconstructed scenes at
+held-out target poses, then fine-tune WorldGen on this data. The fine-tuning enables the model to robustly
+handle incomplete rendered inputs—filling in missing content generatively while respecting the geometric
+layout provided by the available rendered regions.
+With these adaptations in place, the two modules operate as a tightly coupled system in which each module’s
+strengths compensate for the other’s limitations. The resulting Joint World Model achieves qualitative
+improvements that neither module can deliver alone, which we characterize along three dimensions:
+• High stability: Deterministic geometric constraints from WorldRec suppress error accumulation and content
+drift during long-horizon autoregressive generation.
+• High consistency: The 4D scene representation serves as shared cross-frame memory, ensuring global
+consistency of object positions, lighting, and textures across different time steps and viewpoints, preventing
+hallucination artifacts.
+• High fidelity: The generation model’s rich conditioning signals, combined with strong supervision from
+real observations in the reconstruction module, bring synthesized content closer to real sensor observations,
+narrowing the simulation-to-real domain gap.
+4
+Results
+4.1
+WorldRec
+Table 2 presents a quantitative comparison of our method against current state-of-the-art approaches on the
+Waymo and nuScenes benchmarks, demonstrating that our method achieves superior performance across both
+datasets. Figure 6 shows reconstruction results on original driving trajectories on the Waymo dataset (Sun
+et al., 2020). Figures 7 and 8 present novel view synthesis quality on Waymo and private data respectively.
+These results demonstrate the clear superiority of our method over state-of-the-art baselines in both scene
+reconstruction and novel view synthesis.
+Figure 9 further illustrates bird’s-eye view reconstruction on
+private data, demonstrating that WorldRec produces geometrically coherent and spatially complete scene
+representations beyond the ego-vehicle’s forward-facing cameras, validating its generalization to diverse sensor
+configurations and scene layouts.
+Beyond reconstruction quality, our method also enables highly efficient scene reconstruction. For a 10-second
+video clip, our method completes the reconstruction in roughly 10 seconds, whereas per-scene optimization
+takes around 4 hours.
+4.2
+WorldGen
+Figures 10–12 present qualitative generation results across four challenging scenario categories. Long-tail
+animal scenes (Fig. 10) demonstrate the model’s ability to synthesize rare events such as tigers and horses
+11
+
+
+===== PDF PAGE 12 =====
+Figure 6 Scene reconstruction results on original trajectories.
+Figure 7 WorldRec novel view synthesis on Waymo.
+12
+
+
+===== PDF PAGE 13 =====
+Figure 8 WorldRec novel view synthesis on private data.
+Figure 9 WorldRec bird’s-eye view reconstruction on private data.
+13
+
+
+===== PDF PAGE 14 =====
+Figure 10 WorldGen long-tail scene generation: animals on road.
+Figure 11 WorldGen extreme weather scene generation.
+14
+
+
+===== PDF PAGE 15 =====
+Figure 12 WorldGen controllable long-horizon generation (10fps/30 fps, ≤1 min).
+Table 3 Comparison of driving world models on nuScenes dataset.
+Model
+Bi or AR
+Venue
+FID ↓
+FVD ↓
+Frames
+Infer. Time
+MagicDrive (Gao et al., 2024b)
+Bi
+ICLR’24
+16.20
+-
+1
+-
+MagicDrive-V2 (Gao et al., 2024a)
+Bi
+ICCV’25
+20.91
+94.84
+16
+-
+Vista (Gao et al., 2024c)
+Bi
+NeurIPS’24
+6.9
+89.4
+16
+-
+DiVE (Jiang et al., 2025)
+Bi
+arXiv’25
+7.14
+68.4
+8
+-
+Delphi (Ma et al., 2024)
+Bi
+arXiv’24
+15.08
+113.5
+8
+-
+UniScene (Li et al., 2025)
+Bi
+CVPR’25
+6.12
+70.52
+8
+-
+Genesis (Guo et al., 2025)
+Bi
+NeurIPS’25
+6.45
+67.87
+16
+-
+Epona (Zhang et al., 2025)
+AR
+ICCV’25
+7.5
+82.8
+16
+1.06
+Ours
+AR
+-
+7.04
+64.97
+81
+0.19
+intruding on the road.
+Extreme weather (Fig. 11) shows high-fidelity generation of adverse conditions
+including rain, snow, and fog. Controllable long-horizon generation (Fig. 12) confirms temporal stability
+at 30 fps for sequences up to one minute, enabled by the 4-step efficient sampling pipeline. On H20 GPUs,
+WorldGen generates at 0.19 s/frame (single view) and 0.46 s/frame (three views). Tab. 3 compares our method
+against representative driving world models on the nuScenes dataset, covering both bidirectional (Bi) and
+autoregressive (AR) approaches. Our method, as an autoregressive model, achieves an FID of 7.04 and FVD
+of 64.97, outperforming all listed models in FVD while maintaining competitive FID. Notably, our approach
+generates significantly longer videos of 81 frames, far exceeding the 8–16 frames produced by most baselines.
+Compared to the only other AR method, Epona, our model achieves a lower FVD (64.97 vs. 82.8) with a
+substantially faster inference time of 0.19 s versus 1.06 s per frame, demonstrating both superior generation
+quality and efficiency.
+4.3
+Joint World Model
+We evaluate the Joint World Model along three complementary dimensions: long-horizon temporal consistency,
+multi-view spatial consistency, and multi-run stability.
+Long-horizon temporal consistency.
+A key challenge in autoregressive generation is the accumulation of
+errors over time, which leads to content drift and visual degradation in long sequences.
+As shown in
+Figures 13, 14, and 15, the Joint World Model maintains coherent scene structure throughout extended
+generation horizons. The deterministic geometric prior supplied by WorldRec anchors the generative process
+of WorldGen, preventing the drift and hallucination artefacts that appear in standalone generation baselines.
+15
+
+
+===== PDF PAGE 16 =====
+Scene elements such as lane markings, road boundaries, and dynamic objects remain geometrically stable
+across frames, even when the generation window extends well beyond the observed input.
+Figure 13 Joint World Model long-horizon temporal consistency (example 1). Scene geometry and dynamic content
+remain stable over extended generation horizons without drift or hallucination.
+Figure 14 Joint World Model long-horizon temporal consistency (example 2). The geometric prior from WorldRec
+anchors the generative trajectory of WorldGen, preserving structural coherence across the full sequence.
+Multi-view spatial consistency.
+Maintaining consistent appearance across simultaneously rendered camera
+views is essential for downstream perception and simulation tasks. Fig. 16 illustrates multi-view outputs from
+the Joint World Model, showing that the 4D scene representation produced by WorldRec acts as shared spatial
+memory across all camera viewpoints. Consequently, object positions, lighting conditions, and surface textures
+are globally coherent across the full camera rig, eliminating the cross-view inconsistencies and hallucination
+artefacts that arise when each view is generated independently.
+Multi-run stability.
+Generative models can exhibit high variance across different inference runs, complicating
+reproducible simulation and closed-loop evaluation. Fig. 17 demonstrates the multi-run stability of the Joint
+World Model: repeated generation under identical conditions produces structurally consistent outputs, owing
+16
+
+
+===== PDF PAGE 17 =====
+Figure 15 Joint World Model long-horizon temporal consistency (example 3). Consistent road structure, lighting, and
+dynamic actor positions are maintained throughout the generated sequence.
+Figure 16 Joint World Model multi-view spatial consistency.
+17
+
+
+===== PDF PAGE 18 =====
+to the deterministic geometric constraints imposed by WorldRec. This stability is critical for reliable data
+synthesis and for fair comparison in closed-loop evaluation pipelines.
+Figure 17 Joint World Model multi-run stability. Repeated inference under identical conditions yields structurally
+consistent outputs, demonstrating that WorldRec’s geometric constraints reduce generative variance.
+5
+Conclusion
+This report has systematically presented the technical designs and experimental results of WorldRec, WorldGen,
+and the Joint World Model—which arises from the deep integration of the former two—built around the two
+core capabilities of world models for autonomous driving.
+WorldRec breaks through two long-standing bottlenecks—the multi-hour per-scene optimization cost and
+the Gaussian primitive explosion of per-pixel feed-forward methods—by adopting a sparse-query-driven feed-
+forward reconstruction paradigm. It compresses reconstruction time to seconds while maintaining high-fidelity
+rendering, laying the foundation for large-scale engineering deployment.
+WorldGen adopts a two-stage strategy of bidirectional pretraining followed by causal fine-tuning, balancing
+generation quality and inference efficiency: bidirectional pretraining fully learns the global scene distribution,
+and three-stage causal fine-tuning (Teacher Forcing →ODE distillation →DMD) progressively resolves
+the causal constraint, inference latency, and exposure bias challenges, ultimately achieving high-quality
+long-horizon video generation with only 4 denoising steps.
+The Joint World Model organically integrates both modules: the deterministic geometric constraints from
+WorldRec suppress generative drift, while the rich imagination of WorldGen compensates for the limitations of
+reconstruction-only methods in unseen regions, achieving synergistic improvements along three axes—stability,
+consistency, and fidelity.
+In summary, the technical system presented in this report provides a complete solution for constructing high-
+quality autonomous driving world models suitable for closed-loop simulation, data synthesis, and end-to-end
+training, with strong theoretical value and practical engineering significance.
+18
+
+
+===== PDF PAGE 19 =====
+Contributors
+Reconstruction Model: Hongcheng Luo · Cheng Chi · Mingfei Tu · Lei Gong
+Generation Model: Lijun Zhou · Zhenxin Zhu · Zhanqian Wu · Kaixin Xiong
+Joint World Model: Lijun Zhou · Mingfei Tu · Hongcheng Luo · Kaixin Xiong
+Project Advisor: Guang Chen · Hangjun Ye
+Project Lead: Haiyang Sun · Bing Wang
+Acknowledgements
+We sincerely thank the following colleagues for their valuable contributions and support: Zehan Zhang ·
+Fangzhen Li · Hao Li · Yingying Shen · Jiale He · Haohui Zhu · Shan Zhao · Kai Wang · Zhiwei Zhan ·
+Yuechuan Pu · Kaiyuan Tan · Ruiling Yang · Xianqi Wang · Tianyi Yan · Jiawei Zhou · Lei Zhang · Jingyang
+Zhao · Xi Zhou · Chitian Sun · Chenming Wu · Jiong Deng · Hongwei Xie · Ming Lu · Kun Ma · Long Chen.
+References
+David Charatan, Sizhe Lester Li, Andrea Tagliasacchi, and Vincent Sitzmann. pixelsplat: 3d gaussian splats from
+image pairs for scalable generalizable 3d reconstruction. In Proceedings of the IEEE/CVF Conference on Computer
+Vision and Pattern Recognition (CVPR), pages 19457–19467, 2024.
+Xiaoxue Chen, Ziyi Xiong, Yuantao Chen, Gen Li, Nan Wang, Hongcheng Luo, Long Chen, Haiyang Sun, Bing Wang,
+Guang Chen, et al. DGGT: Feedforward 4d reconstruction of dynamic driving scenes using unposed images. arXiv
+preprint arXiv:2512.03004, 2025a.
+Yuedong Chen, Haofei Xu, Chuanxia Zheng, Bohan Zhuang, Marc Pollefeys, Andreas Geiger, Tat-Jen Cham, and
+Jianfei Cai. Mvsplat: Efficient 3d gaussian splatting from sparse multi-view images. In European Conference on
+Computer Vision (ECCV), 2024.
+Ziyu Chen, Jiawei Yang, Jiahui Huang, Riccardo de Lutio, Janick Martinez Esturo, Boris Ivanovic, Or Litany, Zan
+Gojcic, Sanja Fidler, Marco Pavone, Li Song, and Yue Wang. Omnire: Omni urban scene reconstruction. In The
+Thirteenth International Conference on Learning Representations, 2025b.
+Hao Gao, Shaoyu Chen, Bo Jiang, Bencheng Liao, Yiang Shi, Xiaoyang Guo, Yuechuan Pu, Haoran Yin, Xiangyu Li,
+Xinbang Zhang, Ying Zhang, Wenyu Liu, Qian Zhang, and Xinggang Wang. Rad: Training an end-to-end driving
+policy via large-scale 3dgs-based reinforcement learning. arXiv preprint arXiv:2502.13144, 2025.
+Ruiyuan Gao, Kai Chen, Bo Xiao, Lanqing Hong, Zhenguo Li, and Qiang Xu. MagicDrive-V2: High-resolution long
+video generation for autonomous driving with adaptive control. arXiv preprint arXiv:2411.13807, 2024a.
+Ruiyuan Gao, Kai Chen, Enze Xie, Lanqing Hong, Zhenguo Li, Dit-Yan Yeung, and Qiang Xu. MagicDrive: Street
+view generation with diverse 3D geometry control. In International Conference on Learning Representations (ICLR),
+2024b.
+Shenyuan Gao, Jiazhi Yang, Li Chen, Kashyap Chitta, Yihang Qiu, Andreas Geiger, Jun Zhang, and Hongyang Li.
+Vista: A generalizable driving world model with high fidelity and versatile controllability. In Advances in Neural
+Information Processing Systems (NeurIPS), 2024c.
+Xiangyu Guo, Zhanqian Wu, Kaixin Xiong, Ziyang Xu, Lijun Zhou, Gangwei Xu, Shaoqing Xu, Haiyang Sun, Bing
+Wang, Guang Chen, et al. Genesis: Multimodal driving scene generation with spatio-temporal and cross-modal
+consistency. arXiv preprint arXiv:2506.07497, 2025.
+David Ha and Jürgen Schmidhuber. World models. arXiv preprint arXiv:1803.10122, 2018.
+Jonathan Ho, Ajay Jain, and Pieter Abbeel. Denoising diffusion probabilistic models. Advances in Neural Information
+Processing Systems (NeurIPS), 33:6840–6851, 2020.
+Anthony Hu, Lloyd Russell, Hudson Yeo, Zak Murez, George Fedoseev, Alex Kendall, Jamie Shotton, and Gianluca
+Corrado. GAIA-1: A generative world model for autonomous driving. arXiv preprint arXiv:2309.17080, 2023.
+19
+
+
+===== PDF PAGE 20 =====
+Nan Huang, Xiaobao Wei, Wenzhao Zheng, Pengju An, Ming Lu, Wei Zhan, Masayoshi Tomizuka, Kurt Keutzer,
+and Shanghang Zhang.
+S3gaussian: Self-supervised street gaussians for autonomous driving.
+arXiv preprint
+arXiv:2405.20323, 2024.
+Junpeng Jiang, Gangyi Hong, Miao Zhang, Hengtong Hu, Kun Zhan, Rui Shao, and Liqiang Nie. Dive: Efficient
+multi-view driving scenes generation based on video diffusion transformer, 2025.
+Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler, and George Drettakis. 3D Gaussian Splatting for real-time
+radiance field rendering. ACM Transactions on Graphics, 42(4), 2023.
+Bohan Li, Jiazhe Guo, Hongsi Liu, Yingshuang Zou, Yikang Ding, Xiwu Chen, Hu Zhu, Feiyang Tan, Chi Zhang,
+Tiancai Wang, Shuchang Zhou, Li Zhang, Xiaojuan Qi, Hao Zhao, Mu Yang, Wenjun Zeng, and Xin Jin. Uniscene:
+Unified occupancy-centric driving scene generation, 2025.
+Enhui Ma, Lijun Zhou, Tao Tang, Zhan Zhang, Dong Han, Junpeng Jiang, Kun Zhan, Peng Jia, Xianpeng Lang,
+Haiyang Sun, Di Lin, and Kaicheng Yu. Unleashing generalization of end-to-end autonomous driving with controllable
+long video generation, 2024.
+William Peebles and Saining Xie. Scalable diffusion models with transformers. In International Conference on Computer
+Vision (ICCV), 2023.
+Marc’Aurelio Ranzato, Sumit Chopra, Michael Auli, and Wojciech Zaremba. Sequence level training with recurrent
+neural networks. In International Conference on Learning Representations (ICLR), 2016.
+Xuanchi Ren, Yifan Lu, Tianshi Cao, Ruiyuan Gao, Shengyu Huang, Amirmojtaba Sabour, Tianchang Shen, Tobias
+Pfaff, Jay Zhangjie Wu, Runjian Chen, Seung Wook Kim, Jun Gao, Laura Leal-Taixé, Mike Chen, Sanja Fidler, and
+Huan Ling. Cosmos-drive-dreams: Scalable synthetic driving data generation with world foundation models, 2025.
+Lloyd Russell, Anthony Hu, Lorenzo Bertoni, George Fedoseev, Jamie Shotton, Elahe Arani, and Gianluca Corrado.
+GAIA-2: A controllable multi-view generative world model for autonomous driving. arXiv preprint arXiv:2503.20523,
+2025.
+Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, and Ben Poole. Score-based
+generative modeling through stochastic differential equations. International Conference on Learning Representations
+(ICLR), 2021.
+Pei Sun, Henrik Kretzschmar, Xerxes Dotiwalla, et al. Scalability in perception for autonomous driving: Waymo open
+dataset. In Conference on Computer Vision and Pattern Recognition (CVPR), pages 2446–2454, 2020.
+Kaiyuan Tan, Yingying Shen, Haohui Zhu, Zhiwei Zhan, Shan Zhao, Mingfei Tu, Hongcheng Luo, Haiyang Sun, Bing
+Wang, Guang Chen, and Hangjun Ye. Extrags: Geometric-aware trajectory extrapolation with uncertainty-guided
+generative priors. arXiv preprint arXiv:2508.15529, 2025.
+Kaiyuan Tan, Yingying Shen, Mingfei Tu, Haohui Zhu, Bing Wang, Guang Chen, Hangjun Ye, and Haiyang Sun.
+UFO: Unifying feed-forward and optimization-based methods for large driving scene modeling. arXiv preprint
+arXiv:2602.20943, 2026.
+Xiaofeng Wang, Zheng Zhu, Guan Huang, Xinze Chen, Jiagang Zhu, and Jiwen Lu.
+DriveDreamer: Towards
+real-world-driven world models for autonomous driving. In European Conference on Computer Vision (ECCV),
+2024a.
+Yuqi Wang, Jiawei He, Lue Fan, Hongxin Li, Yuntao Chen, and Zhaoxiang Zhang. Driving into the future: Multiview
+visual forecasting and planning with world model for autonomous driving. In Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (CVPR), pages 14749–14759, 2024b.
+Xiaobao Wei, Zhangjie Ye, Yuxiang Gu, Zunjie Zhu, et al. Parkgaussian: Surround-view 3d gaussian splatting for
+autonomous parking. arXiv preprint arXiv:2601.01386, 2025.
+Yuqing Wen, Yucheng Zhao, Yingfei Liu, Fan Jia, Yanhui Wang, Chong Luo, Chi Zhang, Tiancai Wang, Xiaoyan Sun,
+and Xiangyu Zhang. Panacea: Panoramic and controllable video generation for autonomous driving. In Proceedings
+of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 6902–6912, 2024.
+Jay Zhangjie Wu, Yuxuan Zhang, Haithem Turki, Xuanchi Ren, Jun Gao, Mike Zheng Shou, Sanja Fidler, Zan Gojcic,
+and Huan Ling. Difix3d+: Improving 3d reconstructions with single-step diffusion models. In Proceedings of the
+Computer Vision and Pattern Recognition Conference, pages 26024–26035, 2025.
+Qi Wu, Janick Martinez Esturo, Ashkan Mirzaei, Nicolas Moenne-Loccoz, and Zan Gojcic. 3dgut: Enabling distorted
+cameras and secondary rays in gaussian splatting. arXiv preprint arXiv:2412.12507, 2024.
+20
+
+
+===== PDF PAGE 21 =====
+Tianze Xia, Yongkang Li, Lijun Zhou, Jingfeng Yao, Kaixin Xiong, Haiyang Sun, Bing Wang, Kun Ma, Guang Chen,
+Hangjun Ye, et al. Drivelaw: Unifying planning and video generation in a latent driving world. arXiv preprint
+arXiv:2512.23421, 2025.
+Haofei Xu, Songyou Peng, Fangjinhua Wang, Hermann Blum, Daniel Barath, Andreas Geiger, and Marc Pollefeys.
+Depthsplat: Connecting gaussian splatting and depth. In Proceedings of the IEEE/CVF Conference on Computer
+Vision and Pattern Recognition (CVPR), pages 16453–16463, 2025.
+Yunzhi Yan, Haotong Lin, Chenxu Zhou, Weijie Wang, Haiyang Sun, Kun Zhan, Xianpeng Lang, Xiaowei Zhou, and
+Sida Zhu. Street Gaussians: Modelling dynamic urban scenes with Gaussian splatting. In European Conference on
+Computer Vision (ECCV), 2024.
+Jiazhi Yang, Shenyuan Gao, Yihang Qiu, Li Chen, Tianyu Li, Bo Dai, Kashyap Chitta, Penghao Wu, Jia Zeng,
+Ping Luo, Jun Zhang, Andreas Geiger, Yu Qiao, and Hongyang Li. Generalized predictive model for autonomous
+driving. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages
+14662–14672, 2024.
+Jiawei Yang, Jiahui Huang, Yuxiao Chen, Yan Wang, Boyi Li, Yurong You, Apoorva Sharma, Maximilian Igl, Peter
+Karkus, Danfei Xu, et al. STORM: Spatio-temporal reconstruction model for large-scale outdoor scenes. arXiv
+preprint arXiv:2501.00602, 2025.
+Yuxue Yang, Lue Fan, Ziqi Shi, Junran Peng, Feng Wang, and Zhaoxiang Zhang. Neoverse: Enhancing 4d world model
+through spatio-temporal decoupled learning for video generation. arXiv preprint arXiv:2601.00393, 2026.
+Botao Ye, Sifei Liu, Haofei Xu, Xueting Li, Marc Pollefeys, Ming-Hsuan Yang, and Songyou Peng. No pose, no
+problem: Surprisingly simple 3d gaussian splats from sparse unposed images. In International Conference on
+Learning Representations (ICLR), 2025.
+Tianwei Yin, Michaël Gharbi, Richard Zhang, Eli Shechtman, Frédo Durand, William T. Freeman, and Taesung Park.
+Improved distribution matching distillation for fast image synthesis. In Advances in Neural Information Processing
+Systems (NeurIPS), 2024.
+Zikang Yuan, Yuechuan Pu, Hongcheng Luo, Fengtian Lang, Cheng Chi, Teng Li, Yingying Shen, Haiyang Sun, Bing
+Wang, and Xin Yang. Uni-gaussians: Unifying camera and lidar simulation with gaussians for dynamic driving
+scenarios. arXiv preprint arXiv:2503.08317, 2025.
+Kai Zeng, Zhanqian Wu, Kaixin Xiong, Xiaobao Wei, Xiangyu Guo, Zhenxin Zhu, Kalok Ho, Lijun Zhou, Bohan Zeng,
+Ming Lu, et al. Rethinking driving world model as synthetic data generator for perception tasks. arXiv preprint
+arXiv:2510.19195, 2025.
+Kaiwen Zhang, Zhenyu Tang, Xiaotao Hu, Xingang Pan, Xiaoyang Guo, Yuan Liu, Jingwei Huang, Li Yuan, Qian
+Zhang, Xiao-Xiao Long, Xun Cao, and Wei Yin. Epona: Autoregressive diffusion world model for autonomous
+driving, 2025.
+Wenzhao Zheng, Weiliang Chen, Yuanhui Huang, Borui Zhang, Yueqi Duan, and Jiwen Lu. OccWorld: Learning a 3D
+occupancy world model for autonomous driving. In European Conference on Computer Vision (ECCV), 2024.
+Xiaoyu Zhou, Zhiwei Lin, Xiaojun Shan, Yongtao Wang, Deqing Sun, and Ming-Hsuan Yang. Drivinggaussian:
+Composite gaussian splatting for surrounding dynamic autonomous driving scenes. In Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (CVPR), pages 21634–21643, 2024.
+Hongzhou Zhu, Min Zhao, Guande He, Hang Su, Chongxuan Li, and Jun Zhu. Causal forcing: Autoregressive diffusion
+distillation done right for high-quality real-time interactive video generation. arXiv preprint arXiv:2602.02214, 2026.
+Ziyue Zhu, Zhanqian Wu, Zhenxin Zhu, Lijun Zhou, Haiyang Sun, Bing Wan, Kun Ma, Guang Chen, Hangjun Ye, Jin
+Xie, et al. Worldsplat: Gaussian-centric feed-forward 4d scene generation for autonomous driving. arXiv preprint
+arXiv:2509.23402, 2025.
+21

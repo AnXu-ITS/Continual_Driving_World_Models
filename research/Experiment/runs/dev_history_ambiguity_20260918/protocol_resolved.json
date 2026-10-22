@@ -1,0 +1,16 @@
+{
+  "role": "dev",
+  "config": {
+    "seed": 31003,
+    "history": 10,
+    "horizon": 15,
+    "shared_action_mps2": 2.0,
+    "past_match_tolerance": 1e-06,
+    "future_gap_difference_descriptive_threshold_m": 0.25,
+    "use_of_future": "audit_outcome_only_never_input_or_sampling_label"
+  },
+  "protocol_hash": "ab615281c110e2aa240b1b0f68a4c8189a61455811cb6b10a0fb0cca6dd7f6b0",
+  "metrics": {
+    "scope": "paired_deterministic_history_ambiguity_examples"
+  }
+}

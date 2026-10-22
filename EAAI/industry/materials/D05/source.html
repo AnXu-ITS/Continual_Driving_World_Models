@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>X-Foresight — A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling</title>
+  <meta name="description" content="X-Foresight: a predictive world model that integrates chunk-wise auto-regressive future prediction into the VLA architecture for safe, world-knowledge-driven autonomous driving." />
+  <meta property="og:title" content="X-Foresight" />
+  <meta property="og:description" content="A predictive world model foreseeing high-fidelity multi-view cameras with real-time action control. PWM Team · XPeng Inc." />
+  <meta property="og:image" content="../assets/img/xforesight_main.png" />
+  <link rel="icon" type="image/png" href="../assets/img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="brand" href="./">
+    <img class="brand-full" src="../assets/img/full_logo.png" alt="XPENG" />
+  </a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <ul class="sections">
+    <li><a href="#intro">Intro</a></li>
+    <li><a href="#data">Data</a></li>
+    <li><a href="#architecture">Architecture</a></li>
+    <li><a href="#demo">Demos</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#paper">Paper</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ====================== HERO ====================== -->
+  <header class="hero">
+    <h1>X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling</h1>
+    <div class="authors">PWM Team</div>
+    <div class="affil">
+      <img src="../assets/img/logo.png" alt="XPeng" /> XPeng Inc. · Technical Report · 2026
+    </div>
+    <div class="badges">
+      <a class="badge" href="https://arxiv.org/abs/2605.24892" target="_blank" rel="noopener">arXiv</a>
+      <a class="badge" href="#demo">Demo</a>
+    </div>
+  </header>
+
+  <!-- ====================== 01 INTRO / ABSTRACT ====================== -->
+  <section id="intro" data-num="01">
+    <div class="container">
+      <div class="section-label">01 — Introduction</div>
+      <h2>Why predictive world modeling for VLA?</h2>
+      <div class="abstract prose">
+        <p>
+          Physical world knowledge resides mainly in videos. Equipping Vision-Language-Action (VLA)
+          models with that knowledge is fundamental for safe, generalizable planning, and
+          <strong>predictive world modeling</strong> extracts it by forecasting future video from
+          past observations. But naive next-frame prediction faces two challenges: video tokens are
+          inherently low-entropy and redundant, so prediction easily collapses to trivial
+          extrapolation; and instantaneous dynamics demand dense frames while long-term causality
+          unfolds over long, variable horizons that dense prediction cannot efficiently cover.
+        </p>
+        <p>
+          <strong>X-Foresight</strong> integrates a predictive world model directly into the VLA
+          architecture, jointly learning world modeling and real-time action control. Its core is a
+          <em>long-horizon chunk-wise auto-regressive strategy</em>: predicting across semantically
+          distant chunks escapes trivial extrapolation, while dense intra-chunk frames capture
+          instantaneous dynamics and sparse inter-chunk transitions capture long-term causality —
+          at tractable training cost. A curriculum schedule progressively extends prediction
+          horizons to stabilize long-horizon training; <em>temporal importance sampling</em>
+          concentrates supervision on safety-critical chunks; and a diffusion-based multi-view
+          renderer restores photorealistic appearance. X-Foresight significantly outperforms VLA
+          baselines in planning while maintaining strong generative fidelity.
+        </p>
+      </div>
+
+      <figure>
+        <img src="../assets/img/xforesight_main.png" alt="X-Foresight overview" />
+        <figcaption>
+          <strong>(A)</strong> Inference pipeline of X-Foresight. The main contributions reside in
+          the Large Drive Model (LDM) and the Vision Renderer.
+          <strong>(B)</strong> Closed-loop inference visualization of predicted future frames at
+          t=2 s, t=4 s, and t=6 s; only the front camera is shown.
+          <strong>(C)</strong> X-Foresight outperforms the baselines across multiple benchmarks.
+        </figcaption>
+      </figure>
+
+      <div class="kv">
+        <div class="stat"><div class="num">280k h</div><div class="lbl">Driving data</div></div>
+        <div class="stat"><div class="num">34 M</div><div class="lbl">Clips</div></div>
+        <div class="stat"><div class="num">7</div><div class="lbl">Surround cameras</div></div>
+        <div class="stat"><div class="num">13.8 T</div><div class="lbl">Tokens</div></div>
+        <div class="stat"><div class="num">1024</div><div class="lbl">GPUs (prod scale)</div></div>
+      </div>
+
+      <h3>Contributions</h3>
+      <ul class="bullets">
+        <li>
+          We introduce a <strong>long-horizon chunk-wise auto-regressive strategy</strong> that
+          leverages extended future horizons for world modeling. This design both mitigates the
+          collapse of world-knowledge learning under naive next-frame prediction and resolves the
+          temporal dilemma: dense intra-chunk frames allow the model to capture instantaneous
+          dynamics, while long-horizon chunk-level prediction promotes the learning of broader
+          world causality.
+        </li>
+        <li>
+          To improve long-horizon forecasting stability and enhance policy robustness, we exploit a
+          <strong>curriculum-based learning strategy</strong>, starting with short-horizon prediction
+          across chunks and gradually extending to longer strides.
+        </li>
+        <li>
+          We adopt <strong>temporal importance sampling</strong>, a hybrid sampling mechanism that
+          accounts for uneven contributions of future frames to world-knowledge learning, combining
+          random selection with importance-weighted focus on critical temporal transitions.
+        </li>
+        <li>
+          The proposed method can acquire high-fidelity multi-view future images. Integration of a
+          <strong>diffusion-based renderer</strong> into the auto-regressive pipeline is developed
+          to reconstruct photorealistic surround-view details.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====================== 02 DATA ====================== -->
+  <section id="data" class="alt" data-num="02">
+    <div class="container">
+      <div class="section-label">02 — Data</div>
+      <h2>Industry-scale multi-camera driving</h2>
+      <div class="prose">
+        <p>
+          We built an industry-level dataset with approximately <strong>280,000 hours</strong> of
+          in-house driving data — 34 million clips up to 30 s each, tokenized into 13.8 T tokens.
+          A 7-camera surround-view rig (front fisheye, front narrow, left/right front, left/right
+          rear, rear) provides 360° coverage. Streams are stored at 12 Hz and downsampled to 4 Hz
+          for training, balancing motion fidelity against tractable sequence length.
+        </p>
+      </div>
+      <figure class="fig-small">
+        <img src="../assets/img/datainfo_final.png" alt="Dataset overview" />
+        <figcaption>Overview of the large-scale multi-camera driving dataset.</figcaption>
+      </figure>
+      <figure class="fig-small">
+        <img src="../assets/img/data_distribution_behavior.png" alt="Scenario distribution" />
+        <figcaption>
+          Training scenario distribution. Fine-grained auto-tags grouped into eight categories;
+          colors split each category by road class (urban vs highway). Open-road lane keeping
+          accounts for 21.0 %, lane changes 20.1 %, constrained-lane driving 16.0 %, intersections
+          and turns 13.1 %. Routine driving covers ~70 %; the remainder covers interaction and
+          long-tail scenarios. Road split is dominated by urban (86.8 %) with highway at 13.2 %.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ====================== 03 ARCHITECTURE ====================== -->
+  <section id="architecture" data-num="03">
+    <div class="container">
+      <div class="section-label">03 — Architecture</div>
+      <h2>Large Drive Model + Vision Renderer</h2>
+      <div class="prose">
+        <p>
+          X-Foresight consists of two modules. The <strong>Large Drive Model (LDM)</strong> is an
+          auto-regressive transformer that consumes multi-view observations, language, and
+          ego-state, and predicts three targets at every step: ego actions for real-time control,
+          a bird's-eye-view scene plot, and per-camera latent tokens summarizing the future
+          appearance from each viewpoint. The <strong>Vision Renderer</strong> is a diffusion-based
+          decoder whose rendered frames are fed back into the LDM as fresh observations, closing
+          the auto-regressive loop.
+        </p>
+      </div>
+
+      <figure>
+        <img src="../assets/img/train_pipeline.png" alt="Three-stage training pipeline" />
+        <figcaption>
+          Three-stage training pipeline. Stage I & II train the LDM and Renderer separately,
+          with the Renderer conditioned on ground-truth future trajectories. In stage III the LDM
+          is frozen and the Renderer's conditioning is swapped to the LDM's predicted future
+          camera tokens, aligning the train-time and inference-time distributions.
+        </figcaption>
+      </figure>
+
+      <div class="cols2">
+        <div class="card">
+          <h3>Large Drive Model</h3>
+          <p>
+            Multi-modal prompt: a global system prompt followed by temporal chunks
+            <code>[ l<sub>i</sub>, O<sub>i</sub>, A<sub>i</sub>, Q<sub>i</sub> ]</code> — horizon text,
+            multi-view ViT tokens, ego state, query tokens that trigger future-variable prediction.
+            Trained end-to-end under teacher forcing on action, camera, and BEV losses.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Vision Renderer</h3>
+          <p>
+            A DiT video generator with rectified-flow objective, built atop X-World's
+            view-temporal attention and a 3D causal VAE. The renderer is conditioned <em>only</em>
+            on the LDM's camera tokens (no action shortcut), restoring photorealistic detail while
+            remaining controlled by the LDM's latent imagination.
+          </p>
+        </div>
+      </div>
+
+      <h3>Chunk-wise foresight, not adjacent-frame guessing</h3>
+      <div class="prose">
+        <p>
+          Frame-wise prediction provides only a weak learning signal — adjacent camera frames
+          differ only marginally over short intervals, and the model collapses into trivial
+          extrapolation. Aggressive temporal downsampling helps the horizon but loses the
+          motion cues needed for trajectory prediction.
+        </p>
+        <p>
+          <strong>Chunk-wise foresight</strong> preserves short-term structure inside each
+          1-second chunk while requiring the model to predict a longer segment of future
+          evolution at every auto-regressive step. Increasing the stride between chunks
+          (<em>longer foresight</em>) extends the prediction horizon at no extra compute,
+          and <em>temporal importance sampling</em> directs the limited budget to
+          safety-critical maneuvers.
+        </p>
+      </div>
+      <figure>
+        <img src="../assets/img/predicted_future_frames.png" alt="Prompt formulations for future frame prediction" />
+        <figcaption>
+          Prompt formulations for future frame prediction. <strong>(a)</strong> Frame-wise foresight
+          predicts one frame per step. <strong>(b)</strong> Frame-wise longer foresight increases
+          temporal stride <em>s</em>. <strong>(c)</strong> Chunk-wise foresight predicts <em>K</em>
+          consecutive frames in parallel. <strong>(d)</strong> Chunk-wise longer foresight combines
+          chunk length <em>K</em> with stride <em>s</em>. <strong>(e)</strong> Chunk-wise temporal
+          importance sampling concentrates on safety-critical chunks.
+        </figcaption>
+      </figure>
+
+      <figure class="fig-small">
+        <img src="../assets/img/precise_mask.png" alt="Semi-causal block-sparse attention mask" />
+        <figcaption>
+          <strong>Semi-causal block-sparse attention.</strong> Each pixel is one token block where
+          attention is allowed. The mask preserves bidirectional attention within each chunk,
+          enables access to the global system prompt and earlier prompt tokens, and prohibits
+          attention between query tokens across chunks. Two complementary patterns are assigned
+          to even/odd attention-head groups so block density grows linearly with sequence length.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ====================== 04 DEMOS ====================== -->
+  <section id="demo" class="alt" data-num="04">
+    <div class="container">
+      <div class="section-label">04 — Demos</div>
+      <h2>Closed-loop rollouts</h2>
+      <div class="prose">
+        <p>
+          Each clip below is a full closed-loop rollout: at every step the LDM emits the next ego
+          action and one second of multi-view latent tokens, which the Vision Renderer decodes
+          into seven surround-view frames before the next prediction. Select an example to view.
+        </p>
+      </div>
+
+      <div class="demo-picker" role="tablist" aria-label="Demo examples">
+        <button type="button" class="active" data-src="../assets/videos/example-1.mp4">Example 1</button>
+        <button type="button" data-src="../assets/videos/example-2.mp4">Example 2</button>
+        <button type="button" data-src="../assets/videos/example-3.mp4">Example 3</button>
+        <button type="button" data-src="../assets/videos/example-4.mp4">Example 4</button>
+        <button type="button" data-src="../assets/videos/example-5.mp4">Example 5</button>
+        <button type="button" data-src="../assets/videos/example-6.mp4">Example 6</button>
+      </div>
+
+      <div class="demo-player">
+        <video id="demo-player" controls preload="metadata" playsinline>
+          <source src="../assets/videos/example-1.mp4#t=0.1" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="demo-caption">
+        Currently viewing: <strong id="demo-label">Example 1</strong>. Closed-loop rollout —
+        seven surround-view cameras predicted auto-regressively at 4 Hz; each frame is rendered
+        from the LDM's predicted camera tokens.
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== 05 RESULTS ====================== -->
+  <section id="results" data-num="05">
+    <div class="container">
+      <div class="section-label">05 — Results</div>
+      <h2>Production-scale headline</h2>
+      <div class="prose">
+        <p>
+          The full X-Foresight model (<em>H</em>=21 with CLEF and TIS, trained on 1024 GPUs) is
+          compared against a baseline trained at the same scale. Lateral and longitudinal ADE
+          improve by 6.4 % and 3.6 % (0.1675 → 0.1567 lat; 1.1387 → 1.0982 long), and lateral
+          and longitudinal FDE by 8.8 % and 4.1 % (0.4153 → 0.3789 lat; 2.9117 → 2.7924 long).
+          Collision rate drops from 0.228 % to 0.191 %, a 16.2 % relative reduction. All four
+          CCES categories improve — Safety by 9.1 %, Compliance by 8.2 %, Comfort by 1.0 %, and
+          Efficiency by 0.4 % — driving the aggregate Total from 3.8296 to 3.6535, a 4.6 %
+          relative reduction. Gains concentrate in Safety and Compliance, consistent with the
+          central claim that long-horizon world-causality supervision improves safety-critical
+          decision quality.
+        </p>
+      </div>
+
+      <div class="tablewrap">
+        <table class="results">
+          <thead>
+            <tr>
+              <th rowspan="2">Method</th>
+              <th colspan="2" class="grp">ADE ↓</th>
+              <th colspan="2" class="grp">FDE ↓</th>
+              <th rowspan="2">Coll. ↓</th>
+              <th rowspan="2">Compl. ↓</th>
+              <th rowspan="2">Comfort ↓</th>
+              <th rowspan="2">Eff. ↓</th>
+              <th rowspan="2">Safety ↓</th>
+              <th rowspan="2"><strong>Total ↓</strong></th>
+            </tr>
+            <tr>
+              <th class="grp">Lat.</th><th class="grp">Long.</th>
+              <th class="grp">Lat.</th><th class="grp">Long.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Baseline</td><td>0.1675</td><td>1.1387</td><td>0.4153</td><td>2.9117</td><td>0.228</td><td>0.9483</td><td>0.9505</td><td>0.9867</td><td>0.9441</td><td>3.8296</td></tr>
+            <tr><td>X-Foresight</td><td class="best">0.1567</td><td class="best">1.0982</td><td class="best">0.3789</td><td class="best">2.7924</td><td class="best">0.191</td><td class="best">0.8708</td><td class="best">0.9413</td><td class="best">0.9831</td><td class="best">0.8583</td><td class="best">3.6535</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption>
+        Production-scale comparison against the baseline, both trained on 1024 GPUs.
+        X-Foresight used <em>H</em>=21 with CLEF and TIS. ADE/FDE in metres; Coll. is the
+        percentage collision fail rate; Compl., Comfort, Eff., and Safety are unitless ratios
+        as in the H-horizon table. Lower is better; best in column shown in bold.
+      </figcaption>
+
+      <h3>Qualitative comparisons</h3>
+      <div class="prose">
+        <p>
+          Two scenarios illustrate how the aggregate gain manifests qualitatively — both turning on
+          correct action toward events that lie ahead <em>in space</em> or <em>in time</em>, the
+          central capability the reactive baseline lacks by construction.
+        </p>
+      </div>
+
+      <div class="qual-picker" data-target="qual-image" data-caption="qual-label" role="tablist" aria-label="Qualitative scenarios">
+        <button type="button" class="active"
+                data-src="../assets/img/qualitative_navigation.png"
+                data-caption="Multi-exit roundabout. The ego is instructed to take a later exit. The reactive baseline commits to the closest visible exit and veers off the lane. X-Foresight holds the roundabout lane and tracks the ground truth to the intended exit — anchoring its action on the long-horizon navigation target rather than the most salient local cue.">
+          Navigation
+        </button>
+        <button type="button"
+                data-src="../assets/img/qualitative_signal.png"
+                data-caption="Nighttime intersection. The light is red at the current frame, but the log confirms it turns green before the ego reaches the stop line, so the ground truth continues through without braking. The baseline treats the present red as an immediate stop and truncates at ~15 m. X-Foresight anticipates the signal transition through its predictive rollout and matches the ground truth.">
+          Signal
+        </button>
+      </div>
+
+      <figure>
+        <img id="qual-image" src="../assets/img/qualitative_navigation.png" alt="Qualitative comparison — multi-exit roundabout" />
+        <figcaption id="qual-label">
+          Multi-exit roundabout. The ego is instructed to take a later exit. The reactive baseline
+          commits to the closest visible exit and veers off the lane. X-Foresight holds the roundabout
+          lane and tracks the ground truth to the intended exit — anchoring its action on the
+          long-horizon navigation target rather than the most salient local cue.
+        </figcaption>
+      </figure>
+
+      <h3>Effect of training-time horizon <em>H</em></h3>
+      <div class="tablewrap">
+        <table class="results">
+          <thead>
+            <tr>
+              <th rowspan="2">Horizon</th>
+              <th colspan="2" class="grp">ADE ↓</th>
+              <th colspan="2" class="grp">FDE ↓</th>
+              <th rowspan="2">Coll. ↓</th>
+              <th rowspan="2">Compl. ↓</th>
+              <th rowspan="2">Comfort ↓</th>
+              <th rowspan="2">Eff. ↓</th>
+              <th rowspan="2">Safety ↓</th>
+              <th rowspan="2"><strong>Total ↓</strong></th>
+            </tr>
+            <tr>
+              <th class="grp">Lat.</th><th class="grp">Long.</th>
+              <th class="grp">Lat.</th><th class="grp">Long.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>H = 1</td><td>0.1923</td><td>1.2409</td><td>0.4881</td><td>3.1935</td><td>0.263</td><td>1.0000</td><td>1.0000</td><td>1.0000</td><td>1.0000</td><td>4.0000</td></tr>
+            <tr><td>H = 6</td><td>0.1864</td><td>1.2196</td><td>0.4691</td><td>3.1178</td><td>0.262</td><td>0.9756</td><td class="best">0.9880</td><td class="best">0.9833</td><td>0.9927</td><td class="best">3.9396</td></tr>
+            <tr><td>H = 21</td><td class="best">0.1810</td><td class="best">1.2110</td><td class="best">0.4571</td><td class="best">3.0988</td><td class="best">0.245</td><td class="best">0.9533</td><td>1.0416</td><td>1.0094</td><td class="best">0.9481</td><td>3.9524</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption>
+        All rows share architecture, data, hardware (128 GPUs), and training steps; only <em>H</em>
+        varies. Compl./Comfort/Eff./Safety are unitless ratios to the H=1 reference; Total sums the
+        four. ADE, FDE, Coll., Compl., and Safety improve monotonically with horizon; Comfort and
+        Eff. regress slightly at H=21, partially offsetting gains in the summed Total — exactly the
+        optimization difficulty that motivates the CLEF and TIS refinements below.
+      </figcaption>
+
+      <h3>Ablating CL · CLEF · TIS</h3>
+      <div class="tablewrap">
+        <table class="results">
+          <thead>
+            <tr>
+              <th rowspan="2">Method</th>
+              <th colspan="2" class="grp">ADE ↓</th>
+              <th colspan="2" class="grp">FDE ↓</th>
+              <th rowspan="2">Coll. ↓</th>
+              <th rowspan="2">Compl. ↓</th>
+              <th rowspan="2">Comfort ↓</th>
+              <th rowspan="2">Eff. ↓</th>
+              <th rowspan="2">Safety ↓</th>
+              <th rowspan="2"><strong>Total ↓</strong></th>
+            </tr>
+            <tr>
+              <th class="grp">Lat.</th><th class="grp">Long.</th>
+              <th class="grp">Lat.</th><th class="grp">Long.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Cont. H=6</td><td>0.1741</td><td>1.1807</td><td>0.4344</td><td>3.0087</td><td>0.270</td><td>0.9302</td><td>1.0515</td><td>0.9980</td><td>0.9726</td><td>3.9523</td></tr>
+            <tr><td>+ H=21, CL</td><td>0.1718</td><td>1.1671</td><td>0.4277</td><td>2.9856</td><td>0.238</td><td>0.9326</td><td>1.0106</td><td>1.0003</td><td>0.9310</td><td>3.8745</td></tr>
+            <tr><td>+ H=21, CLEF</td><td class="best">0.1692</td><td class="best">1.1571</td><td class="best">0.4181</td><td>2.9421</td><td>0.230</td><td>0.9320</td><td>1.0076</td><td class="best">0.9951</td><td>0.9387</td><td>3.8734</td></tr>
+            <tr><td>+ H=21, TIS</td><td>0.1696</td><td>1.1578</td><td>0.4195</td><td class="best">2.9413</td><td class="best">0.216</td><td class="best">0.9187</td><td class="best">1.0043</td><td>0.9953</td><td class="best">0.9264</td><td class="best">3.8447</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption>
+        All rows are initialised from the H=6 checkpoint and further trained on 128 GPUs.
+        <strong>CL</strong>: basic curriculum learning. <strong>CLEF</strong>: curriculum learning
+        with extended foresight (stride 1 s → 3 s). <strong>TIS</strong>: temporal importance
+        sampling. TIS achieves the lowest collision rate and Total CCES.
+      </figcaption>
+
+      <h3>Vision Renderer fidelity</h3>
+      <figure>
+        <img src="../assets/img/vision_renderer_plot.jpg" alt="Vision Renderer 6-second rollout across seven cameras" />
+        <figcaption>
+          6-second rollout from the Vision Renderer across all seven surround-view cameras
+          (left rear, left front, front narrow, front fisheye, rear, right front, right rear).
+          The blue overlay on front-narrow and front-fisheye is the trajectory predicted by the
+          LDM from action tokens — which the renderer never sees. Its tight alignment with the
+          synthesized scene confirms that the camera tokens already encode ego trajectory and
+          scene dynamics.
+        </figcaption>
+      </figure>
+
+      <div class="tablewrap">
+        <table class="results">
+          <thead>
+            <tr>
+              <th rowspan="2">Method</th>
+              <th colspan="2" class="grp">FID ↓</th>
+              <th colspan="2" class="grp">FVD ↓</th>
+            </tr>
+            <tr>
+              <th class="grp">1 s</th><th class="grp">6 s</th>
+              <th class="grp">1 s</th><th class="grp">6 s</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Camera Latent Decoder</td><td>10.97</td><td>11.82</td><td>135.56</td><td>158.39</td></tr>
+            <tr><td>Vision Renderer</td><td class="best">1.51</td><td class="best">2.84</td><td class="best">11.28</td><td class="best">29.52</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption>FID is computed over all seven cameras at 4 Hz; FVD is averaged across cameras.</figcaption>
+
+      <h3>Training throughput</h3>
+      <div class="tablewrap">
+        <table class="results">
+          <thead><tr><th>Attention implementation</th><th>Per-step time (s) ↓</th><th>Speedup ↑</th></tr></thead>
+          <tbody>
+            <tr><td>FlashAttention-2</td><td>24.50</td><td>1.00×</td></tr>
+            <tr><td>Block Sparse Attention w/ our mask</td><td class="best">15.40</td><td class="best">1.59×</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== 06 PAPER ====================== -->
+  <section id="paper" class="alt" data-num="06">
+    <div class="container">
+      <div class="section-label">06 — Tech Report</div>
+      <h2>Paper, citation, contributors</h2>
+      <div class="prose">
+        <p>
+          The technical report is available on
+          <a href="https://arxiv.org/abs/2605.24892" target="_blank" rel="noopener">arXiv</a>.
+          If X-Foresight informs your research, please cite us:
+        </p>
+      </div>
+
+      <div class="bibtex-wrap">
+        <button class="bibtex-copy" type="button">Copy</button>
+        <pre class="bibtex">@techreport{xforesight2026,
+  title  = {X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling},
+  author = {{PWM Team}},
+  year   = {2026},
+  institution = {XPeng Inc.},
+  url    = {https://arxiv.org/abs/2605.24892}
+}</pre>
+      </div>
+
+      <h3>Contributors</h3>
+      <dl class="contributors">
+        <dt>Advisors</dt>
+        <dd>Yu Zhang, Xianming Liu</dd>
+        <dt>Project Lead</dt>
+        <dd>Zhuangzhuang Ding, Pengkun Zheng</dd>
+        <dt>Core Contributors <small>(alphabetical)</small></dt>
+        <dd>Baolu Li, Jingyu Qian, Rui Guo, Yilun Chen</dd>
+        <dt>Contributors</dt>
+        <dd>Hanpeng Liu, Yuan Lin, Junhong Zhou, Ruixin Liu, Willow Yang, Yutong Zheng, Zhenli Zhang</dd>
+        <dt>Technical Program Manager</dt>
+        <dd>Tenglong (Victor) Gu</dd>
+      </dl>
+
+      <div class="acknowledgments">
+        We sincerely thank our predictive world model team for their passionate exploration,
+        valuable discussions, and hard work throughout this project. In particular, we are grateful
+        to our advisors, Yu Zhang and Xianming Liu, for their insightful guidance on world model
+        design, which was instrumental to the development of this work. We also thank XPeng for
+        providing the platform, tools, and support that made this work possible.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="../assets/img/logo.png" alt="" />
+  PWM Team · XPeng Inc. · Technical Report · <span id="footer-year">2026</span>
+</footer>
+
+<script src="../config.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

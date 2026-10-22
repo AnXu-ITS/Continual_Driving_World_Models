@@ -1,0 +1,33 @@
+{
+  "id": "D10",
+  "company": "NIO",
+  "title": "NIO Inc. Provides January 2026 Delivery Update",
+  "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update",
+  "kind": "webpage",
+  "download_url": "https://ir.nio.com/node/11511/pdf",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "official_alternative_pdf_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D10/PDFs/NIO_Inc._Provides_January_2026_Delivery_Update.pdf",
+      "sha256": "89d6564e227e521a61bba546546d3198ed5b72a0ae8eecf313ec5395916656d8",
+      "bytes": 17340,
+      "pages": 2,
+      "text_path": "EAAI/industry/materials/D10/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": false,
+      "source_url": "https://ir.nio.com/node/11511/pdf"
+    }
+  ],
+  "attempt_history": [
+    {
+      "status": "failed_after_attempt",
+      "error": "403 Client Error: Forbidden for url: https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update",
+      "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update"
+    }
+  ],
+  "si_status": "official_release_no_separate_si"
+}

@@ -1,0 +1,1029 @@
+=== PDF PAGE 1 ===
+          AD-E2E-JEPA: A JOINT-EMBEDDING PREDICTIVE ARCHITEC-
+          TURE FOR END-TO-END AUTONOMOUS DRIVING
+
+
+                 Haoran Zhu1, Wancong Zhang1,2, Yann LeCun1,2, Anna Choromanska1
+                1New York University    2AMI Labs
+               {hz1922,wz1232,yann.lecun,ac5455}@nyu.edu
+
+
+                                     ABSTRACT
+
+                       Autonomous driving requires world models that can understand the physical
+                            world, reason and plan, and operate safely.  In this paper, we first systemat-
+                                ically evaluate existing action-conditioned joint-embedding predictive architec-
+                               ture (JEPA) world models, including LeWM, DINO-WM, and JEPA-WM for
+                            end-to-end autonomous driving (E2EAD). To isolate world-model quality from
+                             policy learning, we employ a goal-conditioned zero-shot planning setting that2026                         evaluates these models using ground-truth future observations as goals, with-
+                            out training any driving policy. We find that existing JEPA-based world mod-
+                                els are either accurate for driving but computationally expensive, or computa-Sep                          tionally efficient but insufficient for planning. To address this trade-off, we pro-
+                          pose AD-E2E-JEPA, which introduces a SIGReg-regularized learnable projec-
+                                tor applied to projected patch embeddings. The projector reduces the number28
+                             of planning patches by 16× and the embedding dimension by 4×, achieving
+                           a 100× inference speedup while retaining planning performance, with a 0.8-
+                          second runtime for an 8-frame rollout over 256 candidate trajectories.  With-
+                            out training any driving policy, the world model itself reaches the goals lo-
+                            cated 20 meters away on average within the displacement of respectively 4.0/2.8
+                             meters, using world-model rollouts over trajectory vocabularies of respectively[cs.RO]                      256/8,192 candidates.  On the NAVSIMv2 benchmark,  it achieves 67.3/72.9
+                  EPDMS with multiplicative safety metrics and 84.1/86.5 EPDMS† without them
+                               in goal-conditioned zero-shot planning. Experiments further show that the self-
+                            supervised pretrained projector improves downstream imitation learning perfor-
+                       mance from 80.2 to 85.4 EPDMS. The source code is available at https:
+                    //github.com/HaoranZhuExplorer/AD-E2E-JEPA.
+arXiv:2609.34085v1
+
+
+
+
+
+                   Figure 1: AD-E2E-JEPA is an action-conditioned, JEPA-based world model for end-to-end au-
+                 tonomous driving. Without training any driving policy, it enables driving via goal-conditioned zero-
+                    shot planning, where future sensor observations are specified as the goal and a trajectory is selected
+                 from the trajectory vocabulary solely via world-model rollouts. AD-E2E-JEPA demonstrates strong
+                    zero-shot driving performance, efficient planning, low displacement errors, high trajectory hit rates,
+                 and representations that transfer effectively to downstream imitation learning. Zero-shot planning
+                    metrics are evaluated on 100 subsampled test scenes for a fair comparison with the time-consuming
+              DINO-WM/JEPA-WM. See Table 2 for AD-E2E-JEPA’s results on the full set of 12,146 test scenes.
+
+=== PDF PAGE 2 ===
+1  INTRODUCTION
+
+Among intelligent systems operating in the physical world, autonomous vehicles, traditionally op-
+erated by humans, lie in the core interest of governments and the industry (Waymo, Tesla, NVIDIA,
+Wayve, XPENG, Uber, etc.). Efficient, robust, and safe autonomy defines the future of transporta-
+tion leading to improved mobility of the population, reduced commute burdens, and increased road
+use. End-to-end learning (Pomerleau, 1988; Bojarski et al., 2016; Hu et al., 2023b) has emerged as
+a popular paradigm for autonomous driving. Instead of relying on modular pipelines, an end-to-end
+autonomous driving (E2EAD) system (Chen et al., 2024a) takes raw sensor observations as input
+and directly predicts a driving trajectory. However, existing E2EAD methods still rely heavily on
+imitation learning (Hu et al., 2023b; Liao et al., 2025), where a reactive policy is trained to imi-
+tate human driving trajectories based on observed sensory context, without explicitly modeling the
+underlying dynamics of the driving environment. Moreover, human driving demonstrations can be
+suboptimal and noisy, which may limit the quality of supervision provided by imitation learning.
+
+A promising direction beyond purely reactive imitation is to equip autonomous driving agents with
+a world model (LeCun et al., 2022) based on a joint-embedding predictive architecture (JEPA) that
+captures the underlying dynamics of the environment. Through self-supervised prediction in a latent
+embedding space, a driving agent can learn representations of the physical world by anticipating
+the future consequences of candidate driving trajectories or inferring environmental states that are
+not directly observable from sensor inputs. Such predictive objectives can yield representations
+useful for downstream tasks. More importantly, an action-conditioned world model can be rolled
+out to predict possible future states under different candidate actions, enabling the agent to evaluate
+alternative trajectories and select actions that best achieve a desired goal. This provides a principled
+foundation for planning and decision-making beyond direct imitation of human demonstrations.
+
+In  this paper, we present AD-E2E-JEPA (Autonomous Driving with an End-to-End Joint-
+Embedding Predictive Architecture), an action-conditioned JEPA-based world model for au-
+tonomous driving. Unlike imitation-learning-based reactive systems, AD-E2E-JEPA uses human
+driving trajectories only as action conditioning for world-model learning, rather than as supervision
+for training a driving policy. Without training an explicit driving policy, the learned world model
+enables goal-conditioned zero-shot planning by selecting among candidate driving trajectories to
+navigate toward a goal specified by an image. Compared with existing JEPA world models, AD-
+E2E-JEPA introduces a learnable projector with SIGReg regularization, which substantially reduces
+planning latency while preserving planning performance. Moreover, the self-supervised pretrained
+projector transfers effectively to downstream imitation-learning-based E2E driving.
+
+Our contributions can be summarized as follows:
+
+        • We are the first to adapt JEPA to E2EAD for goal-conditioned zero-shot planning. Be-
+       yond the success rate commonly used for JEPA-based world models, we also report driving
+        performance metrics such as planning efficiency, geodesic accuracy, and reliability.
+
+        • We show that existing JEPA-based world models face a substantial trade-off between effi-
+        ciency and performance for planning: they are either computationally efficient but inaccu-
+          rate at planning, or accurate but require over a minute of planning per scene.
+
+        • To address this trade-off, we propose AD-E2E-JEPA, which builds on Wang et al. (2026e)
+       by reducing embedding dimensionality and further reducing the number of patch embed-
+        dings while leveraging SIGReg regularization (Balestriero & LeCun, 2025) to preserve
+        planning performance. This design substantially improves planning efficiency and may be
+         applied to other JEPA-based world-model planning domains beyond E2EAD.
+
+        • For goal-conditioned zero-shot planning on the NAVSIM test set, AD-E2E-JEPA signifi-
+         cantly improves planning performance over LeWM, a gain of 23.7 EPDMS averaged over
+           all 12,146 testing scenes, while requiring 100× less planning time over DINO-WM/JEPA-
+     WM. Our best variant achieves a 72.9 EPDMS, 2.8-meter average displacement error, and
+        a 2.0-degree mean absolute heading error when selecting from 8192 candidate trajectories.
+
+        • We further show that the self-supervised pretrained projector transfers effectively to down-
+        stream imitation learning. Integrated into a simple ViT-based E2E architecture, it improves
+     EPDMS from 80.2 to 85.4 compared with a random projector, demonstrating that world-
+       model representations can also benefit imitation-learning-based E2E driving.
+
+
+                                       2
+
+=== PDF PAGE 3 ===
+2  RELATED WORK
+
+
+
+2.1  WORLD MODELS
+
+
+World models are internal representations that enable an agent to predict what is likely, plausible, or
+impossible, thereby providing a foundation for what is often referred to as common sense (LeCun
+et al., 2022). The idea of world models can be traced back to a long history of planning and con-
+trol (Bryson, 1975; Sutton, 1991). Early world models performed predictions directly in pixel space
+for robotic planning (Finn & Levine, 2017) or learned latent dynamics using pixel reconstruction ob-
+jectives (Ha & Schmidhuber, 2018). More recent work suggests that learning world models purely in
+latent space, without reconstructing pixels, can lead to improved planning performance (Zhou et al.,
+2024). Generative world models have also recently received considerable attention. For example,
+current generative world models employ diffusion transformers (Peebles & Xie, 2023) to generate
+high-fidelity videos. However, despite their visual realism, whether such generative models reliably
+capture physical laws and can consequently benefit planning remains unclear (Kang et al., 2024).
+
+Joint-Embedding Predictive Architecture (JEPA) (LeCun et al., 2022) enables world models to be
+learned directly in latent space by predicting the representation of target data y from context data x,
+with regularization-based methods (Bardes et al., 2021; Balestriero & LeCun, 2025; Kuang et al.,
+2026b; Wu et al., 2026) maximizing information to avoid representation collapse, in which all rep-
+resentations converge to a constant vector and become useless. Recent studies suggest that intuitive
+physics can emerge from JEPA (Garrido et al., 2025). JEPA-based approaches have been explored
+across multiple modalities, including images (Assran et al., 2023), videos (Bardes et al., 2024; As-
+sran et al., 2025; Mur-Labadia et al., 2026), LiDAR (Zhu et al., 2026), and audio (Fei et al., 2023;
+Wang et al., 2026f). These latent representations have further been shown to support zero-shot plan-
+ning (Zhou et al., 2024; Sobal et al., 2026; Maes et al., 2026) with action-conditioned world models,
+in which the model predicts future latents conditioned on actions. Recent work has investigated
+additional structural properties of the latent space that can facilitate planning. Temporal straight-
+ening (Wang et al., 2026e), for example, regularizes latent trajectories toward straighter paths, and
+prior work shows that projecting embeddings into a lower-dimensional space can improve planning
+performance. Other recent studies have demonstrated the potential of hierarchical planning (Zhang
+et al., 2026), the benefits of sparse representations for planning (Kuang et al., 2026a), and the bene-
+fits of adaptively updating world models during planning (Wang et al., 2026d).
+
+
+
+
+2.2  END-TO-END AUTONOMOUS DRIVING
+
+
+End-to-end autonomous driving (E2EAD) directly maps raw sensor inputs to planning actions using
+a fully differentiable model (Chen et al., 2024a), reducing error accumulation across modules and
+enabling joint optimization for planning (Hu et al., 2023b). Most existing methods rely heavily on
+imitation learning to mimic human driving policies (Chitta et al., 2022; Hu et al., 2023b; Jiang et al.,
+2023; Chen et al., 2024b). More recently, scoring-based methods rank candidate trajectories using
+annotated driving scores (Li et al., 2024b; 2025; Kirby et al., 2026), but still need imitation learning
+and dense trajectory-level supervision. World models have also gained attention in E2EAD, mainly
+for aligning predicted and ground-truth future representations (Li et al., 2024a; Li & Cui, 2024) or
+generating future driving videos (Zhang et al., 2025; Hu et al., 2023a).
+
+JEPA has recently been explored for autonomous driving. AD-L-JEPA (Zhu et al., 2026) firstly
+introduces JEPA pre-training for LiDAR perception, then Drive-JEPA (Wang et al., 2026b; Naeinian
+et al., 2026) applies JEPA-based representations to end-to-end driving. AD-LiST-JEPA (Zhu &
+Choromanska, 2026) extends JEPA to temporal LiDAR world modeling, while Auto-JEPA (Yang
+et al., 2026) and DA-WAM (Zhong et al., 2026) predict future representations for scoring-based
+planning. WA-JEPA (Wang et al., 2026c) combines representation learning, future prediction, and
+imitation learning. In contrast, our work directly investigates the zero-shot planning capability of
+JEPA without task-specific imitation learning.
+
+
+                                       3
+
+=== PDF PAGE 4 ===
+3  METHOD
+
+We propose AD-E2E-JEPA, illustrated in Figure 2, a joint-embedding predictive architecture (JEPA)
+for end-to-end autonomous driving (E2EAD). It enables efficient zero-shot goal-conditioned plan-
+ning, while its self-supervised pretrained projector also benefits downstream imitation learning.
+
+
+
+
+
+Figure 2: AD-E2E-JEPA architecture: (a) A self-supervised, action-conditioned JEPA world model
+for E2EAD. The DINOv3 encoder is frozen, while (a.1) a learnable projector is shared by the
+context-history and target-future branches, compressing the representation by 16× and its dimen-
+sionality by 4×, with SIGReg maximizing information while avoiding collapse and improving plan-
+ning performance.  This enables a 100× speedup in zero-shot goal-conditioned planning in (b),
+where trajectories are selected via world-model rollouts over a driving vocabulary. (c) The projector
+pretrained through self-supervision also improves downstream imitation learning.
+
+
+3.1  PRELIMINARY: TASK FORMULATION OF E2EAD
+
+For simplicity, we consider a front-camera-only setting. At each time step t, the driving agent
+observes a context window of historical image-pose pairs and predicts a sequence of future ego
+poses that form a driving trajectory:
+
+                         Historical context:  (It−K:t, Pt−K:t)                                   (1)
+                    Trajectory prediction:  ˆPt+1:t+F = fϕ(It−K:t, Pt−K:t)                  (2)
+
+Here, Ij ∈R3×H×W denotes the front-camera image at time step j, and Pj = [xj, yj, θj]⊤∈R3
+denotes the corresponding ego pose, consisting of the planar position (xj, yj) and heading angle
+θj in radians.  All poses are expressed relative to the current ego pose at time step t, such that
+Pt = [0, 0, 0]⊤. The objective of E2EAD is to predict future ego poses that safely make progress.
+
+3.2  WORLD MODEL ARCHITECTURE
+
+3.2.1  JEPA-WM ADAPTATION FOR E2EAD
+
+We initialize our world model baseline using the best-performing configuration identified in JEPA-
+WM (Terver et al., 2025), which conducts extensive ablations on the design choices of JEPA-based
+world models and finds that the optimal configuration uses DINOv3 (Sim´eoni et al., 2025) ViT-L as
+
+
+                                       4
+
+=== PDF PAGE 5 ===
+the backbone encoder, together with an AdaLN-style (Perez et al., 2018; Peebles & Xie, 2023) pre-
+dictor equipped with RoPE (Su et al., 2024), optionally with rollout training. DINOv3 is preferred
+over DINOv2 (Oquab et al., 2023) and V-JEPA 2 (Assran et al., 2025), potentially due to its dense
+semantic representations, which are also well suited to autonomous driving in our setting.
+
+To adapt the model to E2EAD, we define the action at each time step as the relative pose change
+between consecutive frames, following Zhang et al. (2025), as shown in Eq. (3):
+
+                at = Relative(Pt, Pt+1) = [∆xt→t+1, ∆yt→t+1, ∆θt→t+1]⊤.               (3)
+
+The frozen DINOv3 backbone independently encodes the history frames and the subsequent frame,
+as shown in Eq. (4). Given the history embeddings and action embeddings produced by a linear
+layer Ea, the AdaLN predictor predicts the embedding sequence one time step ahead, as shown in
+Eq. (5). We supervise the predictions using only an MSE loss, as defined in Eq. (6), without an
+additional anti-collapse objective, since the prediction targets are from the frozen DINOv3 encoder:
+
+                         st−K:t+1 = Enc(It−K:t+1),                                         (4)
+                        ˆst−K+1:t+1 = Pred(st−K:t, Ea(at−K:t)) ,                             (5)
+                            Lpred = MSE(ˆst−K+1:t+1, st−K+1:t+1) .                       (6)
+
+3.2.2  AD-E2E-JEPA
+
+We propose AD-E2E-JEPA for efficient and reliable planning. Existing JEPA-based world model
+baselines operate on dense patch embeddings produced by the encoder, making planning computa-
+tionally expensive and potentially requiring several minutes (Assran et al., 2025). This is impractical
+for the E2EAD setting and motivates embedding compression. Experiments in Wang et al. (2026e)
+show that adding a projector with two convolutional layers with stride 1 × 1 can reduce embedding
+dimensionality while improving planning performance.  Inspired by this, AD-E2E-JEPA further
+introduces a learnable projector Proj(·) consisting of two convolutional layers with stride 2 × 2.
+The projector is applied independently to the encoder embeddings of the history and future frames,
+as shown in Eq. (7), reducing their spatial size by 16× while also reducing the ViT-L embedding
+dimensionality by 4×, from Denc = 1024 to Dproj = 256.
+                               zt−K:t+1 = Proj(st−K:t+1)                                 (7)
+
+The predictor operates on the projected embeddings, as shown in Eq. (8).
+                           ˆzt−K+1:t+1 = Pred′(zt−K:t, Ea(at−K:t))                          (8)
+
+The prediction loss is then defined over the projected embeddings in Eq. (9).  However, in this
+case, the projected embeddings may suffer from representation collapse, where distinct DINOv3
+embeddings are mapped to nearly constant vectors and thus become uninformative. We apply stop
+gradient (Chen & He, 2021; Grill et al., 2020) to the projected target embedding in the MSE loss.
+
+                         Lprojpred = MSE(ˆzt−K+1:t+1, sg (zt−K+1:t+1))                         (9)
+
+Furthermore, we apply SIGReg (Balestriero & LeCun, 2025) to encourage the embeddings to follow
+an isotropic Gaussian distribution and prevent representation collapse. Unlike the SIGReg formula-
+tion in Maes et al. (2026), which is applied to global CLS embeddings across the batch independently
+at each time step and then averaged over time, we apply SIGReg to patch embeddings independently
+at each patch location and time step across the batch, and average the resulting regularization over
+all time steps and patch locations, as shown in Eq. (10):
+                            NH′W ′ M
+                             1            X X T  nDzl,b, u(m)EoB      .             (10)              Lt−K:t+1SIGReg =                NH′W ′M                             b=1
+                                           l=1  m=1
+For the single-step setting in Eq. (10), l indexes the projected patch locations across the temporal
+window of length N = K + 2 and spatial dimensions H′ × W ′.  T(·) denotes the univariate
+Epps–Pulley test (Epps & Pulley, 1983), which regularizes the D-dimensional embeddings across
+the batch of size B using M random projection directions u(m) ∈SD−1. By the Cram´er–Wold
+theorem (Cram´er & Wold, 1936), matching all one-dimensional projected distributions is equivalent
+
+
+                                       5
+
+=== PDF PAGE 6 ===
+to matching the full joint distribution; SIGReg approximates this objective using a finite number of
+random projections. A detailed configuration of SIGReg is provided in Appendix A.1.
+
+The overall training loss for AD-E2E-JEPA is given by Eq. (11):
+
+                     L = Lprojpred + λLt−K:t+1SIGReg  .                               (11)
+
+We optionally add rollout training, as in JEPA-WM (Terver et al., 2025), over the entire future
+horizon F for E2EAD. The training objective consists of a teacher-forcing prediction loss, LTF,
+over the full future horizon from the next frame through frame t + F. We also apply rollout losses,
+L2 + · · · + LF , based on autoregressive predictions from frame t + 2 through frame t + F. These
+rollout losses encourage consistency. In addition, we apply SIGReg from frame t−K through frame
+t + F. The overall loss is given by Eq. (12), with further details provided in Appendix A.2.
+                        LTF + L2 + · · · + LF
+                        Lmulti =             + λLt−K:t+FSIGReg   .                    (12)                             F
+
+3.3  ZERO-SHOT GOAL-CONDITIONED PLANNING
+
+World models enable zero-shot goal-conditioned planning without training a policy, allowing gen-
+eralization to unseen scenes. This paradigm has been widely adopted in JEPA-based world models.
+We are the first to introduce it to E2EAD, significantly improve planning efficiency, and report sev-
+eral quantitative metrics to evaluate world-model beyond the success-rate metric used in prior work.
+
+3.3.1  PLANNING WITH AD-E2E-JEPA
+
+The cross-entropy method (CEM) is widely used for JEPA-based world-model planning (Zhou et al.,
+2024; Terver et al., 2025; Sobal et al., 2026) but is too costly for autonomous driving due to its
+iterative evaluation of many candidate action sequences. We instead search over the clustered driving
+trajectory vocabulary as anchors from Chen et al. (2024b), V = {Pt:t+Fi    }8192i=1 . To balance efficiency
+and trajectory granularity, we sort trajectories by angular coordinate and subsample them at evenly
+spaced intervals to obtain e.g., |Vsampled| = 256 candidates.
+
+We define the goal as the future image It+F , F frames ahead. Given our action-conditioned world
+model, we perform zero-shot planning by selecting the candidate whose predicted future latent em-
+bedding is closest to that of the goal. For the i-th candidate trajectory, the planning cost is
+                                                                                        ,                                (13)                                   Ci =  zt+F −ˆzt+Fi    22
+where ˆzt+Fi    is obtained by autoregressively rolling out the world model from the initial projected
+observations zt−K:t under the i-th candidate trajectory using Eq. (8). We select the trajectory as
+                                                                                              ,   Pt:t+F∗  = Pt:t+Fi∗     .      (14)    i∗=   argmin    Ci =   argmin     zt+F −ˆzt+Fi    22
+                i∈{1,...,|Vsampled|}        i∈{1,...,|Vsampled|}
+
+
+3.3.2  METRICS
+
+To quantitatively evaluate the reliability and efficiency of world-model zero-shot goal-conditioned
+planning for autonomous driving, we report metrics for driving performance (EPDMS, EPDMS†),
+planning efficiency, geodesic accuracy. (FDE, ∆x, ∆y, ∆θ), and reliability (hit rate).  Detailed
+definitions are provided in Appendix A.3.
+
+EPDMS: NAVSIMv2 (Cao et al., 2025) uses EPDMS as a pseudo-simulation-based planning metric
+that combines multiplicative safety terms with a weighted measure of driving quality.
+EPDMS†: Since zero-shot planning does not explicitly optimize for safety, we report only the
+weighted component of EPDMS, excluding the multiplicative safety terms.
+
+Planning time: We report planning time to assess E2EAD planning efficiency.
+
+Final-pose displacement (FDE, ∆x, ∆y, ∆θ): We measure the displacement between the final pose
+of the selected trajectory and the ground-truth pose. Specifically, we report the final displacement
+error (FDE) and absolute errors in longitudinal position (∆x), lateral position (∆y), and heading
+(∆θ), which measure the geodesic accuracy. of the world model.
+
+
+                                       6
+
+=== PDF PAGE 7 ===
+                              Table 1: Training configurations.
+  Split          Variant        GPUs    Batch size   Learning rate   λ     Training time
+         LeWM       4×A100      8        1 × 10−4     0.09       1 d
+          DINO-WM    4×A100      64       1 × 10−4      –        11 h
+ navtrain  JEPA-WM     4×A100      64       1 × 10−4      –        13 h
+            AD-E2E-JEPA  1×A100     128       1 × 10−4     0.09       20 h
+               + rollout   1×A100     128       1 × 10−4     0.09     1 d 22 h
+            AD-E2E-JEPA  4×A100     512       2 × 10−4     0.025     2 d 5 h trainval
+               + rollout   4×A100     256       1.4 × 10−4    0.09      4 d 2 h
+
+
+Hit rate: Inspired by the diagnostic metric released in the DrivoR (Kirby et al., 2026) codebase, we
+use hit rate to measure whether the world model ranks the ground-truth trajectory among the top-k
+lowest-cost candidates. Specifically, we report Top-1 and Top-5 hit rates based on the rollout latent
+distance to the goal, which assess the reliability of the world-model rollout.
+
+
+3.4  DOWNSTREAM TRANSFER FOR IMITATION LEARNING
+
+Beyond zero-shot goal-conditioned planning, we evaluate whether the self-supervised projector pre-
+trained during world modeling provides useful representations for imitation learning.  Existing
+works (Wang et al., 2026b; Naeinian et al., 2026) show that self-supervised pretrained represen-
+tations improve E2EAD, but have not explored projectors that compress dense patch embeddings.
+
+We discard the patch predictor from AD-E2E-JEPA while retaining the DINOv3 encoder and pro-
+jector, attach a simple trajectory decoder, and fully fine-tune the model for E2EAD. We compare
+against variants with a randomly initialized projector.
+
+
+4  EXPERIMENTS
+
+4.1  DATASETS
+
+We use the NAVSIM (Cao et al., 2025) dataset and evaluate on the latest NAVSIMv2 benchmark.
+We use the navtrain split, which contains 10 hours of driving video sampled at 2 Hz, for a
+fair comparison among LeWM, DINO-WM, JEPA-WM, and AD-E2E-JEPA, while scaling AD-
+E2E-JEPA to 70 hours of driving video from the training portion of the trainval split to further
+improve its performance.
+
+
+4.2  IMPLEMENTATION DETAILS
+
+We use DINOv3 ViT-L backbone for DINO, JEPA-WM and AD-E2E-JEPA. LeWM’s backbone is
+ViT-L trained from scratch. We use K + 1 = 4 frames for a 2-s history context and F = 8 frames
+for a 4-s future horizon. Without the optional rollout loss, AD-E2E-JEPA uses only the first future
+frame in Eq. (11); the rollout-loss variant uses all 8 future frames in Eq. (12). We use AdamW with
+30 training epochs for all settings and scale the learning rate with the square root of the batch size.
+We use one warmup epoch followed by a cosine annealing schedule. The default SIGReg weight
+is λ = 0.09; for larger batch sizes, we tune λ heuristically based on early training loss curves. For
+LeWM, DINO-WM, and JEPA-WM, we use a learning rate of 1 × 10−4 across all settings with
+the same learning-rate scheduler. AD-E2E-JEPA requires fewer GPU resources hours than the other
+methods when training settings are the same. Table 1 summarizes the training configurations. For
+transferring self-supervised pretrained projectors to imitation learning, see Appendix A.5.
+
+
+4.3  ZERO-SHOT PLANNING PERFORMANCE
+
+We set the number of subsampled trajectories to 256 unless specified. We evaluate zero-shot goal-
+conditioned planning on 100 sampled scenes from the NAVSIM test split for all methods. We addi-
+tionally evaluate the computationally efficient models on the full test set. DINO-WM and JEPA-WM
+
+
+                                       7
+
+=== PDF PAGE 8 ===
+operate on dense patch embeddings after the encoder, making full-set evaluation prohibitively ex-
+pensive (over 10 days). AD-E2E-JEPA performs planning following Section 3.3.1. LeWM, DINO-
+WM, and JEPA-WM follow the same planning procedure, except that DINO-WM and JEPA-WM
+operate on patch embeddings, whereas LeWM operates on the global CLS token. We omit these
+formulations for brevity. The qualitative planning visualization across these methods is in Figure 3.
+
+
+
+
+
+      LeWM         DINO-WM       JEPA-WM       AD-E2E-JEPA     GT Trajectory
+
+
+Figure 3: Zero-shot goal-conditioned planning qualitative comparison. LeWM is efficient but insuf-
+ficient for accurate planning, resulting in a shifted selected trajectory. DINO-WM and JEPA-WM
+better match the ground-truth trajectory. AD-E2E-JEPA achieves comparable planning quality to
+DINO-WM and JEPA-WM while being 100× faster.
+
+
+Table 2: Zero-shot goal-conditioned planning on the NAVSIM dataset, evaluated on 100 subsam-
+pled test scenes and the full set of 12,146 test scenes, with the ground-truth future frame used as the
+target. Unless specified, the world model selects from 256 candidate trajectories. The NAVSIM-
+v2 navtest-stage-1 metrics EPDMS↑and EPDMS† ↑measure driving performance, where
+EPDMS includes safety metrics and EPDMS† excludes them. Per-scene planning time (s) measures
+efficiency on an A100 GPU. FDE (m), ∆x (m), ∆y (m), and ∆θ (degrees) measure geodesic ac-
+curacy. Top-1/top-5 hit rate (%) measures world-model reliability. ↑: higher is better; ↓: lower is
+better. For the 100 subsampled-test scene setting, the extended comfort (EC) metrics for EPDMS
+and EPDMS† are excluded because the subsampled set does not contain temporally adjacent scenes.
+See Appendix A.4 for details of each submetric of EPDMS.
+
+                                 Driving performance  Efficiency    Geodesic accuracy     Reliability
+  Method                 Split   EPDMS↑EPDMS† ↑  Time ↓  FDE ↓∆x ↓∆y ↓∆θ ↓Hit rate ↑
+
+                                 100 subsampled test scenes
+
+ LeWM                           48.3       73.9        0.7     12.4   11.3   2.7  13.6    6/18
+ DINO-WM                       68.3       91.4       91.8      3.9    3.4   1.1   5.9    40/73
+ JEPA-WM       navtrain   74.2       90.9      101.0     4.0    3.4   1.2   5.2    45/75
+  AD-E2E-JEPA                    76.6       92.4        0.8      4.2    3.9   1.0   4.7    27/59
+ + rollout                         70.4       92.2        0.8      3.5    3.2   1.0   4.1    34/67
+
+  AD-E2E-JEPA                    72.1       89.8        0.8      4.7    4.4   0.9   3.4    33/55
+               trainval
+ + rollout                         72.3       91.9        0.8      3.2    3.0   0.7   3.6    47/78
+
+                                           Full 12,146 test scenes
+
+ LeWM                           39.8       66.7        0.7     14.6   13    3.5  17.2   5.7/11.3
+  AD-E2E-JEPA    navtrain   63.5       80.1        0.8      6.3    5.9   1.2   6.3   32.9/65.3
+ + rollout                         64.9       83.1        0.8      4.5    4.0   1.2   4.1   42.6/71.0
+
+  AD-E2E-JEPA                    63.2       80.1        0.8      6.2    5.8   1.1   4.5   31.0/64.8
+ + rollout                         67.3       84.1        0.8      4.0    3.6   1.1   3.5   53.8/82.7
+ + rollout, 512 traj.                 69.2       85.0        1.4      3.6    3.3   0.9   2.9   45.2/73.9
+ + rollout, 1024 traj. trainval   70.5       85.5        2.5      3.2    2.9   0.8   2.5   36.3/64.3
+ + rollout, 2048 traj.               71.5       86.0        4.7      3.0    2.7   0.8   2.2   27.4/53.2
+ + rollout, 4096 traj.               72.1       86.3        9.3      2.9    2.6   0.8   2.1   20.7/43.3
+ + rollout, 8192 traj.               72.9       86.5       18.2      2.8    2.5   0.8   2.0   15.3/33.8
+
+
+As shown in Table 2, LeWM is computationally efficient but achieves substantially lower driving
+performance, geodesic accuracy, and hit rates than the other methods. DINO-WM and JEPA-WM
+are considerably more reliable, achieving higher hit rates and EPDMS scores of 68.3 and 74.2,
+respectively, on the 100-scene subset. However, their per-scene planning times are 91.8 and 101.0
+
+
+                                       8
+
+=== PDF PAGE 9 ===
+seconds, respectively, making full-test-set evaluation prohibitively expensive. In contrast, AD-E2E-
+JEPA requires only 0.8 seconds per scene. When trained on navtrain, AD-E2E-JEPA achieves
+the highest driving performance on the 100-scene subset, although its geodesic accuracy and hit rate
+are lower than those of DINO-WM and JEPA-WM.
+
+Adding the rollout loss and training on the larger trainval split substantially improves geodesic
+accuracy and reliability. On the 100-scene subset, this configuration achieves an FDE of 3.2 m and
+a top-1/top-5 hit rate of 47%/78%, comparable to or better than DINO-WM and JEPA-WM on these
+metrics. Its EPDMS is lower on this subset, which may partly reflect variance from evaluating only
+100 scenes. This gap is reduced when evaluating on the full test set. Another possible explanation is
+that the world model is trained using a latent-distance objective, which is more directly aligned with
+geodesic distance and hit rate than with the NAVSIM-v2 driving metrics.
+
+On the full 12,146-scene test set, AD-E2E-JEPA trained on trainval with rollout loss achieves an
+EPDMS of 67.3 and an EPDMS† of 84.1. It also achieves an FDE of 4.0 m and a top-1/top-5 hit rate
+of 54%/83%, providing the strongest overall results on the full test set and significantly outperforms
+LeWM in the same setting. When we further scales the subsampled candidates to 512, 1024, 2048,
+4096, 8192, it further boosts the performance and 8192 variant reaches an EPDMS of 72.9 and an
+EPDMS† of 86.5 with FDE of 2.8 m. Hit rate decreases accordingly as the number of candidates
+increases.
+
+
+4.4  TRANSFER LEARNING PERFORMANCE
+
+Recent high-performing E2E autonomous driving methods can require substantial training compute.
+For example, WA-JEPA (Wang et al., 2026c), which reports state-of-the-art NAVSIM-v2 perfor-
+mance at submission time, uses 64 A800 GPUs for Stage 1 pretraining and 32 A800 GPUs for
+Stage 2 training. Rather than pursuing gains through large-scale training, we study a complemen-
+tary question: whether the lightweight projector learned by self-supervised AD-E2E-JEPA world
+modeling transfers useful predictive structure to downstream imitation learning. We isolate the ef-
+fect of projector pretraining without additional self-supervised pretraining of the encoder backbone.
+While prior JEPA-based E2E driving methods mainly study pretrained encoder representations or
+jointly pretrained world-action models, we are not aware of prior work that specifically isolates the
+downstream transferability of a pretrained projector. We include Transfuser (Chitta et al., 2022),
+Latent-WAM (Wang et al., 2026a), Drive-JEPA (Wang et al., 2026b), and WA-JEPA (Wang et al.,
+2026c) as reference methods rather than direct baselines.
+
+
+Table 3: NAVSIMv2 navtest-stage-1 benchmark. V: single-view (SV) or multi-view (MV);
+Type: perception-free (PF) or perception-based (PB); Fr.: number of input frames. PB methods use
+perception annotations or trajectory-score labels. ∗denotes results obtained before the human-filter
+bug fix in commit 359c7f7 in NAVSIM’s codebase.
+
+                                     NAVSIMv2 stage 1 driving metrics
+Method         V Type Fr. NC↑DAC↑DDC↑TLC↑EP↑TTC↑LK↑HC↑EC↑EPDMS∗↑EPDMS↑
+
+Transfuser      MV PF  1 96.9  89.9  97.8  99.7 87.1 95.4 92.7 98.3 87.2    76.7       –
+Latent-WAM     MV PF  4 98.1  97.3  99.6  99.8 87.7 97.3 97.6 98.1 72.4     –        89.3
+WA-JEPA      MV PF  4 99.4  98.2  99.7  99.9 87.8 98.9 98.3 98.3 88.1    88.0      91.7
+Drive-JEPA       SV PB  2 98.4  98.6  99.1  99.8 88.4 97.8 97.6 97.9 84.8    87.8       –
+
+DINOv3
++ rand. proj.       SV PF  4 96.8  89.8  98.3  99.7 87.1 95.7 94.8 98.3 84.1     –        80.2
++ AD-E2E-JEPA proj. SV PF  4 97.7  93.7  99.2  99.8 87.3 96.8 97.0 98.4 88.7     –        85.4
+
+
+5  CONCLUSION
+
+We propose AD-E2E-JEPA, a joint-embedding predictive architecture for end-to-end autonomous
+driving. To isolate the effect of world modeling from driving policy learning, we perform zero-
+shot goal-conditioned planning and quantitatively evaluate the JEPA-based world model in terms of
+driving performance, planning efficiency, geodesic accuracy, and reliability. We further introduce
+a learnable projector with SIGReg to compress latent representations for planning while preserving
+
+
+                                       9
+
+=== PDF PAGE 10 ===
+their information content. Without any policy training, AD-E2E-JEPA improves planning efficiency
+by 100× compared with DINO-WM/JEPA-WM under the same setting of 256 candidate trajectories.
+The best AD-E2E-JEPA variant, using 8192 candidate trajectories, achieves an EPDMS of 72.9,
+reaches goal with a displacement error of 2.8 meters and a mean heading error of 2.0 degrees. It also
+demonstrates the projector pretrained during world modeling benefits imitation learning.
+
+REFERENCES
+
+Mahmoud Assran, Quentin Duval, Ishan Misra, Piotr Bojanowski, Pascal Vincent, Michael Rabbat,
+  Yann LeCun, and Nicolas Ballas. Self-supervised learning from images with a joint-embedding
+   predictive architecture. In 2023 IEEE/CVF Conference on Computer Vision and Pattern Recog-
+   nition (CVPR), pp. 15619–15629. IEEE, 2023.
+
+Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Russell Howes, Matthew Muckley, Am-
+  mar Rizvi, Claire Roberts, Koustuv Sinha, Artem Zholus, et al. V-jepa 2: Self-supervised video
+  models enable understanding, prediction and planning. arXiv preprint arXiv:2506.09985, 2025.
+
+Randall Balestriero and Yann LeCun. Lejepa: Provable and scalable self-supervised learning with-
+  out the heuristics. arXiv preprint arXiv:2511.08544, 2025.
+
+Adrien Bardes, Jean Ponce, and Yann LeCun. Vicreg: Variance-invariance-covariance regularization
+   for self-supervised learning. arXiv preprint arXiv:2105.04906, 2021.
+
+Adrien Bardes, Quentin Garrido, Jean Ponce, Xinlei Chen, Michael Rabbat, Yann LeCun, Mahmoud
+  Assran, and Nicolas Ballas. Revisiting feature prediction for learning visual representations from
+  video. arXiv preprint arXiv:2404.08471, 2024.
+
+Mariusz Bojarski, Davide Del Testa, Daniel Dworakowski, Bernhard Firner, Beat Flepp, Prasoon
+  Goyal, Lawrence D Jackel, Mathew Monfort, Urs Muller, Jiakai Zhang, et al. End to end learning
+   for self-driving cars. arXiv preprint arXiv:1604.07316, 2016.
+
+Arthur Earl Bryson. Applied optimal control: optimization, estimation and control. CRC press,
+  1975.
+
+Wei Cao, Marcel Hallgarten, Tianyu Li, Daniel Dauner, Xunjiang Gu, Caojun Wang, Yakov Miron,
+  Marco Aiello, Hongyang Li, Igor Gilitschenski, et al. Pseudo-simulation for autonomous driving.
+  arXiv preprint arXiv:2506.04218, 2025.
+
+Li Chen, Penghao Wu, Kashyap Chitta, Bernhard Jaeger, Andreas Geiger, and Hongyang Li. End-
+  to-end autonomous driving: Challenges and frontiers. IEEE Transactions on Pattern Analysis and
+  Machine Intelligence, 2024a.
+
+Shaoyu Chen, Bo Jiang, Hao Gao, Bencheng Liao, Qing Xu, Qian Zhang, Chang Huang, Wenyu
+  Liu, and Xinggang Wang. Vadv2: End-to-end vectorized autonomous driving via probabilistic
+  planning. arXiv preprint arXiv:2402.13243, 2024b.
+
+Xinlei Chen and Kaiming He. Exploring simple siamese representation learning. In 2021 IEEE/CVF
+  conference on computer vision and pattern recognition (CVPR), pp. 15745–15753. IEEE, 2021.
+
+Kashyap Chitta, Aditya Prakash, Bernhard Jaeger, Zehao Yu, Katrin Renz, and Andreas Geiger.
+  Transfuser: Imitation with transformer-based sensor fusion for autonomous driving. IEEE trans-
+  actions on pattern analysis and machine intelligence, 45(11):12878–12895, 2022.
+
+Harald Cram´er and Herman Wold. Some theorems on distribution functions. Journal of the London
+  Mathematical Society, 1(4):290–294, 1936.
+
+Daniel Dauner, Marcel Hallgarten, Tianyu Li, Xinshuo Weng, Zhiyu Huang, Zetong Yang,
+  Hongyang Li, Igor Gilitschenski, Boris Ivanovic, Marco Pavone, et al.  Navsim: Data-driven
+  non-reactive autonomous vehicle simulation and benchmarking. Advances in Neural Information
+  Processing Systems, 37:28706–28719, 2024.
+
+Thomas W Epps and Lawrence B Pulley. A test for normality based on the empirical characteristic
+   function. Biometrika, 70(3):723–726, 1983.
+
+
+                                       10
+
+=== PDF PAGE 11 ===
+Zhengcong Fei, Mingyuan Fan, and Junshi Huang. A-jepa: Joint-embedding predictive architecture
+  can listen. arXiv preprint arXiv:2311.15830, 2023.
+
+Chelsea Finn and Sergey Levine. Deep visual foresight for planning robot motion. In 2017 IEEE
+  international conference on robotics and automation (ICRA), pp. 2786–2793. IEEE, 2017.
+
+Quentin Garrido, Nicolas Ballas, Mahmoud Assran, Adrien Bardes, Laurent Najman, Michael Rab-
+   bat, Emmanuel Dupoux, and Yann LeCun.  Intuitive physics understanding emerges from self-
+  supervised pretraining on natural videos. arXiv preprint arXiv:2502.11831, 2025.
+
+Jean-Bastien Grill, Florian Strub, Florent Altch´e, Corentin Tallec,  Pierre Richemond, Elena
+  Buchatskaya, Carl Doersch, Bernardo Avila Pires, Zhaohan Guo, Mohammad Gheshlaghi Azar,
+   et al. Bootstrap your own latent-a new approach to self-supervised learning. Advances in neural
+  information processing systems, 33:21271–21284, 2020.
+
+David Ha and J¨urgen Schmidhuber. World models.  arXiv preprint arXiv:1803.10122, 2(3):440,
+  2018.
+
+Anthony Hu, Lloyd Russell, Hudson Yeo, Zak Murez, George Fedoseev, Alex Kendall, Jamie Shot-
+   ton, and Gianluca Corrado. Gaia-1: A generative world model for autonomous driving. arXiv
+  preprint arXiv:2309.17080, 2023a.
+
+Yihan Hu, Jiazhi Yang, Li Chen, Keyu Li, Chonghao Sima, Xizhou Zhu, Siqi Chai, Senyao Du,
+  Tianwei Lin, Wenhai Wang, et al. Planning-oriented autonomous driving. In Proceedings of the
+  IEEE/CVF conference on computer vision and pattern recognition, pp. 17853–17862, 2023b.
+
+Herbert Jaeger. Tutorial on training recurrent neural networks, covering BPPT, RTRL, EKF and the
+  echo state network approach. GMD-Forschungszentrum Informationstechnik Bonn, 2002.
+
+Bo Jiang, Shaoyu Chen, Qing Xu, Bencheng Liao, Jiajie Chen, Helong Zhou, Qian Zhang, Wenyu
+  Liu, Chang Huang, and Xinggang Wang. Vad: Vectorized scene representation for efficient au-
+  tonomous driving. In 2023 IEEE/CVF International Conference on Computer Vision (ICCV), pp.
+  8306–8316. IEEE, 2023.
+
+Bingyi Kang, Yang Yue, Rui Lu, Zhijie Lin, Yang Zhao, Kaixin Wang, Gao Huang, and Jiashi
+  Feng. How far is video generation from world model: A physical law perspective. arXiv preprint
+  arXiv:2411.02385, 2024.
+
+Ellington Kirby, Alexandre Boulch, Yihong Xu, Yuan Yin, Gilles Puy, ´Eloi Zablocki, Andrei Bursuc,
+  Spyros Gidaris, Renaud Marlet, Florent Bartoccioni, et al. Driving on registers. In Proceedings of
+  the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 32058–32069, 2026.
+
+Yilun Kuang, Yash Dagade, Quentin Le Lidec, Lucas Maes, Randall Balestriero, and Yann LeCun.
+  Lpwm: A case for sparse representations in world models.  arXiv preprint arXiv:2608.22764,
+  2026a.
+
+Yilun Kuang, Yash Dagade, Tim GJ Rudner, Randall Balestriero, and Yann LeCun.  Rectified
+   lpjepa: Joint-embedding predictive architectures with sparse and maximum-entropy represen-
+   tations. arXiv preprint arXiv:2602.01456, 2026b.
+
+Lukas Kuhn, Lucas Maes, Giuseppe Serra, Quentin Le Lidec, Yann LeCun, Randall Balestriero, and
+  Florian Buettner. Levjepa: Efficient & scalable video pretraining without the heuristics. arXiv
+  preprint arXiv:2608.27395, 2026.
+
+Yann LeCun et al. A path towards autonomous machine intelligence version 0.9. 2, 2022-06-27.
+  Open Review, 62(1):1–62, 2022.
+
+Kailin Li, Zhenxin Li, Shiyi Lan, Yuan Xie, Zhizhong Zhang, Jiayi Liu, Zuxuan Wu, Zhiding Yu,
+  and Jose M Alvarez.  Hydra-mdp++: Advancing end-to-end driving via expert-guided hydra-
+   distillation. arXiv preprint arXiv:2503.12820, 2025.
+
+Peidong Li and Dixiao Cui.  Navigation-guided sparse scene representation for end-to-end au-
+  tonomous driving. arXiv preprint arXiv:2409.18341, 2024.
+
+
+                                       11
+
+=== PDF PAGE 12 ===
+Yingyan Li, Lue Fan, Jiawei He, Yuqi Wang, Yuntao Chen, Zhaoxiang Zhang, and Tieniu
+  Tan.  Enhancing end-to-end autonomous driving with latent world model.   arXiv preprint
+  arXiv:2406.08481, 2024a.
+
+Zhenxin Li, Kailin Li, Shihao Wang, Shiyi Lan, Zhiding Yu, Yishen Ji, Zhiqi Li, Ziyue Zhu, Jan
+  Kautz, Zuxuan Wu, et al. Hydra-mdp: End-to-end multimodal planning with multi-target hydra-
+   distillation. arXiv preprint arXiv:2406.06978, 2024b.
+
+Bencheng Liao, Shaoyu Chen, Haoran Yin, Bo Jiang, Cheng Wang, Sixu Yan, Xinbang Zhang,
+  Xiangyu Li, Ying Zhang, Qian Zhang, et al. Diffusiondrive: Truncated diffusion model for end-
+  to-end autonomous driving.  In 2025 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR), pp. 12037–12047. IEEE, 2025.
+
+Lucas Maes, Quentin Le Lidec, Damien Scieur, Yann LeCun, and Randall Balestriero. Leworld-
+  model: Stable end-to-end joint-embedding predictive architecture from pixels.  arXiv preprint
+  arXiv:2603.19312, 2026.
+
+Lorenzo Mur-Labadia, Matthew Muckley, Amir Bar, Mido Assran, Koustuv Sinha, Mike Rabbat,
+  Yann LeCun, and Nicolas Ballas. V-jepa 2.1: Unlocking dense features in video self-supervised
+   learning. In European Conference on Computer Vision, pp. 671–689. Springer, 2026.
+
+Fatemeh Naeinian, Ali Hamza, Haoran Zhu, and Anna Choromanska. Zero-shot cross-city gener-
+   alization in end-to-end autonomous driving: Self-supervised versus supervised representations.
+  arXiv preprint arXiv:2603.11417, 2026.
+
+Maxime Oquab, Timoth´ee Darcet, Th´eo Moutakanni, Huy Vo, Marc Szafraniec, Vasil Khalidov,
+   Pierre Fernandez, Daniel Haziza, Francisco Massa, Alaaeldin El-Nouby, et al. Dinov2: Learning
+  robust visual features without supervision. arXiv preprint arXiv:2304.07193, 2023.
+
+William Peebles and Saining Xie. Scalable diffusion models with transformers. In 2023 IEEE/CVF
+  International Conference on Computer Vision (ICCV), pp. 4172–4182. IEEE, 2023.
+
+Ethan Perez, Florian Strub, Harm De Vries, Vincent Dumoulin, and Aaron Courville. Film: Visual
+  reasoning with a general conditioning layer. In Proceedings of the AAAI conference on artificial
+   intelligence, 2018.
+
+Dean A Pomerleau. Alvinn: An autonomous land vehicle in a neural network. Advances in neural
+  information processing systems, 1, 1988.
+
+Oriane Sim´eoni, Huy V Vo, Maximilian Seitzer, Federico Baldassarre, Maxime Oquab, Cijo Jose,
+   Vasil Khalidov, Marc Szafraniec, Seungeun Yi, Micha¨el Ramamonjisoa, et al. Dinov3. arXiv
+  preprint arXiv:2508.10104, 2025.
+
+Uladzislau Sobal, Wancong Zhang, Kyunghyun Cho, Randall Balestriero, Tim GJ Rudner, and Yann
+  LeCun. Learning from reward-free offline data: A case for planning with latent dynamics models.
+  Advances in Neural Information Processing Systems, 38:43905–43941, 2026.
+
+Jianlin Su, Murtadha Ahmed, Yu Lu, Shengfeng Pan, Wen Bo, and Yunfeng Liu. Roformer: En-
+  hanced transformer with rotary position embedding. Neurocomputing, 568:127063, 2024.
+
+Richard S Sutton. Dyna, an integrated architecture for learning, planning, and reacting. ACM Sigart
+   Bulletin, 2(4):160–163, 1991.
+
+Basile Terver, Tsung-Yen Yang, Jean Ponce, Adrien Bardes, and Yann LeCun.  What drives
+  success in physical planning with joint-embedding predictive world models?   arXiv preprint
+  arXiv:2512.24497, 2025.
+
+Linbo Wang, Yupeng Zheng, Qiang Chen, Shiwei Li, Yichen Zhang, Zebin Xing, Qichao Zhang,
+  Xiang Li, Deheng Qian, Pengxuan Yang, et al. Latent-wam: Latent world action modeling for
+  end-to-end autonomous driving. arXiv preprint arXiv:2603.24581, 2026a.
+
+Linhan Wang, Zichong Yang, Chen Bai, Guoxiang Zhang, Xiaotong Liu, Xiaoyin Zheng, Xiao-
+  Xiao Long, Chang-Tien Lu, and Cheng Lu. Drive-jepa: Video jepa meets multimodal trajectory
+   distillation for end-to-end driving. arXiv preprint arXiv:2601.22032, 2026b.
+
+
+                                       12
+
+=== PDF PAGE 13 ===
+Xinlin Wang, Yujiao Xiang, Yuheng Zhou, Jingqi Wang, Minqing Huang, Jiajie Huang, Dongxu
+  Wei, Tingguang Zhou, Xiyang Wang, Gong Chen, et al.  Wa-jepa: Rethinking the video jepa
+  paradigm for world-action modeling in autonomous driving. arXiv preprint arXiv:2608.20974,
+  2026c.
+
+Ying Wang, Oumayma Bounou, Yann LeCun, and Mengye Ren. Adajepa: An adaptive latent world
+  model. arXiv preprint arXiv:2606.32026, 2026d.
+
+Ying Wang, Oumayma Bounou, Gaoyue Zhou, Randall Balestriero, Tim G. J. Rudner, Yann Le-
+  Cun, and Mengye Ren. Temporal straightening for latent planning. In Forty-third International
+  Conference on Machine Learning, 2026e. URL https://openreview.net/forum?id=
+  Ik1mKtUYlZ.
+
+Ziyu Wang, Kun Fang, and Yann LeCun. Music-jepa: Learning a world model of sound from action.
+  arXiv preprint arXiv:2607.22000, 2026f.
+
+Haiyu Wu, Randall Balestriero, and Morgan Levine. Visreg: Variance-invariance-sketching regular-
+   ization for jepa training. arXiv preprint arXiv:2606.02572, 2026.
+
+Jiwei Yang, Zhengxian Chen, Chaosheng Huang, and Jun Li. Auto-jepa: A latent world model of
+  continuous intent for end-to-end autonomous driving. arXiv preprint arXiv:2607.29031, 2026.
+
+Kaiwen Zhang, Zhenyu Tang, Xiaotao Hu, Xingang Pan, Xiaoyang Guo, Yuan Liu, Jingwei Huang,
+  Li Yuan, Qian Zhang, Xiao-Xiao Long, et al. Epona: Autoregressive diffusion world model for
+  autonomous driving. In 2025 IEEE/CVF International Conference on Computer Vision (ICCV),
+  pp. 27220–27230. IEEE, 2025.
+
+Wancong Zhang, Basile Terver, Artem Zholus, Soham Chitnis, Harsh Sutaria, Mido Assran, Randall
+   Balestriero, Amir Bar, Adrien Bardes, Yann LeCun, et al. Hierarchical planning with latent world
+  models. arXiv preprint arXiv:2604.03208, 2026.
+
+Ruiguo Zhong, Benshan Ma, Xiaolong Chen, Lang Zhang, Mingyue Feng, Yaonong Wang, Pei Liu,
+  and Jun Ma. Da-wam: Decision-aligned future latents for driving world models. arXiv preprint
+  arXiv:2608.19085, 2026.
+
+Gaoyue Zhou, Hengkai Pan, Yann LeCun, and Lerrel Pinto. Dino-wm: World models on pre-trained
+   visual features enable zero-shot planning. arXiv preprint arXiv:2411.04983, 2024.
+
+Haoran Zhu and Anna Choromanska. Self-supervised jepa-based world models for lidar occupancy
+  completion and forecasting. arXiv preprint arXiv:2602.12540, 2026.
+
+Haoran Zhu, Zhenyuan Dong, Kristi Topollai, Beiyao Sha, and Anna Ewa Choromanska.  Self-
+  supervised representation learning with joint embedding predictive architecture for automotive
+   lidar object detection. In Proceedings of the AAAI Conference on Artificial Intelligence, 2026.
+
+
+A  APPENDIX
+
+A.1  SIGREG CONFIGURATION DETAILS
+
+T(·) denotes the univariate Epps–Pulley test (Epps & Pulley, 1983). We use the default SIGReg
+settings (Balestriero & LeCun, 2025) used in LeWorld (Maes et al., 2026; Kuhn et al., 2026), where
+the integral is approximated with 17 knots over [0, 3] and M = 1024 directions.
+
+
+A.2  ROLLOUT SETTING
+
+For the AD-E2E-JEPA variant with rollout training in Eq. (12), we adapt the rollout implementation
+of Terver et al. (2025) to the full future horizon of F frames. Each prediction window contains
+K + 2 consecutive frames: the first K + 1 frames are used as input, and the predictor produces the
+corresponding one-step-shifted predictions. In the NAVSIM setting, F = 8 and K + 1 = 4.
+
+
+                                       13
+
+=== PDF PAGE 14 ===
+A.2.1  TEACHER-FORCING LOSS
+
+The first component is the teacher-forcing prediction loss LTF. For each time window, we use the
+ground-truth context embeddings as input, without autoregressive rollout. In our current implemen-
+tation: for k = 0, we supervise the entire prediction window; For each subsequent teacher-forced
+prediction (k ≥1), we supervise only the final time step of the prediction window. Specifically,
+      ˆzTFt+k−K+1:t+k+1 = Pred′(zt+k−K:t+k, Ea(at+k−K:t+k)) ,    k = 0, . . . , F −1.      (15)
+
+For the first prediction window,
+                       Lprojpred[0] = MSE ˆzTFt−K+1:t+1, sg(zt−K+1:t+1)  .                    (16)
+
+For the subsequent prediction windows,
+                Lprojpred[k] = MSE ˆzTFt+k+1, sg(zt+k+1)  ,    k = 1, . . . , F −1.             (17)
+
+The teacher-forcing loss is then
+                       (K + 1) Lprojpred[0] + PFk=1−1 Lprojpred[k]
+                  LTF =                                                      .                      (18)
+                       K + F
+
+A.2.2  ROLLOUT CONSISTENCY LOSS
+
+The second component consists of the rollout consistency losses Lk for future horizons k =
+2, . . . , F. We perform a single autoregressive rollout of F steps starting from the initial context
+window zt−K:t. Throughout the rollout, we maintain a context window of K + 1 embeddings. Af-
+ter each prediction, we remove the oldest context embedding and append only the final predicted
+embedding.
+
+Specifically, we initialize the autoregressive context as
+                                            ˜zAR,(0)t−K:t = zt−K:t.                                   (19)
+
+We reuse the initial teacher-forcing prediction as the first autoregressive prediction, which uses the
+initial context without stop-gradient:
+
+                             ˆzAR,(1)t−K+1:t+1 = Pred′  ˜zAR,(0)t−K:t , Ea(at−K:t)   .                      (20)
+
+
+Following Terver et al. (2025), we apply truncated backpropagation through time (TBPTT) (Jaeger,
+2002) by stopping gradients through the autoregressive context before each subsequent predictor
+call. For rollout steps j = 2, . . . , F, the predictor produces
+
+                ˆzAR,(j)t−K+j:t+j = Pred′ sg  ˜zAR,(j−1)t−K+j−1:t+j−1   , Ea(at−K+j−1:t+j−1)   .          (21)
+
+
+After each prediction, the autoregressive context is updated by removing its earliest embedding and
+appending the final predicted embedding:
+                     ˜zAR,(j)t−K+j:t+j = h ˜zAR,(j−1)t−K+j:t+j−1, ˆzAR,(j)t+j   i ,     j = 1, . . . , F.               (22)
+
+The rollout consistency loss at horizon k supervises only the final prediction in the corresponding
+window against the ground-truth embedding:
+
+                 Lk = MSE  ˆzAR,(k)t+k    , sg(zt+k)   ,    k = 2, . . . , F.                  (23)
+
+
+The first-step prediction is supervised by the teacher-forcing loss and is therefore excluded from the
+additional rollout loss terms. Each horizon loss remains differentiable through its current predictor
+call, while stop-gradient prevents backpropagation through earlier rollout steps.
+
+
+                                       14
+
+=== PDF PAGE 15 ===
+A.2.3  SIGREG
+
+The third component is SIGReg, which is applied over all time steps from t −K through t + F,
+yielding Lt−K:t+FSIGReg   .
+
+Finally, the overall loss for the rollout setting is given by Eq. (12).
+
+A.3  METRICS
+
+EPDMS. EPDMS is a pseudo-simulation-based metric for evaluating end-to-end autonomous driv-
+ing planning, introduced in the NAVSIM benchmark (Cao et al., 2025; Dauner et al., 2024). It evalu-
+ates both safety and driving quality. Specifically, EPDMS consists of a multiplicative term capturing
+safety-related metrics, including no at-fault collision (NC), drivable area compliance (DAC), driv-
+ing direction compliance (DDC), and traffic light compliance (TLC), and a weighted-average term
+capturing driving quality, including ego progress (EP), time-to-collision (TTC), lane keeping (LK),
+history comfort (HC), and extended comfort (EC). EC is included only for samples for which a valid
+neighboring scene is available.
+
+We define an indicator bi denoting the availability of a valid neighboring scene:
+                      1,   if a valid neighboring scene is available for computing EC,
+                bi =                                                                         (24)
+                      0,  otherwise.
+The EPDMS for sample i is then computed as
+                                     5 EPi + 5 TTCi + 2 LKi + 2 HCi + 2 bi ECi
+ EPDMSi = NCi · DACi · DDCi · TLCi ·                                                                     .  (25)
+                                                    14 + 2 bi
+
+EPDMS†. Since zero-shot goal-conditioned planning with a world model is not directly optimized
+for the safety-related components of EPDMS, we additionally report EPDMS†, which excludes the
+multiplicative safety terms and evaluates driving quality using only the weighted-average compo-
+nent:
+                          5 EPi + 5 TTCi + 2 LKi + 2 HCi + 2 bi ECi
+            EPDMS†i =                                                                     .              (26)
+                                         14 + 2 bi
+
+Planning time. We report the average per-scene planning time to assess the computational efficiency
+of end-to-end autonomous driving planning using a single NVIDIA A100 80 GB GPU, with all
+candidate trajectories evaluated in parallel on the GPU.
+
+Final-pose error (FDE, ∆x, ∆y, ∆θ). We evaluate the final-pose error between the ground-truth
+pose corresponding to the goal image and the final pose of the selected trajectory. FDE denotes
+the mean Euclidean distance between the ground-truth and selected final positions. We additionally
+report the mean absolute errors along the x- and y-axes, denoted by ∆x and ∆y, respectively, as
+well as the mean absolute heading error ∆θ.
+
+Hit rate. Hit rate is a diagnostic metric introduced in the DrivoR (Kirby et al., 2026) codebase,
+where it was originally used to evaluate whether the proposed scorer can identify high-scoring tra-
+jectories. Inspired by this idea, we adapt hit rate to evaluate the reliability of the world model. Given
+the subsampled candidate trajectory set Vsampled, we append the ground-truth trajectory to the can-
+didate set and perform world-model rollouts for all trajectories. We then compute the planning cost
+for each trajectory according to Eq. (13) and determine whether the ground-truth trajectory ranks
+among the top-k trajectories with the lowest planning costs. Specifically, we report Top-1 and Top-5
+hit rates, which measure the percentage of evaluation scenes in which the ground-truth trajectory is
+ranked among the top 1 and top 5 lowest-cost trajectories, respectively.
+
+For each evaluation scene n, we define
+                           h@kn = I rank Cgtn ≤k  ,                              (27)
+where Cgtn denotes the planning cost of the ground-truth trajectory, and the rank is computed over
+the planning costs of all trajectories in Vsampled ∪{Pngt }, with lower planning costs corresponding to
+higher ranks. The Top-k hit rate is then
+
+                              Q
+                                   1
+                     HitRate@k = X h@kn  ,    k ∈{1, 5},                       (28)
+                      Q
+                                     n=1
+
+
+                                       15
+
+=== PDF PAGE 16 ===
+where Q denotes the number of evaluation scenes.
+
+A.4 EPDMS DETAILS FOR ZERO-SHOT GOAL-CONDITIONED PLANNING
+
+Detailed EPDMS results are reported in Table 4 for 100 subsampled test scenes and in Table 5 for
+the full set of 12,146 test scenes.
+
+
+                   Table 4: EPDMS details for 100 subsampled test scenes.
+   Method            Split  NC↑DAC↑DDC↑TLC↑EP↑TTC↑LK↑HC↑EC↑EPDMS↑EPDMS†↑
+
+  LeWM                   78.5  77.0  84.0  97.0 68.6 76.0 86.0 70.0  –    48.3      73.9
+   DINO-WM               96.0  79.0  96.5  99.0 87.8 93.0 92.0 96.0  –    68.3      91.4
+   JEPA-WM   navtrain 94.5  87.0  96.5  99.0 87.6 92.0 94.0 93.0  –    74.2      90.9
+   AD-E2E-JEPA            96.0  87.0  95.5  99.0 88.0 95.0 94.0 95.0  –    76.6      92.4
+     + rollout                96.0  77.0  95.5  100.0 87.9 95.0 93.0 95.0  –    70.4      92.2
+
+   AD-E2E-JEPA            94.0  82.0  96.5  100.0 87.2 92.0 91.0 90.0  –    72.1      89.8
+             trainval
+     + rollout                95.5  82.0  98.0  99.0 87.3 93.0 97.0 96.0  –    72.3      91.9
+
+
+
+                 Table 5: EPDMS details for the full set of 12,146 test scenes.
+ Method                   Split  NC↑DAC↑DDC↑TLC↑EP↑TTC↑LK↑HC↑EC↑EPDMS↑EPDMS†↑
+
+ LeWM                          82.0  67.5  81.4  98.5 66.1 79.5 79.0 66.7 13.7   39.8      66.7
+ AD-E2E-JEPA     navtrain 93.1  82.4  95.6  99.5 80.6 90.9 89.4 89.6 21.7   63.5      80.1
+   + rollout                      94.7  80.9  93.8  99.7 84.0 92.5 87.9 91.8 34.6   64.9      83.1
+
+ AD-E2E-JEPA                  92.8  82.8  95.3  99.4 82.0 90.6 89.8 88.5 19.5   63.2      80.1
+   + rollout                      95.2  82.0  94.4  99.6 85.2 93.3 89.3 92.3 35.5   67.3      84.1
+   + rollout, 512 traj.             95.9  83.6  95.5  99.6 85.6 94.4 90.4 93.5 36.9   69.2      85.0
+   + rollout, 1024 traj. trainval 96.4  84.2  96.1  99.6 85.6 95.0 91.0 94.1 38.5   70.5      85.5
+   + rollout, 2048 traj.            96.7  84.8  96.4  99.7 85.6 95.4 91.5 94.5 40.9   71.5      86.0
+   + rollout, 4096 traj.            96.7  85.4  96.4  99.7 85.5 95.6 91.5 95.0 42.5   72.1      86.3
+   + rollout, 8192 traj.            96.9  86.0  96.7  99.7 85.4 95.7 91.8 95.1 43.8   72.9      86.5
+
+
+A.5  DOWNSTREAM IMITATION LEARNING
+
+
+
+
+
+                     Figure 4: Downstream imitation learning architecture.
+
+For downstream imitation learning, we adapt the simple ViT-based architecture used in Drive-
+JEPA (Wang et al., 2026b). We replace the encoder with a pretrained DINOv3 encoder and append
+
+
+                                       16
+
+=== PDF PAGE 17 ===
+the proposed patch projector. We additionally incorporate temporal embeddings and patch positional
+embeddings, with the patch positional embeddings shared across frames. The encoded driving com-
+mand is concatenated with the projected patch embeddings. The future trajectory is encoded as a
+query and processed by a cross-attention layer, followed by an MLP that predicts the ground-truth
+future trajectory. We train the network using an MSE loss. We compare the performance of a
+randomly initialized projector with that of the pretrained projector obtained during AD-E2E-JEPA
+world modeling. The input context consists of four front-camera frames, each represented as a
+3 × 256 × 512 tensor. The architecture is illustrated in Figure 4.
+
+
+
+
+
+                                       17

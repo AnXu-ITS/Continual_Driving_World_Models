@@ -1,0 +1,26 @@
+{
+  "name": "HIL1", "protocol_version": 1, "byte_order": "little", "packet_bytes": 168,
+  "crc": "CRC32-ISO-HDLC/zlib, bytes 0..163, final uint32 little endian",
+  "fields": [
+    ["magic", "4s"], ["protocol_version", "H"], ["message_type", "H"],
+    ["packet_bytes", "H"], ["flags", "H"], ["sender_role", "H"], ["clock_domain", "H"],
+    ["run_id", "Q"], ["seq", "Q"], ["obs_seq", "Q"], ["sender_tick", "Q"],
+    ["sender_monotonic_ns", "Q"], ["deadline_plant_tick", "Q"], ["model_hash", "32s"],
+    ["payload", "8d"], ["rejection_reason", "H"], ["valid_mask", "H"], ["crc32", "I"]
+  ],
+  "message_types": {"OBS": 1, "PROPOSED_CMD": 2, "APPROVED_CMD": 3, "ACK": 4, "HEARTBEAT": 5, "VERSION_STATUS": 6, "TIMING": 7},
+  "roles": {"PERFORMANCE": 1, "BASELINE": 2, "LAPTOP": 3},
+  "clock_domains": {"PLANT": 1, "GUARD": 2, "HOST": 3},
+  "reasons": {"OK": 0, "INIT": 1, "LENGTH": 2, "CRC": 3, "SCHEMA": 4, "ROLE": 5, "RUN": 6,
+    "REPLAY": 7, "OBS_MISMATCH": 8, "VERSION": 9, "EXPIRED": 10, "NONFINITE": 11,
+    "OBS_STALE": 12, "CMD_TIMEOUT": 13, "LATCHED": 14, "BOUNDS": 15, "TYPE": 16},
+  "flags": {"FALLBACK": 1, "TERMINATED": 2, "EPISODE_BOUNDARY": 4},
+  "ports": {"plant_approved_rx": 31001, "guard_obs_rx": 31002, "guard_proposal_rx": 31003,
+    "host_obs_rx": 31004, "host_guard_ack_rx": 31005, "host_execution_rx": 31006, "host_approved_relay_rx": 31007, "host_timing_rx": 31008},
+  "timing_payload": ["task_execution_seconds_previous_step", "kernel_overload_count", "sample_period_seconds", "reserved", "reserved", "reserved", "reserved", "reserved"],
+  "observation": ["x_ego", "v_ego", "lane_flag", "gap_trail", "v_trail", "gap_lead", "v_lead", "merge_intent"],
+  "control_payload": ["accel_request", "reserved", "reserved", "reserved", "reserved", "reserved", "reserved", "reserved"],
+  "ack_payload": ["requested_accel", "applied_accel", "mode", "reason", "guard_tick", "plant_tick", "obs_age_ticks", "command_age_ticks"],
+  "sequence_semantics": {"OBS":"plant observation sequence", "PROPOSED_CMD":"laptop control sequence", "APPROVED_CMD":"supervisor output sequence", "ACK_BASELINE":"last accepted laptop control sequence; obs_seq anchors accepted command", "ACK_PERFORMANCE":"last executed supervisor output sequence; sender_tick is execution tick"},
+  "no_observation_regime_label": true
+}

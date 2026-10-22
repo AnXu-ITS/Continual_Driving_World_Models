@@ -1,0 +1,38 @@
+{
+  "id": "D30",
+  "company": "Wayve",
+  "title": "GitHub - wayveai/mile: PyTorch code for the paper \"Model-Based Imitation Learning for Urban Driving\". · GitHub",
+  "url": "https://github.com/wayveai/mile",
+  "kind": "repository",
+  "download_url": "https://github.com/wayveai/mile",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D30/source.html",
+      "sha256": "ae9f2fe937e0ae99b5baccadc98828a2d9997298adc5355117a2c0ac9f6670d4",
+      "bytes": 283933,
+      "text_path": "EAAI/industry/materials/D30/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D30/reader.html",
+      "page_title": "GitHub - wayveai/mile: PyTorch code for the paper \"Model-Based Imitation Learning for Urban Driving\". · GitHub",
+      "text_characters": 6316,
+      "final_url": "https://github.com/wayveai/mile",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D30/source_c8b245c7e83a.zip",
+      "sha256": "c18c3fd82460710b64de8fc1f87ca73173d92754b93e8dba9cc58365105629d0",
+      "bytes": 1036542,
+      "source_url": "https://api.github.com/repos/wayveai/mile/zipball/c8b245c7e83ae487d1263758436fd76b80b0cf54",
+      "role": "public_code_and_documentation",
+      "commit": "c8b245c7e83ae487d1263758436fd76b80b0cf54",
+      "members": 191,
+      "crc": "PASS"
+    }
+  ],
+  "si_status": "main_appendix_and_public_code_docs_archived",
+  "pinned_commit": "c8b245c7e83ae487d1263758436fd76b80b0cf54",
+  "code_executed": false
+}

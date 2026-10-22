@@ -1,0 +1,26 @@
+{
+  "id": "D35",
+  "company": "NVIDIA",
+  "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+  "url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+  "kind": "webpage",
+  "download_url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D35/source.html",
+      "sha256": "d7d33002afa9c0de970626922e6494e4ed0607e5598c1f848cf2662da36e9324",
+      "bytes": 108566,
+      "text_path": "EAAI/industry/materials/D35/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D35/reader.html",
+      "page_title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+      "text_characters": 8406,
+      "final_url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

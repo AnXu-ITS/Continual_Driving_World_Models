@@ -1,0 +1,185 @@
+{
+  "artifact": "E3 formal matrix completion manifest",
+  "phase": "formal",
+  "writing_authorized": false,
+  "protocol_scale": true,
+  "protocol_hash": "5df34098cebd2498e72fa82a4a85c1c25d8260b5c41f05c0088335a633497a7a",
+  "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+  ],
+  "orders": [
+    "forward_then_first_city_return",
+    "reverse_then_first_city_return"
+  ],
+  "methods": [
+    "Frozen",
+    "Sequential",
+    "FIFO",
+    "Reservoir"
+  ],
+  "units": [
+    "forward_then_first_city_return_seed71001",
+    "reverse_then_first_city_return_seed71001",
+    "forward_then_first_city_return_seed71002",
+    "reverse_then_first_city_return_seed71002",
+    "forward_then_first_city_return_seed71003",
+    "reverse_then_first_city_return_seed71003",
+    "forward_then_first_city_return_seed71004",
+    "reverse_then_first_city_return_seed71004",
+    "forward_then_first_city_return_seed71005",
+    "reverse_then_first_city_return_seed71005"
+  ],
+  "unit_status": {
+    "forward_then_first_city_return_seed71001": {
+      "train_seconds": 20975.990316152573,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 22388.2
+    },
+    "reverse_then_first_city_return_seed71001": {
+      "train_seconds": 18425.79736828804,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 18981.8
+    },
+    "forward_then_first_city_return_seed71002": {
+      "train_seconds": 11833.95327091217,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12384.0
+    },
+    "reverse_then_first_city_return_seed71002": {
+      "train_seconds": 11771.272356033325,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12328.2
+    },
+    "forward_then_first_city_return_seed71003": {
+      "train_seconds": 11659.071740865707,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12216.9
+    },
+    "reverse_then_first_city_return_seed71003": {
+      "train_seconds": 11901.011833906174,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12489.4
+    },
+    "forward_then_first_city_return_seed71004": {
+      "train_seconds": 12848.469305992126,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 13445.9
+    },
+    "reverse_then_first_city_return_seed71004": {
+      "train_seconds": 11597.705976247787,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12164.3
+    },
+    "forward_then_first_city_return_seed71005": {
+      "train_seconds": 11556.670233249664,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12102.9
+    },
+    "reverse_then_first_city_return_seed71005": {
+      "train_seconds": 11745.610933303833,
+      "panel_scenarios": 4030,
+      "n_metric_rows": 145080,
+      "invalid_counts": {},
+      "elapsed_seconds": 12295.0
+    }
+  },
+  "evaluation_panel_role": "formal_evaluation",
+  "n_checkpoint_payloads": 50,
+  "n_raw_prediction_archives": 70,
+  "n_artifacts": 150,
+  "artifacts": {
+    "delivery_status.json": {
+      "bytes": 6746,
+      "sha256": "91d2fc167828928c3c9e1d9b06ae8dec1dfb5bdcff2537a0223d73021e384f60"
+    },
+    "formal_panel_gate.json": {
+      "bytes": 4192,
+      "sha256": "7bd3a20f07865adf8170949dc950ed55d1873e78c6f5581134304d5019fddf92"
+    },
+    "freeze_verification.json": {
+      "bytes": 5417,
+      "sha256": "7d842d285ee07dc78e5524cd677c1df285db340ccbb96f1e3248ef6ef60c0e9f"
+    },
+    "reports\\formal_report.json": {
+      "bytes": 461464,
+      "sha256": "7c91af58e749c73b8fcc4ab094fa534d77dae612849e05ce6cd7ec8dceed48f5"
+    },
+    "reports\\primary_contrast.json": {
+      "bytes": 1417,
+      "sha256": "4e1fc43b48cf9edde6225d2808242df15e7ab9f23453f6d6d67c34cfb6be55d7"
+    },
+    "reports\\resource_report.json": {
+      "bytes": 1859,
+      "sha256": "949ead5453991d1d0a8516cbf47b9146fff27299f5843da2a5f9a891b6a13ebe"
+    },
+    "source_identity.json": {
+      "bytes": 916,
+      "sha256": "65ee85636659a2676eaa27598eb32b368241903098d4c1ba9784df018b7e07e6"
+    },
+    "units\\forward_then_first_city_return_seed71001.json": {
+      "bytes": 42385,
+      "sha256": "6ea62a2a6a16a709db7e0b36bc19ea0b4a39c97176540a8a7f27482a2cbe6d7a"
+    },
+    "units\\forward_then_first_city_return_seed71002.json": {
+      "bytes": 42384,
+      "sha256": "0579b3dad17f988a6ee35ee409c1ac357c7d989d6898a37042f1e5ebb04cd86b"
+    },
+    "units\\forward_then_first_city_return_seed71003.json": {
+      "bytes": 42380,
+      "sha256": "91eef99742bf55f28e6ac7ae167b665cb8183714544eec1025dbb136d526c0b3"
+    },
+    "units\\forward_then_first_city_return_seed71004.json": {
+      "bytes": 42385,
+      "sha256": "0168b8867d0fd72d1805bf44a59d1b899d2a996aa100cea662ea154e307428b5"
+    },
+    "units\\forward_then_first_city_return_seed71005.json": {
+      "bytes": 42394,
+      "sha256": "c06765bff97ad90dd0370d1d80309849bc304f64343e46239695e6bb7389c4bd"
+    },
+    "units\\reverse_then_first_city_return_seed71001.json": {
+      "bytes": 42384,
+      "sha256": "75513ac3630c4b330216629e55a566f45d7bebc554c533698e2e97395617c50c"
+    },
+    "units\\reverse_then_first_city_return_seed71002.json": {
+      "bytes": 42385,
+      "sha256": "68da1fd9c0aa8ea001668ee976a6e83ea0531c5194648dfc11dabe21a167bcad"
+    },
+    "units\\reverse_then_first_city_return_seed71003.json": {
+      "bytes": 42380,
+      "sha256": "4c0ae9c64e24fcbbcf6c11d675dd73fa5ca19212f5cea14be61b6a1d2c8661bc"
+    },
+    "units\\reverse_then_first_city_return_seed71004.json": {
+      "bytes": 42385,
+      "sha256": "4f2b08aace2f8f02e922f2a9444af7d934f51bf2b29951d0c405bf9c17dda0bb"
+    },
+    "units\\reverse_then_first_city_return_seed71005.json": {
+      "bytes": 42394,
+      "sha256": "cfcea00066766c02ab9c1011252ba30e8b57805fa0c498ba0412ccb99e416d31"
+    }
+  },
+  "checkpoint_note": "each unit writes the complete learner state of every protocol checkpoint under checkpoints/<unit>/<label>.npz; per-file hashes are listed in artifact_hashes.json",
+  "raw_prediction_note": "raw predicted trajectories are saved only for the checkpoints the recomputation needs (M0, M3, RET1000 for the two replay arms), not for every cell; the recompute check reads those",
+  "ade_recompute_verdict": null
+}

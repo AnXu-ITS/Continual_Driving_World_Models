@@ -1,0 +1,116 @@
+[
+  {
+    "id": "literature:A09",
+    "title": "Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation",
+    "url": "https://arxiv.org/abs/2508.16512",
+    "date": "2025-08-22",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/Seeing_Clearly_Forgetting_Deeply_Revisiting_Fine-Tuned_Video_Generators_for_Driving_Simulation.pdf",
+    "sha256": "16169df85b29b52df8f4e3dd4bb68662d42b1b6b4a47cb98da7a08a6f3e2da9d",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.7–9,16–17; Tables 3–4; Appendix C.1",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:A10",
+    "title": "Continual Learning for Motion Prediction Model via Meta-Representation Learning and Optimal Memory Buffer Retention Strategy",
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Kang_Continual_Learning_for_Motion_Prediction_Model_via_Meta-Representation_Learning_and_CVPR_2024_paper.html",
+    "date": "2024-06",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/Kang_Continual_Learning_for_Motion_Prediction_Model_via_Meta-Representation_Learning_and_CVPR_2024_paper.pdf",
+    "sha256": "9a6cfd288cd2313a98329fe45991d530bb9fa654a1cffdfca9915878f7b6ce08",
+    "verification": "archived_pdf_key_passages_checked; official_web_403; CVF_index_metadata_checked",
+    "verification_scope": "PDF pp.3,6–8; Fig.2; Table 1",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:C17",
+    "title": "The Effectiveness of World Models for Continual Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2211.15944",
+    "date": "2023-07-12",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/2022_Kessler_the_effectiveness_of_world_models_for_continual_re_2211.15944.pdf",
+    "sha256": "0d3735683262cdfa6ca0b4febff8fefe8bc9af98e6bf57a8c80bdd0b669c58c1",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.4–6; selective experience replay",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:C83",
+    "title": "The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL",
+    "url": "https://arxiv.org/abs/2607.19749",
+    "date": "2026-07-22",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/The_World_Model_Remembers_the_Actor_Forgets_Dream_Rehearsal_for_Continual_Model-Based_RL.pdf",
+    "sha256": "fc6a62021272cefe36d63602a2b710c5881ba0815112bf80a61d3fcfcea68304",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.3–6; component probes and recovery",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:C85",
+    "title": "Benchmarking World Models for Continual Learning on Compositional Tasks",
+    "url": "https://arxiv.org/abs/2609.22055",
+    "date": "2026-09-18",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/2026_Zhou_benchmarking_world_models_for_continual_learning_on_compositional_2609.22055v1.pdf",
+    "sha256": "4d67f09426351e0a4b7d4c2b6b5f17811b48e317b3a1666ed74c97dce4d99967",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.3–8; III-E; frozen-encoder diagnostic",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:C86",
+    "title": "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts",
+    "url": "https://arxiv.org/abs/2610.00722",
+    "date": "2026-09-30",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/2026_Zhang_jepa_ttt_persistent_test_time_training_of_latent_world_models_for_2610.00722v1.pdf",
+    "sha256": "fb3f211c969252f951a77bca8bb15c9311eff7d404adb5da1471ce5b5642e890",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.4–7,13; Sections 3,6",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:D09",
+    "title": "What Should World Models Forget? Stratified Retention for Continual Adaptation",
+    "url": "https://arxiv.org/abs/2610.03713",
+    "date": "2026-10-02",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/2026_Anand_what_should_world_models_forget_stratified_retention_for_continua_2610.03713v1.pdf",
+    "sha256": "8426b1a2f4504815fac223efc018a810e7fb13cc9346517989a59df6f28ab765",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.3–5; Table 1; differential retention",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "literature:X15",
+    "title": "Loss of plasticity in deep continual learning",
+    "url": "https://www.nature.com/articles/s41586-024-07711-7",
+    "date": "2024",
+    "accessed_date": "2026-10-16",
+    "local_pdf": "library/library/pdf/2024_X15_Loss_of_plasticity_in_deep_continual_learning_Nature.pdf",
+    "sha256": "273b70522c1c428744b1e9abf2f7523c08845a2d5ecb3ee0959c825eefdadccd",
+    "verification": "archived_pdf_key_passages_checked; official_web_checked",
+    "verification_scope": "PDF pp.5–8; continual backpropagation",
+    "publication_note": "Use the explicitly cited version; workshop author reports are not main-conference verification."
+  },
+  {
+    "id": "method:EWC",
+    "title": "Overcoming catastrophic forgetting in neural networks",
+    "url": "https://arxiv.org/abs/1612.00796",
+    "date": "2017",
+    "accessed_date": "2026-10-16",
+    "verification": "official_abstract_and_metadata_checked",
+    "verification_scope": "Abstract; no full-text experiment audit"
+  },
+  {
+    "id": "method:DER",
+    "title": "Dark Experience for General Continual Learning: a Strong, Simple Baseline",
+    "url": "https://arxiv.org/abs/2004.07211",
+    "date": "2020",
+    "accessed_date": "2026-10-16",
+    "verification": "official_abstract_and_metadata_checked",
+    "verification_scope": "Abstract; no full-text experiment audit"
+  }
+]

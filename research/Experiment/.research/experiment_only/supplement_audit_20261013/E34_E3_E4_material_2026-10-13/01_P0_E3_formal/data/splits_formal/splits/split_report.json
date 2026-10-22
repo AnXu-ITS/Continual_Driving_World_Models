@@ -1,0 +1,223 @@
+{
+  "scale": {
+    "dev_train_per_city_target": 1000,
+    "dev_eval_per_city_target": 250,
+    "preformal_per_city_target": 64,
+    "core_per_city_target": 4000,
+    "return_per_city_target": 4000,
+    "eval_per_city_target": 1000,
+    "min_eval_per_city": 300,
+    "min_train_pool_per_city": 1000
+  },
+  "provenance_grouping": {
+    "map_sha": {
+      "rows_with_map_sha": 0,
+      "n_map_sha_groups": 0,
+      "map_sha_rejected_because": "fewer than two distinct map contents"
+    },
+    "provenance_group_source": "hash_bucket",
+    "n_groups": 3071,
+    "n_rows": 224896
+  },
+  "city_selection": {
+    "city_preference": [
+      "PIT",
+      "MIA",
+      "ATX",
+      "DTW",
+      "PAO",
+      "WDC"
+    ],
+    "n_cities_required": 4,
+    "selected": [
+      "PIT",
+      "MIA",
+      "ATX",
+      "DTW"
+    ],
+    "counts": {
+      "PIT": {
+        "train": 35930,
+        "val": 4519,
+        "other": 0
+      },
+      "MIA": {
+        "train": 45761,
+        "val": 5686,
+        "other": 0
+      },
+      "ATX": {
+        "train": 38512,
+        "val": 4825,
+        "other": 0
+      },
+      "WDC": {
+        "train": 22483,
+        "val": 2846,
+        "other": 0
+      },
+      "DTW": {
+        "train": 22837,
+        "val": 2913,
+        "other": 0
+      },
+      "PAO": {
+        "train": 11217,
+        "val": 1345,
+        "other": 0
+      }
+    },
+    "unmapped_city_values": {},
+    "decisions": [
+      {
+        "city": "PIT",
+        "city_preference_entry": "PIT",
+        "parquet_name": "pittsburgh",
+        "train_eligible": 35930,
+        "val_eligible": 4519,
+        "train_need": 9314,
+        "val_need": 1000,
+        "eval_floor_used": 300,
+        "eval_source": "official_val",
+        "selected": true
+      },
+      {
+        "city": "MIA",
+        "city_preference_entry": "MIA",
+        "parquet_name": "miami",
+        "train_eligible": 45761,
+        "val_eligible": 5686,
+        "train_need": 9314,
+        "val_need": 1000,
+        "eval_floor_used": 300,
+        "eval_source": "official_val",
+        "selected": true
+      },
+      {
+        "city": "ATX",
+        "city_preference_entry": "ATX",
+        "parquet_name": "austin",
+        "train_eligible": 38512,
+        "val_eligible": 4825,
+        "train_need": 9314,
+        "val_need": 1000,
+        "eval_floor_used": 300,
+        "eval_source": "official_val",
+        "selected": true
+      },
+      {
+        "city": "DTW",
+        "city_preference_entry": "DTW",
+        "parquet_name": "dearborn",
+        "train_eligible": 22837,
+        "val_eligible": 2913,
+        "train_need": 9314,
+        "val_need": 1000,
+        "eval_floor_used": 300,
+        "eval_source": "official_val",
+        "selected": true
+      }
+    ],
+    "eval_source": "official_val",
+    "eval_source_warning": null,
+    "rule": "metadata/count-only: train_eligible >= dev_train+dev_eval+preformal+core+return and eval_eligible >= max(min_eval_per_city, eval_target)",
+    "sufficient": true
+  },
+  "per_city": {
+    "PIT": {
+      "train_eligible": 35930,
+      "val_eligible": 4519,
+      "eval_pool_source": "official_val",
+      "achieved": {
+        "development_train": 1063,
+        "development_eval": 305,
+        "preformal_dev": 145,
+        "formal_training:core": 4038,
+        "formal_training:return": 4104,
+        "formal_evaluation": 1001
+      },
+      "training_pool_floor": 1000,
+      "training_pool_adequate": true,
+      "eval_panel_adequate": true
+    },
+    "MIA": {
+      "train_eligible": 45761,
+      "val_eligible": 5686,
+      "eval_pool_source": "official_val",
+      "achieved": {
+        "development_train": 1039,
+        "development_eval": 388,
+        "preformal_dev": 168,
+        "formal_training:core": 4043,
+        "formal_training:return": 4152,
+        "formal_evaluation": 1018
+      },
+      "training_pool_floor": 1000,
+      "training_pool_adequate": true,
+      "eval_panel_adequate": true
+    },
+    "ATX": {
+      "train_eligible": 38512,
+      "val_eligible": 4825,
+      "eval_pool_source": "official_val",
+      "achieved": {
+        "development_train": 1048,
+        "development_eval": 303,
+        "preformal_dev": 160,
+        "formal_training:core": 4078,
+        "formal_training:return": 4001,
+        "formal_evaluation": 1005
+      },
+      "training_pool_floor": 1000,
+      "training_pool_adequate": true,
+      "eval_panel_adequate": true
+    },
+    "DTW": {
+      "train_eligible": 22837,
+      "val_eligible": 2913,
+      "eval_pool_source": "official_val",
+      "achieved": {
+        "development_train": 1039,
+        "development_eval": 269,
+        "preformal_dev": 67,
+        "formal_training:core": 4051,
+        "formal_training:return": 4055,
+        "formal_evaluation": 1006
+      },
+      "training_pool_floor": 1000,
+      "training_pool_adequate": true,
+      "eval_panel_adequate": true
+    }
+  },
+  "duplicate_audit": {
+    "mode": "skipped_missing_raw_sha256",
+    "rows_with_content_hash": 0,
+    "rows_without_content_hash": 224896,
+    "duplicate_groups_crossing_roles": 0,
+    "rows_moved_to_unused": 0,
+    "rows_before": 224896,
+    "rows_after": 224896,
+    "metadata_only_collision_groups_report_only": 41114,
+    "rule": "keep the evaluation-side member; never decided by model output",
+    "note": "duplicate removal requires byte-level content identity; a metadata-only collision is reported and never removes a row"
+  },
+  "provenance_group_source": "hash_bucket",
+  "rows_with_group_city_mismatch": 0,
+  "recording_disjointness_verified": false,
+  "disclosure": "provenance groups are derived from hash_bucket; cross-scenario raw-recording independence is NOT claimed unless a usable release identifier exists",
+  "cities": [
+    "PIT",
+    "MIA",
+    "ATX",
+    "DTW"
+  ],
+  "split_hash": "ff6466768bc0d10ae5dc51bf9ac9b609565f51beeb4f67b86f35be7b8c443745",
+  "scale_relaxed": false,
+  "protocol_floors": {
+    "eval_per_city_target": 1000,
+    "min_eval_per_city": 300,
+    "core_per_city_target": 4000,
+    "return_per_city_target": 4000,
+    "note": "a shrunken scale is a development convenience; the formal freeze requires the protocol targets and floors"
+  }
+}

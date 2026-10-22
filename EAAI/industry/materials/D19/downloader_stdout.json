@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 1.2
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D19\\manifest.json",
+  "results": [
+    {
+      "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D19\\PDFs\\World_Engine_Towards_the_Era_of_Post-Training_for_Autonomous_Driving.pdf",
+      "bytes": 8912331,
+      "sha256": "e2cb9ff6dde338355b4563270a6183ee298208d591ed5e61a64861c61a0e5ee1",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://arxiv.org/pdf/2606.19836",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

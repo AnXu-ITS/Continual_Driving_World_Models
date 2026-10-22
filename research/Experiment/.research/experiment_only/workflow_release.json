@@ -1,0 +1,25 @@
+{
+  "version": "experiments_only_v1",
+  "created_utc": "2026-09-18T22:54:42.979414+00:00",
+  "source_hashes": {
+    "acceptance.py": "5ff16327d89c75f29cbfc84aeda2c50cf67eaacf62b7b312c239a3497c9b2320",
+    "check_runtime.py": "18700d4833ae6cfe8e083e8f3f70a1d5f1fe5fb0220c1f85f6e81388e5f0a2b9",
+    "install_control.py": "a351287b6493cdb307d0ae7a5b8325ebfb1a909b4457db80d31f7a753761c6cf",
+    "plot_technical.py": "475d353de63066afd3e5a3e38c9c1ebfff12fcdff6542f57eacdc4fb613c188f",
+    "run_experiments_only.py": "9b2c2d13bc34e9b2cea39b98fb402975ab31b6a56cc8f21125bd5c12c93d7700",
+    "technical_delivery.py": "1dca44887ce5055004ed0e6715e7b6cf9bf7d7434da36d9e3f438fe06cad7031",
+    "workflow.py": "65127c2dda21ba6f82680da092a5d8712d3b3c4721a7993c18a2eba72402e11c"
+  },
+  "archive_sha256": "e3f04c09050111f0bcaee5378efe269e7fb945bf54e3fadca2447fc82baa575d",
+  "numerical_protocol_changed": false,
+  "frozen_collector_original_sha256": "648a8dfc49678e22cf8de399621f9f1111ad2f80ac17440b0a36d97e55639c17",
+  "frozen_batch_original_sha256": "6cb633b1c37f55264dde7a48602dd229e5f6c8a1cffb25e82d6d701a74baf74f",
+  "original_files_after_hashes_equal_before": true,
+  "protection": {
+    "checked_utc": "2026-09-18T22:54:43.000173+00:00",
+    "protected_since_utc": "2026-09-18T22:35:37.411870+00:00",
+    "unchanged": true,
+    "changed_paths": [],
+    "protected_file_count": 11
+  }
+}

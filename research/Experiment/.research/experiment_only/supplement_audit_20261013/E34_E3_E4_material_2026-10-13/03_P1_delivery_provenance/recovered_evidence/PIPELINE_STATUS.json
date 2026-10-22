@@ -1,0 +1,156 @@
+{
+  "artifact": "E3/E4 formal pipeline status",
+  "written_at_local": "2026-09-21T13:00:50+0800",
+  "nature": "Operational status of the running pipeline. Not a result, not a manuscript section. Regenerate or update when the pipeline advances.",
+  "writing_authorized": false,
+  "manuscript_export_enabled": false,
+  "guard_rails": {
+    "mode": "experiments_only",
+    "max_concurrent_training_units": 1,
+    "writing_authorized": false,
+    "manuscript_export_enabled": false,
+    "stop_after_experiments": true,
+    "workflow_control_path": "continual_driving_extensions/.research/WORKFLOW_CONTROL.json (verified: writing off, one unit at a time)"
+  },
+  "phase": "FORMAL_RUNNING",
+  "e3": {
+    "state": "RUNNING unit 2 of 10",
+    "unit": "reverse_then_first_city_return_seed71001 (started 12:40:53)",
+    "started_processes": [
+      {
+        "pid": 11156,
+        "role": "launcher twin, 0 CPU"
+      },
+      {
+        "pid": 57820,
+        "role": "training process"
+      }
+    ],
+    "measured_at_10_39_43": {
+      "read_GiB": 50.35,
+      "cpu_seconds": 6714.7,
+      "rss_GiB": 3.4,
+      "units_written": 0,
+      "checkpoints_written": 0
+    },
+    "steady_state": {
+      "read_MiB_per_second": 8.28,
+      "cpu_fraction_of_one_core": 1.04,
+      "io_seconds_per_update": 1.06,
+      "recorded_in": "extensions/e3_av2_v1/results/formal_matrix/throughput_accounting.json"
+    },
+    "gates_passed": {
+      "protocol_hash_match": true,
+      "split_manifest_hash_match": true,
+      "inventory_hash_match": true,
+      "sealed_formal_panel": "PASS (4,030 scenarios, no model used for validation)",
+      "source_tree_hash_match": false,
+      "source_tree_note": "recorded with per-file digests in freeze_verification.json; the freeze record was not rewritten"
+    },
+    "delivery_readiness": {
+      "expected": 24,
+      "present": 10,
+      "owed": 14,
+      "units": "1/10",
+      "unexpected_artifacts": []
+    },
+    "projection_hours_remaining": "roughly 40-70",
+    "units_completed": 1,
+    "unit_1_measured": {
+      "unit": "forward_then_first_city_return_seed71001",
+      "train_hours": 3.58,
+      "evaluation_hours": 0.15,
+      "elapsed_hours": 3.74,
+      "metric_rows": 145080,
+      "checks": {
+        "frozen_unchanged": "PASS",
+        "shared_m0": "PASS",
+        "role_disjointness": "PASS",
+        "checkpoint_restore": "PASS"
+      },
+      "note": "first real measurement of the formal matrix; replaces every earlier projection"
+    },
+    "projection_hours_total": 37.4,
+    "projection_finish_local": "2026-09-21 ~22:15"
+  },
+  "e4": {
+    "state": "QUEUED behind E3",
+    "freeze_revision": 4,
+    "supervisor": {
+      "script": ".probe/_e34_series_supervisor.py",
+      "log": ".research/series_supervisor.log",
+      "poll_seconds": 300,
+      "last_poll": "2026-09-21T10:49:26+0800",
+      "behaviour": "waits until no E3 formal process is alive AND the E3 formal report exists, then launches E4 with the same interpreter and output directory"
+    },
+    "measured_cost": {
+      "training_hours": 43.9,
+      "collection_hours": 2.07,
+      "probe_hours": 13.4,
+      "closed_loop_hours": 46.4,
+      "total_hours": 105.8,
+      "recorded_in": "extensions/e4_long_wm_v1/runs/formal_cost_projection.json"
+    },
+    "revisions_before_start": [
+      {
+        "revision": 3,
+        "change": "mechanism B reported separately, primary pooled behavioural metric over A/C/D"
+      },
+      {
+        "revision": 3,
+        "change": "probe reparameterisation generator moved to the model's device (blocked the frozen probe matrix on CUDA)"
+      },
+      {
+        "revision": 4,
+        "change": "measured closed-loop panel reduced to a fixed prefix; identical model states reuse one measurement"
+      }
+    ]
+  },
+  "monitoring": {
+    "e3_monitor": {
+      "script": ".probe/_run_progress_monitor.py",
+      "samples": ".research/e3_progress.jsonl",
+      "interval_seconds": 900,
+      "carries": "process I/O and CPU counters plus work counters (units, checkpoints, log bytes)",
+      "exits_when": "no live E3 formal process remains"
+    },
+    "e3_audit": {
+      "script": "extensions/e3_av2_v1/scripts/audit_run_in_flight.py",
+      "last_verdict": "PASS",
+      "checks": [
+        "sealed panel loaded once per run",
+        "panel size is the frozen 4,030",
+        "all four frozen cities prewarmed",
+        "progress is real (I/O and CPU move)"
+      ],
+      "note": "its log reader had to become BOM-aware: the run log is UTF-16LE, and a UTF-8 reader made a healthy run look like REVIEW"
+    }
+  },
+  "completion_sequence": {
+    "driver": ".probe/_run_post_experiment.py",
+    "order": [
+      "recompute_formal.py",
+      "make_figures.py",
+      "validate_package.py"
+    ],
+    "per_experiment": [
+      "e3",
+      "e4"
+    ],
+    "state_file": ".research/post_experiment_state.json",
+    "behaviour": "each step's exit code is recorded and a failure never aborts the remaining steps",
+    "rehearsed": "against a complete formal-scale fixture: recompute rc=0, figures rc=0, validate rc=0"
+  },
+  "known_open_items": [
+    "the E3 source-tree hash differs from its freeze record; the scientific quantities are verified identical and the discrepancy is recorded for review",
+    "the running E3 process loaded the pre-round-9 revision, so it will not write completion_manifest/artifact_hashes/run_attempt_index; those are derived bookkeeping and can be produced afterwards without touching scientific artifacts",
+    "closed-loop behaviour is a small-sample read (10 initial states per mechanism against the protocol's 60); stated in RESULTS_FORMAL and EXPERIMENT_HANDOFF_FORMAL"
+  ],
+  "next_expected_events": [
+    "E3 units 2..10 (~33 h at the measured 3.74 h/unit)",
+    "E3 report -> scripts/recompute_formal.py, make_figures.py, validate_package.py",
+    "supervisor launches E4 (~106 h measured component-wise)",
+    "E4 completion sequence, then WAITING_FOR_USER_OPTIMIZATION with writing_authorized=false"
+  ],
+  "session_note": "This session ran out of continuation rounds with the matrix mid-flight. The three long-lived processes descend from the session process tree, so they stop when the session ends; RESUME_HERE.md section 3 carries the tested restart recipe."
+}

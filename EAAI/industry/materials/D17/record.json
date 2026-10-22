@@ -1,0 +1,26 @@
+{
+  "id": "D17",
+  "company": "Huawei",
+  "title": "华为发布乾崑智驾ADS 4等解决方案 携手伙伴共向未来",
+  "url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+  "kind": "webpage",
+  "download_url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D17/source.html",
+      "sha256": "cc1050da9ba8f881622c8bcd6fab1a9b40b7fcaa0d3778ec76260154e3f14f2d",
+      "bytes": 107928,
+      "text_path": "EAAI/industry/materials/D17/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D17/reader.html",
+      "page_title": "华为发布乾崑智驾ADS 4等解决方案 携手伙伴共向未来",
+      "text_characters": 2789,
+      "final_url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

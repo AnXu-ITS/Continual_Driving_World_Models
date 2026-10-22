@@ -1,0 +1,178 @@
+[
+  {
+    "id": "S01",
+    "author": "XPENG",
+    "title": "XPENG CVPR 2026 world-model technical roadmap",
+    "year": "2026",
+    "url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112",
+    "source_type": "official_company_release",
+    "locator": "Full technical roadmap; X-World and X-Foresight paragraphs",
+    "checked_scope": "正文读取；量产、集成及研发工作流均为企业披露",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S02",
+    "author": "Baolu Li and others",
+    "title": "X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2605.24892",
+    "source_type": "technical_report_abstract",
+    "locator": "Abstract; v4 dated 2026-07-07",
+    "checked_scope": "书目与摘要核查；未做全文实验审计",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S03",
+    "author": "NIO",
+    "title": "NIO Inc. Reports Unaudited First Quarter 2025 Financial Results",
+    "year": "2025",
+    "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+    "source_type": "issuer_release",
+    "locator": "CEO and CFO Comments; late-May rollout paragraph",
+    "checked_scope": "正文读取；确认 Banyan 平台开始推送的发行人披露",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S04",
+    "author": "NIO",
+    "title": "NIO Inc. Provides June and Second Quarter 2026 Delivery Update",
+    "year": "2026",
+    "url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/",
+    "source_type": "issuer_release",
+    "locator": "2026-07-01 release; June 18 WorldModel update",
+    "checked_scope": "正文读取；版本发布和三层训练框架的企业披露",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S05",
+    "author": "Momenta",
+    "title": "Momenta R7世界模型，上车凯迪拉克",
+    "year": "2026",
+    "url": "https://www.momenta.cn/article/609.html",
+    "source_type": "official_company_release",
+    "locator": "2026-09-08; opening paragraphs and 深度共创",
+    "checked_scope": "正文读取；具体搭载车型的供应商披露",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S06",
+    "author": "Huawei",
+    "title": "2025 Annual Report",
+    "year": "2026",
+    "url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+    "source_type": "official_annual_report",
+    "locator": "Huawei Intelligent Automotive Solution / HUAWEI ADS",
+    "checked_scope": "年报完整 PDF 已下载为 D37；另已读取 D17 官方发布正文；未做性能数字独立复核",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S07",
+    "author": "Waymo",
+    "title": "The Waymo World Model: A New Frontier For Autonomous Driving Simulation",
+    "year": "2026",
+    "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+    "source_type": "official_technical_blog",
+    "locator": "2026-02-06; introduction and Scalable Inference",
+    "checked_scope": "正文读取；生成式仿真用途的企业披露",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S08",
+    "author": "Wayve",
+    "title": "Dreaming about driving",
+    "year": "2018",
+    "url": "https://wayve.ai/thinking/dreaming-about-driving/",
+    "source_type": "official_technical_blog",
+    "locator": "2018-09-05; What about driving a car; training overview",
+    "checked_scope": "正文读取；原型道路演示和转向限值干预均须保留",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S09",
+    "author": "Wayve",
+    "title": "MILE: Model-Based Imitation Learning for Urban Driving code repository",
+    "year": "2022",
+    "url": "https://github.com/wayveai/mile",
+    "source_type": "official_code_repository",
+    "locator": "README Setup and Evaluation; license label",
+    "checked_scope": "读取 README、MIT 标记和权重链接；未下载权重、未运行复现；代码当前页面核查日期见 checked_date",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S10",
+    "author": "Lloyd Russell and others",
+    "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+    "year": "2025",
+    "url": "https://arxiv.org/abs/2503.20523",
+    "source_type": "technical_report_abstract",
+    "locator": "Abstract; submitted 2025-03-26",
+    "checked_scope": "书目与摘要核查；不等于量产模型对应核验",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S11",
+    "author": "Lijun Zhou and others",
+    "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2605.18137",
+    "source_type": "technical_report_abstract",
+    "locator": "Abstract; v5 dated 2026-05-27",
+    "checked_scope": "书目与摘要核查；原清单标题 Xiaomi EV 更正为原文 Xiaomi Auto",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S12",
+    "author": "Li Auto",
+    "title": "2025 Form 20-F",
+    "year": "2026",
+    "url": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+    "source_type": "issuer_annual_report",
+    "locator": "PDF page 81 (zero-based 80), printed p.78; proprietary world model",
+    "checked_scope": "目标段落读取；用于仿真评价和强化学习的发行人披露，未阅读全文",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S13",
+    "author": "Tesla",
+    "title": "Tesla x CVPR 2026",
+    "year": "2026",
+    "url": "https://www.tesla.com/event/tesla-x-cvpr-2026",
+    "source_type": "official_event_page",
+    "locator": "Booth Highlights; Video Generation and FSD Demo Rides",
+    "checked_scope": "早期网页核查记录保留；本轮浏览器当前仅活动结束通知，历史技术正文未取得，见 D34",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S14",
+    "author": "Tianyu Li and others",
+    "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2606.19836",
+    "source_type": "technical_report_abstract",
+    "locator": "Abstract; submitted 2026-06-18",
+    "checked_scope": "摘要读取；量产规模系统及道路提升为作者报告，未独立道路验证",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S15",
+    "author": "OpenDriveLab",
+    "title": "WorldEngine code repository",
+    "year": "2026",
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "source_type": "official_code_repository",
+    "locator": "README Highlights and License",
+    "checked_scope": "README 读取；代码 Apache-2.0，nuPlan 衍生数据 CC-BY-NC-SA 4.0；未执行",
+    "checked_date": "2026-10-14"
+  },
+  {
+    "id": "S16",
+    "author": "Waymo Research",
+    "title": "Waymax: An accelerated simulator for autonomous driving research",
+    "year": "2026",
+    "url": "https://github.com/waymo-research/waymax",
+    "source_type": "official_code_repository",
+    "locator": "README Overview",
+    "checked_scope": "官方代码页读取；研究仿真框架，不是生成式 Waymo World Model；2026 为访问年，非论文出版年",
+    "checked_date": "2026-10-14"
+  }
+]

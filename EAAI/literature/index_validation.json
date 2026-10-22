@@ -1,0 +1,14 @@
+{
+  "registered_records": 171,
+  "local_pdf_rows": 170,
+  "unique_pdf_paths": 170,
+  "local_evidence_rows": 152,
+  "missing_pdf": [
+    {
+      "id": "C90",
+      "title": "Dream to Explore: Discovering Latent Dynamical Regimes with Sticky Nonparametric World Models",
+      "pdf": ""
+    }
+  ],
+  "database_in_package": false
+}

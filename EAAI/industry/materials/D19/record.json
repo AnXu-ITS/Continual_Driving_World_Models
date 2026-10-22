@@ -1,0 +1,48 @@
+{
+  "id": "D19",
+  "company": "OpenDriveLab",
+  "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+  "url": "https://arxiv.org/abs/2606.19836",
+  "kind": "paper",
+  "download_url": "https://arxiv.org/pdf/2606.19836",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "open_access_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D19/source.html",
+      "sha256": "cc5410a7b342ecc56e931f67891d83004fe5998908d9720a65b9edaaf4019c62",
+      "bytes": 45065,
+      "text_path": "EAAI/industry/materials/D19/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D19/reader.html",
+      "page_title": "[2606.19836] World Engine: Towards the Era of Post-Training for Autonomous Driving",
+      "text_characters": 5299,
+      "final_url": "https://arxiv.org/abs/2606.19836",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D19/PDFs/World_Engine_Towards_the_Era_of_Post-Training_for_Autonomous_Driving.pdf",
+      "sha256": "e2cb9ff6dde338355b4563270a6183ee298208d591ed5e61a64861c61a0e5ee1",
+      "bytes": 8912331,
+      "pages": 35,
+      "text_path": "EAAI/industry/materials/D19/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": true,
+      "appendix_keyword_pdf_pages": [
+        25
+      ]
+    }
+  ],
+  "publisher_title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+  "si_status": "appendix_or_supplement_in_full_pdf",
+  "si_inspected_project_records": [
+    "D20"
+  ],
+  "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+  "observed_arxiv_versions": [
+    "2606.19836v1"
+  ],
+  "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+}

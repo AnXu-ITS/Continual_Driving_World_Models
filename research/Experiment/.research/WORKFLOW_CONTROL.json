@@ -1,0 +1,21 @@
+{
+  "mode": "experiments_only",
+  "writing_authorized": false,
+  "manuscript_export_enabled": false,
+  "stop_after_experiments": true,
+  "resume_requires_explicit_user_authorization": true,
+  "effective_utc": "2026-09-18T22:35:37.411870+00:00",
+  "old_coordinator": {
+    "ProcessId": 3956,
+    "ParentProcessId": 25488,
+    "created": "2026-09-18T22:11:38.2116190Z",
+    "CommandLine": "\"C:\\Users\\xuan1\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\python.exe\"  -u scripts/run_charter_batch.py"
+  },
+  "old_coordinator_action": "suspend now; terminate only after active unit completion/check",
+  "active_original_run_id": "formal_charter_v1_E1_61001",
+  "active_original_launcher_pid": 28348,
+  "active_original_worker_pid": 26056,
+  "active_original_created_utc": "2026-09-18T22:11:41",
+  "scientific_protocol_changed": false,
+  "source_hash": "997fe9ba60200c66ffb3d3af1d447d4ff31cec4c40c2d8094c4f5bd4f85c540f"
+}

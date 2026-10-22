@@ -1,0 +1,940 @@
+[
+ {
+  "file": "A01.md",
+  "chars": 32168,
+  "ctrl": 0,
+  "unresolved_refs": 23,
+  "ligatures": 0
+ },
+ {
+  "file": "A02.md",
+  "chars": 39014,
+  "ctrl": 0,
+  "unresolved_refs": 38,
+  "ligatures": 0
+ },
+ {
+  "file": "A03.md",
+  "chars": 36047,
+  "ctrl": 0,
+  "unresolved_refs": 24,
+  "ligatures": 0
+ },
+ {
+  "file": "A04.md",
+  "chars": 77748,
+  "ctrl": 36,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "A05.md",
+  "chars": 67056,
+  "ctrl": 0,
+  "unresolved_refs": 32,
+  "ligatures": 0
+ },
+ {
+  "file": "A06.md",
+  "chars": 35055,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "A07.md",
+  "chars": 44042,
+  "ctrl": 0,
+  "unresolved_refs": 12,
+  "ligatures": 0
+ },
+ {
+  "file": "A08.md",
+  "chars": 43897,
+  "ctrl": 4,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "A09.md",
+  "chars": 47618,
+  "ctrl": 0,
+  "unresolved_refs": 23,
+  "ligatures": 0
+ },
+ {
+  "file": "A10.md",
+  "chars": 48569,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "A11.md",
+  "chars": 79390,
+  "ctrl": 12,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "A12.md",
+  "chars": 4838,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B01.md",
+  "chars": 33560,
+  "ctrl": 0,
+  "unresolved_refs": 14,
+  "ligatures": 0
+ },
+ {
+  "file": "B02.md",
+  "chars": 73358,
+  "ctrl": 0,
+  "unresolved_refs": 85,
+  "ligatures": 0
+ },
+ {
+  "file": "B03.md",
+  "chars": 54232,
+  "ctrl": 0,
+  "unresolved_refs": 27,
+  "ligatures": 0
+ },
+ {
+  "file": "B04.md",
+  "chars": 39392,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B05.md",
+  "chars": 69294,
+  "ctrl": 6,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B06.md",
+  "chars": 60043,
+  "ctrl": 0,
+  "unresolved_refs": 41,
+  "ligatures": 0
+ },
+ {
+  "file": "B07.md",
+  "chars": 60146,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B08.md",
+  "chars": 59476,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B09.md",
+  "chars": 65975,
+  "ctrl": 12,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B10.md",
+  "chars": 57136,
+  "ctrl": 0,
+  "unresolved_refs": 49,
+  "ligatures": 0
+ },
+ {
+  "file": "B11.md",
+  "chars": 66607,
+  "ctrl": 0,
+  "unresolved_refs": 60,
+  "ligatures": 0
+ },
+ {
+  "file": "B12.md",
+  "chars": 24431,
+  "ctrl": 0,
+  "unresolved_refs": 14,
+  "ligatures": 0
+ },
+ {
+  "file": "B13.md",
+  "chars": 76754,
+  "ctrl": 30,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B14.md",
+  "chars": 73476,
+  "ctrl": 8,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B15.md",
+  "chars": 60332,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B16.md",
+  "chars": 54434,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B17.md",
+  "chars": 49798,
+  "ctrl": 4,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B18.md",
+  "chars": 197271,
+  "ctrl": 35,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B19.md",
+  "chars": 39230,
+  "ctrl": 47,
+  "unresolved_refs": 0,
+  "ligatures": 69
+ },
+ {
+  "file": "B20.md",
+  "chars": 34092,
+  "ctrl": 0,
+  "unresolved_refs": 23,
+  "ligatures": 0
+ },
+ {
+  "file": "B21.md",
+  "chars": 67616,
+  "ctrl": 14,
+  "unresolved_refs": 0,
+  "ligatures": 69
+ },
+ {
+  "file": "B22.md",
+  "chars": 51004,
+  "ctrl": 0,
+  "unresolved_refs": 59,
+  "ligatures": 0
+ },
+ {
+  "file": "B23.md",
+  "chars": 43832,
+  "ctrl": 1,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B24.md",
+  "chars": 55248,
+  "ctrl": 0,
+  "unresolved_refs": 27,
+  "ligatures": 0
+ },
+ {
+  "file": "B25.md",
+  "chars": 67121,
+  "ctrl": 292,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B26.md",
+  "chars": 60741,
+  "ctrl": 16,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B27.md",
+  "chars": 77744,
+  "ctrl": 28,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B28.md",
+  "chars": 83694,
+  "ctrl": 8,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "B29.md",
+  "chars": 55822,
+  "ctrl": 0,
+  "unresolved_refs": 40,
+  "ligatures": 0
+ },
+ {
+  "file": "B30.md",
+  "chars": 72729,
+  "ctrl": 0,
+  "unresolved_refs": 41,
+  "ligatures": 0
+ },
+ {
+  "file": "C01.md",
+  "chars": 28902,
+  "ctrl": 0,
+  "unresolved_refs": 14,
+  "ligatures": 0
+ },
+ {
+  "file": "C02.md",
+  "chars": 62565,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C03.md",
+  "chars": 46336,
+  "ctrl": 0,
+  "unresolved_refs": 21,
+  "ligatures": 0
+ },
+ {
+  "file": "C04.md",
+  "chars": 25508,
+  "ctrl": 10,
+  "unresolved_refs": 0,
+  "ligatures": 46
+ },
+ {
+  "file": "C05.md",
+  "chars": 54104,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 80
+ },
+ {
+  "file": "C06.md",
+  "chars": 38630,
+  "ctrl": 0,
+  "unresolved_refs": 37,
+  "ligatures": 0
+ },
+ {
+  "file": "C07.md",
+  "chars": 56832,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 87
+ },
+ {
+  "file": "C08.md",
+  "chars": 35761,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 25
+ },
+ {
+  "file": "C09.md",
+  "chars": 30045,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 44
+ },
+ {
+  "file": "C10.md",
+  "chars": 71362,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 175
+ },
+ {
+  "file": "C11.md",
+  "chars": 93692,
+  "ctrl": 187,
+  "unresolved_refs": 0,
+  "ligatures": 123
+ },
+ {
+  "file": "C12.md",
+  "chars": 58824,
+  "ctrl": 16,
+  "unresolved_refs": 0,
+  "ligatures": 82
+ },
+ {
+  "file": "C13.md",
+  "chars": 46277,
+  "ctrl": 0,
+  "unresolved_refs": 21,
+  "ligatures": 0
+ },
+ {
+  "file": "C14.md",
+  "chars": 58895,
+  "ctrl": 14,
+  "unresolved_refs": 0,
+  "ligatures": 63
+ },
+ {
+  "file": "C15.md",
+  "chars": 42912,
+  "ctrl": 4,
+  "unresolved_refs": 0,
+  "ligatures": 66
+ },
+ {
+  "file": "C16.md",
+  "chars": 77605,
+  "ctrl": 1,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C17.md",
+  "chars": 76573,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C18.md",
+  "chars": 50844,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C19.md",
+  "chars": 145579,
+  "ctrl": 83,
+  "unresolved_refs": 0,
+  "ligatures": 211
+ },
+ {
+  "file": "C20.md",
+  "chars": 62774,
+  "ctrl": 1,
+  "unresolved_refs": 0,
+  "ligatures": 126
+ },
+ {
+  "file": "C21.md",
+  "chars": 27050,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C22.md",
+  "chars": 50482,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C23.md",
+  "chars": 69938,
+  "ctrl": 19,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C24.md",
+  "chars": 78416,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C25.md",
+  "chars": 50849,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C26.md",
+  "chars": 66646,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C27.md",
+  "chars": 44997,
+  "ctrl": 7,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C28.md",
+  "chars": 77391,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C29.md",
+  "chars": 114544,
+  "ctrl": 28,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C30.md",
+  "chars": 83790,
+  "ctrl": 22,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C31.md",
+  "chars": 44667,
+  "ctrl": 10,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C32.md",
+  "chars": 98115,
+  "ctrl": 74,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C33.md",
+  "chars": 75096,
+  "ctrl": 40,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C34.md",
+  "chars": 99968,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C35.md",
+  "chars": 50946,
+  "ctrl": 16,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C36.md",
+  "chars": 61021,
+  "ctrl": 0,
+  "unresolved_refs": 35,
+  "ligatures": 0
+ },
+ {
+  "file": "C37.md",
+  "chars": 87080,
+  "ctrl": 0,
+  "unresolved_refs": 63,
+  "ligatures": 0
+ },
+ {
+  "file": "C38.md",
+  "chars": 50844,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C39.md",
+  "chars": 55342,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C40.md",
+  "chars": 53236,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C41.md",
+  "chars": 112631,
+  "ctrl": 4,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C42.md",
+  "chars": 10815,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 3
+ },
+ {
+  "file": "C43.md",
+  "chars": 61673,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C44.md",
+  "chars": 80814,
+  "ctrl": 24,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C45.md",
+  "chars": 48103,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C46.md",
+  "chars": 58379,
+  "ctrl": 8,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C47.md",
+  "chars": 68702,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 133
+ },
+ {
+  "file": "C48.md",
+  "chars": 65678,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C49.md",
+  "chars": 60306,
+  "ctrl": 0,
+  "unresolved_refs": 55,
+  "ligatures": 0
+ },
+ {
+  "file": "C50.md",
+  "chars": 88863,
+  "ctrl": 0,
+  "unresolved_refs": 62,
+  "ligatures": 0
+ },
+ {
+  "file": "C51.md",
+  "chars": 82428,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C52.md",
+  "chars": 42614,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C53.md",
+  "chars": 79875,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C54.md",
+  "chars": 108837,
+  "ctrl": 69,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C55.md",
+  "chars": 62136,
+  "ctrl": 10,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C56.md",
+  "chars": 60932,
+  "ctrl": 8,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C57.md",
+  "chars": 72005,
+  "ctrl": 8,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C58.md",
+  "chars": 51663,
+  "ctrl": 0,
+  "unresolved_refs": 58,
+  "ligatures": 0
+ },
+ {
+  "file": "C59.md",
+  "chars": 92334,
+  "ctrl": 0,
+  "unresolved_refs": 137,
+  "ligatures": 0
+ },
+ {
+  "file": "C60.md",
+  "chars": 76917,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C61.md",
+  "chars": 13513,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C62.md",
+  "chars": 51407,
+  "ctrl": 0,
+  "unresolved_refs": 8,
+  "ligatures": 0
+ },
+ {
+  "file": "C63.md",
+  "chars": 52697,
+  "ctrl": 8,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C64.md",
+  "chars": 101238,
+  "ctrl": 10,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C65.md",
+  "chars": 60328,
+  "ctrl": 52,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C66.md",
+  "chars": 34818,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C67.md",
+  "chars": 79797,
+  "ctrl": 0,
+  "unresolved_refs": 30,
+  "ligatures": 0
+ },
+ {
+  "file": "C68.md",
+  "chars": 60263,
+  "ctrl": 47,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C69.md",
+  "chars": 74439,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C70.md",
+  "chars": 52886,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C71.md",
+  "chars": 48958,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C72.md",
+  "chars": 16444,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C73.md",
+  "chars": 61984,
+  "ctrl": 72,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C74.md",
+  "chars": 19746,
+  "ctrl": 0,
+  "unresolved_refs": 11,
+  "ligatures": 0
+ },
+ {
+  "file": "C75.md",
+  "chars": 94434,
+  "ctrl": 0,
+  "unresolved_refs": 50,
+  "ligatures": 0
+ },
+ {
+  "file": "C76.md",
+  "chars": 87158,
+  "ctrl": 4,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C77.md",
+  "chars": 78263,
+  "ctrl": 0,
+  "unresolved_refs": 69,
+  "ligatures": 0
+ },
+ {
+  "file": "C78.md",
+  "chars": 2263,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C79.md",
+  "chars": 77951,
+  "ctrl": 418,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C80.md",
+  "chars": 54526,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C81.md",
+  "chars": 77434,
+  "ctrl": 20,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C82.md",
+  "chars": 72801,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C83.md",
+  "chars": 38134,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "C84.md",
+  "chars": 619,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "D01.md",
+  "chars": 104860,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "D02.md",
+  "chars": 62719,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 131
+ },
+ {
+  "file": "D03.md",
+  "chars": 87470,
+  "ctrl": 2,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "D04.md",
+  "chars": 118537,
+  "ctrl": 0,
+  "unresolved_refs": 57,
+  "ligatures": 0
+ },
+ {
+  "file": "D05.md",
+  "chars": 97051,
+  "ctrl": 0,
+  "unresolved_refs": 34,
+  "ligatures": 0
+ },
+ {
+  "file": "D06.md",
+  "chars": 53645,
+  "ctrl": 0,
+  "unresolved_refs": 24,
+  "ligatures": 0
+ },
+ {
+  "file": "D07.md",
+  "chars": 17683,
+  "ctrl": 0,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ },
+ {
+  "file": "D08.md",
+  "chars": 41759,
+  "ctrl": 6,
+  "unresolved_refs": 0,
+  "ligatures": 0
+ }
+]

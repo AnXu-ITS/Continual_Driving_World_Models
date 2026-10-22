@@ -1,0 +1,17 @@
+# Analysis-level dependencies for the offline recomputation.
+#
+# Deliberately minimal. The recomputation and figure scripts need only these.
+# NO GPU, NO torch, NO SUMO, NO CUDA are required to reproduce the reported statistics,
+# regenerate the figures, or verify the artefact hashes.
+#
+# Verified during packaging with the versions noted in comments.
+
+numpy>=1.21          # verified 1.24.3
+matplotlib>=3.5      # verified 3.9.2
+pandas>=1.3          # optional; used only for convenience, not by any included script
+
+# NOT required, and deliberately not listed:
+#   torch, torchvision   - only needed to run or retrain the world model
+#   sumo, traci, libsumo - only needed to re-run the simulations
+#   mujoco, mujoco_py    - only needed for the robot-domain (Track A) work
+#   scipy                - no included script imports it

@@ -1,0 +1,1350 @@
+[
+  {
+    "id": "D01",
+    "company": "XPENG",
+    "title": "XPENG Showcases Physical AI & World Model at CVPR 2026",
+    "url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112",
+    "kind": "webpage",
+    "download_url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D01/source.html",
+        "sha256": "e9508c86e82fd7c52868932b81ff675e86c921c3a5e5d6bb53c4ee79ec2c33f7",
+        "bytes": 319344,
+        "text_path": "EAAI/industry/materials/D01/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D01/reader.html",
+        "page_title": "XPENG Showcases Physical AI & World Model at CVPR 2026",
+        "text_characters": 11916,
+        "final_url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D02",
+    "company": "XPENG",
+    "title": "X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+    "url": "https://arxiv.org/abs/2605.24892",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2605.24892",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D02/source.html",
+        "sha256": "fbbbf44c44a1818332d6c3c18e9a8b1c9925c3b299bab0c15f105b18443be772",
+        "bytes": 46374,
+        "text_path": "EAAI/industry/materials/D02/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D02/reader.html",
+        "page_title": "[2605.24892] X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+        "text_characters": 5853,
+        "final_url": "https://arxiv.org/abs/2605.24892",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D02/PDFs/X-Foresight_A_Joint_Vision-Action_Causal_Forecasting_Network_via_Predictive_World_Modeling.pdf",
+        "sha256": "58111f3080dd5805abe7f8ea2190312732aa628ee9a083020e2faf63ba946c05",
+        "bytes": 10605109,
+        "pages": 19,
+        "text_path": "EAAI/industry/materials/D02/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "appendix_keyword_pdf_pages": []
+      }
+    ],
+    "publisher_title": "X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+    "si_status": "separate_si_not_found_on_inspected_page",
+    "si_inspected_project_records": [
+      "D05"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2605.24892v1",
+      "2605.24892v2",
+      "2605.24892v3",
+      "2605.24892v4"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D03",
+    "company": "XPENG",
+    "title": "X-World: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving",
+    "url": "https://arxiv.org/abs/2603.19979",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2603.19979",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D03/source.html",
+        "sha256": "e02cd799c41a6b7d28249835ab0ddf3604714cd7d38c2344ac707795912c3eba",
+        "bytes": 44968,
+        "text_path": "EAAI/industry/materials/D03/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D03/reader.html",
+        "page_title": "[2603.19979] X-World: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving",
+        "text_characters": 5703,
+        "final_url": "https://arxiv.org/abs/2603.19979",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D03/PDFs/X-World_Controllable_Ego-Centric_Multi-Camera_World_Models_for_Scalable_End-to-End_Driving.pdf",
+        "sha256": "eb1fb329e7d0493ab4172fa73cc24aa677b5389b0eed04eb949dc31c86325e94",
+        "bytes": 14990962,
+        "pages": 15,
+        "text_path": "EAAI/industry/materials/D03/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "appendix_keyword_pdf_pages": []
+      }
+    ],
+    "publisher_title": "X-World: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving",
+    "si_status": "separate_si_not_found_on_inspected_page",
+    "si_inspected_project_records": [
+      "D06"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2603.19979v1",
+      "2603.19979v2"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D04",
+    "company": "XPENG",
+    "title": "X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+    "url": "https://arxiv.org/abs/2604.20289",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2604.20289",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D04/source.html",
+        "sha256": "b0821caf3fc21f4fad7e82691e5d6d266d9408232c59daa22894b237f15eb3e0",
+        "bytes": 44824,
+        "text_path": "EAAI/industry/materials/D04/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D04/reader.html",
+        "page_title": "[2604.20289] X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+        "text_characters": 5586,
+        "final_url": "https://arxiv.org/abs/2604.20289",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D04/PDFs/X-Cache_Cross-Chunk_Block_Caching_for_Few-Step_Autoregressive_World_Models_Inference.pdf",
+        "sha256": "2ada551cd2fa9333fe9eb34f2c804ceb268622e61543fb40110002cb90b102a6",
+        "bytes": 12339283,
+        "pages": 15,
+        "text_path": "EAAI/industry/materials/D04/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "appendix_keyword_pdf_pages": []
+      }
+    ],
+    "publisher_title": "X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+    "si_status": "separate_si_not_found_on_inspected_page",
+    "si_inspected_project_records": [
+      "D07"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2604.20289v1",
+      "2604.20289v2"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D05",
+    "company": "XPENG",
+    "title": "X-Foresight — A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+    "url": "https://x-foresight-1.github.io/en/",
+    "kind": "webpage",
+    "download_url": "https://x-foresight-1.github.io/en/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D05/source.html",
+        "sha256": "c2b9ad701f31f1a6bec72e713ab8c1ce2d425f846c1a8121a676e9f0b1832cf3",
+        "bytes": 29138,
+        "text_path": "EAAI/industry/materials/D05/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D05/reader.html",
+        "page_title": "X-Foresight — A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+        "text_characters": 13459,
+        "final_url": "https://x-foresight-1.github.io/en/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D06",
+    "company": "XPENG",
+    "title": "X-World - 可控制的以自我为中心的多摄世界模型",
+    "url": "https://x-world-1.github.io/",
+    "kind": "webpage",
+    "download_url": "https://x-world-1.github.io/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D06/source.html",
+        "sha256": "7b96bbd3367d63d890561243596e5c2764de606fd3444284f360a656c81ec3a3",
+        "bytes": 46444,
+        "text_path": "EAAI/industry/materials/D06/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D06/reader.html",
+        "page_title": "X-World - 可控制的以自我为中心的多摄世界模型",
+        "text_characters": 1300,
+        "final_url": "https://x-world-1.github.io/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D07",
+    "company": "XPENG",
+    "title": "X-Cache · Cross-Chunk Block Caching",
+    "url": "https://x-cache-1.github.io/en/",
+    "kind": "webpage",
+    "download_url": "https://x-cache-1.github.io/en/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D07/source.html",
+        "sha256": "bc426894ca09a60e44a0096588af14b08378b64153d9320d9a611fc1a04d3888",
+        "bytes": 63997,
+        "text_path": "EAAI/industry/materials/D07/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D07/reader.html",
+        "page_title": "X-Cache · Cross-Chunk Block Caching",
+        "text_characters": 9283,
+        "final_url": "https://x-cache-1.github.io/en/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D08",
+    "company": "NIO",
+    "title": "NIO Inc. Reports Unaudited First Quarter 2025 Financial Results",
+    "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+    "kind": "webpage",
+    "download_url": "https://ir.nio.com/node/11191/pdf",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "official_alternative_pdf_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D08/PDFs/NIO_Inc._Reports_Unaudited_First_Quarter_2025_Financial_Results.pdf",
+        "sha256": "9f3ea33e401ac5ba7d17a43a79832d22f7e2275ac6f1709cf36491fb64afdd12",
+        "bytes": 77592,
+        "pages": 9,
+        "text_path": "EAAI/industry/materials/D08/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "source_url": "https://ir.nio.com/node/11191/pdf"
+      }
+    ],
+    "attempt_history": [
+      {
+        "status": "failed_after_attempt",
+        "error": "403 Client Error: Forbidden for url: https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+        "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results"
+      }
+    ],
+    "si_status": "official_release_no_separate_si"
+  },
+  {
+    "id": "D09",
+    "company": "NIO",
+    "title": "NIO 20250525001",
+    "url": "https://www.nio.com/news/20250525001",
+    "kind": "webpage",
+    "download_url": "https://www.nio.com/news/20250525001",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "failed_after_attempt",
+    "assets": [],
+    "error": "567 Server Error: Unknown Status for url: https://www.nio.com/news/20250525001",
+    "browser_check": "2026-10-14: browser rendered NIO site navigation and footer, but did not expose the requested historical article body.",
+    "alternative_evidence": [
+      "D08",
+      "D10",
+      "D11",
+      "D12"
+    ]
+  },
+  {
+    "id": "D10",
+    "company": "NIO",
+    "title": "NIO Inc. Provides January 2026 Delivery Update",
+    "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update",
+    "kind": "webpage",
+    "download_url": "https://ir.nio.com/node/11511/pdf",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "official_alternative_pdf_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D10/PDFs/NIO_Inc._Provides_January_2026_Delivery_Update.pdf",
+        "sha256": "89d6564e227e521a61bba546546d3198ed5b72a0ae8eecf313ec5395916656d8",
+        "bytes": 17340,
+        "pages": 2,
+        "text_path": "EAAI/industry/materials/D10/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "source_url": "https://ir.nio.com/node/11511/pdf"
+      }
+    ],
+    "attempt_history": [
+      {
+        "status": "failed_after_attempt",
+        "error": "403 Client Error: Forbidden for url: https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update",
+        "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update"
+      }
+    ],
+    "si_status": "official_release_no_separate_si"
+  },
+  {
+    "id": "D11",
+    "company": "NIO",
+    "title": "NIO Inc. Provides June and Second Quarter 2026 Delivery Update",
+    "url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/",
+    "kind": "webpage",
+    "download_url": "https://ir.nio.com/zh-hant/node/11921/pdf",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "official_alternative_pdf_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D11/PDFs/NIO_Inc._Provides_June_and_Second_Quarter_2026_Delivery_Update.pdf",
+        "sha256": "6d5ee33dd44a64107074787817842776fd5a518b4c235bfe270de0fff80b1bdb",
+        "bytes": 18095,
+        "pages": 2,
+        "text_path": "EAAI/industry/materials/D11/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "source_url": "https://ir.nio.com/zh-hant/node/11921/pdf"
+      }
+    ],
+    "attempt_history": [
+      {
+        "status": "failed_after_attempt",
+        "error": "403 Client Error: Forbidden for url: https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/",
+        "url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/"
+      }
+    ],
+    "si_status": "official_release_no_separate_si"
+  },
+  {
+    "id": "D12",
+    "company": "NIO",
+    "title": "NIO 2025 Annual Report",
+    "url": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+    "kind": "annual_report",
+    "download_url": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D12/PDFs/NIO_2025_Annual_Report.pdf",
+        "sha256": "c0726b2c4c8532a4062da996bbdd0f490d900f15bf4826e80a873368678f6305",
+        "bytes": 9161321,
+        "pages": 414,
+        "text_path": "EAAI/industry/materials/D12/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": true
+      }
+    ],
+    "si_status": "appendix_in_main_pdf"
+  },
+  {
+    "id": "D13",
+    "company": "Momenta",
+    "title": "技术路线",
+    "url": "https://momenta.cn/technology.html",
+    "kind": "webpage",
+    "download_url": "https://momenta.cn/technology.html",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D13/source.html",
+        "sha256": "e0b5b9f50a9bfa9ba5cf19cdeeaf24c9ba77efc54d177d74d9fba28b71c51061",
+        "bytes": 32283,
+        "text_path": "EAAI/industry/materials/D13/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D13/reader.html",
+        "page_title": "技术路线",
+        "text_characters": 2454,
+        "final_url": "https://momenta.cn/technology.html",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D14",
+    "company": "Momenta",
+    "title": "Momenta R7，物理AI序章",
+    "url": "https://www.momenta.cn/article/476.html",
+    "kind": "webpage",
+    "download_url": "https://www.momenta.cn/article/476.html",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D14/source.html",
+        "sha256": "25cd0a9540bc1588411bedbcc2e35f003866ba29349155d8805b21031e00bb97",
+        "bytes": 41557,
+        "text_path": "EAAI/industry/materials/D14/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D14/reader.html",
+        "page_title": "Momenta R7，物理AI序章",
+        "text_characters": 4081,
+        "final_url": "https://www.momenta.cn/article/476.html",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D15",
+    "company": "Momenta",
+    "title": "Momenta R7世界模型，上车凯迪拉克",
+    "url": "https://www.momenta.cn/article/609.html",
+    "kind": "webpage",
+    "download_url": "https://www.momenta.cn/article/609.html",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D15/source.html",
+        "sha256": "34bf2f6fd3cf6d46f65e13688a577d3f929515f49570982a1d077085f9f2e14a",
+        "bytes": 30191,
+        "text_path": "EAAI/industry/materials/D15/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D15/reader.html",
+        "page_title": "Momenta R7世界模型，上车凯迪拉克",
+        "text_characters": 2868,
+        "final_url": "https://www.momenta.cn/article/609.html",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D16",
+    "company": "Momenta",
+    "title": "Momenta R7世界模型即将推出，上汽大众旗舰ID. ERA 9X 全球首发搭载！",
+    "url": "https://www.momenta.ai/article/424.html",
+    "kind": "webpage",
+    "download_url": "https://www.momenta.ai/article/424.html",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D16/source.html",
+        "sha256": "a115b502567b54c83b9a40e0b3a4f9a76051f66701bafe4b292bec19a6570d5e",
+        "bytes": 32445,
+        "text_path": "EAAI/industry/materials/D16/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D16/reader.html",
+        "page_title": "Momenta R7世界模型即将推出，上汽大众旗舰ID. ERA 9X 全球首发搭载！",
+        "text_characters": 2818,
+        "final_url": "https://www.momenta.ai/article/424.html",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D17",
+    "company": "Huawei",
+    "title": "华为发布乾崑智驾ADS 4等解决方案 携手伙伴共向未来",
+    "url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+    "kind": "webpage",
+    "download_url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D17/source.html",
+        "sha256": "cc1050da9ba8f881622c8bcd6fab1a9b40b7fcaa0d3778ec76260154e3f14f2d",
+        "bytes": 107928,
+        "text_path": "EAAI/industry/materials/D17/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D17/reader.html",
+        "page_title": "华为发布乾崑智驾ADS 4等解决方案 携手伙伴共向未来",
+        "text_characters": 2789,
+        "final_url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D18",
+    "company": "Huawei",
+    "title": "HUAWEI ADS™ - HUAWEI Intelligent Automotive Solution",
+    "url": "https://auto.huawei.com/en/ads",
+    "kind": "webpage",
+    "download_url": "https://auto.huawei.com/en/ads",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D18/source.html",
+        "sha256": "c42ac11bf5f52137dcc08c2f1346a055882e013be5dcf61885672b8b491aa5cb",
+        "bytes": 164141,
+        "text_path": "EAAI/industry/materials/D18/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D18/reader.html",
+        "page_title": "HUAWEI ADS™ - HUAWEI Intelligent Automotive Solution",
+        "text_characters": 6081,
+        "final_url": "https://auto.huawei.com/en/ads",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D19",
+    "company": "OpenDriveLab",
+    "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2606.19836",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2606.19836",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D19/source.html",
+        "sha256": "cc5410a7b342ecc56e931f67891d83004fe5998908d9720a65b9edaaf4019c62",
+        "bytes": 45065,
+        "text_path": "EAAI/industry/materials/D19/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D19/reader.html",
+        "page_title": "[2606.19836] World Engine: Towards the Era of Post-Training for Autonomous Driving",
+        "text_characters": 5299,
+        "final_url": "https://arxiv.org/abs/2606.19836",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D19/PDFs/World_Engine_Towards_the_Era_of_Post-Training_for_Autonomous_Driving.pdf",
+        "sha256": "e2cb9ff6dde338355b4563270a6183ee298208d591ed5e61a64861c61a0e5ee1",
+        "bytes": 8912331,
+        "pages": 35,
+        "text_path": "EAAI/industry/materials/D19/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": true,
+        "appendix_keyword_pdf_pages": [
+          25
+        ]
+      }
+    ],
+    "publisher_title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+    "si_status": "appendix_or_supplement_in_full_pdf",
+    "si_inspected_project_records": [
+      "D20"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2606.19836v1"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D20",
+    "company": "OpenDriveLab",
+    "title": "GitHub - OpenDriveLab/WorldEngine: WorldEngine: Towards the Era of Post-Training for Autonomous Driving · GitHub",
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "kind": "repository",
+    "download_url": "https://github.com/OpenDriveLab/WorldEngine",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D20/source.html",
+        "sha256": "bae8461ccd301b8ee2150e2ac901a19a319077b332b45f4d435cbc87c04c937b",
+        "bytes": 429449,
+        "text_path": "EAAI/industry/materials/D20/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D20/reader.html",
+        "page_title": "GitHub - OpenDriveLab/WorldEngine: WorldEngine: Towards the Era of Post-Training for Autonomous Driving · GitHub",
+        "text_characters": 17947,
+        "final_url": "https://github.com/OpenDriveLab/WorldEngine",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D20/source_3eded7e8ac64.zip",
+        "sha256": "98513df9876d0ff7c7c99a14696858000ff25fc761c3475725dd0bd14f08b761",
+        "bytes": 16511599,
+        "source_url": "https://api.github.com/repos/OpenDriveLab/WorldEngine/zipball/3eded7e8ac64e5bed817860765089b5914ab698f",
+        "role": "public_code_and_documentation",
+        "commit": "3eded7e8ac64e5bed817860765089b5914ab698f",
+        "members": 591,
+        "crc": "PASS"
+      }
+    ],
+    "si_status": "main_appendix_and_public_code_docs_archived",
+    "pinned_commit": "3eded7e8ac64e5bed817860765089b5914ab698f",
+    "code_executed": false
+  },
+  {
+    "id": "D21",
+    "company": "Waymo",
+    "title": "The Waymo World Model: A New Frontier For Autonomous Driving Simulation",
+    "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+    "kind": "webpage",
+    "download_url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D21/source.html",
+        "sha256": "951a87b8787cff0fce00c8bd85d6d1de81148263d40883b81e0fdc83869bde1c",
+        "bytes": 151908,
+        "text_path": "EAAI/industry/materials/D21/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D21/reader.html",
+        "page_title": "The Waymo World Model: A New Frontier For Autonomous Driving Simulation",
+        "text_characters": 13819,
+        "final_url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D22",
+    "company": "Waymo",
+    "title": "Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research",
+    "url": "https://waymo.com/intl/zh-cn/research/waymax/",
+    "kind": "webpage",
+    "download_url": "https://waymo.com/intl/zh-cn/research/waymax/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D22/source.html",
+        "sha256": "c0d09596cc7232e56d4102b1576eebc499507830d830650bc36b8abd56dc6ba3",
+        "bytes": 101753,
+        "text_path": "EAAI/industry/materials/D22/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D22/reader.html",
+        "page_title": "Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research",
+        "text_characters": 6411,
+        "final_url": "https://waymo.com/intl/zh-cn/research/waymax/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D23",
+    "company": "Waymo",
+    "title": "GitHub - waymo-research/waymax: A JAX-based simulator for autonomous driving research. · GitHub",
+    "url": "https://github.com/waymo-research/waymax",
+    "kind": "repository",
+    "download_url": "https://github.com/waymo-research/waymax",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D23/source.html",
+        "sha256": "fd9083bffc71630eb4390cee1b16f91ca860645b559fb72ed554662213839d93",
+        "bytes": 303382,
+        "text_path": "EAAI/industry/materials/D23/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D23/reader.html",
+        "page_title": "GitHub - waymo-research/waymax: A JAX-based simulator for autonomous driving research. · GitHub",
+        "text_characters": 8353,
+        "final_url": "https://github.com/waymo-research/waymax",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D23/source_a64dfec9be85.zip",
+        "sha256": "7165d3455c9a1080bfa882b465bb0c4a1cf3ef61686df53407155a1dd980f6fb",
+        "bytes": 9259201,
+        "source_url": "https://api.github.com/repos/waymo-research/waymax/zipball/a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+        "role": "public_code_and_documentation",
+        "commit": "a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+        "members": 129,
+        "crc": "PASS"
+      }
+    ],
+    "si_status": "main_appendix_and_public_code_docs_archived",
+    "pinned_commit": "a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+    "code_executed": false
+  },
+  {
+    "id": "D24",
+    "company": "Waymo",
+    "title": "Beginning fully autonomous operations with the 6th-generation Waymo Driver",
+    "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+    "kind": "webpage",
+    "download_url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D24/source.html",
+        "sha256": "2d3eee575aa23f7914cdf518d13700843707edab99fad870f0c350e01b36e60f",
+        "bytes": 75707,
+        "text_path": "EAAI/industry/materials/D24/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D24/reader.html",
+        "page_title": "Beginning fully autonomous operations with the 6th-generation Waymo Driver ",
+        "text_characters": 11321,
+        "final_url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D25",
+    "company": "Wayve",
+    "title": "Dreaming about driving - autonomous vehicles",
+    "url": "https://wayve.ai/thinking/dreaming-about-driving/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/thinking/dreaming-about-driving/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D25/source.html",
+        "sha256": "a504818e2792a77c0f1ab3b78b8a09b8bcf330f47b11dc4776fd78a7f9491bcd",
+        "bytes": 66594,
+        "text_path": "EAAI/industry/materials/D25/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D25/reader.html",
+        "page_title": "Dreaming about driving - autonomous vehicles",
+        "text_characters": 12287,
+        "final_url": "https://wayve.ai/thinking/dreaming-about-driving/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D26",
+    "company": "Wayve",
+    "title": "Wayve Labs: Building Embodied AI for the Real World",
+    "url": "https://wayve.ai/labs/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/labs/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D26/source.html",
+        "sha256": "76c3ebfd1aed54e8c250b5d562c130c4e428db1038447399d7f83117614df483",
+        "bytes": 81962,
+        "text_path": "EAAI/industry/materials/D26/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D26/reader.html",
+        "page_title": "Wayve Labs: Building Embodied AI for the Real World",
+        "text_characters": 10910,
+        "final_url": "https://wayve.ai/labs/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D27",
+    "company": "Wayve",
+    "title": "GAIA-1: A Generative World Model for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2309.17080",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2309.17080",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D27/source.html",
+        "sha256": "4cbe6dc4538331c5a08c4b4de82ea380746496c2f9665eb70bd048c2a7bd6730",
+        "bytes": 42733,
+        "text_path": "EAAI/industry/materials/D27/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D27/reader.html",
+        "page_title": "[2309.17080] GAIA-1: A Generative World Model for Autonomous Driving",
+        "text_characters": 5097,
+        "final_url": "https://arxiv.org/abs/2309.17080",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D27/PDFs/GAIA-1_A_Generative_World_Model_for_Autonomous_Driving.pdf",
+        "sha256": "ecde6dba2886066af5d1c6ec26d46de0375d5f1d9495373e6a4f3cba4a9025ae",
+        "bytes": 16421557,
+        "pages": 25,
+        "text_path": "EAAI/industry/materials/D27/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "appendix_keyword_pdf_pages": []
+      }
+    ],
+    "publisher_title": "GAIA-1: A Generative World Model for Autonomous Driving",
+    "si_status": "separate_si_not_found_on_inspected_page",
+    "si_inspected_project_records": [
+      "D26"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2309.17080v1"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D28",
+    "company": "Wayve",
+    "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2503.20523",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2503.20523",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D28/source.html",
+        "sha256": "d6d8362e00ee378ada9ed87f5196f61c48cef5de102cee8ee095b9ae52f7642b",
+        "bytes": 42268,
+        "text_path": "EAAI/industry/materials/D28/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D28/reader.html",
+        "page_title": "[2503.20523] GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+        "text_characters": 4904,
+        "final_url": "https://arxiv.org/abs/2503.20523",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D28/PDFs/GAIA-2_A_Controllable_Multi-View_Generative_World_Model_for_Autonomous_Driving.pdf",
+        "sha256": "f09e203c36ea055b90ff1d7cf65df7807ccb0aba48f418966adc7477af3dceb1",
+        "bytes": 29380353,
+        "pages": 21,
+        "text_path": "EAAI/industry/materials/D28/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "appendix_keyword_pdf_pages": []
+      }
+    ],
+    "publisher_title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+    "si_status": "separate_si_not_found_on_inspected_page",
+    "si_inspected_project_records": [
+      "D26",
+      "D29"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2503.20523v1"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D29",
+    "company": "Wayve",
+    "title": "GAIA-3: Scaling World Models to Power Safety and Evaluation - Wayve",
+    "url": "https://wayve.ai/thinking/gaia-3/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/thinking/gaia-3/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D29/source.html",
+        "sha256": "a5a064435bfd0a6c11037137552f778d50b93aac102a09ffb18e36cb349a6e19",
+        "bytes": 99981,
+        "text_path": "EAAI/industry/materials/D29/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D29/reader.html",
+        "page_title": "GAIA-3: Scaling World Models to Power Safety and Evaluation - Wayve",
+        "text_characters": 25498,
+        "final_url": "https://wayve.ai/thinking/gaia-3/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D30",
+    "company": "Wayve",
+    "title": "GitHub - wayveai/mile: PyTorch code for the paper \"Model-Based Imitation Learning for Urban Driving\". · GitHub",
+    "url": "https://github.com/wayveai/mile",
+    "kind": "repository",
+    "download_url": "https://github.com/wayveai/mile",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D30/source.html",
+        "sha256": "ae9f2fe937e0ae99b5baccadc98828a2d9997298adc5355117a2c0ac9f6670d4",
+        "bytes": 283933,
+        "text_path": "EAAI/industry/materials/D30/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D30/reader.html",
+        "page_title": "GitHub - wayveai/mile: PyTorch code for the paper \"Model-Based Imitation Learning for Urban Driving\". · GitHub",
+        "text_characters": 6316,
+        "final_url": "https://github.com/wayveai/mile",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D30/source_c8b245c7e83a.zip",
+        "sha256": "c18c3fd82460710b64de8fc1f87ca73173d92754b93e8dba9cc58365105629d0",
+        "bytes": 1036542,
+        "source_url": "https://api.github.com/repos/wayveai/mile/zipball/c8b245c7e83ae487d1263758436fd76b80b0cf54",
+        "role": "public_code_and_documentation",
+        "commit": "c8b245c7e83ae487d1263758436fd76b80b0cf54",
+        "members": 191,
+        "crc": "PASS"
+      }
+    ],
+    "si_status": "main_appendix_and_public_code_docs_archived",
+    "pinned_commit": "c8b245c7e83ae487d1263758436fd76b80b0cf54",
+    "code_executed": false
+  },
+  {
+    "id": "D31",
+    "company": "Xiaomi",
+    "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2605.18137",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2605.18137",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D31/source.html",
+        "sha256": "0ce9263447da41d8da52028d24c47d3581f8615a679dae5ac02a6458a5fa9de6",
+        "bytes": 47327,
+        "text_path": "EAAI/industry/materials/D31/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D31/reader.html",
+        "page_title": "[2605.18137] Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+        "text_characters": 5479,
+        "final_url": "https://arxiv.org/abs/2605.18137",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D31/PDFs/Xiaomi_Auto_World_Model_A_Joint_World_Model_Integrating_Reconstruction_and_Generation_for_Autonomous_Driving.pdf",
+        "sha256": "490f8ff295c4f478071c4b884e5a9e3db12a5d2b47f7bfa3d877248a9362de3c",
+        "bytes": 25735626,
+        "pages": 21,
+        "text_path": "EAAI/industry/materials/D31/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false,
+        "appendix_keyword_pdf_pages": []
+      }
+    ],
+    "publisher_title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "si_status": "separate_si_not_found_on_inspected_page",
+    "si_inspected_project_records": [
+      "D32"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2605.18137v1",
+      "2605.18137v2",
+      "2605.18137v3",
+      "2605.18137v4",
+      "2605.18137v5"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D32",
+    "company": "Xiaomi",
+    "title": "XiaomiAuto WorldModel — Joint World Model for Autonomous Driving",
+    "url": "https://jointwm.github.io/",
+    "kind": "webpage",
+    "download_url": "https://jointwm.github.io/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D32/source.html",
+        "sha256": "c289956857fd1b3c901e5a5a6e12be76f95cfc806d5d299e8f13d88097264f68",
+        "bytes": 51136,
+        "text_path": "EAAI/industry/materials/D32/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D32/reader.html",
+        "page_title": "XiaomiAuto WorldModel — Joint World Model for Autonomous Driving",
+        "text_characters": 14420,
+        "final_url": "https://jointwm.github.io/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D33",
+    "company": "Li_Auto",
+    "title": "Li_Auto 2025 Annual Report",
+    "url": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+    "kind": "annual_report",
+    "download_url": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D33/PDFs/Li_Auto_2025_Annual_Report.pdf",
+        "sha256": "562f87404cf29a7ea3c849113233f28090343fa7937e06d96516119b0a4da2c1",
+        "bytes": 2970444,
+        "pages": 240,
+        "text_path": "EAAI/industry/materials/D33/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": true
+      }
+    ],
+    "si_status": "appendix_in_main_pdf"
+  },
+  {
+    "id": "D34",
+    "company": "Tesla",
+    "title": "Tesla tesla-x-cvpr-2026",
+    "url": "https://www.tesla.com/event/tesla-x-cvpr-2026",
+    "kind": "webpage",
+    "download_url": "https://www.tesla.com/event/tesla-x-cvpr-2026",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "historical_body_unavailable",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D34/browser_event_notice.txt",
+        "sha256": "7724c56a3a9b649a9c3beb95140684d794758d8c3bd3124dafa833e36663d5ee",
+        "bytes": 214,
+        "role": "browser_observed_event_notice",
+        "capture_scope": "Visible event notice only; navigation/footer omitted."
+      }
+    ],
+    "error": "403 Client Error: Forbidden for url: https://www.tesla.com/event/tesla-x-cvpr-2026",
+    "browser_check": "Current public page is EVENT CLOSED; historical technical descriptions were not returned.",
+    "si_status": "historical_event_material_unavailable"
+  },
+  {
+    "id": "D35",
+    "company": "NVIDIA",
+    "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+    "url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+    "kind": "webpage",
+    "download_url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D35/source.html",
+        "sha256": "d7d33002afa9c0de970626922e6494e4ed0607e5598c1f848cf2662da36e9324",
+        "bytes": 108566,
+        "text_path": "EAAI/industry/materials/D35/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D35/reader.html",
+        "page_title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+        "text_characters": 8406,
+        "final_url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D36",
+    "company": "NVIDIA",
+    "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+    "url": "https://arxiv.org/abs/2506.09042",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2506.09042",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D36/source.html",
+        "sha256": "7711a60b936c615b90ea4efb408b1b8ccaf259828ebdbbee3f558263e49b9c7d",
+        "bytes": 44547,
+        "text_path": "EAAI/industry/materials/D36/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D36/reader.html",
+        "page_title": "[2506.09042] Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+        "text_characters": 5343,
+        "final_url": "https://arxiv.org/abs/2506.09042",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D36/PDFs/Cosmos-Drive-Dreams_Scalable_Synthetic_Driving_Data_Generation_with_World_Foundation_Models.pdf",
+        "sha256": "9634ab6d4e3bbde1a526c880d06bd115fc3c818cba800155ebec0d783fc42d43",
+        "bytes": 24319933,
+        "pages": 28,
+        "text_path": "EAAI/industry/materials/D36/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": true,
+        "appendix_keyword_pdf_pages": [
+          1
+        ]
+      }
+    ],
+    "publisher_title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+    "si_status": "appendix_or_supplement_in_full_pdf",
+    "si_inspected_project_records": [
+      "D35",
+      "D39"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+    "observed_arxiv_versions": [
+      "2506.09042v1",
+      "2506.09042v2",
+      "2506.09042v3"
+    ],
+    "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+  },
+  {
+    "id": "D37",
+    "company": "Huawei",
+    "title": "Huawei 2025 Annual Report",
+    "url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+    "kind": "annual_report",
+    "download_url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "open_access_downloaded",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D37/PDFs/Huawei_2025_Annual_Report.pdf",
+        "sha256": "d2cbf8d87fd39043b87df2df85eed2010b887b2ddba2cb1ff49548330ccb4d49",
+        "bytes": 36313184,
+        "pages": 189,
+        "text_path": "EAAI/industry/materials/D37/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": false
+      }
+    ],
+    "si_status": "separate_si_not_found_on_inspected_page"
+  },
+  {
+    "id": "D38",
+    "company": "Wayve",
+    "title": "Wayve Technology: Solving Self-Driving with Embodied AI",
+    "url": "https://wayve.ai/technology/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/technology/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D38/source.html",
+        "sha256": "5f17897109afbc6dff6647bcca0085a35d4cca24c2d92a8a0f345873a955d45b",
+        "bytes": 65645,
+        "text_path": "EAAI/industry/materials/D38/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D38/reader.html",
+        "page_title": "Wayve Technology: Solving Self-Driving with Embodied AI",
+        "text_characters": 8298,
+        "final_url": "https://wayve.ai/technology/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "D39",
+    "company": "NVIDIA",
+    "title": "GitHub - nv-tlabs/Cosmos-Drive-Dreams: Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models · GitHub",
+    "url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+    "kind": "repository",
+    "download_url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D39/source.html",
+        "sha256": "0e3dc685a3ebe0c79cbffc06ded8dd9db6d01252535975e0101c0633ad7e3b29",
+        "bytes": 368791,
+        "text_path": "EAAI/industry/materials/D39/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D39/reader.html",
+        "page_title": "GitHub - nv-tlabs/Cosmos-Drive-Dreams: Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models · GitHub",
+        "text_characters": 12632,
+        "final_url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+        "status": "downloaded_html"
+      },
+      {
+        "path": "EAAI/industry/materials/D39/source_915f79f2e34b.zip",
+        "sha256": "30ca4d6272e33c39aa91ac8b41eda80f43013fe16c04aedcecdea73007eb3e27",
+        "bytes": 20964515,
+        "source_url": "https://api.github.com/repos/nv-tlabs/Cosmos-Drive-Dreams/zipball/915f79f2e34b5420c654ca9851e466c823409459",
+        "role": "public_code_and_documentation",
+        "commit": "915f79f2e34b5420c654ca9851e466c823409459",
+        "members": 646,
+        "crc": "PASS"
+      }
+    ],
+    "si_status": "main_appendix_and_public_code_docs_archived",
+    "pinned_commit": "915f79f2e34b5420c654ca9851e466c823409459",
+    "code_executed": false
+  },
+  {
+    "id": "D40",
+    "company": "Wayve",
+    "title": "GAIA-4 World Model - Wayve",
+    "url": "https://wayve.ai/thinking/gaia-4/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/thinking/gaia-4/",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "downloaded_html",
+    "assets": [
+      {
+        "path": "EAAI/industry/materials/D40/source.html",
+        "sha256": "ab48c6f4a6679c6bd99966a4ad0142efedd443c784ddb0cc7eef044611fc3921",
+        "bytes": 97993,
+        "text_path": "EAAI/industry/materials/D40/fulltext.txt",
+        "reader_path": "EAAI/industry/materials/D40/reader.html",
+        "page_title": "GAIA-4 World Model - Wayve",
+        "text_characters": 23403,
+        "final_url": "https://wayve.ai/thinking/gaia-4/",
+        "status": "downloaded_html"
+      }
+    ],
+    "si_status": "project_or_official_web_source"
+  },
+  {
+    "id": "L_B21",
+    "company": "Wayve",
+    "title": "Model-Based Imitation Learning for Urban Driving",
+    "url": "",
+    "kind": "paper",
+    "reuse": "library/library/pdf/Model-Based_Imitation_Learning_for_Urban_Driving.pdf",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "reused_existing_pdf",
+    "assets": [
+      {
+        "path": "library/library/pdf/Model-Based_Imitation_Learning_for_Urban_Driving.pdf",
+        "sha256": "2bfe7583881d05178ca8d6a8caf99214806b006f7be661166f8079363e402c67",
+        "bytes": 2824680,
+        "pages": 24,
+        "text_path": "EAAI/industry/materials/L_B21/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": true,
+        "appendix_keyword_pdf_pages": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          10
+        ]
+      }
+    ],
+    "si_status": "appendix_or_supplement_in_full_pdf",
+    "si_inspected_project_records": [
+      "D30"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded."
+  },
+  {
+    "id": "L_X08",
+    "company": "Waymo",
+    "title": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research",
+    "url": "",
+    "kind": "paper",
+    "reuse": "library/library/pdf/2023_X08_Waymax_An_Accelerated_Data_Driven_Simulator_for_Large_Scale_Autonomous_Driving_Research.pdf",
+    "checked_date": "2026-10-14",
+    "si_requested": true,
+    "executed": false,
+    "status": "reused_existing_pdf",
+    "assets": [
+      {
+        "path": "library/library/pdf/2023_X08_Waymax_An_Accelerated_Data_Driven_Simulator_for_Large_Scale_Autonomous_Driving_Research.pdf",
+        "sha256": "88484a55f4c2ea8793fefc258d8baad35e313ecfcad97f171b7be108381356ea",
+        "bytes": 1055643,
+        "pages": 16,
+        "text_path": "EAAI/industry/materials/L_X08/fulltext.txt",
+        "title_token_coverage": 1.0,
+        "identity_status": "title_text_matched",
+        "embedded_appendix_detected": true,
+        "appendix_keyword_pdf_pages": [
+          5,
+          9,
+          14
+        ]
+      }
+    ],
+    "si_status": "appendix_or_supplement_in_full_pdf",
+    "si_inspected_project_records": [
+      "D22",
+      "D23"
+    ],
+    "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded."
+  }
+]

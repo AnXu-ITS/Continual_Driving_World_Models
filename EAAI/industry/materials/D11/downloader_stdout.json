@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 0.9
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D11\\manifest.json",
+  "results": [
+    {
+      "title": "NIO Inc. Provides June and Second Quarter 2026 Delivery Update",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D11\\PDFs\\NIO_Inc._Provides_June_and_Second_Quarter_2026_Delivery_Update.pdf",
+      "bytes": 18095,
+      "sha256": "6d5ee33dd44a64107074787817842776fd5a518b4c235bfe270de0fff80b1bdb",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://ir.nio.com/zh-hant/node/11921/pdf",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

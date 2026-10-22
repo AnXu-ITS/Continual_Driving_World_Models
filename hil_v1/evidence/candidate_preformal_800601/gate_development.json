@@ -1,0 +1,24 @@
+{
+  "status": "PREFORMAL_WITH_PRIOR_DEVELOPMENT_THRESHOLDS",
+  "gate": {
+    "minimum_new_improvement": 0.03582906663417816,
+    "maximum_old_regression": 0.07554776202887298,
+    "maximum_decision_regression": 1.4675080843568384,
+    "deadline_ms": 200.0,
+    "maximum_miss_fraction": 0.0
+  },
+  "basis": "2% new-gap improvement, 10% old-gap tolerance and 10% median true candidate cost span measured on development validation. Engineering choices, not road safety bounds.",
+  "needs_hardware_deadline_gate": true,
+  "calibration_panel_ids": [
+    "development_validation/N/700601/0",
+    "development_validation/N/700601/1",
+    "development_validation/N/700601/2",
+    "development_validation/N/700601/3",
+    "development_validation/S/700602/0",
+    "development_validation/S/700602/1",
+    "development_validation/S/700602/2",
+    "development_validation/S/700602/3"
+  ],
+  "gate_from": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\hil_v1\\evidence\\candidate_development_700501\\gate_development.json",
+  "gate_from_sha256": "af88634daccfb04e744fac35a95433d3464d1a6e9acf45fb5c8fe268c4294a9f"
+}

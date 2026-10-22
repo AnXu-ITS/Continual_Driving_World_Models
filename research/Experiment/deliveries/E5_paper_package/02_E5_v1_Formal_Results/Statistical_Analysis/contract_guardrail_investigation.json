@@ -1,0 +1,31 @@
+{
+  "thresholds": {
+    "gap_min_m": 8.0,
+    "ttc_min_s": 1.5
+  },
+  "flagged_cells": [
+    {
+      "method": "P",
+      "bundle": 9,
+      "block": "N",
+      "n_episodes": 12,
+      "n_failed": 1,
+      "failure_rate": 0.08333333333333333,
+      "mean_min_gap_m": 44.29713753859202,
+      "mean_min_ttc_s": 25.284438194932484
+    },
+    {
+      "method": "P",
+      "bundle": 20,
+      "block": "S",
+      "n_episodes": 12,
+      "n_failed": 1,
+      "failure_rate": 0.08333333333333333,
+      "mean_min_gap_m": 48.58589959144592,
+      "mean_min_ttc_s": null
+    }
+  ],
+  "n_flagged": 2,
+  "n_cells": 207,
+  "interpretation": "guard rail, not an endpoint; reported and investigated, never converted into an effect size"
+}

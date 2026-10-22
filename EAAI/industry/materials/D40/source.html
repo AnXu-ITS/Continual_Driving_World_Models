@@ -1,0 +1,1479 @@
+<!doctype html>
+<html lang="en-GB" class="no-js fixed-nav">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="alternate" hreflang="en-GB" href="https://wayve.ai/thinking/gaia-4/" />
+<link rel="alternate" hreflang="x-default" href="https://wayve.ai/thinking/gaia-4/" />
+
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.5 (Yoast SEO v28.7) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>GAIA-4 World Model - Wayve</title>
+	<link rel="canonical" href="https://wayve.ai/thinking/gaia-4/" />
+	<meta property="og:locale" content="en_GB" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy" />
+	<meta property="og:description" content="The latest evolution of GAIA, GAIA-4, puts the Wayve AI Driver in the loop, transforming world modeling from scene generation into a way to measure end-to-end safety at scale." />
+	<meta property="og:url" content="https://wayve.ai/thinking/gaia-4/" />
+	<meta property="og:site_name" content="Wayve" />
+	<meta property="article:published_time" content="2026-08-03T14:00:19+00:00" />
+	<meta property="article:modified_time" content="2026-08-05T15:13:35+00:00" />
+	<meta property="og:image" content="https://wayve.ai/wp-content/uploads/2026/07/GAIA-4-Hero-Image.jpg" />
+	<meta property="og:image:width" content="1898" />
+	<meta property="og:image:height" content="1072" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Oscar Frith" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Oscar Frith" />
+	<meta name="twitter:label2" content="Estimated reading time" />
+	<meta name="twitter:data2" content="1 minute" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#article","isPartOf":{"@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/"},"author":{"name":"Oscar Frith","@id":"https:\/\/wayve.ai\/#\/schema\/person\/a70461245c083ecd473fadce5d8acc5e"},"headline":"GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy","datePublished":"2026-08-03T14:00:19+00:00","dateModified":"2026-08-05T15:13:35+00:00","mainEntityOfPage":{"@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/"},"wordCount":12,"image":{"@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#primaryimage"},"thumbnailUrl":"https:\/\/wayve.ai\/wp-content\/uploads\/2026\/07\/GAIA-4-Hero-Image-e1786956272604.jpg","articleSection":["Research"],"inLanguage":"en-GB"},{"@type":"WebPage","@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/","url":"https:\/\/wayve.ai\/thinking\/gaia-4\/","name":"GAIA-4 World Model - Wayve","isPartOf":{"@id":"https:\/\/wayve.ai\/#website"},"primaryImageOfPage":{"@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#primaryimage"},"image":{"@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#primaryimage"},"thumbnailUrl":"https:\/\/wayve.ai\/wp-content\/uploads\/2026\/07\/GAIA-4-Hero-Image-e1786956272604.jpg","datePublished":"2026-08-03T14:00:19+00:00","dateModified":"2026-08-05T15:13:35+00:00","author":{"@id":"https:\/\/wayve.ai\/#\/schema\/person\/a70461245c083ecd473fadce5d8acc5e"},"breadcrumb":{"@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#breadcrumb"},"inLanguage":"en-GB","potentialAction":[{"@type":"ReadAction","target":["https:\/\/wayve.ai\/thinking\/gaia-4\/"]}]},{"@type":"ImageObject","inLanguage":"en-GB","@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#primaryimage","url":"https:\/\/wayve.ai\/wp-content\/uploads\/2026\/07\/GAIA-4-Hero-Image-e1786956272604.jpg","contentUrl":"https:\/\/wayve.ai\/wp-content\/uploads\/2026\/07\/GAIA-4-Hero-Image-e1786956272604.jpg","width":720,"height":450},{"@type":"BreadcrumbList","@id":"https:\/\/wayve.ai\/thinking\/gaia-4\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/wayve.ai\/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https:\/\/wayve.ai\/thinking\/"},{"@type":"ListItem","position":3,"name":"GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy"}]},{"@type":"WebSite","@id":"https:\/\/wayve.ai\/#website","url":"https:\/\/wayve.ai\/","name":"Wayve","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/wayve.ai\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-GB"},{"@type":"Person","@id":"https:\/\/wayve.ai\/#\/schema\/person\/a70461245c083ecd473fadce5d8acc5e","name":"Oscar Frith","image":{"@type":"ImageObject","inLanguage":"en-GB","@id":"https:\/\/secure.gravatar.com\/avatar\/f1e616d0e3bf741be8b7f2924e9df25c421b72e08fa2f555b1769ee60b015bc3?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/f1e616d0e3bf741be8b7f2924e9df25c421b72e08fa2f555b1769ee60b015bc3?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/f1e616d0e3bf741be8b7f2924e9df25c421b72e08fa2f555b1769ee60b015bc3?s=96&d=mm&r=g","caption":"Oscar Frith"},"url":"https:\/\/wayve.ai\/thinking\/author\/oscarfrith\/"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://wayve.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwayve.ai%2Fthinking%2Fgaia-4%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://wayve.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwayve.ai%2Fthinking%2Fgaia-4%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='wayve-all-css' href='https://wayve.ai/wp-content/themes/wayve/css/all.min.1782734968.css' media='all' />
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*wp_block_styles_on_demand_placeholder:6aced1fd93a64*/
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="wp-block-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the block styles printed at wp_footer." }
+/*# sourceURL=wp-block-styles-placeholder-inline-css */
+</style>
+<style id="wp-global-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
+/*# sourceURL=wp-global-styles-placeholder-inline-css */
+</style>
+<script id="jquery-core-js" src="https://wayve.ai/wp-includes/js/jquery/jquery.min.3.7.1.js"></script>
+<script id="jquery-migrate-js" src="https://wayve.ai/wp-includes/js/jquery/jquery-migrate.min.3.4.1.js"></script>
+<script id="wpml-cookie-js-extra">
+var wpml_cookies = {"wp-wpml_current_language":{"value":"en-gb","expires":"Thu, 15 Oct 2026 00:51:09 GMT","path":"/"}};
+//# sourceURL=wpml-cookie-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wpml-cookie-js" src="https://wayve.ai/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.510000.js"></script>
+<link rel="https://api.w.org/" href="https://wayve.ai/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://wayve.ai/wp-json/wp/v2/posts/11567" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://wayve.ai/xmlrpc.php?rsd" />
+
+<link rel='shortlink' href='https://wayve.ai/?p=11567' />
+<meta name="generator" content="WPML ver:5.1.0 stt:66;" />
+<link rel="icon" href="https://wayve.ai/wp-content/uploads/2026/06/cropped-wayve-favicon-2026-1-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://wayve.ai/wp-content/uploads/2026/06/cropped-wayve-favicon-2026-1-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://wayve.ai/wp-content/uploads/2026/06/cropped-wayve-favicon-2026-1-180x180.png" />
+<meta name="msapplication-TileImage" content="https://wayve.ai/wp-content/uploads/2026/06/cropped-wayve-favicon-2026-1-270x270.png" />
+<style id="wp-custom-css">
+.page-id-10857 .has-logo-overlay.promo-k .promo-copy::before {
+	  content: '';
+	  display: block;
+	  width: 280px;
+	  height: 60px;
+	  background-image: url('https://wayve.ai/wp-content/uploads/2026/06/uber_wayve_landscape_lockup.svg');
+	  background-repeat: no-repeat;
+	  background-size: contain;
+	  background-position: center;
+	  margin: 0 auto 24px auto;
+	  filter: invert(1) brightness(2);
+}
+</style>
+    
+<style>
+
+	.background-pale-grey-pale-orange-reverse { 
+	background: transparent linear-gradient(253deg, rgba(227, 109, 65, 0.2) 0%, rgba(69, 64, 147, 0.2) 100%) 0% 0% no-repeat padding-box;
+}
+.background-dark-blue-lighter-blue-purple-top-to-bottom { 
+	background: linear-gradient(180deg,rgba(15, 8, 21, 1) 0%, rgba(51, 82, 134, 1) 41%, rgba(199, 171, 212, 1) 100%);
+}
+.background-even-lighter-grey { 
+	background: transparent linear-gradient(105deg,rgba(69,64,147,.04)0,rgba(227,109,65,.04)100%) 0 0 no-repeat padding-box;
+}
+.background-dark-blue-with-gradient { 
+	background: #1a1830 linear-gradient(45deg, rgba(32,80,127,0) 0%, rgba(32,80,127,0) 50%, rgba(32,80,127,1) 100%);
+}
+.background-plain-dark-blue { 
+	 background-color: rgb(26,23,48);
+}
+.background-night-gradient-02-animated { 
+}
+.background-dawn-gradient-01-animated { 
+}
+.background-2542 { 
+}
+.background-ibiza { 
+	 background: transparent url(https://wayve.ai/wp-content/uploads/2022/11/ibiza-bg.jpg) 50% 50% no-repeat;
+background-size: cover;
+}
+.background-salamanca { 
+	background: transparent linear-gradient(107deg, rgba(69, 64, 147, 0.2) 0%, rgba(227, 109, 65, 0.2) 100%) 0% 0% no-repeat padding-box;
+}
+.background-maspalomas { 
+	 background: transparent url(https://wayve.ai/wp-content/uploads/2022/11/people-spotlight-bg.jpg) 50% 50% no-repeat;
+background-size: cover;
+}
+.background-lanzarote { 
+	background: transparent linear-gradient(105deg,rgba(69,64,147,.08)0,rgba(227,109,65,.08)100%) 0 0 no-repeat padding-box;
+}
+.background-fuerteventura { 
+	 background: transparent url(https://wayve.ai/wp-content/uploads/2022/11/foxtrot-bg.jpg) 50% 50% no-repeat;
+background-size: cover;
+}
+.background-no-background-dark-text { 
+}
+.background-no-background-light-text { 
+}
+
+</style>
+
+
+
+<script src="https://wayve.ai/wp-content/themes/wayve/video-backgrounds.php?hash=2909d8c56288e0e5be9e98206446bad5"></script>
+
+
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-11567 single-format-standard wp-theme-wayve">
+        <div id='cookie-banner'>
+    <div class=banner>
+        <div class=text>
+            We use necessary cookies to make our site work and if you agree,
+            analytics cookies to analyse our website traffic and LinkedIn
+            tracking. The optional cookies are from Google.
+            For more detail, please see our
+            <a href='/privacy-cookies/'>Cookies Policy</a>
+        </div>
+
+        <div class='buttons'>
+            <a href='#' class='essential-cookies'>Essential only</a>
+            <a href='#' class='all-cookies default'>Accept all</a>
+            <a href='#' class='settings'>Settings</a>
+        </div>
+    </div>
+</div>
+
+<div id='cookie-form'>
+    <div>
+        <form>
+            <label for='necessary-cookies'><input type=checkbox id=necessary-cookies checked disabled>
+                <div class=check></div> <span>Necessary</span><br> These cookies are necessary for the website to
+                function and cannot be switched off
+            </label>
+
+            <label for='analytics-cookies'><input type=checkbox id=analytics-cookies>
+                <div class=check></div><span>Analytics</span><br> These cookies allow us to count visits and traffic
+                sources so we can measure and improve the performance of our site
+            </label>
+
+            <label for='embedded-cookies'><input type=checkbox id=embedded-cookies>
+                <div class=check></div><span>Embedded</span><br> These cookies are set when external content is embedded
+                in the site, for example videos that are hosted by third parties such as YouTube
+            </label>
+
+
+            <div class=buttons>
+                <a href='#' class='selected-cookies'>Save settings</a>
+                <a href='#' class='all-cookies default'>Accept all</a>
+            </div>
+        </form>
+    </div>
+</div><header>
+    
+    <div class="content">
+        <a class="logo-link" aria-label="Homepage" href="/">
+            <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 171 49" xml:space="preserve" width="171px" height="49px">
+<g>
+	<path d="M91.3,18.9v6.7c0,3.7-2.1,6.4-6.1,6.4s-6.1-2.7-6.1-6.4s1.1-4.6,2.9-5.6c1.8-1.1,4.7-1.8,8.3,0.3l0,0
+		c-0.7-1.5-2.6-4.3-7.3-3.6c-4,0.8-7,4.1-7,9.1s4,9.1,8.9,9.1c4.9,0,5.5-1.7,6.6-3.3v2.9h3V16.8h-3.2V18.9L91.3,18.9z"/>
+	<path d="M83.2,16.6L83.2,16.6L83.2,16.6z"/>
+	<path d="M104.9,30.4L104.9,30.4l-5-13.6h-3.3l6.6,18.1l-0.2,0.4c-0.6,1.7-1.4,2.3-3.6,2.3h-1.8v2.8h1.8c3.6,0,5.3-1,6.7-4.7
+		l7.1-18.9H110L104.9,30.4z"/>
+	<path d="M123.1,31.3L123.1,31.3l-5.2-14.6h-3.3l6.4,17.7h3.9l6.4-17.7h-3.3L123.1,31.3z"/>
+	<path d="M68.3,29.7l-4.5-12.9h-3l-4.5,12.9l-4.2-12.9H49l5.9,17.7h3l4.5-13v0.1l4.5,12.9h3l5.9-17.7h-3.2L68.3,29.7z"/>
+	<path d="M136.2,27.6c1.1-0.8,2.4-1,3.9-1h4.6c0.3,0,5.3,0,5.3,0c0.2-7.5-4.1-10.2-8.9-10.2c-4.7,0-9.4,3.6-9.4,9.2s4,9.2,9.4,9.2
+		s7.6-2.1,8.9-5.6h-3.3c-1,1.9-2.7,2.8-5.5,2.8s-5.5-1.8-6.1-4.4c0-0.1,0-0.2-0.1-0.3c0-0.1,0-0.1,0-0.2c-0.1-0.4-0.1-1-0.1-1.4
+		c0-5,3.4-6.5,6.3-6.5s5.3,2,5.6,4.9H143C137.3,24.1,136.2,27.6,136.2,27.6L136.2,27.6z"/>
+	<path d="M41.1,15.7L41.1,15.7l-0.4-0.8c-0.6-1.4-1.1-2.5-2.1-3.8c-0.3-0.4-0.4-0.6-0.4-0.6l-0.1-0.1H38c-0.2-0.1-0.4-0.1-0.4-0.1
+		c-0.4,0-0.8,0.1-1.1,0.4l-0.1,0.1c-0.4,0.4-0.5,1-0.4,1.5v0.1l0.1,0.1c0.1,0.1,0.1,0.1,0.2,0.2c2.4,3.1,3.5,6.7,3.5,11.3
+		s-4.4,8.1-8.2,8.1c-4.4,0-7.9-3.3-8.2-7.6c-0.1-0.8-0.1-3.7,2.1-6.9c0.9-1.3,2.3-2.7,3.9-4c2.1-1.8,4.7-3.3,7.5-4.5
+		c0.4-0.2,0.9-0.4,1.3-0.5c0.6-0.2,1-0.4,1-0.4c-1.5-0.4-3.5-0.6-5.8-0.6s-4.6,0.3-7.2,0.9c-2.5,0.5-4.7,1.3-6.9,2.2
+		c-7.5,3.3-13.4,9.2-16,16c-0.2-1-0.2-1.9-0.2-2.9c0-1.4,0.2-2.9,0.5-4.2c1.1-4,3.3-7.6,6.6-10.1c3.3-2.5,7.2-3.9,11.2-3.9
+		s3,0.2,4.5,0.5H26c0.4,0.1,1.1,0.3,1.8,0.5c1.9-0.4,3.8-0.4,5.4-0.4l-0.4-0.3c-0.4-0.3-0.7-0.4-1.1-0.6c-1.6-0.9-3.3-1.6-5.1-2
+		c-5.6-1.3-11.3-0.4-16.3,2.5c-4.8,2.9-8.3,7.6-9.7,13.1c-0.4,1.8-0.6,3.6-0.6,5.4c0.2,9.9,7.2,18.5,16.9,20.5l0,0l0.4,0.1
+		c0.7,0.2,1.4,0.3,2.1,0.3c0.5,0.1,1.1,0.1,1.6,0.1h0.4c0.7,0,1.4,0,2.3-0.1c1.1-0.1,1.3-0.4,1.3-0.4c0.1-0.1,0.1-0.3,0.1-0.4
+		c-0.1-0.4-0.4-0.4-0.9-0.5c-0.1,0-0.2,0-0.2-0.1c-1-0.3-1.8-0.7-2.5-1.1c-0.2-0.1-0.4-0.3-0.6-0.4c-0.8-0.6-1.6-1.3-2.2-2.1
+		c-2.5-2.8-3.7-6.3-3.7-10.4c0-4.5,1.6-8.3,4.6-11.5c1.4-1.5,3.2-2.9,5.3-4c-1.1,1.1-2,2.3-2.7,3.6c-0.6,1.1-1.1,2.4-1.3,3.6
+		c-0.4,1.3-0.4,2.5-0.4,3.7c0.4,5.9,5.2,10.3,11.2,10.3l0,0c3,0,5.6-1,7.7-2.9c2.2-2,3.3-4.8,3.3-8.2S42.1,18.2,41.1,15.7L41.1,15.7
+		z M11.8,29.2v0.3c0,5.5,2,9.4,4,11.9c-0.4-0.1-0.5-0.2-0.7-0.3L14.9,41c-0.4-0.2-0.6-0.3-0.9-0.4c-2.4-1.1-4.4-2.5-6.1-4.5
+		l-0.4-0.4c-1.1-1.4-1.8-3.1-1.8-4.9c0-1,0.2-1.9,0.4-2.8c1.5-4,4.2-7.7,8.1-10.7c1.7-1.3,3.4-2.5,5.2-3.4
+		C14.4,17.9,11.9,23.1,11.8,29.2L11.8,29.2z"/>
+</g>
+</svg>
+        </a>
+
+        <a class="hamburger" aria-label="Open navigation" href="#">
+            <svg width="28px" height="19px" viewBox="0 0 28 19">
+    <line x1="0" y1="1.5" x2="28" y2="1.5"></line>
+    <line x1="0" y1="9.5" x2="28" y2="9.5"></line>
+    <line x1="0" y1="17.5" x2="28" y2="17.5"></line>
+</svg>            
+<svg class="close" width="28px" height="19px" viewBox="0 0 28 19">
+    <line x1="6" y1="1.562" x2="22.031" y2="17.594"></line>
+    <line x1="6" y1="17.594" x2="22.031" y2="1.562"></line>
+</svg>        </a>
+
+        <div class="primary-menu-container not-ready">
+            <ul>
+                <li class='has-submenu' data-submenu-id='11530'><a href="https://wayve.ai/rides/">Rides</a><a class='show-submenu' aria-label='Show Rides submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='11530'></div></li>
+<li class='has-submenu' data-submenu-id='2269'><a href="https://wayve.ai/product/">Product</a><a class='show-submenu' aria-label='Show Product submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='2269'></div></li>
+<li class='has-submenu' data-submenu-id='21'><a href="https://wayve.ai/technology/">Technology</a><a class='show-submenu' aria-label='Show Technology submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='21'></div></li>
+<li class='has-submenu' data-submenu-id='4393'><a href="https://wayve.ai/labs/">Wayve Labs</a><a class='show-submenu' aria-label='Show Wayve Labs submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='4393'></div></li>
+<li class='has-submenu' data-submenu-id='19'><a href="https://wayve.ai/careers/">Careers</a><a class='show-submenu' aria-label='Show Careers submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='19'></div></li>
+<li class='has-submenu' data-submenu-id='1086'><a href="https://wayve.ai/company/">Company</a><a class='show-submenu' aria-label='Show Company submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='1086'></div></li>
+<li class='has-submenu' data-submenu-id='14636'><a href="https://wayve.ai/press/">News</a><a class='show-submenu' aria-label='Show News submenu' aria-expanded='false' aria-haspopup='true' href='#'></a><div class='inline-submenu' data-submenu-id='14636'></div></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="submenu-container">
+        
+
+<div class=submenu data-submenu-id='11530'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/rides/'>
+                <div class=title><span class=page-name>Rides</span></div>
+                <div class=excerpt>
+                                    </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/rides/">
+                <div class=title><span class=page-name>Wayve X Uber</span></div>
+                <div class=excerpt>
+                    <p>Wayve supervised autonomous rides. Now on Uber.</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/press/wayve-uber-launch-autonomous-rides/' class=featured-link>
+<h6 class=title><span>Now on Uber</span></h6>
+<p><p>Uber rides powered by Wayve. Now available in London.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/08/WAYVE_CN_6B0501-2-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="black car stopped at zebra crossing" decoding="async" fetchpriority="high" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation" class="menu"><li id="menu-item-7157" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li id="menu-item-2965" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li id="menu-item-2966" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li id="menu-item-2963" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class=submenu data-submenu-id='2269'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/product/'>
+                <div class=title><span class=page-name>Product</span></div>
+                <div class=excerpt>
+                    <p>Advanced AI technology for safer, smarter driving</p>
+                </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/product/wayve-ai-driver/">
+                <div class=title><span class=page-name>Wayve AI Driver</span></div>
+                <div class=excerpt>
+                    <p>Enabling automakers to unlock all levels of driving automation at scale.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/global-road-trip/">
+                <div class=title><span class=page-name>Global Road Trip</span></div>
+                <div class=excerpt>
+                    <p>See how Wayve is testing the generalization of its AI Driver worldwide.</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/product/wayve-ai-driver/' class=featured-link>
+<h6 class=title><span>Wayve AI Driver</span></h6>
+<p><p>Redefining all levels of assisted and self-driving technology.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/02/WAYVE_LONDON_Mach-E_HighRes-76-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="" decoding="async" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-1" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class=submenu data-submenu-id='21'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/technology/'>
+                <div class=title><span class=page-name>Technology</span></div>
+                <div class=excerpt>
+                    <p>Pioneering Embodied AI for Autonomy</p>
+                </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/technology/#AV2.0">
+                <div class=title><span class=page-name>AV2.0</span></div>
+                <div class=excerpt>
+                    <p>Next-gen autonomous driving technology based on end-to-end AI.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/technology/#fleet-learning">
+                <div class=title><span class=page-name>Fleet learning loop</span></div>
+                <div class=excerpt>
+                    <p>Training, evaluating and deploying foundation models for autonomy.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/technology/safety-framework/">
+                <div class=title><span class=page-name>Safety 2.0 framework</span></div>
+                <div class=excerpt>
+                    <p>Embracing a new paradigm in AV safety</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/technology/av2-0/' class=featured-link>
+<h6 class=title><span>AV2.0</span></h6>
+<p><p>Pioneering a new way to solve self-driving with Embodied AI.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/02/Pillar-Header-Tech-1920x1162-1-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="" decoding="async" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-2" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class=submenu data-submenu-id='4393'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/labs/'>
+                <div class=title><span class=page-name>Wayve Labs</span></div>
+                <div class=excerpt>
+                    <p class="p1">Advancing embodied AI for the real world.</p>
+                </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/labs/gaia/">
+                <div class=title><span class=page-name>GAIA</span></div>
+                <div class=excerpt>
+                    <p>Generative AI world model that can generate realistic driving videos from text</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/labs/lingo/">
+                <div class=title><span class=page-name>LINGO</span></div>
+                <div class=excerpt>
+                    <p>Using natural language to train and explain AI driving models.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/labs/wayvescenes101/">
+                <div class=title><span class=page-name>WayveScenes101</span></div>
+                <div class=excerpt>
+                    <p>Publicly available benchmark dataset to support advancing novel view synthesis models</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/labs/gaia/' class=featured-link>
+<h6 class=title><span>GAIA</span></h6>
+<p><p>Explore generative AI for autonomy: video generation models as world simulators.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/03/GAIA-screenshot-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="" decoding="async" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-3" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class=submenu data-submenu-id='19'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/careers/'>
+                <div class=title><span class=page-name>Careers</span></div>
+                <div class=excerpt>
+                    <p>Wayve is a place where you can shape the future of autonomous mobility</p>
+                </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/careers/people/">
+                <div class=title><span class=page-name>Our people</span></div>
+                <div class=excerpt>
+                    <p>Learn more about our team and why they joined Wayve.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/careers/#our-journey">
+                <div class=title><span class=page-name>Our journey</span></div>
+                <div class=excerpt>
+                    <p>How we started and where we are today.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/careers/#dei">
+                <div class=title><span class=page-name>Diversity, Equity, Inclusion & Belonging</span></div>
+                <div class=excerpt>
+                    <p>Learn more about our commitments to create a culture of inclusion and belonging.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/careers/join-us/">
+                <div class=title><span class=page-name>Join us</span></div>
+                <div class=excerpt>
+                    <p>All of our current open roles.</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/careers/people/' class=featured-link>
+<h6 class=title><span>Our People</span></h6>
+<p><p>Pioneering the future of autonomous mobility.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2024/10/download-10-512x391.jpeg" class="attachment-blog-list-standard size-blog-list-standard" alt="" decoding="async" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-4" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class=submenu data-submenu-id='1086'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/company/'>
+                <div class=title><span class=page-name>Company</span></div>
+                <div class=excerpt>
+                    <p>We are proudly reimagining autonomous mobility.</p>
+                </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/company/leadership-team/">
+                <div class=title><span class=page-name>Leadership</span></div>
+                <div class=excerpt>
+                    <p>Meet the people leading Wayve.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/company/#locations">
+                <div class=title><span class=page-name>Locations</span></div>
+                <div class=excerpt>
+                    <p>See where Wayve operates</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/company/investors/">
+                <div class=title><span class=page-name>Investors</span></div>
+                <div class=excerpt>
+                    <p>We’re proud to be backed by investors who share our vision</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/data-privacy/">
+                <div class=title><span class=page-name>Data Privacy</span></div>
+                <div class=excerpt>
+                    <p>How we protect individuals&#8217; data</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/company/investors/' class=featured-link>
+<h6 class=title><span>Investors</span></h6>
+<p><p>Scaling the global embodied AI platform.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/02/Broll-Package-Graded-copy_01_03_56_21-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="" decoding="async" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-5" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class=submenu data-submenu-id='14636'>
+    <div class=content>
+        <div class=current>
+            <a href='https://wayve.ai/press/'>
+                <div class=title><span class=page-name>News</span></div>
+                <div class=excerpt>
+                    <p>Keep up to date with what&#8217;s new at Wayve.</p>
+                </div>
+            </a>
+        </div>
+        <div class=links>
+                        <a href="https://wayve.ai/press/">
+                <div class=title><span class=page-name>News</span></div>
+                <div class=excerpt>
+                    <p>Our latest news and announcements.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/thinking/">
+                <div class=title><span class=page-name>Blog</span></div>
+                <div class=excerpt>
+                    <p>Insights. Ideas. Research.</p>
+                </div>
+            </a>
+
+                        <a href="https://wayve.ai/thinking/press-kit/">
+                <div class=title><span class=page-name>Press kit</span></div>
+                <div class=excerpt>
+                    <p>Access branding elements, images and videos for press</p>
+                </div>
+            </a>
+
+                    </div>
+        <div class=featured>
+            <div>
+                <a href='https://wayve.ai/press/wayve-mercedes-benz-announce-production-agreement/' class=featured-link>
+<h6 class=title><span>Wayve and Mercedes-Benz</span></h6>
+<p><p>Wayve and Mercedes-Benz sign definitive production agreement.</p>
+</p>
+<img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/09/Mercedes_lock_Up_-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="wayve and mercedes logo lock up" decoding="async" /></a>
+            </div>
+        </div>
+        <div class=subfooter-links>
+            <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-6" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>            <div class="social social-icons">
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+        </div>
+
+    </div>
+</div>    </div>
+
+    <div class="hamburger-menu-footer">
+        <div class="menu-mega-menu-bottom-navigation-container"><ul id="menu-mega-menu-bottom-navigation-7" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7157"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2965"><a href="https://wayve.ai/product/">Product</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2966"><a href="https://wayve.ai/press/">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2963"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>
+        <div class="social social-icons">
+            <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+        </div>
+    </div>
+</header>
+
+
+
+    <main>
+
+
+
+<article class='blog-post'>
+
+    <div class=blog-intro-container>
+        <p class=date>3 August 2026&nbsp;&nbsp;<span>|</span>&nbsp;&nbsp;<a
+                href='https://wayve.ai/thinking/category/research/'>Research</a></p>
+        <h1 class='too-long'>GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy</h1>
+
+
+        <div class=intro>
+            <p>The latest evolution of GAIA puts the Wayve AI Driver in the loop, transforming world modeling from scene generation into a way to measure end-to-end safety at scale.</p>
+        </div>
+        <div class=blog-meta>
+            <div>
+                            </div>
+            <div>
+                <span class=reading-time></span>
+            </div>
+        </div>
+    </div>
+
+    <div class='blog-hero-video' style='aspect-ratio: 16/9;'><video src='https://wayve.ai/wp-content/uploads/2026/07/GAIA-4-Trimmed-1.mp4' muted playsinline loop autoplay></video></div>
+<section class="custom-code margins-none  ">
+<script>
+(function(){
+  function applyRadarTrajectoryFix(){
+    var sections = document.querySelectorAll('.video-carousel');
+    for (var i = 0; i < sections.length; i++) {
+      var videos = sections[i].querySelectorAll('video');
+      var isMatch = false;
+      for (var j = 0; j < videos.length; j++) {
+        var src = videos[j].getAttribute('src') || '';
+        if (src.indexOf('Radar-Trajectory-With-Videos') !== -1) { isMatch = true; break; }
+      }
+      if (isMatch) { sections[i].classList.add('js-radar-trajectory-carousel'); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', applyRadarTrajectoryFix);
+  } else {
+    applyRadarTrajectoryFix();
+  }
+})();
+</script>
+<style>
+
+@media screen and (min-width: 783px) {
+/* Center the copy text near the bottom of the blurred/gradient letterbox area of each either-or comparison video */
+.either-or-2 .item {
+  position: relative;
+}
+.either-or-2 .item .content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  padding-bottom: 12px;
+}
+.either-or-2 .item .content-copy,
+.either-or-2 .item .content-copy p,
+.either-or-2 .item h3,
+.either-or-2 .item .pill {
+  text-align: center;
+}
+}
+/* Center align captions underneath other videos (video carousels) */
+.video-carousel .caption {
+  text-align: center;
+}
+
+/* Match the Radar Trajectory video carousel to the native size/aspect of its video asset (1144x700px) so it always fills the full width with no left/right letterboxing. Identified by video filename via the script above (js-radar-trajectory-carousel class) instead of DOM position, so this survives future reordering/insertion of other content blocks. */
+.js-radar-trajectory-carousel > div {
+  width: 1144px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+.js-radar-trajectory-carousel .flex-viewport {
+  aspect-ratio: 1144 / 700 !important;
+  height: auto !important;
+}
+.js-radar-trajectory-carousel .slides,
+.js-radar-trajectory-carousel .slides li,
+.js-radar-trajectory-carousel .video-wrapper,
+.js-radar-trajectory-carousel video {
+  height: 100% !important;
+}
+.js-radar-trajectory-carousel .video-wrapper,
+.js-radar-trajectory-carousel video {
+  width: 100% !important;
+  object-fit: cover;
+}
+</style>
+
+<script>
+(function(){
+  function applyClosedLoopReplayFix(){
+    var sections = document.querySelectorAll('.either-or-2');
+    for (var i = 0; i < sections.length; i++) {
+      var videos = sections[i].querySelectorAll('video');
+      var isMatch = false;
+      for (var j = 0; j < videos.length; j++) {
+        var sourceEl = videos[j].querySelector('source');
+        var src = videos[j].getAttribute('src') || (sourceEl ? sourceEl.getAttribute('src') : '') || videos[j].currentSrc || '';
+        if (src.indexOf('Video-11') !== -1) { isMatch = true; break; }
+      }
+      if (isMatch) { sections[i].classList.add('js-closedloop-replay-either-or'); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', applyClosedLoopReplayFix);
+  } else {
+    applyClosedLoopReplayFix();
+  }
+})();
+</script>
+<style>
+/* Move the copy/caption text lower for the Closed-Loop vs Open-Loop Replay item (block 15), identified by video filename (js-closedloop-replay-either-or class) instead of DOM position, consistent with the Radar Trajectory fix above. */
+.either-or-2.js-closedloop-replay-either-or .item .content {
+  padding-bottom: 0px;
+}
+</style></section><div class="copy   margins-none" >
+	<div class=content>
+	<h3><strong>Safety &amp; simulation in the world of AV2.0</strong></h3>
+<p><span style="font-weight: 400;">Autonomous driving is shifting from modular stacks, i.e. separate perception and planning components, to end-to-end AI: driving models that map raw sensor inputs to driving decisions in a single network. This is </span><a href="https://wayve.ai/thinking/a-new-approach-to-self-driving-av2-0/"><span style="font-weight: 400;">AV2.0</span></a><span style="font-weight: 400;">, and it’s what enables autonomy to generalize across cities, sensors, and vehicles in a way modular systems never could.</span></p>
+<p><span style="font-weight: 400;">But the very thing that makes an end-to-end model powerful &#8211; that it is one learned system, not separable parts &#8211; breaks many of the tools the industry has used historically to prove safety, including simulation. The cost, time, and credibility of the safety case are critical, and real-world testing alone is not sufficient: as a model’s performance improves, the miles needed to validate safety sharply increase, and almost all are uneventful. Simulation bridges the gap, but the simulation stack needed to prove end-to-end AI is safe needs to be rebuilt.</span></p>
+<h3><strong>Why driving models need a new kind of simulation</strong></h3>
+<p><b>Simulation 1.0</b><span style="font-weight: 400;"> was designed for modular systems. When perception and planning are separate components, you can validate each on its own terms, namely detection accuracy and trajectory error, each with its own metrics and its own tests. You can even mix open-loop perception replay with closed-loop planning. Separability is what makes that tractable.</span></p>
+<p><span style="font-weight: 400;">In contrast, end-to-end driving models are not separable. There is no intermediate perception output to score and no planning module to test in isolation; behavior emerges from a single network. The only meaningful unit of evaluation is the whole system, judged by how it behaves. </span></p>
+<p><b>That is a fundamentally different technical approach, and it requires a different set of simulation tools. </b><span style="font-weight: 400;">We call this </span><b>Simulation 2.0</b><span style="font-weight: 400;">: simulation purpose-built to evaluate a driving model as one behavioral system.</span></p>
+<p><span style="font-weight: 400;">Two requirements follow. First, the simulator has to faithfully reproduce the full sensor experience the model actually drives on, across all sensor modalities, because a driving model consumes raw sensor data. Second, and more fundamentally: replay and open-loop evaluation are not enough. Showing a model a fixed recording tells you what it would </span><i><span style="font-weight: 400;">predict</span></i><span style="font-weight: 400;">, but its predictions never change what happens next, so the fixed recording has already decided the future. In order to know what the vehicle would actually </span><i><span style="font-weight: 400;">do</span></i><span style="font-weight: 400;">, you have to close the loop and let the model&#8217;s decisions change what it sees next.</span></p>
+	</div>
+</div><section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+        <h2>Closed-Loop vs. Open-Loop Replay</h2>
+    </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Closed-Loop</a>
+<a href='#' data-key='1' class=''>Open-Loop</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item no-text active" data-key='0'>
+            <img width="1920" height="940" src="https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1.png" class="attachment-full-width size-full-width" alt="" decoding="async" srcset="https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1.png 1920w, https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1-300x147.png 300w, https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1-1024x501.png 1024w, https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1-768x376.png 768w, https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1-1536x752.png 1536w, https://wayve.ai/wp-content/uploads/2026/08/Image_1_fixed-1-960x470.png 960w" sizes="(max-width: 1920px) 100vw, 1920px" />            <div class=content>
+                <div class=pill>Closed-Loop</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+                <div class="item no-text" data-key='1'>
+            <img width="1920" height="940" src="https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1.jpg" class="attachment-full-width size-full-width" alt="diagram showing how open loop replay trains an ai driving model" decoding="async" srcset="https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1.jpg 1920w, https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1-300x147.jpg 300w, https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1-1024x501.jpg 1024w, https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1-768x376.jpg 768w, https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1-1536x752.jpg 1536w, https://wayve.ai/wp-content/uploads/2026/07/Open-loop-replay-selection-1-960x470.jpg 960w" sizes="(max-width: 1920px) 100vw, 1920px" />            <div class=content>
+                <div class=pill>Open-Loop</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<h3><strong>Introducing GAIA-4</strong></h3>
+<p><b>GAIA-4 </b><span style="font-weight: 400;">is the world model at the core of Simulation 2.0, and the latest step in our GAIA line of world models. Critically, end-to-end learning applies to safety and simulation too, not just driving models. Just like driving, embodied AI safety improves faster with learned representations than with anything hand-engineered.</span></p>
+<p><span style="font-weight: 400;">Over the past 8 years, Wayve has pioneered the development of world models  to change how autonomous vehicles are trained and evaluated across the industry, starting with the </span><a href="https://wayve.ai/thinking/dreaming-about-driving/"><span style="font-weight: 400;">first world model for autonomous driving in 2018</span></a><span style="font-weight: 400;">, extending to enable simulated validation through </span><a href="https://wayve.ai/thinking/scaling-gaia-1/"><span style="font-weight: 400;">GAIA-1</span></a><span style="font-weight: 400;">, </span><a href="https://wayve.ai/thinking/gaia-2/"><span style="font-weight: 400;">GAIA-2</span></a><span style="font-weight: 400;">, and </span><a href="https://wayve.ai/thinking/gaia-3/"><span style="font-weight: 400;">GAIA-3</span></a><span style="font-weight: 400;">.</span></p>
+<p><span style="font-weight: 400;">Now with </span><b>GAIA-4, </b><span style="font-weight: 400;">we can close the loop, turning a recorded scene into the starting point for a new simulated run with the AI Driver back in the loop: as the model makes different driving decisions, the sensor inputs it receives change accordingly. If the AI Driver brakes, the simulated viewpoint slows; if it steers, the scene it sees next shifts with it. Rather than playing a fixed recording, the simulator generates the futures those decisions create, including futures that never occurred in the real world, while keeping the underlying scene anchored to what actually happened, providing a deterministic baseline to measure against.</span></p>
+	</div>
+</div><section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+        <div class=intro-copy><p><b>Counterfactual Example:</b><span style="font-weight: 400;"> GAIA simulates the outcome when the </span><b>AI Driver </b><span style="font-weight: 400;">chooses to proceed rather than yield, as it did in the real-world recording.</span></p>
+</div>
+    </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Real World</a>
+<a href='#' data-key='1' class=''>GAIA</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item no-text active" data-key='0'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-1_edit.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>Real World</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+                <div class="item no-text" data-key='1'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/new2_noborder_final.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>GAIA</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<h3><strong>Closed-loop simulation grounded in the real world</strong></h3>
+<p><span style="font-weight: 400;">GAIA does not rely on HD maps, hand-built scene graphs, prompts or a separate annotation stack to construct the world. It generates the scene directly from recorded sensor data. Because GAIA is grounded in real recordings, we can keep the world faithful to what actually happened while letting only the ego vehicle change. We call this </span><b>world-on-rails</b><span style="font-weight: 400;">: the AI Driver&#8217;s actions drive the simulation forward — its position, its viewpoint, and the sensor stream it receives — but every other agent in the scene keeps the exact behavior it showed in the real-world log. The other road users do not react to the ego vehicle. A car that was going to enter the intersection still enters it; a cyclist crossing the street still crosses.</span></p>
+<p><span style="font-weight: 400;">That constraint gives the simulation two properties essential for validation. First, other road users stay grounded in real behavior because they continue to do what they actually did in the recorded drive. Second, the evaluation stays conservative: no vehicle, pedestrian, or cyclist changes its behavior in response to the AI Driver, preventing the simulator from altering a safety-critical outcome. Under the world-on-rails constraint, we can assess the safety outcome for any scenario, including those where the vehicle safety operator intervened. </span></p>
+	</div>
+</div><section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+        <div class=intro-copy><p><b>Where world-on-rails matters:</b><span style="font-weight: 400;"> The videos below show the same scenario generated from ground truth with and without the world-on-rails constraint.</span></p>
+</div>
+    </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Without World-on-rails</a>
+<a href='#' data-key='1' class=''>With World-on-rails</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item has-text active" data-key='0'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Pretrained-1.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>Without World-on-rails</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                    <p><span style="font-weight: 400;">Without world-on-rails, GAIA can model a forgiving future in which no car appears in the junction, as shown by the ghosted car in red &#8211; a useful capability for world models but one that completely changes the safety criticality of the event. </span></p>
+                </div>
+            </div>
+        </div>
+
+                <div class="item has-text" data-key='1'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/WoR-Video-Final.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>With World-on-rails</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                    <p><span style="font-weight: 400;">With world-on-rails, GAIA faithfully recreates the original scene, with the corresponding cars and pedestrians highlighted in green in the second video.</span></p>
+                </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">World-on-rails is a capability we can switch on, not a limitation of the world model. Relaxing this </span><span style="font-weight: 400;">constraint</span><span style="font-weight: 400;"> gives us </span><b>reactive agents</b><span style="font-weight: 400;">, where other road users no longer simply replay the recording; they react to what the ego vehicle does, opening up scenarios that only real interaction can test, such as negotiated merges and give-and-take at junctions. The rest of the scene remains unchanged from the original recording. Reactive agents extends the world-on-rails capability. For safety validation, world-on-rails can provide a conservative, faithful recreation of the original scene. Reactive agents then extend the range of interactions we can evaluate by allowing the world to respond to the AI Driver. </span></p>
+	</div>
+</div><section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+        <div class=intro-copy><p><span style="font-weight: 400;"><b>Reactive agents: </b>The videos below illustrate how reactive agents extend the world-on-rails capability.</span></p>
+</div>
+    </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Without Reactive Agents</a>
+<a href='#' data-key='1' class=''>With Reactive Agents</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item has-text active" data-key='0'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-5np-1.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>Without Reactive Agents</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                    <p><span style="font-weight: 400;">World-on-rails means every road user follows its logged trajectory, producing a conservative replay used for validation. </span></p>
+                </div>
+            </div>
+        </div>
+
+                <div class="item has-text" data-key='1'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-6-np-1.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>With Reactive Agents</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                    <p><span style="font-weight: 400;">Reactive agents are enabled for the car ahead, allowing it to respond to the ego vehicle, while the rest of the scene continues to follow the original recording.</span></p>
+                </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">Because the simulated video is grounded in real recordings and trained to hold the rest of the world-on-rails, GAIA can reconstruct a recorded scene with higher fidelity and consistency than a general-purpose world model. Training GAIA for this task improves how faithfully it preserves the recorded world by </span><b>2.5x</b><span style="font-weight: 400;">, turning the generator into a stable system that can be used as a closed-loop simulator.</span></p>
+	</div>
+</div><div class="single-image width-content ">
+    <span>
+        <img width="1120" height="760" src="https://wayve.ai/wp-content/uploads/2026/07/World-on-Rails-Fidelity-1.jpg" class="attachment-full-width size-full-width" alt="" decoding="async" srcset="https://wayve.ai/wp-content/uploads/2026/07/World-on-Rails-Fidelity-1.jpg 1120w, https://wayve.ai/wp-content/uploads/2026/07/World-on-Rails-Fidelity-1-300x204.jpg 300w, https://wayve.ai/wp-content/uploads/2026/07/World-on-Rails-Fidelity-1-1024x695.jpg 1024w, https://wayve.ai/wp-content/uploads/2026/07/World-on-Rails-Fidelity-1-768x521.jpg 768w, https://wayve.ai/wp-content/uploads/2026/07/World-on-Rails-Fidelity-1-960x651.jpg 960w" sizes="(max-width: 1120px) 100vw, 1120px" />            </span>
+</div><div class="copy   margins-none" >
+	<div class=content>
+	<h3><strong>Counterfactuals: Understanding what the AI Driver would have done</strong></h3>
+<p><span style="font-weight: 400;">Closed-loop simulation grounded in real driving is one of the ways we can introspect and debug the AI Driver. We can take any real moment, change one thing, and watch what the AI Driver would have done. This enables us to better understand the model’s behavior. </span></p>
+<p><span style="font-weight: 400;">We can debug and introspect the AI Driver with counterfactuals. Closing the loop lets us ask the questions that matter most for safety. What would the AI Driver have done if the vehicle safety operator had not intervened? How does a new model behave in exactly the situation that tripped up the last one? This is how we turn an on-road event into a repeatable diagnosis of the model&#8217;s behavior.</span></p>
+<p><span style="font-weight: 400;">In the scenarios below, a vehicle safety operator intervened on the road to ensure safety. With GAIA-4’s closed loop capability, we can take that exact moment and ask what the AI Driver would have done if the world had continued to unfold as observed.</span></p>
+	</div>
+</div><section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+        <div class=intro-copy><p><b>Safety-critical counterfactual:</b><span style="font-weight: 400;"> The videos below compare the real recording (left), in which a vehicle safety operator intervened, with the GAIA counterfactual (right), in which no intervention occurs and the AI Driver resolves the situation itself.</span></p>
+</div>
+    </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Real World</a>
+<a href='#' data-key='1' class=''>GAIA</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item no-text active" data-key='0'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-7np-1.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>Real World</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+                <div class="item no-text" data-key='1'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-8np.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>GAIA</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+            </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Real World</a>
+<a href='#' data-key='1' class=''>GAIA</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item no-text active" data-key='0'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-9.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>Real World</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+                <div class="item no-text" data-key='1'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/CF-SIM-2.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>GAIA</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                                    </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<section
+    class="either-or-2 no-background    margins-none">
+
+    <div class=intro>
+            </div>
+
+    <div class=items>
+        <div class=paging-buttons>
+            <div>
+                <a href='#' data-key='0' class='active'>Real World</a>
+<a href='#' data-key='1' class=''>GAIA</a>
+                <div class=progress>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+                <div class="item has-text active" data-key='0'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-11.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>Real World</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                    <p><span style="font-weight: 400;">The real recording, in which the operator intervened.</span></p>
+<p>&nbsp;</p>
+                </div>
+            </div>
+        </div>
+
+                <div class="item has-text" data-key='1'>
+            <video autoplay muted loop><source src='https://wayve.ai/wp-content/uploads/2026/07/Video-12-np.mp4' type='video/mp4'></video>
+            <div class=content>
+                <div class=pill>GAIA</div>
+                <h3>
+                                    </h3>
+                <div class=content-copy>
+                    <p><span style="font-weight: 400;">The corresponding GAIA-4 simulation, with no intervention. In simulation, the AI Driver’s own choices maintain a wider margin than the operator intervention.</span></p>
+                </div>
+            </div>
+        </div>
+
+            </div>
+
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">GAIA allows testing at scale and creates a flywheel. It runs many candidate driving models through a library of scenarios in closed loop, without re-driving. Because each predicted action feeds back into the generation, every run is a real test of what the model would do. Validation stops scaling with road miles and starts scaling with compute: efficient enough to run on every candidate model and fast enough to move deployment forward.</span></p>
+<p><span style="font-weight: 400;">A production driving system relies on several sensing modalities, such as cameras, radar, and lidar, and simulation becomes far more valuable when those signals are generated coherently, as part of the same world, rather than assembled separately. To validate an AI Driver, simulation must produce every modality it relies on, coherently, as part of the same world—another key element of GAIA-4’s closed loop features.</span></p>
+<h3><strong>Multimodality: bringing radar into the loop</strong></h3>
+<p><span style="font-weight: 400;">Useful simulation for autonomy needs to go beyond camera realism. GAIA-4 extends this capability with multimodal generation, bringing </span><b>radar</b><span style="font-weight: 400;"> into the simulation alongside cameras, an industry-first for autonomous driving simulators. Radar is particularly important for redundancy and safety-critical sensing, providing robustness in adverse conditions such as fog, spray, and low light, where visibility is poor. </span></p>
+<p><span style="font-weight: 400;">In the highway scene below, radar tracks the lead vehicle and an oncoming car, with color-coded Doppler measurements showing each object&#8217;s velocity relative to the ego vehicle. These detections are generated by the same world model that produces the video, rather than being added separately afterward.</span></p>
+	</div>
+</div>
+<section
+    class='video-carousel   margins-none'
+    data-num-items='1' >
+    <div>
+        <ul class=slides>
+        <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/Radar-On-Off-1.mp4'></video>
+</div>
+            <div class=caption>Generated radar: the videos below show a real-world highway scene (left) overlaid with front-facing radar detections showing on the lead vehicles ahead. The video on the right shows the faithful synthetic generation of these radar detections in GAIA Closed-Loop.</div>        </li>
+                <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/Radar-On-Off-2.mp4'></video>
+</div>
+            <div class=caption>Generated radar: the videos below show a real-world highway scene (left) overlaid with front-facing radar detections showing Doppler on the lead vehicles ahead. The video on the right shows the faithful synthetic generation of these radar detections in GAIA Closed-Loop.</div>        </li>
+        </ul>
+    </div>
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">A multimodal world model brings simulation closer to the signals that drive real decisions, and it strengthens the case that the simulator produces usable model inputs. Here we observe a GAIA simulation with and without radar across a situation in which the vehicle failed to slow down. This enables us to ask: how would the AI Driver handle this scenario with radar? In this case, the addition of radar measurably shifts the closed-loop trajectory, providing evidence that the generated radar carries decision-relevant information and ensures the vehicle decelerates appropriately.</span></p>
+	</div>
+</div>
+<section
+    class='video-carousel   margins-none'
+    data-num-items='1' >
+    <div>
+        <ul class=slides>
+        <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/Radar-Trajectory-With-Videos-2-Final.mp4'></video>
+</div>
+            <div class=caption><strong>Radar in closed-loop:</strong> A highway scene run in closed loop first using just cameras (top), and the same run with synthetic radar included. The resulting road positions relative to one another are shown on the right, highlighting the improved performance of the model with radar.</div>        </li>
+                <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/Radar-Trajectory-With-Videos-1-Final.mp4'></video>
+</div>
+            <div class=caption><strong>Radar in closed-loop:</strong> A highway scene run in closed loop first using just cameras (top), and the same run with synthetic radar included. The resulting road positions relative to one another are shown on the right, highlighting the improved performance of the model with radar.</div>        </li>
+        </ul>
+    </div>
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<h3><strong>Measuring the behavior fidelity of a simulator</strong></h3>
+<p><span style="font-weight: 400;">For autonomy validation, the simulator should be judged on behavior and outcomes alongside visual fidelity. We measure the simulator at three levels: outcome fidelity, closed-loop fidelity, and component fidelity.</span></p>
+<p><b>Outcome fidelity</b><span style="font-weight: 400;">: Do the simulated runs reproduce the outcomes we observed in the real world? This is what ultimately matters: whether the simulation and the real-world results agree on what happened, and above all, on which scenarios are safety-critical. These outcomes are graded using the same metrics we use to evaluate real-world driving.</span></p>
+<p><b>Closed-loop fidelity:</b><span style="font-weight: 400;"> Are the system outputs in simulation consistent with on-road driving? </span><span style="font-weight: 400;">This confirms how the AI Driver arrived at the outcome and makes any divergence interpretable. To confirm end-to-end closed-loop fidelity, we test the consistency of the trajectories’ outputs. One way to visualize this is by comparing the trajectory the AI Driver plans in simulation alongside the trajectory it planned on the road, frame by frame. With the same model, the two should agree, as shown below as a tight &#8220;ribbon&#8221; of convergence. </span></p>
+	</div>
+</div>
+<section
+    class='video-carousel   margins-none'
+    data-num-items='1' >
+    <div>
+        <ul class=slides>
+        <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/tp1_realsim_final_v2.mp4'></video>
+</div>
+            <div class=caption><strong>Trajectory fidelity:</strong> The trajectory planned in closed-loop simulation against the trajectory planned on the road, with the gap rendered as a coloured ribbon.</div>        </li>
+        </ul>
+    </div>
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><b>Component fidelity:</b><span style="font-weight: 400;"> Are the simulator components valid? This focuses on testing each aspect of the simulator individually, focusing on different aspects of the system and the model like 3D realism and radar fidelity. The accumulation of these metrics gives us confidence in the simulator’s overall fidelity. </span></p>
+<p><span style="font-weight: 400;">3D realism is another important metric for visual fidelity testing each part of the generation on its own, like geometric consistency, assessing how faithfully we capture the fidelity of vulnerable road users (VRUs), traffic signs, speed limits, lane features, and other aspects of the scene. </span></p>
+<p><span style="font-weight: 400;">Because the original recording captured what was actually happening, we can geometrically project every element in the scene from the original viewpoint into the new viewpoint, and check whether GAIA’s generation aligns with it. The video below shows a scenario where we perturb the pose of the ego vehicle to highlight the other vehicles and lane markings remain stable as the ego vehicle navigates through the scene.</span></p>
+	</div>
+</div>
+<section
+    class='video-carousel   margins-none'
+    data-num-items='1' >
+    <div>
+        <ul class=slides>
+        <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/WoR-Final-5.mp4'></video>
+</div>
+                    </li>
+                <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/WoR-Final-2.mp4'></video>
+</div>
+                    </li>
+        </ul>
+    </div>
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">We also measure how far the ego vehicle can diverge from the original path while ensuring  cues such as traffic signs and roadside objects remain legible and correctly placed, providing independent evidence that the simulated world remains trustworthy. Traffic signs are particularly important for driving and are typically hard to recreate in simulation.</span></p>
+	</div>
+</div><div class="single-image width-content ">
+    <span>
+        <img width="960" height="512" src="https://wayve.ai/wp-content/uploads/2026/07/Image-2.jpg" class="attachment-full-width size-full-width" alt="" decoding="async" srcset="https://wayve.ai/wp-content/uploads/2026/07/Image-2.jpg 960w, https://wayve.ai/wp-content/uploads/2026/07/Image-2-300x160.jpg 300w, https://wayve.ai/wp-content/uploads/2026/07/Image-2-768x410.jpg 768w" sizes="(max-width: 960px) 100vw, 960px" />            </span>
+</div>
+<section class=two-images>
+<img width="960" height="512" src="https://wayve.ai/wp-content/uploads/2026/07/Image-1.jpg" class="attachment-half-width size-half-width" alt="" decoding="async" srcset="https://wayve.ai/wp-content/uploads/2026/07/Image-1.jpg 960w, https://wayve.ai/wp-content/uploads/2026/07/Image-1-300x160.jpg 300w, https://wayve.ai/wp-content/uploads/2026/07/Image-1-768x410.jpg 768w" sizes="(max-width: 960px) 100vw, 960px" /><img width="960" height="512" src="https://wayve.ai/wp-content/uploads/2026/07/Image-3.jpg" class="attachment-half-width size-half-width" alt="" decoding="async" srcset="https://wayve.ai/wp-content/uploads/2026/07/Image-3.jpg 960w, https://wayve.ai/wp-content/uploads/2026/07/Image-3-300x160.jpg 300w, https://wayve.ai/wp-content/uploads/2026/07/Image-3-768x410.jpg 768w" sizes="(max-width: 960px) 100vw, 960px" /></section><div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">An important aspect of simulator validation is testing that, when we deviate from the original viewpoint or trajectory, GAIA&#8217;s generation maintains high fidelity and important aspects of the scene remain as expected, such as the positions of vehicles and pedestrians, the way radar points track objects, and the legibility of traffic signs.</span></p>
+<p><span style="font-weight: 400;">One of the metrics for radar fidelity measures whether radar points continue to track important elements of the scene, like the front vehicle across different conditions. When we change the ego vehicle to accelerate and decelerate, GAIA generates in-distribution radar in response, with realistic changes in Doppler and coverage as we approach vehicles ahead.</span></p>
+	</div>
+</div>
+<section
+    class='video-carousel   margins-none'
+    data-num-items='1' >
+    <div>
+        <ul class=slides>
+        <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/Video-24-2.mp4'></video>
+</div>
+            <div class=caption><strong>Radar under perturbations:</strong> The videos below show closed-loop counterfactuals in which the ego vehicle accelerates and the generated radar adapts accordingly, with Doppler and detections updating in step with the new ego vehicle motion. Note that as the ego vehicle approaches the lead vehicle, the radar’s Doppler reading, visualized by the color map, suggests elements of the scene approaching.</div>        </li>
+                <li>
+            <div class=video-wrapper><video autoplay muted loop playsinline src='https://wayve.ai/wp-content/uploads/2026/07/Video-26.mp4'></video>
+</div>
+            <div class=caption><strong>Radar under perturbations:</strong> The videos below show closed-loop counterfactuals in which the ego vehicle accelerates and the generated radar adapts accordingly, with Doppler and detections updating in step with the new ego vehicle motion. Note that as the ego vehicle approaches the lead vehicle, the radar’s Doppler reading, visualized by the color map, suggests elements of the scene approaching.</div>        </li>
+        </ul>
+    </div>
+</section>
+
+<div class="copy   margins-none" >
+	<div class=content>
+	<p><span style="font-weight: 400;">Taken together, the combination of outcome fidelity, closed-loop fidelity and the various aspects of component fidelity, assessed across many scenarios, gives us confidence in the simulator&#8217;s overall accuracy.</span></p>
+<h3><strong>The foundation for AI Driver validation</strong></h3>
+<p><span style="font-weight: 400;">GAIA-4 paves the path to a new way to validate autonomy. The shift to end-to-end driving models is an industry-wide one: any team credibly building end-to-end autonomy inherits a system that can no longer be taken apart and tested in pieces, and the simulation tools built for modular stacks cannot validate it. </span></p>
+<p><span style="font-weight: 400;">GAIA-4, particularly its closed loop capability, turns an end-to-end AI Driver from a supposed “black box” into a system that can be examined, validated and trusted. Every intervention can be replayed and interrogated, every model change measured against the same real scenarios, and every sensor the vehicle depends on can be put under test. This introspection, repeatability, and evidence are the foundation of a rigorous safety case. Mapless, end-to-end AI is the most realistic path to autonomy at geographic scale, and closed-loop simulation grounded in the real world is what makes it possible to scale safely across millions of vehicles around the world with our automaker partners. </span></p>
+<p><span style="font-weight: 400;">GAIA is one building block of Simulation 2.0, our broader framework for evaluating Wayve AI Driver for commercial deployment. There is much more to come — stay tuned.</span></p>
+	</div>
+</div><div class="copy   margins-none" >
+	<div class=content>
+	<h3><strong>Acknowledgements</strong></h3>
+<p>GAIA-4 is enabled by the key research, engineering and evaluation contributions from Sofía Dudas, Sofi Toteva, Seva Konjahhin, Qianli Xing, Zhenya Kashin, Pragya Kale, Holly Garvey, Xabier Romero Sáenz, Arvind de menezes pereira, Nathan Tseng, Yibo Chen, Jayson Salkey, Vassia Simaiaki</p>
+	</div>
+</div>
+    <section class="related-posts has-dates">
+    <div>
+                <div>
+            <a href='https://wayve.ai/thinking/wayve-announces-employee-tender-offer/' tabindex='-1'><img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/06/Screenshot-2026-06-30-at-10.15.41-512x391.png" class="attachment-blog-list-standard size-blog-list-standard" alt="silver car with headlight on in a dark room" decoding="async" /></a>
+            <p class=date>1 July 2026&nbsp;&nbsp;<span>|</span>&nbsp;&nbsp;<a
+                    href='https://wayve.ai/thinking/category/life-at-wayve/'>Life at Wayve</a></p>
+            <div>
+                <h3><a href='https://wayve.ai/thinking/wayve-announces-employee-tender-offer/' tabindex='-1'>Wayve Announces $85M Employee Tender Offer</a></h3>
+                <p>Wayve is offering an $85 million employee tender to give current employees liquidity, as we continue executing on our ambitious long-term roadmap. </p>
+                <a href="https://wayve.ai/thinking/wayve-announces-employee-tender-offer/" class="promo-button">Read more</a>
+            </div>
+        </div>
+
+                <div>
+            <a href='https://wayve.ai/thinking/building-intelligence-that-can-act-in-the-world/' tabindex='-1'><img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/05/Team-Office_ddb3763f-b59b-4417-88b2-5e4a13c81062-089-e1779884312572-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="group of people in an office posing for camera" decoding="async" /></a>
+            <p class=date>29 May 2026&nbsp;&nbsp;<span>|</span>&nbsp;&nbsp;<a
+                    href='https://wayve.ai/thinking/category/research/'>Research</a></p>
+            <div>
+                <h3><a href='https://wayve.ai/thinking/building-intelligence-that-can-act-in-the-world/' tabindex='-1'>Building Intelligence That Can Act in the World</a></h3>
+                <p>Frontier AI has made extraordinary progress by scaling digital intelligence. Much of the field is focused on making these systems more general-purpose, autonomous and useful across the digital world. Wayve Labs is focused on a different frontier: embodied AI.
+</p>
+                <a href="https://wayve.ai/thinking/building-intelligence-that-can-act-in-the-world/" class="promo-button">Read more</a>
+            </div>
+        </div>
+
+                <div>
+            <a href='https://wayve.ai/thinking/life-at-wayve-inside-global-fleet-operations/' tabindex='-1'><img width="512" height="391" src="https://wayve.ai/wp-content/uploads/2026/05/Brief15-2048x1366-1-512x391.jpg" class="attachment-blog-list-standard size-blog-list-standard" alt="Group of Wayve employees talking in a small white room" decoding="async" /></a>
+            <p class=date>11 May 2026&nbsp;&nbsp;<span>|</span>&nbsp;&nbsp;<a
+                    href='https://wayve.ai/thinking/category/life-at-wayve/'>Life at Wayve</a></p>
+            <div>
+                <h3><a href='https://wayve.ai/thinking/life-at-wayve-inside-global-fleet-operations/' tabindex='-1'>Life At Wayve: Inside Global Fleet Operations</a></h3>
+                <p>As Wayve moves from research to deployment, our global fleet operations ensure that autonomy is proven in the environments that matter most: real cities, real roads, real complexity.</p>
+                <a href="https://wayve.ai/thinking/life-at-wayve-inside-global-fleet-operations/" class="promo-button">Read more</a>
+            </div>
+        </div>
+
+        
+    </div>
+</section>
+
+
+    </div>
+
+
+
+    </main>
+<footer class="theme-light background-dark-blue-lighter-blue-purple-top-to-bottom">
+    <div class=main>
+        <div>
+            <h6>Contact</h6>
+            <p><strong>Headquarters, UK</strong><br />
+230-238 York Way<br />
+London, N7 9AG<br />
+United Kingdom</p>
+<p>+44 20 4574 5971</p>
+<p><a href="/cdn-cgi/l/email-protection#274f424b4b486750465e514209464e" data-display-type="link"><span class="__cf_email__" data-cfemail="aec6cbc2c2c1eed9cfd7d8cb80cfc7">[email&#160;protected]</span></a></p>
+        </div>
+
+        <div class=newsletter>
+            <!-- Newsletter signup form -->
+            <h6>Newsletter</h6>
+        </div>
+
+        <div>
+            <h6>Careers</h6>
+
+            <div class="menu-careers-footer-navigation-container"><ul id="menu-careers-footer-navigation" class="menu"><li id="menu-item-7156" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7156"><a href="https://wayve.ai/careers/">Careers</a></li>
+<li id="menu-item-2605" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2605"><a href="https://wayve.ai/careers/join-us/">Jobs at Wayve</a></li>
+<li id="menu-item-2607" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2607"><a href="https://wayve.ai/careers/people/">Our people</a></li>
+</ul></div>        </div>
+
+        <div>
+            <h6>Company</h6>
+            <div class="menu-company-footer-navigation-container"><ul id="menu-company-footer-navigation" class="menu"><li id="menu-item-2604" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2604"><a href="https://wayve.ai/technology/">Technology</a></li>
+<li id="menu-item-2603" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2603"><a href="https://wayve.ai/product/">Product</a></li>
+<li id="menu-item-2601" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2601"><a href="https://wayve.ai/company/leadership-team/">Leadership</a></li>
+<li id="menu-item-2602" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2602"><a href="https://wayve.ai/company/investors/">Investors</a></li>
+<li id="menu-item-1128" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1128"><a href="https://wayve.ai/press/">News</a></li>
+<li id="menu-item-9885" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9885"><a href="https://wayve.ai/company/#responsiblebusiness">Responsible business</a></li>
+<li id="menu-item-3243" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3243"><a href="https://wayve.ai/contact/">Contact</a></li>
+</ul></div>        </div>
+    </div>
+
+
+    <div class=subfooter>
+        <div class=company-info>
+            <img src="https://wayve.ai/wp-content/themes/wayve/i/logo-2026.svg" width=171 height=49 alt="Wayve logo" /><br>
+
+            © Wayve 2026. All rights reserved<br>
+            Wayve Technologies Ltd. <br>
+            Registered in England Number: 10924127
+
+        </div>
+
+        <div class=social-and-links>
+            <div class=social>
+                <a class='twitter' href='https://x.com/wayve_ai'>twitter</a>
+<a class='linkedin' href='https://www.linkedin.com/company/wayve-technologies/'>linkedin</a>
+<a class='youtube' href='https://www.youtube.com/c/wayve'>youtube</a>
+            </div>
+
+            <div>
+                <div class="menu-sub-footer-navigation-container"><ul id="menu-sub-footer-navigation" class="menu"><li id="menu-item-2941" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2941"><a href="https://wayve.ai/terms-of-use/">Terms of use</a></li>
+<li id="menu-item-2942" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2942"><a href="https://wayve.ai/privacy/">Privacy &#038; Cookies</a></li>
+</ul></div>            </div>
+        </div>
+    </div>
+
+</footer>
+
+<a href='#' class=back-to-top><img src='https://wayve.ai/wp-content/themes/wayve/i/back-to-top.svg' width=50 height=50
+        alt='Back to top' /></a>
+
+<div id=nav-backdrop>
+    <div>
+        <div class=col1></div>
+        <div class=col2></div>
+        <div class=col3></div>
+        <div class=col4></div>
+    </div>
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/wayve/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="wayve-scripts-all-js" src="https://wayve.ai/wp-content/themes/wayve/js/all.min.1779344756.js"></script>
+
+
+
+
+<!-- analytics -->
+<script>
+function load_ga() {
+    var s;
+
+    if (window.ga_is_loaded == true) {
+        return;
+    }
+
+
+    s = document.createElement('script');
+    s.setAttribute('src', 'https://www.googletagmanager.com/gtag/js?id=UA-105181479-1');
+    s.async = false;
+    document.head.appendChild(s);
+
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-105181479-1');
+    window.ga_is_loaded = true;
+    // console.log('ga loaded');
+
+    (function(h, o, t, j, a, r) {
+        h.hj = h.hj || function() {
+            (h.hj.q = h.hj.q || []).push(arguments)
+        };
+        h._hjSettings = {
+            hjid: 3390525,
+            hjsv: 6
+        };
+        a = o.getElementsByTagName('head')[0];
+        r = o.createElement('script');
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+    // console.log('hotjar loaded');
+
+    // LinkedIn Insight
+    _linkedin_partner_id = "7069258";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+
+    (function(l) {
+        if (!l) {
+            window.lintrk = function(a, b) {
+                window.lintrk.q.push([a, b])
+            };
+            window.lintrk.q = []
+        }
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+        console.log('LinkedIn Insight loaded');
+    })(window.lintrk);
+}
+</script>
+
+</body>
+
+</html>
+<!-- 155 queries in 0.597 seconds. -->

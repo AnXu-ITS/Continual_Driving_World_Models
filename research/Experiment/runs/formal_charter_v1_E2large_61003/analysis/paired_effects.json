@@ -1,0 +1,448 @@
+{
+  "status": "COMPLETE",
+  "target": "joint training/data/panel seed-bundle variability; shared methods/orders/checkpoints kept paired",
+  "weights": "origins within episode -> episodes -> ABA/BAB -> seeds, equal at each level",
+  "primary": {
+    "delta_E_m": {
+      "mean": 0.01099209951262714,
+      "CI95_seed_bundle_percentile": null,
+      "n_independent_seed_bundles": 1,
+      "per_seed": [
+        0.01099209951262714
+      ]
+    },
+    "delta_S_pp": {
+      "mean": -0.8333333333333334,
+      "CI95_seed_bundle_percentile": null,
+      "n_independent_seed_bundles": 1,
+      "per_seed": [
+        -0.8333333333333334
+      ]
+    }
+  },
+  "seed_order_regime_checkpoint_effects": [
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "checkpoint": 0,
+      "eval_regime": "A",
+      "old_regime": "A",
+      "delta_E_m": 0.0,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 60,
+        "both_failure": 0
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "checkpoint": 1,
+      "eval_regime": "A",
+      "old_regime": "A",
+      "delta_E_m": 0.017656630292120907,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 60,
+        "both_failure": 0
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "checkpoint": 2,
+      "eval_regime": "A",
+      "old_regime": "A",
+      "delta_E_m": -0.05677291381845458,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 60,
+        "both_failure": 0
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "checkpoint": 0,
+      "eval_regime": "B",
+      "old_regime": "A",
+      "delta_E_m": 0.0,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 42,
+        "both_failure": 18
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "checkpoint": 1,
+      "eval_regime": "B",
+      "old_regime": "A",
+      "delta_E_m": -0.0009373099279279503,
+      "delta_S_pp": -1.6666666666666667,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 7,
+        "b_only_success": 8,
+        "both_success": 32,
+        "both_failure": 13
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "checkpoint": 2,
+      "eval_regime": "B",
+      "old_regime": "A",
+      "delta_E_m": -0.018251497393163545,
+      "delta_S_pp": -3.3333333333333335,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 2,
+        "b_only_success": 4,
+        "both_success": 40,
+        "both_failure": 14
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "checkpoint": 0,
+      "eval_regime": "A",
+      "old_regime": "B",
+      "delta_E_m": 0.0,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 60,
+        "both_failure": 0
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "checkpoint": 1,
+      "eval_regime": "A",
+      "old_regime": "B",
+      "delta_E_m": -0.025092980261478156,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 60,
+        "both_failure": 0
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "checkpoint": 2,
+      "eval_regime": "A",
+      "old_regime": "B",
+      "delta_E_m": -0.008737645183379451,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 60,
+        "both_failure": 0
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "checkpoint": 0,
+      "eval_regime": "B",
+      "old_regime": "B",
+      "delta_E_m": 0.0,
+      "delta_S_pp": 0.0,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 0,
+        "b_only_success": 0,
+        "both_success": 45,
+        "both_failure": 15
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "checkpoint": 1,
+      "eval_regime": "B",
+      "old_regime": "B",
+      "delta_E_m": 0.004327568733133376,
+      "delta_S_pp": -1.6666666666666667,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 3,
+        "b_only_success": 4,
+        "both_success": 38,
+        "both_failure": 15
+      }
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "checkpoint": 2,
+      "eval_regime": "B",
+      "old_regime": "B",
+      "delta_E_m": 0.020225080209008105,
+      "delta_S_pp": -6.666666666666667,
+      "prediction_n_episodes": 60,
+      "closed_n_episodes": 60,
+      "success_discordance_reservoir_vs_fifo": {
+        "a_only_success": 3,
+        "b_only_success": 7,
+        "both_success": 37,
+        "both_failure": 13
+      }
+    }
+  ],
+  "M0_changes": [
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "fifo",
+      "checkpoint": 0,
+      "eval_regime": "A",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "reservoir",
+      "checkpoint": 0,
+      "eval_regime": "A",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "fifo",
+      "checkpoint": 1,
+      "eval_regime": "A",
+      "E_change_from_M0_m": 0.029574196920212775,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "reservoir",
+      "checkpoint": 1,
+      "eval_regime": "A",
+      "E_change_from_M0_m": 0.011917566628091864,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "fifo",
+      "checkpoint": 2,
+      "eval_regime": "A",
+      "E_change_from_M0_m": -0.059360008835792545,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "reservoir",
+      "checkpoint": 2,
+      "eval_regime": "A",
+      "E_change_from_M0_m": -0.0025870950173379646,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "fifo",
+      "checkpoint": 0,
+      "eval_regime": "B",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "reservoir",
+      "checkpoint": 0,
+      "eval_regime": "B",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "fifo",
+      "checkpoint": 1,
+      "eval_regime": "B",
+      "E_change_from_M0_m": -1.2475814501056448,
+      "S_drop_from_M0_pp": 3.3333333333333335
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "reservoir",
+      "checkpoint": 1,
+      "eval_regime": "B",
+      "E_change_from_M0_m": -1.246644140177717,
+      "S_drop_from_M0_pp": 5.0
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "fifo",
+      "checkpoint": 2,
+      "eval_regime": "B",
+      "E_change_from_M0_m": -1.2601092543794463,
+      "S_drop_from_M0_pp": -3.3333333333333335
+    },
+    {
+      "seed": 61003,
+      "order": "ABA",
+      "arm": "reservoir",
+      "checkpoint": 2,
+      "eval_regime": "B",
+      "E_change_from_M0_m": -1.2418577569862825,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "fifo",
+      "checkpoint": 0,
+      "eval_regime": "A",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "reservoir",
+      "checkpoint": 0,
+      "eval_regime": "A",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "fifo",
+      "checkpoint": 1,
+      "eval_regime": "A",
+      "E_change_from_M0_m": -0.09349718692609006,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "reservoir",
+      "checkpoint": 1,
+      "eval_regime": "A",
+      "E_change_from_M0_m": -0.0684042066646119,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "fifo",
+      "checkpoint": 2,
+      "eval_regime": "A",
+      "E_change_from_M0_m": -0.09605995942114129,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "reservoir",
+      "checkpoint": 2,
+      "eval_regime": "A",
+      "E_change_from_M0_m": -0.08732231423776181,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "fifo",
+      "checkpoint": 0,
+      "eval_regime": "B",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "reservoir",
+      "checkpoint": 0,
+      "eval_regime": "B",
+      "E_change_from_M0_m": 0.0,
+      "S_drop_from_M0_pp": 0.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "fifo",
+      "checkpoint": 1,
+      "eval_regime": "B",
+      "E_change_from_M0_m": 0.027313433329885208,
+      "S_drop_from_M0_pp": 5.0
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "reservoir",
+      "checkpoint": 1,
+      "eval_regime": "B",
+      "E_change_from_M0_m": 0.02298586459675183,
+      "S_drop_from_M0_pp": 6.666666666666667
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "fifo",
+      "checkpoint": 2,
+      "eval_regime": "B",
+      "E_change_from_M0_m": -0.011788095428297918,
+      "S_drop_from_M0_pp": 1.6666666666666667
+    },
+    {
+      "seed": 61003,
+      "order": "BAB",
+      "arm": "reservoir",
+      "checkpoint": 2,
+      "eval_regime": "B",
+      "E_change_from_M0_m": -0.03201317563730602,
+      "S_drop_from_M0_pp": 8.333333333333332
+    }
+  ],
+  "limitation": "five-seed intervals are descriptive and imprecise; no equivalence or significance-driven extension"
+}

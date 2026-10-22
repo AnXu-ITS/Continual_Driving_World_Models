@@ -1,0 +1,436 @@
+Wayve Technology: Solving Self-Driving with Embodied AI
+
+ We use necessary cookies to make our site work and if you agree,
+ analytics cookies to analyse our website traffic and LinkedIn
+ tracking. The optional cookies are from Google.
+ For more detail, please see our
+ Cookies Policy
+
+ Essential only
+ Accept all
+ Settings
+
+ Necessary
+ These cookies are necessary for the website to
+ function and cannot be switched off
+
+Analytics
+ These cookies allow us to count visits and traffic
+ sources so we can measure and improve the performance of our site
+
+Embedded
+ These cookies are set when external content is embedded
+ in the site, for example videos that are hosted by third parties such as YouTube
+
+ Save settings
+ Accept all
+
+Rides
+
+Product
+
+Technology
+
+Wayve Labs
+
+Careers
+
+Company
+
+News
+
+Rides
+
+Wayve X Uber
+
+Wayve supervised autonomous rides. Now on Uber.
+
+Now on Uber
+
+Uber rides powered by Wayve. Now available in London.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Product
+
+Advanced AI technology for safer, smarter driving
+
+Wayve AI Driver
+
+Enabling automakers to unlock all levels of driving automation at scale.
+
+Global Road Trip
+
+See how Wayve is testing the generalization of its AI Driver worldwide.
+
+Wayve AI Driver
+
+Redefining all levels of assisted and self-driving technology.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology
+
+Pioneering Embodied AI for Autonomy
+
+AV2.0
+
+Next-gen autonomous driving technology based on end-to-end AI.
+
+Fleet learning loop
+
+Training, evaluating and deploying foundation models for autonomy.
+
+Safety 2.0 framework
+
+Embracing a new paradigm in AV safety
+
+AV2.0
+
+Pioneering a new way to solve self-driving with Embodied AI.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Wayve Labs
+
+Advancing embodied AI for the real world.
+
+GAIA
+
+Generative AI world model that can generate realistic driving videos from text
+
+LINGO
+
+Using natural language to train and explain AI driving models.
+
+WayveScenes101
+
+Publicly available benchmark dataset to support advancing novel view synthesis models
+
+GAIA
+
+Explore generative AI for autonomy: video generation models as world simulators.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Careers
+
+Wayve is a place where you can shape the future of autonomous mobility
+
+Our people
+
+Learn more about our team and why they joined Wayve.
+
+Our journey
+
+How we started and where we are today.
+
+Diversity, Equity, Inclusion & Belonging
+
+Learn more about our commitments to create a culture of inclusion and belonging.
+
+Join us
+
+All of our current open roles.
+
+Our People
+
+Pioneering the future of autonomous mobility.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Company
+
+We are proudly reimagining autonomous mobility.
+
+Leadership
+
+Meet the people leading Wayve.
+
+Locations
+
+See where Wayve operates
+
+Investors
+
+We’re proud to be backed by investors who share our vision
+
+Data Privacy
+
+How we protect individuals’ data
+
+Investors
+
+Scaling the global embodied AI platform.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+News
+
+Keep up to date with what’s new at Wayve.
+
+News
+
+Our latest news and announcements.
+
+Blog
+
+Insights. Ideas. Research.
+
+Press kit
+
+Access branding elements, images and videos for press
+
+Wayve and Mercedes-Benz
+
+Wayve and Mercedes-Benz sign definitive production agreement.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology 
+Pioneering a new way to solve self-driving with Embodied AI
+
+Safe, scalable driving automation through Embodied AI
+
+Wayve specializes in developing AI foundation models for autonomous driving. Our technology equips vehicles with a ‘robot brain’ that can learn from and interact with real-world environments.
+
+Optimized for safe driving
+
+Embodied AI uses a domain-optimized model architecture that prioritizes automotive safety, resulting in safe and natural driving performance.
+
+Solves the long-tail problem
+
+Embodied AI has superior generalization capabilities, allowing it to applying ‘learned’ driving skills to unexpected scenarios, even without prior training exposure.
+
+Efficient and large-scale learning
+
+Our self-supervised learning method enables efficient, large-scale learning, essential for seamlessly adapting AI capabilities to new vehicles and geographies.
+
+AV2.0
+
+Pioneering the end-to-end AI Driving Model
+
+Wayve's AV2.0 Approach
+
+Our innovative approach replaces the modular ‘sense-plan-act’ architecture of the traditional AV1.0 approach with a single neural network trained on diverse data to convert raw sensor inputs into safe driving outputs.
+
+ AV2.0
+AV1.0
+
+AV2.0
+
+AV1.0
+
+Advantages of Wayve’s AV2.0 approach
+
+Eliminates labeled data
+
+AV2.0 learns driving skills from raw, unlabeled data using self-supervised learning, which eliminates the need to curate expensive and time-consuming labeled datasets.
+
+Lean sensor suite
+
+AV2.0 allows us to think differently about sensors. This data-first approach is flexible to sensor selection, giving OEMs the freedom to choose hardware based on their needs.
+
+Mapless autonomy
+
+AV2.0 doesn’t rely on HD maps. This enables seamless expansion to new geographies through data-driven adaptations.
+
+Vehicle agnostic
+
+AV2.0 can adapt to operate on any type of vehicle, from passenger cars to delivery vans. Advances made on either vehicle type directly benefit the other.
+
+fleet-learning
+
+AV2.0
+
+Fleet Learning Loop
+
+AV2.0 introduces a rapid, continuous, and seamless fleet-learning loop: recording data, training models, evaluating performance, and deploying updated models.
+
+Advantages of Wayve’s Fleet Learning Loop
+
+Powerful data-to-value engine
+
+Efficiently gathers real-world driving data from diverse fleets, processes it in a cloud-based training infrastructure, and converts it into refined driving capabilities.
+
+Builds verifiably robust performance
+
+Optimally designed to support the transition from ‘eyes-on’ driving functions to ‘eyes-off’ as driving data exposure builds verifiably robust automated driving capabilities.
+
+Responsible model development
+
+Implements MLops workflows for responsible model development, utilizing innovative tools, processes, and pipelines to build, train, and deploy foundation models.
+
+Comprehensive “off-road” evaluation
+
+Rigorously tests our AI driving models across a vast array of simulated driving scenarios for rapid and comprehensive evaluation.
+
+Investing in new AI capabilities and tools
+
+AV2.0 opens the door to utilizing state-of-the-art AI for enhanced training, simulation, evaluation, and validation processes. Wayve is investing in R&D to advance these capabilities.
+
+AI Explainability
+
+LINGO-1 is a groundbreaking language model that can improve the performance and interpretability of e2e AI models by explaining the reasoning behind its driving actions, increasing transparency in their reasoning and decision-making.
+
+LINGO
+
+Generative AI
+
+GAIA is a generative world model that predicts future events with unparalleled accuracy and generates realistic driving videos from text, action, and video prompts to accelerate training and validation, especially for edge cases.
+
+GAIA
+
+Photorealistic Simulator
+
+State-of-the-art neural rendering enables us to automatically generate photorealistic 4D worlds for generating thousands of simulated scenarios to train, test, and debug our AI models.
+
+Neural Simulator
+
+Model Introspection
+
+Our novel Scenario Intelligence tools harness the emergent concepts generated by our e2e AI models and transform them into a framework for dataset introspection and control.
+
+Scenario Intelligence
+
+Supercomputing infrastructure for AV2.0
+
+Wayve and Microsoft are collaborating to implement supercomputing technologies for the development of AI foundation models in autonomous vehicles.
+
+Read more
+
+ Contact
+
+Headquarters, UK
+
+230-238 York Way
+
+London, N7 9AG
+
+United Kingdom
+
++44 20 4574 5971
+
+[email protected]
+
+ Newsletter
+
+ Careers
+
+Careers
+
+Jobs at Wayve
+
+Our people
+
+ Company
+
+Technology
+
+Product
+
+Leadership
+
+Investors
+
+News
+
+Responsible business
+
+Contact
+
+ © Wayve 2026. All rights reserved
+
+ Wayve Technologies Ltd. 
+
+ Registered in England Number: 10924127
+
+ twitter
+linkedin
+youtube
+
+Terms of use
+
+Privacy & Cookies

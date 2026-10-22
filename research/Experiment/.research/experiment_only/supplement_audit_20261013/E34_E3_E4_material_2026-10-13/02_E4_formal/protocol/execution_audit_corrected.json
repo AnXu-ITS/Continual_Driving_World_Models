@@ -1,0 +1,83 @@
+{
+  "script": "scripts/audit_execution_corrected.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "retracts": "DECISIONS D-0002 execution-bias figure",
+  "mechanism": "The ego is speed-prescribed: setSpeed(EGO, clip(v + clip(a_req, -DECEL, ACCEL)*DT, 0, VMAX)). Realised acceleration therefore equals clip(a_req) exactly; there is no unmodelled car-following execution error on the ego. This matches the reference baseline, which also uses setSpeed with a fixed speed mode.",
+  "what_genuinely_constrains_the_command": [
+    "the explicit acceleration clip [-EGO_MAX_DECEL, EGO_MAX_ACCEL]",
+    "the speed clip [0, VMAX]",
+    "vehicle removal on collision, after which setSpeed has no effect"
+  ],
+  "per_regime": {
+    "A": {
+      "n_commands": 483,
+      "mean_abs_residual": 0.1946169772256761,
+      "max_abs_residual": 5.999999999999993,
+      "constrained_commands": 17,
+      "constrained_rate": 0.035196687370600416,
+      "termination_reasons": {
+        "merged": 8
+      }
+    },
+    "B": {
+      "n_commands": 1100,
+      "mean_abs_residual": 0.011060246531986765,
+      "max_abs_residual": 5.999999999999993,
+      "constrained_commands": 5,
+      "constrained_rate": 0.004545454545454545,
+      "termination_reasons": {
+        "timeout": 5,
+        "merged": 1,
+        "normal_arrival": 2
+      }
+    },
+    "C": {
+      "n_commands": 485,
+      "mean_abs_residual": 0.20721649484536406,
+      "max_abs_residual": 5.999999999999993,
+      "constrained_commands": 18,
+      "constrained_rate": 0.03711340206185567,
+      "termination_reasons": {
+        "merged": 8
+      }
+    },
+    "D": {
+      "n_commands": 461,
+      "mean_abs_residual": 0.1887201735357949,
+      "max_abs_residual": 5.999999999999993,
+      "constrained_commands": 16,
+      "constrained_rate": 0.03470715835140998,
+      "termination_reasons": {
+        "merged": 8
+      }
+    },
+    "P1": {
+      "n_commands": 486,
+      "mean_abs_residual": 0.19547325102880983,
+      "max_abs_residual": 5.999999999999993,
+      "constrained_commands": 17,
+      "constrained_rate": 0.03497942386831276,
+      "termination_reasons": {
+        "merged": 8
+      }
+    },
+    "P2": {
+      "n_commands": 471,
+      "mean_abs_residual": 0.18789808917197773,
+      "max_abs_residual": 5.999999999999993,
+      "constrained_commands": 16,
+      "constrained_rate": 0.03397027600849257,
+      "termination_reasons": {
+        "merged": 8
+      }
+    }
+  },
+  "limits": {
+    "EGO_MAX_ACCEL": 2.6,
+    "EGO_MAX_DECEL": 4.5,
+    "VMAX": 25.0,
+    "DT": 0.2,
+    "ACCEL_TOL": 0.15
+  },
+  "consequence_for_the_protocol": "Protocol 2.4(3) asked for an execution-error audit so a shared-kinematics mismatch would not be misread as network forgetting. On this backend that specific risk is structurally absent for the ego; the remaining genuine execution effects are the acceleration/speed clips and collision removal, which must be counted instead."
+}

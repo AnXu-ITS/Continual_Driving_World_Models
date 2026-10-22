@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no" />
+    <meta name="renderer" content="webkit|ie-comp|ie-stand">
+	<title>技术路线</title>
+    <meta name="keywords" content="Momenta,自动驾驶,无人驾驶,曹旭东,Robotaxi,物理AI,世界模型
+">
+    <meta name="description" content="基于“数据飞轮”技术洞察，量产辅助驾驶（Mass Production）与自动驾驶（Scalable Robo）“两条腿”并行，以世界模型为基座，让物理AI从技术理念走向现实生活。
+ ">
+  	<meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="技术路线" />
+    <meta property="og:description" content="基于“数据飞轮”技术洞察，量产辅助驾驶（Mass Production）与自动驾驶（Scalable Robo）“两条腿”并行，以世界模型为基座，让物理AI从技术理念走向现实生活。
+" />
+    <meta property="og:url" content="/" />
+    <meta property="og:site_name" content="Momenta" />
+    <meta property="og:image" content="https://www.momenta.cn/uploads/file_material/20210922/16322427935575f54072fbbf51.jpg" />
+    <meta property="og:image:width" content="636" />
+    <meta property="og:image:height" content="423" />
+    <meta name="twitter:title" content="技术路线" />
+    <meta name="twitter:description" content="基于“数据飞轮”技术洞察，量产辅助驾驶（Mass Production）与自动驾驶（Scalable Robo）“两条腿”并行，以世界模型为基座，让物理AI从技术理念走向现实生活。
+" />
+    <meta name="twitter:image" content="https://www.momenta.cn/uploads/file_material/20210922/16322427935575f54072fbbf51.jpg" />
+    <link rel="stylesheet" type="text/css" href="/css/common.css">
+    <link rel="stylesheet" type="text/css" href="/css/public.css">
+    <link rel="stylesheet" type="text/css" href="/css/style.css">
+    <link rel="stylesheet" type="text/css" href="/css/respon.css">
+    <link rel="stylesheet" type="text/css" href="/css/technology.css">
+    <script type="text/javascript" src="/js/common.js"></script>
+    <script type="text/javascript" src="/js/rem.js"></script>
+    <script type="text/javascript" src="/js/public.js"></script>
+    <script type="text/javascript" src="/js/my.js"></script>
+    <link rel="stylesheet" type="text/css" href="/lottie/lottie-module.css">
+	<!--[if lt IE 9]>
+	  <script src="/js/html5shiv.min.js"></script>
+	  <script src="/js/respond.min.js"></script>
+	<![endif]-->
+</head>
+<body>
+<!-- header 开始-->
+
+<header class="headBg">
+    <div class="header">
+        <div class="wrap">
+            <div class="logo flexBox fl"><a href="/ch/">
+                    <span class="momenta-h5"></span>
+                    <img class="momenta-pc" src="/images/Momenta_Logo.png">
+                </a></div>
+            <ul class="topRig fr">
+                <li class="topLang">
+                    <a class="topLangIco" href="javascript:;"><i></i><span>简</span></a>
+                    <div class="rig-dropdown">
+                        <a href="/en/" class="lang-text-en">EN</a>
+                        <i>/</i>
+                        <a href="/ch/">简</a>
+                    </div>
+                </li>
+                <li class="navBtn">
+                    <span>
+                        <b></b>
+                        <b></b>
+                        <b></b>
+                    </span>
+                </li>
+            </ul>
+            <div class="nav-overlay"></div>
+            <ul class="navList">
+                <li class="new_m_home">
+                    <a href="/ch/">首页</a>
+                </li>
+                                <li >
+                    <a href="/about.html">关于我们</a>
+                                    </li>
+                                                <li                     class="active"
+                    >
+                    <a href="/technology.html">技术路线</a>
+                                    </li>
+                                                <li >
+                    <a href="javascript::void();">商业应用</a>
+                                        <div class="nav-dropdown">
+                        <div class="wrap">
+                            <ul class="navSub">
+                                                                <li>
+                                    <a class="momenta-description" href="/MassProduction.html">量产业务</a>
+                                    <div class="fontHeight">
+                                        <div class="navDes">
+                                            <p>是Momenta为量产车辆打造的解决方案。能实现多种不同程度的智能驾驶功能，提供覆盖全场景的端到端智能驾驶体验，让驾驶更加安全、高效、舒适。</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                                                <li>
+                                    <a class="momenta-description" href="/ScalableRobotaxi.html">规模化无人业务</a>
+                                    <div class="fontHeight">
+                                        <div class="navDes">
+                                            <p>Momenta致力于打造可规模化落地的无人业务，当前以Robotaxi和Robovan为核心，持续拓展Robotruck等更多商业场景。</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                                    </li>
+                                <li class="nav-item">
+                    <a class="investor-relations-link" data-path="/cn/investor-relations/" href="javascript:void(0);" target="_blank">投资者关系</a>
+                </li>
+                                                <li >
+                    <a href="/join.html">加入我们</a>
+                                    </li>
+                                                <li >
+                    <a href="/news.html">新闻资讯</a>
+                                    </li>
+                                                <!-- mobile -->
+                <li class="mLang">
+                    <!-- default -->
+                    <a href="/en/"
+                       class="dLang">EN</a>
+                    <!-- open -->
+                    <div class="oLang">
+                        <a href="/en/">EN</a>
+                        <a href="/ch/">简</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="clear"></div>
+        </div>
+    </div>
+</header>
+<!-- cookie -->
+<div class="cookieBox">
+    <div class="wrap">
+        <div class="cookie">
+            <div class="cookLef">
+                <h3>我们对 Cookie 的使用</h3>
+                <div class="cookText">
+                    <p class="momenta-description">我们使用必要的Cookies使我们的网站正常工作。我们还希望放置分析型 Cookies，衡量您如何使用网站来帮助我们进行改进。只有在您接受这些Cookies时我们才会放置。</p>
+                    <p class="momenta-description">有关我们使用的Cookies的更多详细信息，请参阅 <a href="/cookiePolicy.html">Momenta Cookie 政策</a>。</p>
+                </div>
+            </div>
+            <div class="cookie_bottom">
+                <div class="agree">仅允许必要的Cookies</div>
+                <div class="Settings">设置</div>
+                <div class="agree">接受所有的cookies</div>
+            </div>
+            <img class="icon_close refuse"
+                 src="/images/round_close.svg" />
+        </div>
+        <div class="cookie_setting">
+            <div class="cookLef set_back">
+                <div class="back_box"><img class="iconl3"
+                         src="/images/iocn_back.svg" /> 返回</div>
+                <div class="cookText cookie_2_box">
+                    <div class="line_box">
+                        <h3 class="cookie_title">必要的Cookies</h3>
+                        <p class="cookie_text momenta-description">必要的 Cookie 能够支持核心功能，例如安全性、网络管理和可访问性。 您可以通过更改浏览器设置来禁用这些功能，但这可能会影响网站的运行方式。
+                        </p>
+                    </div>
+                    <h3 class="cookie_title">分析型Cookies
+                        <div class="switch_btn">
+                            <div class="inn_switch">
+                                <div>开启</div>
+                                <div>关闭</div>
+                            </div>
+                            <div class="sw_btn"></div>
+                        </div>
+                    </h3>
+                    <p class="cookie_text momenta-description">
+                        我们使用第三方分析型Cookies来追踪用户行为，例如用户的点击、页面访问以创建用户统计数据（例如访问次数和流量来源），并帮助我们根据用户的需求定制我们的网站，以及监控我们网站的故障。有关我们使用分析型Cookies的更多详细信息，请参见我们的<a
+                           href="/cookiePolicy.html">Momenta Cookie 政策。</a></p>
+                </div>
+                <div class="save_close">保存并关闭</div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nav -->
+<div class="nav momenta-h5">
+    <div class="nav-header">
+        <div class="close"></div>
+    </div>
+    <ul class="nav-list">
+        <li class="nav-item "><i class="icon"></i><a href="/ch/">首页</a></li>
+                <li class=" nav-item">
+            <i class="icon"></i>
+            <a href="/about.html">关于我们</a>
+                    </li>
+                        <li class="  active nav-item">
+            <i class="icon"></i>
+            <a href="/technology.html">技术路线</a>
+                    </li>
+                        <li class=" nav-item">
+            <i class="icon"></i>
+            <a href="javascript::void();">商业应用</a>
+                                <div class="nav-dropdown">
+                        <div class="wrap">
+                            <ul class="navSub">
+                                                                <li>
+                                    <a href="/MassProduction.html">量产业务</a>
+                                    <div class="fontHeight">
+                                        <div class="navDes">
+                                            <p>是Momenta为量产车辆打造的解决方案。能实现多种不同程度的智能驾驶功能，提供覆盖全场景的端到端智能驾驶体验，让驾驶更加安全、高效、舒适。</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                                                <li>
+                                    <a href="/ScalableRobotaxi.html">规模化无人业务</a>
+                                    <div class="fontHeight">
+                                        <div class="navDes">
+                                            <p>Momenta致力于打造可规模化落地的无人业务，当前以Robotaxi和Robovan为核心，持续拓展Robotruck等更多商业场景。</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                            </li>
+                <li class="nav-item">
+            <i class="icon"></i>
+            <a class="investor-relations-link" data-path="/cn/investor-relations/" href="javascript:void(0);" target="_blank">投资者关系</a>
+        </li>
+                        <li class=" nav-item">
+            <i class="icon"></i>
+            <a href="/join.html">加入我们</a>
+                    </li>
+                        <li class=" nav-item">
+            <i class="icon"></i>
+            <a href="/news.html">新闻资讯</a>
+                    </li>
+                        <!-- <li class="nav-item">search</li> -->
+        <li class="nav-item">
+            <a href="/en/">
+                <span class="lang-text-en"> EN  </span>
+                <i class="eees">/</i>
+                <strong>简</strong>
+            </a>
+        </li>
+    </ul>
+</div>
+<div class="nav-mask momenta-h5"></div>
+  
+<script>
+(function () {
+    var host = window.location.hostname || '';
+    var baseUrl = host.indexOf('.ai') !== -1 ? 'https://ir.momenta.ai' : 'https://ir.momenta.cn';
+    var links = document.querySelectorAll('.investor-relations-link');
+    links.forEach(function (link) {
+        var path = link.getAttribute('data-path') || '/cn/investor-relations/';
+        link.href = baseUrl + path;
+    });
+})();
+</script>
+  <div class="banner banTech momenta-h5">
+    <div class="tech-h5 tech-banner">
+        <div class="tech-title">
+            <div class="tech-title-text">
+                技术路线
+            </div>
+        </div>
+        <div class="tech-description">
+            <div class="bg-container">
+                <img src="/images/Technology/flywheel-bg-ch.jpg"  alt="" class="flywheel-bg bg-container-inner">
+            </div>
+            <ul class="tech-description-list">
+                <li>
+                    <div class="list-title">数据驱动</div>
+                    <div class="list-info momenta-description">相比Human-Driven算法，全流程的数据驱动的<br />算法可实现低成本，高速的系统迭代</div>
+                </li>
+                <li>
+                    <div class="list-title">海量数据</div>
+                    <div class="list-info momenta-description">通过量产合作落地<br/>实现低成本海量量产数据回流</div>
+                </li>
+                <li>
+                    <div class="list-title">闭环自动化</div>
+                    <div class="list-info momenta-description">低成本处理海量数据的高效自动化迭代的工具链</div>
+                </li>
+            </ul>
+        </div>
+        <img class="sj" src="/images/1022ui/Technology/sj.jpg" alt="">
+    </div>
+</div>
+<div class="mainBg lang-zh">
+    <div class="momenta-pc driven-wrap">
+        <div class="flywheel-desc">
+            <div class="flywheel-desc-left" id="flywheel-lottie">
+            </div>
+            <ul class="tech-description-list">
+                <li>
+                    <div class="list-title">数据驱动</div>
+                    <div class="list-info momenta-description">相比Human-Driven算法，全流程的数据驱动的<br />算法可实现低成本，高速的系统迭代</div>
+                </li>
+                <li>
+                    <div class="list-title">海量数据</div>
+                    <div class="list-info momenta-description">通过量产合作落地实现低成本海量量产数据回流</div>
+                </li>
+                <li>
+                    <div class="list-title">闭环自动化</div>
+                    <div class="list-info momenta-description">低成本处理海量数据的高效自动化迭代的工具链</div>
+                </li>
+            </ul>
+        </div>
+        <!-- <div class="driven-overlay">
+            <div class="driven-sticky">
+                <div class="driven-desc desc-overlay">
+                    <h3>全流程数据驱动的算法</h3>
+                    <div class="desc-overlay-content momenta-description">
+                        <p>相比Human-Driven算法，Data-Driven的算法是可规模化的，自动地解决罕见场景，可实现低成本，高速的系统迭代。
+</p>
+<p>Momenta实现了全球领先的全流程数据驱动的技术能力，包括感知、融合、预测和规控等算法模块都可以通过数据驱动的方式高效的迭代与更新。</p>
+                    
+                    </div>
+                    <ul class="desc-overlay-control">
+                                                <li class="driven-btn"><div class="_btn-box-pc">感知</div></li>
+                                                <li class="driven-btn"><div class="_btn-box-pc">地图</div></li>
+                                                <li class="driven-btn"><div class="_btn-box-pc">预测</div></li>
+                                                <li class="driven-btn"><div class="_btn-box-pc">规控</div></li>
+                                            </ul>
+                </div>
+            </div>
+        </div> -->
+        <!-- <div class="driven-sticky" id="flywheel-content"></div> -->
+    </div>
+    <!-- 
+    <link rel="stylesheet" type="text/css" href="/lottie/lottie-module.css">
+     -->
+    <div class="ptext_box">
+        <div class="tech__bnew_p">Momenta R7 世界模型</div>
+        <div class="tech__bnew_t momenta-pc">具有与人类类似的对物理世界的认知框架，理解物体的物理属性、运动的因果关系与潜在的交互可能，可做出更符合物理世界的预测和规划；同时突破语言的限制，让车辆展现出更强的博弈能力、更智能的选道策略，以及在狭窄复杂空间中的灵活通行能力，在安全、安心场景上的表现有机会大幅度超越人类驾驶。Momenta R7 世界模型在车辆上的搭载，代表了物理AI正式上车的第一步。</div>
+        <div class="tech__bnew_t momenta-h5">具有与人类类似的对物理世界的认知框架，理解物体的物理属性、运动的因果关系与潜在的交互可能，可做出更符合物理世界的预测和规划；同时突破语言的限制，让车辆展现出更强的博弈能力、更智能的选道策略，以及在狭窄复杂空间中的灵活通行能力，在安全、安心场景上的表现有机会大幅度超越人类驾驶。Momenta R7 世界模型在车辆上的搭载，代表了物理AI正式上车的第一步。</div>
+    </div>
+    <div class="newUI_cart momenta-pc">
+        <img class="bg_img" src="/images/1022ui/Technology/cart_01.jpg" alt="">
+        <img class="bg_mask" src="/images/1022ui/Technology/cart_01_mask.png" alt="">
+    </div>
+    <div class="newUI_cart momenta-h5">
+        <img class="bg_img" src="/images/1022ui/Technology/m_cart_01.png" alt="">
+        <img class="bg_mask" src="/images/1022ui/Technology/m_cart_01_mask.png" alt="">
+    </div>
+    
+    <div class="technology carousel">
+        <div class="carousel-track">
+ 
+            <div class="carousel-item" data-video="ch_1.mp4">
+                <div class="top_txt">窄路高效通行篇 </div>
+                <img class="post_img" src="/images/1022ui/Technology/1.jpg" alt="">
+                <div class="video_box"></div>
+                <video src="/video/1022ui/technology/ch_1.mp4"
+                        loop="loop"
+                        muted
+                        class="poster_video"
+                        :controls="false"
+                        x5-playsinline=""
+                        playsinline=""
+                        webkit-playsinline="">
+                        你的浏览器不支持<code>video</code> 标签.
+                    </video>
+            </div>
+            <div class="carousel-item" data-video="ch_2.mp4">
+                <div class="top_txt">聪明选道效率篇</div>
+                <img class="post_img" src="/images/1022ui/Technology/2.jpg" alt="">
+                <div class="video_box"></div>
+                <video src="/video/1022ui/technology/ch_2.mp4"
+                    loop="loop"
+                    muted
+                    class="poster_video"
+                    :controls="false"
+                    x5-playsinline=""
+                    playsinline=""
+                    webkit-playsinline="">
+                    你的浏览器不支持<code>video</code> 标签.
+            </video>
+            </div>
+            <div class="carousel-item" data-video="ch_3.mp4">
+                <div class="top_txt">施工道路通行篇</div>
+                <img class="post_img" src="/images/1022ui/Technology/3.jpg" alt="">
+                <div class="video_box">
+                </div>
+                <video src="/video/1022ui/technology/ch_3.mp4"
+                    loop="loop"
+                    muted
+                    class="poster_video"
+                    :controls="false"
+                    x5-playsinline=""
+                    playsinline=""
+                    webkit-playsinline="">
+                    你的浏览器不支持<code>video</code> 标签.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <div class="aRingBg2">
+        <div class="wrap">
+            <div class="aRingBox2">
+                <div class="aRing2Lef wow fadeInLeft">
+                    <div class="aRing2Tit">
+                        闭环自动化
+                        <p>( Closed Loop Automation )</p>
+                    </div>
+                    <div class="aRing2Des momenta-description">
+                        <p>CLA - 闭环自动化，是一整套让数据流推动数据驱动的算法自动迭代的工具链。CLA能自动筛选出海量黄金数据，驱动算法的自动迭代，让自动驾驶的飞轮越转越快。</p>
+                    </div>
+                </div>
+                <div class="aRing2Rig wow fadeInRight">
+                    <img src="../uploads/file_material/20220325/1648201866ef0371337923cac8.png" alt="CLA 闭环自动化">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>
+
+<div class="mpilot-video-box mpilot-video-box1" style="display: none;">
+    <div class="mpilot-video-content">
+        <video id="mpilotVideo1" src=""
+            autoplay
+            webkit-playsinline="false"
+            playsinline="false"
+                controls></video>
+        <div class="mpilot-video-close-btn"></div>
+    </div>
+</div>
+
+<!--
+ * @Author: xuxixi
+ * @Description: 
+-->
+<div class="botBg flexBox">
+    <div class="wrap">
+        <div class="botCon">
+            <p>Join the future ride with us @Momenta!<a class="botPc" href="/join.html" target="_blank">APPLY<i class="more_white"></i></a><a
+                    class="botMob" href="/join.html" target="_blank">APPLY<i class="more_white"></i></a></p>
+        </div>
+    </div>
+</div>
+<!-- footer 开始-->
+<footer class="footBg">
+    <div class="wrap">
+        <div class="foot">
+            <div class="ftLogo"><img src="/images/Momenta_Logo_Foot.png"></div>
+            <div class="ftTop">
+                <ul class="ftText ch">
+                    <!--                   <li>
+                      <h3 class="ftTit">北京</h3>
+                      <div class="ftCon">
+                          <p class="momenta-description">中国北京市海淀区学清路甲18号学院8号5F-AB区</p>
+                          <p class="momenta-description">+86 (010)82526609</p>
+                          <p class="momenta-description"></p>
+                          <p class="momenta-description"></p>
+                      </div>
+                  </li>
+                                    <li>
+                      <h3 class="ftTit">苏州</h3>
+                      <div class="ftCon">
+                          <p class="momenta-description">中国江苏省苏州市相城区青龙港路59号Momenta大厦</p>
+                          <p class="momenta-description">Tel:+86 (0512)66182558</p>
+                          <p class="momenta-description"></p>
+                          <p class="momenta-description"></p>
+                      </div>
+                  </li>
+                                    <li>
+                      <h3 class="ftTit">斯图加特</h3>
+                      <div class="ftCon">
+                          <p class="momenta-description">Momenta Europe GmbH, Charles-Lindbergh-Str. 7, 71034 Böblingen, Stuttgart Region, Germany</p>
+                          <p class="momenta-description">Tel: +49-7031-4515869</p>
+                          <p class="momenta-description"></p>
+                          <p class="momenta-description"></p>
+                      </div>
+                  </li>
+                   -->
+
+                    <li>
+                        <h3 class="ftTit">苏州 | 中国</h3>
+                        <div class="ftCon">
+                            <p class="momenta-description">中国江苏省苏州市青龙港路59号Momenta大厦</p>
+                            <p class="momenta-description">电话: +86-512-66182558</p>
+                        </div>
+                    </li>
+                    <li>
+                        <h3 class="ftTit">北京 | 中国</h3>
+                        <div class="ftCon">
+                            <p class="momenta-description">中国北京市海淀区学清路甲18号学院8号5F-AB区</p>
+                            <p class="momenta-description">电话: +86-512-66182558</p>
+                            <p class="momenta-description">中国北京市经济技术开发区经惠东路12号院2号楼101-1</p>
+                        </div>
+                    </li>
+                    <li>
+                        <h3 class="ftTit">上海 | 中国</h3>
+                        <div class="ftCon">
+                            <p class="momenta-description">中国上海市浦东新区金皖路9弄office park金海园2号楼&3号楼14层 </p>
+                            <p class="momenta-description">中国上海市嘉定区安拓路56弄汽车创新港19号楼3层及6层</p>
+                        </div>
+                    </li>
+                    <li>
+                        <h3 class="ftTit">东京 | 日本</h3>
+                        <div class="ftCon">
+                            <p class="momenta-description">日本东京都港区西新桥1丁目18-6（邮编105-0003）</p>
+                            <p class="momenta-description">电话：+81-3-6206-7080</p>
+                        </div>
+                    </li>
+                    <li>
+                        <h3 class="ftTit">斯图加特 | 德国</h3>
+                        <div class="ftCon">
+                            <p class="momenta-description">德国斯图加特地区伯布林根市查理-林德伯格街7号（邮编71034）</p>
+                            <p class="momenta-description">电话：+49-7031-4515869</p>
+                        </div>
+                    </li>
+                    <li>
+                        <h3 class="ftTit">阿布扎比 | 阿联酋</h3>
+                        <div class="ftCon">
+                            <p class="momenta-description">阿联酋阿布扎比阿尔雷姆岛RT3区阿尔赖法街Addax Tower 43层 ResCo-work04</p>
+                            <p class="momenta-description">阿联酋阿布扎比亚斯岛亚斯商城1层120室</p>
+                            <p class="momenta-description">电话：+971-24103567</p>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+            <!--<ul class="ftLink">-->
+            <!--<li><a href="/policy.html">隐私政策<i></i></a></li>-->
+            <!--</ul>-->
+            <div class="now_add_foot">
+                <ul class="ftLink cn">
+                    <li class="fo_left"><span class="email momenta-description">电子邮箱</span> 
+                        <span class="email_fir momenta-description">contact@momenta.ai </span>
+                    </li>
+                    <li class="fo_left_1">
+                        <ul>
+                            <!--<li><a href="/data-protection-notice.html">Data Protect Information  (DE)<i></i></a></li>-->
+                            <li class="fo_link_li">
+                                <div class="fo_right">
+                                    <div><a class="momenta-description" href="/cookiePolicy.html">Cookie 政策<i></i></a>
+                                    </div>
+                                    <div><a class="momenta-description" href="/teamsofuse.html">使用条款<i></i></a></div>
+                                    <div><a class="momenta-description" href="/policy.html">隐私政策<i></i></a></div>
+                                    <!-- <div><a class="momenta-description" href="/supplierpolicy.html">供应商ESG政策<i></i></a> -->
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="ftLine"></div>
+            <div class="ftCen">
+                <div class="copyright momenta-description">
+                    <!-- 京ICP备16062387号-1 -->
+                    <p>
+                        <span><a style="color: #fff" href="https://beian.miit.gov.cn/#/Integrated/index"
+                                target="_blank">京ICP备16062387号-1</a></span>
+                        北京初速度科技有限公司 ©2026 Momenta. All rights reserved.
+                    </p>
+                </div>
+                <ul class="share">
+                    <li>
+                        <a class="shareWx" href="javascript:;"></a>
+                        <div class="shareCon">
+                            <img src="/images/wechat.jpg" alt="">
+                        </div>
+                    </li>
+                    <!-- <li><a class="shareZh" href="https://www.zhihu.com/org/momenta-3" target="_blank"></a></li> -->
+                    <li><a class="shareLk" href="https://www.linkedin.com" target="_blank"></a></li>
+                    <!-- <li><a class="shareTw" href="https://twitter.com/Momenta_AI" target="_blank"></a></li> -->
+                    <!-- <li><a class="shareYTB" href="https://youtube.com/@momenta6559?si=ggAGCfu0wSQSNkfw" target="_blank"></a></li> -->
+                </ul>
+            </div>
+            <div class="ftBot">
+                <div class="ftLef">
+                    <p><span>NEXT</span></p>
+                    <p>Mass Production</p>
+                </div>
+                <div class="ftRig">
+                    <a href="/MassProduction.html" class="ftArrow"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?2ef8a53588c381ddf49aee55fd81ef61";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script><link rel="stylesheet" type="text/css" href="/css/mobile/technology.css">
+<script src="/js/lottie.min.js"></script>
+  <script src="/js/lottie-interactivity.min.js"></script>
+  <script src="/lottie/lottie-demo.js"></script>
+  <script type="text/javascript" src="/lottie/lottie-module.js"></script>
+  
+  <script>
+    $('.mpilot-video-open-btn').click(function() {
+        document.querySelector('.videoBg').play()
+    })
+    $('.mpilot-video-close-btn').click(function() {
+        document.querySelector('#mpilotVideo1').pause()
+        $('#mpilotVideo1').attr('src', '')
+        $('.mpilot-video-box').hide()
+    })
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "materials:D01",
+    "url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112",
+    "title": "XPENG Showcases Physical AI & World Model at CVPR 2026",
+    "date": "2026-06-03",
+    "kind": "official corporate news",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "官方网页本日可读；技术模块角色与本地全文一致；部署结果均为公司报告。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D02",
+    "url": "https://arxiv.org/abs/2605.24892",
+    "title": "X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+    "date": "2026-07-07",
+    "kind": "arXiv v4 technical report",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "初版2026-05-24；当前v4与本地PDF页首一致；已打开当前HTML全文。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D03",
+    "url": "https://arxiv.org/abs/2603.19979",
+    "title": "X-World: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving",
+    "date": "2026-03-31",
+    "kind": "arXiv v2 technical report",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "初版2026-03-20；当前v2与本地PDF页首一致；已打开当前HTML全文。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D04",
+    "url": "https://arxiv.org/abs/2604.20289",
+    "title": "X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+    "date": "2026-05-05",
+    "kind": "arXiv v2 technical report",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified_with_internal_inconsistency",
+      "detail": "初版2026-04-22；当前v2；HTML确认方法/实验的step0默认和阈值存在不一致。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D05",
+    "url": "https://x-foresight-1.github.io/en/",
+    "title": "X-Foresight project page",
+    "date": null,
+    "kind": "author project page",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "页面未标明独立发布日期；本日可读并与论文主要方法和Table3一致。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D06",
+    "url": "https://x-world-1.github.io/",
+    "title": "X-World project page",
+    "date": null,
+    "kind": "author project page",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "页面可读；主要为科普化说明及演示索引；论文提供机制依据。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D07",
+    "url": "https://x-cache-1.github.io/en/",
+    "title": "X-Cache project page",
+    "date": null,
+    "kind": "author project page",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "fetch_failed",
+      "detail": "本日web英文路径返回Internal Error，根路径返回404；仅保留2026-10-14冻结本地页作辅助，不称本日可达；论文v2已成功核查。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D19",
+    "url": "https://arxiv.org/abs/2606.19836",
+    "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+    "date": "2026-06-18",
+    "kind": "arXiv v1 technical report",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "当前arXiv v1；HTML明确single round和58.3M多轮不稳定，与本地PDF pp16,18一致；仓库news写6月19日，记录arXiv提交日为6月18日。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D20",
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "title": "OpenDriveLab/WorldEngine repository",
+    "date": "2026-09-15",
+    "kind": "author repository",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified_main_read_only",
+      "detail": "当前网页可读且stable checkpoints条目为2026-09-15；本地冻结commit 3eded7e8ac64e5bed817860765089b5914ab698f；未执行代码或验证所有checkpoint。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D31",
+    "url": "https://arxiv.org/abs/2605.18137",
+    "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "date": "2026-05-27",
+    "kind": "arXiv v5 technical report",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "初版2026-05-18；当前v5；HTML核查0.19/0.46秒每帧与video30fps语义。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "materials:D32",
+    "url": "https://jointwm.github.io/",
+    "title": "XiaomiAuto WorldModel — Joint World Model for Autonomous Driving",
+    "date": "2026-05",
+    "kind": "author project page",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "页面注明May2026；本日可读；表格与本地快照相符。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S12",
+    "url": "https://arxiv.org/html/2606.19836v1",
+    "title": "World Engine current full-text HTML",
+    "date": "2026-06-18",
+    "kind": "author paper html",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "核查Section5单轮限制与多轮不稳定；网页访问成功，不等于独立实验验证。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S13",
+    "url": "https://arxiv.org/html/2605.18137v5",
+    "title": "Xiaomi Auto World Model current full-text HTML",
+    "date": "2026-05-27",
+    "kind": "author paper html",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "核查scene fusion及吞吐语义。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S14",
+    "url": "https://arxiv.org/html/2604.20289v2",
+    "title": "X-Cache current full-text HTML",
+    "date": "2026-05-05",
+    "kind": "author paper html",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified_with_internal_inconsistency",
+      "detail": "核查默认配置冲突和硬件/指标范围。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S15",
+    "url": "https://arxiv.org/html/2605.24892v4",
+    "title": "X-Foresight current full-text HTML",
+    "date": "2026-07-07",
+    "kind": "author paper html",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "当前论文HTML打开成功，技术分析以用户提供的冻结全文为主。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S16",
+    "url": "https://arxiv.org/html/2603.19979v2",
+    "title": "X-World current full-text HTML",
+    "date": "2026-03-31",
+    "kind": "author paper html",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "当前论文HTML打开成功，技术分析以用户提供的冻结全文为主。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S17",
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/config_guide.md",
+    "title": "WorldEngine AlgEngine Configuration Guide",
+    "date": null,
+    "kind": "author repository docs",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "当前文档确认LoRA rank16、冻结模块、保留IL项及RL权重未稳定说明。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S18",
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/installation.md",
+    "title": "WorldEngine Installation Guide",
+    "date": null,
+    "kind": "author repository docs",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "当前文档仍标Behavior world model coming soon；说明公开能力范围尚需核查。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S19",
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/docs/simengine_usage.md",
+    "title": "WorldEngine SimEngine Usage Guide",
+    "date": null,
+    "kind": "author repository docs",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified",
+      "detail": "当前文档可读；本地文档R=IDM/NR=log replay，与总体架构区分。"
+    },
+    "independent_replication": false
+  },
+  {
+    "id": "T-S20",
+    "url": "https://github.com/OpenDriveLab/WorldEngine/blob/main/README.md",
+    "title": "WorldEngine README",
+    "date": null,
+    "kind": "author repository docs",
+    "accessed_date": "2026-10-16",
+    "verification": {
+      "status": "verified_with_cross_document_mismatch",
+      "detail": "包含新增HydraMDP表；其Table S1指向与冻结论文Table S1内容不同。"
+    },
+    "independent_replication": false
+  }
+]

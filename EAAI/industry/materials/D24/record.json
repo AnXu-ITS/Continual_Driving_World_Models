@@ -1,0 +1,26 @@
+{
+  "id": "D24",
+  "company": "Waymo",
+  "title": "Beginning fully autonomous operations with the 6th-generation Waymo Driver",
+  "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+  "kind": "webpage",
+  "download_url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D24/source.html",
+      "sha256": "2d3eee575aa23f7914cdf518d13700843707edab99fad870f0c350e01b36e60f",
+      "bytes": 75707,
+      "text_path": "EAAI/industry/materials/D24/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D24/reader.html",
+      "page_title": "Beginning fully autonomous operations with the 6th-generation Waymo Driver ",
+      "text_characters": 11321,
+      "final_url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

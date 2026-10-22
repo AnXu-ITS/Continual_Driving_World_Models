@@ -1,0 +1,232 @@
+{
+  "E": [
+    [
+      0.029196550448735554,
+      -0.06624839299668868
+    ],
+    [
+      -1.308665672938029,
+      -1.3779549201329548
+    ],
+    [
+      -1.6899772882461548,
+      -1.8904332717259724
+    ]
+  ],
+  "E_free": [
+    [
+      0.7649767448504766,
+      0.6576112039387226
+    ],
+    [
+      0.6174558907747268,
+      0.5541018789013227
+    ],
+    [
+      0.6346801872054736,
+      0.5684708101054032
+    ]
+  ],
+  "E_gap": [
+    [
+      0.900487986455361,
+      0.8025003544986248
+    ],
+    [
+      0.8490791939198971,
+      0.8073989982406298
+    ],
+    [
+      0.9173420086503029,
+      0.8544799638291201
+    ]
+  ],
+  "S": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.3333333333333333
+    ],
+    [
+      1.0,
+      0.6666666666666666
+    ]
+  ],
+  "S_violation": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "S_timeout": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.6666666666666666
+    ],
+    [
+      0.0,
+      0.3333333333333333
+    ]
+  ],
+  "checkpoint_hashes": [
+    "33dbb723ee9839e9446c224dd49481105b69ec86239f637aea73bdedb11cfe02",
+    "a417f5669d815e37c43a45e018ad4acd641069211cb02b8427c04b5f89fffcaa",
+    "4c0062285aec36663f1d9394f8f1b875013f1b8602a5125a285c934427e5b0f6"
+  ],
+  "buffer_audits": [
+    {
+      "stream_position": 17,
+      "unique_segments_seen": 17,
+      "inserted_segments": 16,
+      "buffer_slots": 16,
+      "buffer_payload_bytes": 28624,
+      "buffer_total_estimate_bytes": 29648,
+      "capacity_bytes": 30000,
+      "evictions": 1,
+      "replacements": 0,
+      "admissions_rejected": 0,
+      "first_eviction_at": 17,
+      "first_replacement_at": null,
+      "segment_ages": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "segment_age_distribution": {
+        "11-100": 5,
+        "1-10": 10,
+        "0-0": 1
+      },
+      "source_phase_distribution": {
+        "A": 16
+      },
+      "replay_draw_source_counts": {},
+      "buffer_content_hash": "6da5f5c9a550917345b60377f53996a7bbabdb788e7a93ee1effe0fdf1b455f2"
+    },
+    {
+      "stream_position": 31,
+      "unique_segments_seen": 31,
+      "inserted_segments": 16,
+      "buffer_slots": 16,
+      "buffer_payload_bytes": 28624,
+      "buffer_total_estimate_bytes": 29648,
+      "capacity_bytes": 30000,
+      "evictions": 15,
+      "replacements": 0,
+      "admissions_rejected": 0,
+      "first_eviction_at": 17,
+      "first_replacement_at": null,
+      "segment_ages": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "segment_age_distribution": {
+        "11-100": 5,
+        "1-10": 10,
+        "0-0": 1
+      },
+      "source_phase_distribution": {
+        "A": 2,
+        "B": 14
+      },
+      "replay_draw_source_counts": {
+        "B": 872,
+        "A": 88
+      },
+      "buffer_content_hash": "30251fda3005ce0816c752f825a969cee69a68ddf98a85abb023cbc18d788b82"
+    },
+    {
+      "stream_position": 46,
+      "unique_segments_seen": 46,
+      "inserted_segments": 16,
+      "buffer_slots": 16,
+      "buffer_payload_bytes": 28624,
+      "buffer_total_estimate_bytes": 29648,
+      "capacity_bytes": 30000,
+      "evictions": 30,
+      "replacements": 0,
+      "admissions_rejected": 0,
+      "first_eviction_at": 17,
+      "first_replacement_at": null,
+      "segment_ages": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "segment_age_distribution": {
+        "11-100": 5,
+        "1-10": 10,
+        "0-0": 1
+      },
+      "source_phase_distribution": {
+        "B": 1,
+        "A": 15
+      },
+      "replay_draw_source_counts": {
+        "B": 940,
+        "A": 980
+      },
+      "buffer_content_hash": "f29b45226f554bcd1c2ac1ee96e15941073a7552cdb927d4502d2ce8a1621a0b"
+    }
+  ],
+  "mean_R": 0.0,
+  "pct_zero_R": 1.0,
+  "u_hat": [
+    19
+  ]
+}

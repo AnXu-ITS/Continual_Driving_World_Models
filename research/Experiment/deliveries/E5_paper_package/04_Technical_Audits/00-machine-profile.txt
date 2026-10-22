@@ -1,0 +1,82 @@
+﻿HOST MACHINE PROFILE (captured 2026-10-07 14:17:21 +08:00)
+==============================================================================
+
+## Identity
+hostname        : DESKTOP-5T1FN8D
+manufacturer    : Micro-Star International Co., Ltd. / MS-7D85
+os              : Microsoft Windows 11 专业版 build 26200 (10.0.26200)
+arch            : 64-bit
+captured_by     : DSH harness, user DESKTOP-5T1FN8D\STI_Computer
+
+## CPU
+model           : 13th Gen Intel(R) Core(TM) i7-13700KF
+cores/threads   : 16 / 24
+max clock MHz   : 3400
+socket          : U3E1
+
+## Memory
+physical total  : 63.8 GB
+physical free   : 30.7 GB
+
+## GPU
+  GameViewer Virtual Display Adapter  driver 15.6.5.199
+  RayLink Virtual Display Adapter  driver 1.0.2.0
+  NVIDIA GeForce RTX 4090  driver 32.0.16.1088
+nvidia-smi      : NVIDIA GeForce RTX 4090, 610.88, 24564 MiB, 887 MiB, 8.9
+note            : RTX 4090 24 GB (Ada, sm_89). 'GameViewer'/'RayLink' entries are
+                  virtual display adapters from remote-desktop tools, not GPUs.
+
+## Storage (measured, not nominal)
+  Disk0  ST6000DM003-2U9186   5589 GB  SATA HDD  -> H:  (E5 archive: downloads/scripts/logs/data)
+  Disk1  WDC WD1003FZEX        932 GB  SATA HDD  -> F:  (untouched)
+  Disk2  Samsung SSD 990 PRO  1863 GB  NVMe SSD  -> C: / D: / E:
+
+  Measured sequential write (400 MB, this session):
+    H: (SATA HDD)      107.0 MB/s
+    E: (990 PRO NVMe) 2121.4 MB/s      <-- 19.8x faster
+    F: (SATA HDD)      114.7 MB/s
+
+  Free space at setup time:
+    C:     36.9 GB free /    499.1 GB total
+    D:     61.5 GB free /      389 GB total
+    E:    290.5 GB free /    680.7 GB total
+    F:    211.9 GB free /    931.5 GB total
+    H:      834 GB free /     5589 GB total
+
+## Virtualisation inventory (as found, before any change)
+hypervisor_present : True   (Windows hypervisor is running)
+WSL                : 2.3.24.0, kernel 5.15.153.1-2, WSLg 1.0.65, MSRDC 1.2.5620
+WSL distros        : NONE installed (before this setup)
+Hyper-V            : vmms/vmcompute/HvHost/hns services RUNNING; management
+                     denied to this non-elevated user (Get-VM: access denied)
+VirtualBox         : not installed
+VMware Workstation : 16.2.4 installed at D:\ROS2\DATA (registry InstallPath),
+                     'VMware NAT Service' running; installer retained at
+                     H:\ROS2\虚拟机软件Vmware WorkstationPro 16.2.4.exe
+Docker / Podman    : not installed
+QEMU / Vagrant     : not installed
+Admin rights       : NOT held by this user (non-elevated session)
+
+## Toolchain present on the host (Windows side, for reference)
+python  : D:\Anaconda\python.exe (3.11.9, torch 2.7.1+cu118 works on the 4090)
+conda   : D:\Anaconda (23 envs, all on the nearly-full D: drive)
+cuda    : CUDA Toolkit 11.8 at C:\Program Files\NVIDIA GPU Computing Toolkit
+git     : D:\Git\cmd\git.exe
+cmake   : 3.24.4      node: v24.15.0      java: 1.8.0_302
+
+## Network constraints discovered (drive the mirror choices)
+  pypi.org                     reachable
+  mirrors.tuna.tsinghua.edu.cn reachable, fast (apt/conda/pypi/rootfs/wsl images)
+  github.com                   HTTPS HEAD times out, but 'git ls-remote'/'git clone' WORKS
+  raw.githubusercontent.com    blocked; ghfast.top / gh-proxy.com proxies work
+  codeload.github.com          blocked via proxy (403)
+  arxiv.org                    reachable (all 5 E5 papers downloaded)
+  drive.google.com             BLOCKED (timeout) - matters: AdaJEPA checkpoints
+  huggingface.co               blocked; hf-mirror.com WORKS (needed for DINOv2 weights)
+  sumo.dlr.de                  reachable (SUMO releases)
+  eclipse-sumo is on PyPI      -> no apt/PPA/admin needed for SUMO
+
+## Decisions taken (approved by user)
+  VM platform : NEW WSL2 Ubuntu 22.04 distro 'E5-Ubuntu2204'  (option A)
+  Storage     : bulk downloads/archives -> H: (HDD)
+                VM system + runtime dirs -> E: (NVMe)   (option A)

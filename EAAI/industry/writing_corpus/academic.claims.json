@@ -1,0 +1,202 @@
+[
+  {
+    "id": "A01",
+    "entity": "Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation",
+    "topic": "生成器适应与关键目标",
+    "claim_zh": "驾驶视频适应中，作者分别测量视觉质量和关键参与者时空性质，考察固定缓冲的跨域回放。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:A09"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2508.16512"
+    ],
+    "local_locators": [
+      "library/library/pdf/Seeing_Clearly_Forgetting_Deeply_Revisiting_Fine-Tuned_Video_Generators_for_Driving_Simulation.pdf | PDF pp.7–9,16–17; Tables 3–4; Appendix C.1"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "单次驾驶域适应、开环组件实验；不是多阶段闭环驾驶保持。",
+    "survey_use": "生成器升级的保持目标",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A02",
+    "entity": "Continual Learning for Motion Prediction Model via Meta-Representation Learning and Optimal Memory Buffer Retention Strategy",
+    "topic": "运动预测持续学习",
+    "claim_zh": "CMP 结合元表示预训练和记忆缓冲保留，在 nuScenes 构造顺序更新并测新域与旧域预测。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:A10"
+    ],
+    "source_urls": [
+      "https://openaccess.thecvf.com/content/CVPR2024/html/Kang_Continual_Learning_for_Motion_Prediction_Model_via_Meta-Representation_Learning_and_CVPR_2024_paper.html"
+    ],
+    "local_locators": [
+      "library/library/pdf/Kang_Continual_Learning_for_Motion_Prediction_Model_via_Meta-Representation_Learning_and_CVPR_2024_paper.pdf | PDF pp.3,6–8; Fig.2; Table 1"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "轨迹预测组件，无 ego 动作条件或规划闭环；本轮官网403，依据已有PDF。",
+    "survey_use": "直接驾驶组件证据",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A03",
+    "entity": "The Effectiveness of World Models for Continual Reinforcement Learning",
+    "topic": "持久回放",
+    "claim_zh": "Continual-Dreamer 比较持久回放中的经验选择策略，以世界模型支持持续强化学习。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:C17"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2211.15944"
+    ],
+    "local_locators": [
+      "library/library/pdf/2022_Kessler_the_effectiveness_of_world_models_for_continual_re_2211.15944.pdf | PDF pp.4–6; selective experience replay"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "Minigrid/Minihack，不是车辆部署；风险分层回放是迁移建议。",
+    "survey_use": "基本回放机制",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A04",
+    "entity": "The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL",
+    "topic": "组件级遗忘",
+    "claim_zh": "作者在特定 Dreamer/MiniGrid 设置中报告模型与 actor 保持表现不同，并测试想象轨迹上的监督读回。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:C83"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2607.19749"
+    ],
+    "local_locators": [
+      "library/library/pdf/The_World_Model_Remembers_the_Actor_Forgets_Dream_Rehearsal_for_Continual_Model-Based_RL.pdf | PDF pp.3–6; component probes and recovery"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "预印本、3 seeds、累积回放；不能外推所有驾驶系统。",
+    "survey_use": "分别评价模型和策略",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A05",
+    "entity": "Benchmarking World Models for Continual Learning on Compositional Tasks",
+    "topic": "组合复用与专家",
+    "claim_zh": "该基准将动作和感知组合分开，比较模块化 dynamics；冻结 encoder 诊断使用全部任务的示范预训练。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:C85"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2609.22055"
+    ],
+    "local_locators": [
+      "library/library/pdf/2026_Zhou_benchmarking_world_models_for_continual_learning_on_compositional_2609.22055v1.pdf | PDF pp.3–8; III-E; frozen-encoder diagnostic"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "机器人环境、未来任务信息和额外专家容量影响外推。",
+    "survey_use": "组合保持与表示瓶颈",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A06",
+    "entity": "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts",
+    "topic": "持久测试时训练",
+    "claim_zh": "JEPA-TTT 持久更新潜在预测器并保持视觉表示和 reward head 固定；原文明确未测多次变化和旧域返回保持。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:C86"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2610.00722"
+    ],
+    "local_locators": [
+      "library/library/pdf/2026_Zhang_jepa_ttt_persistent_test_time_training_of_latent_world_models_for_2610.00722v1.pdf | PDF pp.4–7,13; Sections 3,6"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "一次固定动力学变化；不是量产驾驶持续学习证据。",
+    "survey_use": "persistent 与 retention 分开",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A07",
+    "entity": "What Should World Models Forget? Stratified Retention for Continual Adaptation",
+    "topic": "保持与事实修订",
+    "claim_zh": "该论点论文按知识有效时间区分保持和修订，并建议分别报告不变量回归和修订延迟。",
+    "evidence_type": "position_paper_proposal",
+    "source_ids": [
+      "literature:D09"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2610.03713"
+    ],
+    "local_locators": [
+      "library/library/pdf/2026_Anand_what_should_world_models_forget_stratified_retention_for_continua_2610.03713v1.pdf | PDF pp.3–5; Table 1; differential retention"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "协议建议，无原创定量训练实验。",
+    "survey_use": "避免奖励过时事实",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A08",
+    "entity": "Loss of plasticity in deep continual learning",
+    "topic": "长期可塑性",
+    "claim_zh": "该研究分析长期学习中的可塑性损失，并通过选择性重置低效用单元维持学习能力。",
+    "evidence_type": "research_author_report",
+    "source_ids": [
+      "literature:X15"
+    ],
+    "source_urls": [
+      "https://www.nature.com/articles/s41586-024-07711-7"
+    ],
+    "local_locators": [
+      "library/library/pdf/2024_X15_Loss_of_plasticity_in_deep_continual_learning_Nature.pdf | PDF pp.5–8; continual backpropagation"
+    ],
+    "cl_status": "scoped_research_evidence",
+    "limitation": "通用监督/RL 设置；未证明驾驶 WM 适用。",
+    "survey_use": "新能力学习速度与旧域保持联合报告",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A09",
+    "entity": "EWC",
+    "topic": "持续学习基础机制",
+    "claim_zh": "选择性限制旧任务重要参数的变化，是参数正则化机制参照。",
+    "evidence_type": "research_method_abstract",
+    "source_ids": [
+      "method:EWC"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/1612.00796"
+    ],
+    "local_locators": [
+      "Online primary abstract; no new local PDF"
+    ],
+    "cl_status": "mechanism_reference_only",
+    "limitation": "通用分类/Atari；不能用来证明某企业采用 EWC。",
+    "survey_use": "机制比较，不作厂商归属证据",
+    "checked_date": "2026-10-16"
+  },
+  {
+    "id": "A10",
+    "entity": "DER",
+    "topic": "持续学习基础机制",
+    "claim_zh": "DER 用历史输出回放结合蒸馏与正则化，是函数保持的基线参照。",
+    "evidence_type": "research_method_abstract",
+    "source_ids": [
+      "method:DER"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2004.07211"
+    ],
+    "local_locators": [
+      "Online primary abstract; no new local PDF"
+    ],
+    "cl_status": "mechanism_reference_only",
+    "limitation": "原方法针对分类输出；向世界模型迁移需另定义目标与有效时间。",
+    "survey_use": "机制比较，不作厂商归属证据",
+    "checked_date": "2026-10-16"
+  }
+]

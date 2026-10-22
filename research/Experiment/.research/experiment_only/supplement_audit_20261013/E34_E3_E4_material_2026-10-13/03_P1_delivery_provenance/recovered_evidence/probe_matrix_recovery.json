@@ -1,0 +1,93 @@
+{
+  "artifact": "probe-matrix recovery record",
+  "not_a_result": true,
+  "at": "2026-10-12T03:59:47+0800",
+  "script": ".probe/_recover_probe_matrices.py",
+  "rehearsal": false,
+  "seeds": [
+    81001,
+    81002,
+    81003,
+    81004,
+    81005
+  ],
+  "orders": [
+    "O1",
+    "O2",
+    "A20"
+  ],
+  "per_seed": {
+    "81001": {
+      "rows_before": 400,
+      "rows_restored": 400,
+      "cells_scored": 0,
+      "rows_scored": 200,
+      "rows_after": 600,
+      "n_cells": 60,
+      "n_curves": 120,
+      "originals_preserved": true,
+      "seconds": 0.0
+    },
+    "81002": {
+      "rows_before": 0,
+      "rows_restored": 0,
+      "cells_scored": 0,
+      "rows_scored": 600,
+      "rows_after": 600,
+      "n_cells": 60,
+      "n_curves": 120,
+      "originals_preserved": true,
+      "seconds": 0.0
+    },
+    "81003": {
+      "rows_before": 0,
+      "rows_restored": 0,
+      "cells_scored": 0,
+      "rows_scored": 600,
+      "rows_after": 600,
+      "n_cells": 60,
+      "n_curves": 120,
+      "originals_preserved": true,
+      "seconds": 0.0
+    },
+    "81004": {
+      "rows_before": 0,
+      "rows_restored": 0,
+      "cells_scored": 0,
+      "rows_scored": 600,
+      "rows_after": 600,
+      "n_cells": 60,
+      "n_curves": 120,
+      "originals_preserved": true,
+      "seconds": 0.0
+    },
+    "81005": {
+      "rows_before": 0,
+      "rows_restored": 0,
+      "cells_scored": 0,
+      "rows_scored": 600,
+      "rows_after": 600,
+      "n_cells": 60,
+      "n_curves": 120,
+      "originals_preserved": true,
+      "seconds": 0.0
+    }
+  },
+  "pooled_rows": 3000,
+  "probe_cells_after": 300,
+  "pre_hashes": {
+    "probe_seed_81001.json": "9885d6b5f0cd964d1a72b09e4ef1a1edb42f078199847640f96c77c63dfd9060",
+    "probe_seed_81002.json": "40019f9cbed398b08ff1b6b31b8d8d96a7e320c80d73f96cb22689dde030a6fc",
+    "probe_seed_81003.json": "40019f9cbed398b08ff1b6b31b8d8d96a7e320c80d73f96cb22689dde030a6fc",
+    "probe_seed_81004.json": "40019f9cbed398b08ff1b6b31b8d8d96a7e320c80d73f96cb22689dde030a6fc",
+    "probe_seed_81005.json": "40019f9cbed398b08ff1b6b31b8d8d96a7e320c80d73f96cb22689dde030a6fc",
+    "reports/formal_report.json": "88fd25ba8bd67aa80864af75c5d895b5f9cfba5b4fbcf9202544315c37e659e1",
+    "reports/probe_statistics.json": "ba0c6484f4d180ccd1565c37da889d362be54cd7e553fe58087556af979e8a85",
+    "artifact_hashes.json": "87fdf74b20580908d259e25c1a30dfab0907e7c9b364e1727a76613a68003446",
+    "completion_manifest.json": "530b4c43784dc18ebfcd67f0e29871684cf33f45fdb4f371c93736408eb05963",
+    "run_attempt_index.json": "f9a6261d54f06993304426ac9b770dc713cafef3e547cab4be0c97771312043a"
+  },
+  "n_artifacts_in_rebuilt_manifest": 112,
+  "manifest_probe_cells": 300,
+  "writing_authorized": false
+}

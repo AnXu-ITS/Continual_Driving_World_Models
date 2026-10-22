@@ -1,43 +1,28 @@
-# =============================================================
-# Python
-# =============================================================
+# Runtime caches and local environments
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
+.pytest_cache/
 .venv/
 venv/
-env/
-.eggs/
-*.egg-info/
-build/
-dist/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-
-# =============================================================
-# Jupyter / notebook caches
-# =============================================================
-.ipynb_checkpoints/
-
-# =============================================================
-# OS / editor
-# =============================================================
-.DS_Store
-Thumbs.db
-desktop.ini
-*.swp
-
-# =============================================================
-# Project-specific artifacts
-# =============================================================
-# Redundant archive of the evidence corpus — the unzipped `evidence/` is tracked.
-evidence.zip
-
-# =============================================================
-# Logs
-# =============================================================
-*.log
+.env
+.env.*
+# External assets are declared in catalog/assets.json
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.parquet
+*.zip
+*.7z
+*.tar.gz
+!hil_v1/evidence/candidate_development_700501/*.pt
+hil_v1/build/
+hil_v1/toolchains/
+*.slxc
+*.mldatx
+*_slrealtime_rtw/
+slprj/
+tools/speedgoat/installers/
+tools/speedgoat/logs/
+reports/local/

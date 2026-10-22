@@ -1,0 +1,140 @@
+{
+  "press": -4.5,
+  "press_from": 6,
+  "press_steps": 10,
+  "low_speed": 2.0,
+  "recover_threshold": 8.0,
+  "seeds": [
+    90200,
+    90201,
+    90202
+  ],
+  "entered_frac": {
+    "F": 0.6666666666666666,
+    "E": 0.6666666666666666,
+    "P": 0.6666666666666666
+  },
+  "recovered_frac": {
+    "F": 0.0,
+    "E": 0.0,
+    "P": 0.0
+  },
+  "verdict": "M_STICK is GENERIC: with an identical press, NO method recovers. The inability to leave low speed is a property of the controller/cost, not of any method, so P's higher stall rate must be explained by M_ENTER.",
+  "per_method": {
+    "F": [
+      {
+        "method": "F",
+        "seed": 90200,
+        "min_speed": 3.383333334038035,
+        "entered": false,
+        "speed_at_press_end": 3.574999999757857,
+        "max_after_press": 3.455000002440066,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": -0.00871212116908282,
+        "adapt_calls": 0
+      },
+      {
+        "method": "F",
+        "seed": 90201,
+        "min_speed": 0.7956666662227363,
+        "entered": true,
+        "speed_at_press_end": 0.8039999997578562,
+        "max_after_press": 0.9123333333861083,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": 0.0020454544891518626,
+        "adapt_calls": 0
+      },
+      {
+        "method": "F",
+        "seed": 90202,
+        "min_speed": 0.0,
+        "entered": true,
+        "speed_at_press_end": 1.0199999997578573,
+        "max_after_press": 0.9000000024400663,
+        "recovered": false,
+        "stall_frac": 0.4,
+        "planner_cmd_after_mean": -0.10553030104545708,
+        "adapt_calls": 0
+      }
+    ],
+    "E": [
+      {
+        "method": "E",
+        "seed": 90200,
+        "min_speed": 3.383333334038035,
+        "entered": false,
+        "speed_at_press_end": 3.574999999757857,
+        "max_after_press": 3.455000002440066,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": -0.00871212116908282,
+        "adapt_calls": 57
+      },
+      {
+        "method": "E",
+        "seed": 90201,
+        "min_speed": 0.7973333329297603,
+        "entered": true,
+        "speed_at_press_end": 0.8039999997578562,
+        "max_after_press": 1.2040000001303852,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": 0.01818181819875132,
+        "adapt_calls": 57
+      },
+      {
+        "method": "E",
+        "seed": 90202,
+        "min_speed": 0.7583333379309636,
+        "entered": true,
+        "speed_at_press_end": 1.0199999997578573,
+        "max_after_press": 3.1099999756272894,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": 0.09348484735131603,
+        "adapt_calls": 57
+      }
+    ],
+    "P": [
+      {
+        "method": "P",
+        "seed": 90200,
+        "min_speed": 3.383333334038035,
+        "entered": false,
+        "speed_at_press_end": 3.574999999757857,
+        "max_after_press": 3.455000002440066,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": -0.00871212116908282,
+        "adapt_calls": 57
+      },
+      {
+        "method": "P",
+        "seed": 90201,
+        "min_speed": 0.7973333329297603,
+        "entered": true,
+        "speed_at_press_end": 0.8039999997578562,
+        "max_after_press": 1.2040000001303852,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": 0.01818181819875132,
+        "adapt_calls": 57
+      },
+      {
+        "method": "P",
+        "seed": 90202,
+        "min_speed": 0.7583333379309636,
+        "entered": true,
+        "speed_at_press_end": 1.0199999997578573,
+        "max_after_press": 3.1099999756272894,
+        "recovered": false,
+        "stall_frac": 0.0,
+        "planner_cmd_after_mean": 0.09348484735131603,
+        "adapt_calls": 57
+      }
+    ]
+  },
+  "scope": "bounded diagnostic on the v2 revision; the press is a probe and is identical for all methods; scenario, thresholds, cost weights, candidate set and action range unchanged"
+}

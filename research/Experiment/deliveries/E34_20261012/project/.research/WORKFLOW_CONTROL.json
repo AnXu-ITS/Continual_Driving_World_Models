@@ -1,0 +1,13 @@
+{
+  "mode": "experiments_only",
+  "authorized_extensions": ["E3_AV2_v1", "E4_LONG_WM_v1"],
+  "writing_authorized": false,
+  "manuscript_export_enabled": false,
+  "stop_after_experiments": true,
+  "max_concurrent_training_units": 1,
+  "paid_resources_authorized": false,
+  "data_license_acceptance_authorized": false,
+  "public_upload_of_restricted_data": false,
+  "created": "2026-09-20",
+  "source": "E3_E4_Test_Machine_Engineering_Handoff.md §9 (verbatim field set)"
+}

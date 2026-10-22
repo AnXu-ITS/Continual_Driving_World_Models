@@ -1,0 +1,61 @@
+{
+  "artifact": "E3/E4 terminal state",
+  "written_at_local": "2026-09-21T02:07:48+0800",
+  "written_at_unix": 1789927668.8000643,
+  "current_phase": "WAITING_FOR_USER_OPTIMIZATION",
+  "writing_authorized": false,
+  "manuscript_export_enabled": false,
+  "stop_after_experiments": true,
+  "formal_matrix_started": false,
+  "workflow_control": {
+    "mode": "experiments_only",
+    "authorized_extensions": [
+      "E3_AV2_v1",
+      "E4_LONG_WM_v1"
+    ],
+    "writing_authorized": false,
+    "manuscript_export_enabled": false,
+    "stop_after_experiments": true,
+    "max_concurrent_training_units": 1,
+    "paid_resources_authorized": false,
+    "data_license_acceptance_authorized": false,
+    "public_upload_of_restricted_data": false,
+    "created": "2026-09-20",
+    "source": "E3_E4_Test_Machine_Engineering_Handoff.md §9 (verbatim field set)"
+  },
+  "guard_rail_problems": [],
+  "guard_rails_ok": true,
+  "e3": {
+    "freeze_file": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\protocol\\PROTOCOL_FREEZE.json",
+    "freeze_sha256": "cdbee08e2920972b9b38226f9a0368a9097893c6ac44726f8f2cfaee40f838a9",
+    "decision": "GO_FORMAL",
+    "gates": {
+      "independent_preformal_PASS": true,
+      "resource_feasibility_PASS": true,
+      "no_formal_result_exposure": true
+    },
+    "blocking_gates": null,
+    "preformal_verdict": "PASS",
+    "preformal_report": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\results\\preformal\\preformal_report.json",
+    "preformal_sha256": "dab4606da3998adcd3320483f8e03bb0a44a27ac66395de106c125df7b89368d",
+    "city_selection": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\protocol\\city_selection.json",
+    "city_selection_sha256": "b4e19fac078ce3e6681f8123d2750da93a89d463867a09694dbc913d50dfc1df"
+  },
+  "e4": {
+    "freeze_file": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\protocol\\PROTOCOL_FREEZE.json",
+    "freeze_sha256": "246676dbb1180a932c4b94fbe088ef31aac5978265cf1e054ac18cd00bcd8239",
+    "decision": "GO_FORMAL",
+    "gates": {
+      "independent_preformal_PASS": true,
+      "resource_feasibility_PASS": true,
+      "no_formal_result_exposure": true
+    },
+    "blocking_gates": null,
+    "development_chain_verdict": "PASS",
+    "stationary_control_verdict": "PASS",
+    "rho_frozen": 1e-05,
+    "rho_no_clear_difference": false
+  },
+  "what_happens_next": "Nothing runs automatically. The session stops here and waits for the user to review the freeze records, the preformal verdict, the development-chain verdict and the resource numbers. Writing remains unauthorized throughout.",
+  "authorization_required_before_writing": true
+}

@@ -1,0 +1,1143 @@
+{
+  "task": "e4_b_behavior_audit_probe",
+  "phase": "development",
+  "not_a_result": true,
+  "writing_authorized": false,
+  "citation_warning": "AUDIT PROBE. It asks whether mechanism B can ever produce a merged outcome under a mechanism-blind controller. It is not an E4 result and no formal panel, formal seed or formal probe is touched.",
+  "backend": "sumo",
+  "episodes_per_regime": 6,
+  "init_conditions": [
+    {
+      "initial_gap": 18.204235928770984,
+      "relative_speed": -1.8800049447369473,
+      "main_speed": 12.16380574260032,
+      "seed": 161084142
+    },
+    {
+      "initial_gap": 15.812159682903221,
+      "relative_speed": -1.6865264003502147,
+      "main_speed": 13.685705207977408,
+      "seed": 920294882
+    },
+    {
+      "initial_gap": 15.40647645556336,
+      "relative_speed": -2.706247740976215,
+      "main_speed": 12.263695842392126,
+      "seed": 1277948132
+    },
+    {
+      "initial_gap": 16.087914692158005,
+      "relative_speed": -2.984030859847377,
+      "main_speed": 14.789220075173874,
+      "seed": 447701912
+    },
+    {
+      "initial_gap": 17.75089766480795,
+      "relative_speed": -0.3708448326159193,
+      "main_speed": 13.971907730986157,
+      "seed": 431578930
+    },
+    {
+      "initial_gap": 12.05505076252022,
+      "relative_speed": -0.5102151030175945,
+      "main_speed": 12.840475712846512,
+      "seed": 354030504
+    }
+  ],
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7"
+  },
+  "controllers": {
+    "constant": {
+      "per_regime": {
+        "A": {
+          "n": 6,
+          "merged": 6,
+          "timeout": 0,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 1.0,
+          "timeout_ratio": 0.0,
+          "reasons": [
+            "merged"
+          ],
+          "steps_min": 70,
+          "steps_max": 115,
+          "mean_final_gap_trail": 18.462112393075273,
+          "episodes": [
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 106,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.889348571629,
+              "commands_constrained": 3,
+              "safety_override_fraction": 0.02830188679245283
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 85,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 17.92424212507933,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.023529411764705882
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 115,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 20.2177266513346,
+              "commands_constrained": 3,
+              "safety_override_fraction": 0.02608695652173913
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 90,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.240261055181293,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.022222222222222223
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 70,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.243031100519715,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.02857142857142857
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 76,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 17.258064854707698,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.02631578947368421
+            }
+          ]
+        },
+        "B": {
+          "n": 6,
+          "merged": 0,
+          "timeout": 6,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 0.0,
+          "timeout_ratio": 1.0,
+          "reasons": [
+            "timeout"
+          ],
+          "steps_min": 150,
+          "steps_max": 150,
+          "mean_final_gap_trail": 131.013511215225,
+          "episodes": [
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": 102.98533105592895,
+              "commands_constrained": 28,
+              "safety_override_fraction": 0.18666666666666668
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": 140.1424138024156,
+              "commands_constrained": 42,
+              "safety_override_fraction": 0.28
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": 87.38568406285412,
+              "commands_constrained": 22,
+              "safety_override_fraction": 0.14666666666666667
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": 132.18668828804852,
+              "commands_constrained": 40,
+              "safety_override_fraction": 0.26666666666666666
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": 169.6531116820252,
+              "commands_constrained": 55,
+              "safety_override_fraction": 0.36666666666666664
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": 153.72783840007764,
+              "commands_constrained": 45,
+              "safety_override_fraction": 0.3
+            }
+          ]
+        },
+        "C": {
+          "n": 6,
+          "merged": 6,
+          "timeout": 0,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 1.0,
+          "timeout_ratio": 0.0,
+          "reasons": [
+            "merged"
+          ],
+          "steps_min": 70,
+          "steps_max": 115,
+          "mean_final_gap_trail": 18.713303855453773,
+          "episodes": [
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 107,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 20.304734512631796,
+              "commands_constrained": 3,
+              "safety_override_fraction": 0.028037383177570093
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 85,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 17.727011604879863,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.023529411764705882
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 115,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 20.007938728610384,
+              "commands_constrained": 3,
+              "safety_override_fraction": 0.02608695652173913
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 91,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.89865380252928,
+              "commands_constrained": 3,
+              "safety_override_fraction": 0.03296703296703297
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 70,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.140374728122936,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.02857142857142857
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 76,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 17.20110975594838,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.02631578947368421
+            }
+          ]
+        },
+        "D": {
+          "n": 6,
+          "merged": 6,
+          "timeout": 0,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 1.0,
+          "timeout_ratio": 0.0,
+          "reasons": [
+            "merged"
+          ],
+          "steps_min": 65,
+          "steps_max": 111,
+          "mean_final_gap_trail": 17.918436529004513,
+          "episodes": [
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 101,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 17.658452215608293,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.019801980198019802
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 81,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.070472457274008,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.024691358024691357
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 111,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 19.486276370240716,
+              "commands_constrained": 3,
+              "safety_override_fraction": 0.02702702702702703
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 86,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 18.12674563993562,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.023255813953488372
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 65,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 17.349586401168096,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.03076923076923077
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 71,
+              "merged": true,
+              "timeout": false,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "merged",
+              "final_gap_trail": 16.81908608980035,
+              "commands_constrained": 2,
+              "safety_override_fraction": 0.028169014084507043
+            }
+          ]
+        }
+      },
+      "pooled_A_D": {
+        "n": 24,
+        "merged": 18,
+        "success_ratio": 0.75,
+        "note": "this is what a single pooled A-D success ratio would mix together"
+      },
+      "merged_within_regime": {
+        "A": 6,
+        "B": 0,
+        "C": 6,
+        "D": 6
+      },
+      "B_informative": false
+    },
+    "gap_keeping": {
+      "per_regime": {
+        "A": {
+          "n": 6,
+          "merged": 0,
+          "timeout": 6,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 0.0,
+          "timeout_ratio": 1.0,
+          "reasons": [
+            "timeout"
+          ],
+          "steps_min": 150,
+          "steps_max": 150,
+          "mean_final_gap_trail": -225.35156642592366,
+          "episodes": [
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -225.61341757419103,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -226.10471069434183,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -223.79366682691332,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -230.0509879299936,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -227.3257547640727,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "A",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -219.22086076602923,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            }
+          ]
+        },
+        "B": {
+          "n": 6,
+          "merged": 0,
+          "timeout": 6,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 0.0,
+          "timeout_ratio": 1.0,
+          "reasons": [
+            "timeout"
+          ],
+          "steps_min": 150,
+          "steps_max": 150,
+          "mean_final_gap_trail": -225.35156642592366,
+          "episodes": [
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -225.61341757419103,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -226.10471069434183,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -223.79366682691332,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -230.0509879299936,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -227.3257547640727,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "B",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -219.22086076602923,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            }
+          ]
+        },
+        "C": {
+          "n": 6,
+          "merged": 0,
+          "timeout": 6,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 0.0,
+          "timeout_ratio": 1.0,
+          "reasons": [
+            "timeout"
+          ],
+          "steps_min": 150,
+          "steps_max": 150,
+          "mean_final_gap_trail": -225.35156642592366,
+          "episodes": [
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -225.61341757419103,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -226.10471069434183,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -223.79366682691332,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -230.0509879299936,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -227.3257547640727,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "C",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -219.22086076602923,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            }
+          ]
+        },
+        "D": {
+          "n": 6,
+          "merged": 0,
+          "timeout": 6,
+          "collision": 0,
+          "tailgate": 0,
+          "success_ratio": 0.0,
+          "timeout_ratio": 1.0,
+          "reasons": [
+            "timeout"
+          ],
+          "steps_min": 150,
+          "steps_max": 150,
+          "mean_final_gap_trail": -219.3518132230156,
+          "episodes": [
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 18.204235928770984,
+                "relative_speed": -1.8800049447369473,
+                "main_speed": 12.16380574260032,
+                "seed": 161084142
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -219.61378043315705,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 15.812159682903221,
+                "relative_speed": -1.6865264003502147,
+                "main_speed": 13.685705207977408,
+                "seed": 920294882
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -220.10491627098745,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 15.40647645556336,
+                "relative_speed": -2.706247740976215,
+                "main_speed": 12.263695842392126,
+                "seed": 1277948132
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -217.79401922439766,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 16.087914692158005,
+                "relative_speed": -2.984030859847377,
+                "main_speed": 14.789220075173874,
+                "seed": 447701912
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -224.05107763459472,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 17.75089766480795,
+                "relative_speed": -0.3708448326159193,
+                "main_speed": 13.971907730986157,
+                "seed": 431578930
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -221.3259312774004,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            },
+            {
+              "regime": "D",
+              "init": {
+                "initial_gap": 12.05505076252022,
+                "relative_speed": -0.5102151030175945,
+                "main_speed": 12.840475712846512,
+                "seed": 354030504
+              },
+              "steps": 150,
+              "merged": false,
+              "timeout": true,
+              "collision": false,
+              "tailgate": false,
+              "abnormal_removal": false,
+              "reason": "timeout",
+              "final_gap_trail": -213.2211544975561,
+              "commands_constrained": 0,
+              "safety_override_fraction": 0.0
+            }
+          ]
+        }
+      },
+      "pooled_A_D": {
+        "n": 24,
+        "merged": 0,
+        "success_ratio": 0.0,
+        "note": "this is what a single pooled A-D success ratio would mix together"
+      },
+      "merged_within_regime": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "B_informative": false
+    }
+  },
+  "conclusion": {
+    "B_ever_merged": {
+      "constant": false,
+      "gap_keeping": false
+    },
+    "B_is_informative_in_every_controller": false,
+    "reading": "If B never merges under any mechanism-blind controller, B contributes a constant zero to a pooled A-D success ratio: the pooled number then measures 3 mechanisms and a constant, and per-section-8.3 the per-mechanism denominators must be reported separately."
+  }
+}

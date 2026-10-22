@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-10-22",
+  "target_venue": "Engineering Applications of Artificial Intelligence",
+  "literature_registered": 171,
+  "literature_ledger_rows": 146,
+  "literature_with_evidence_paths": 152,
+  "literature_with_extracted_text": 151,
+  "literature_pdf_local_only": 170,
+  "industry_claims": 93,
+  "industry_material_records": 42,
+  "industry_check_records_including_overlap": 66,
+  "industry_evidence_snapshot_date": "2026-10-16",
+  "new_full_text_reviews": 0,
+  "new_training_runs": 0,
+  "new_hardware_runs": 0
+}

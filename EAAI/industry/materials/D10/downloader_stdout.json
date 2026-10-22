@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 0.8
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D10\\manifest.json",
+  "results": [
+    {
+      "title": "NIO Inc. Provides January 2026 Delivery Update",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D10\\PDFs\\NIO_Inc._Provides_January_2026_Delivery_Update.pdf",
+      "bytes": 17340,
+      "sha256": "89d6564e227e521a61bba546546d3198ed5b72a0ae8eecf313ec5395916656d8",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://ir.nio.com/node/11511/pdf",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

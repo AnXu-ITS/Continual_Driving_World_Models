@@ -1,0 +1,237 @@
+{
+  "artifact": "E3 delivery readiness index",
+  "phase": "formal_operational",
+  "not_a_result": true,
+  "writing_authorized": false,
+  "generated_at_local": "2026-09-26T17:19:05+0800",
+  "out_dir": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e3_av2_v1\\results\\formal_matrix",
+  "summary": {
+    "expected_artifacts": 25,
+    "present": 25,
+    "owed": 0,
+    "units_completed": 10,
+    "units_expected": 10,
+    "blocked_by": null,
+    "package_validation_present": true,
+    "unexpected_artifacts": []
+  },
+  "artifacts": [
+    {
+      "artifact": "freeze_verification.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "run start",
+      "present": true,
+      "count": 1,
+      "bytes": 5417
+    },
+    {
+      "artifact": "formal_panel_gate.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "run start",
+      "present": true,
+      "count": 1,
+      "bytes": 4192
+    },
+    {
+      "artifact": "audit_in_flight.json",
+      "produced_by": "scripts/audit_run_in_flight.py",
+      "blocked_by": "run in flight",
+      "present": true,
+      "count": 1,
+      "bytes": 1217
+    },
+    {
+      "artifact": "throughput_accounting.json",
+      "produced_by": "measured while the run advances",
+      "blocked_by": "unit 1 training",
+      "present": true,
+      "count": 1,
+      "bytes": 5453
+    },
+    {
+      "artifact": "units/<order>_seed<seed>.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each unit's evaluation",
+      "present": true,
+      "count": 10,
+      "examples": [
+        "units\\forward_then_first_city_return_seed71001.json",
+        "units\\forward_then_first_city_return_seed71002.json",
+        "units\\forward_then_first_city_return_seed71003.json"
+      ]
+    },
+    {
+      "artifact": "units/<order>_seed<seed>.csv",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each unit's evaluation",
+      "present": true,
+      "count": 10,
+      "examples": [
+        "units\\forward_then_first_city_return_seed71001.csv",
+        "units\\forward_then_first_city_return_seed71002.csv",
+        "units\\forward_then_first_city_return_seed71003.csv"
+      ]
+    },
+    {
+      "artifact": "checkpoints/<unit>/<label>.npz",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each unit's training",
+      "present": true,
+      "count": 50,
+      "examples": [
+        "checkpoints\\forward_then_first_city_return_seed71001\\M0.npz",
+        "checkpoints\\forward_then_first_city_return_seed71001\\M1.npz",
+        "checkpoints\\forward_then_first_city_return_seed71001\\M2.npz"
+      ]
+    },
+    {
+      "artifact": "raw_predictions/<unit>/*.npz",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each unit's evaluation",
+      "present": true,
+      "count": 70,
+      "examples": [
+        "raw_predictions\\forward_then_first_city_return_seed71001\\M0_FIFO.npz",
+        "raw_predictions\\forward_then_first_city_return_seed71001\\M0_Reservoir.npz",
+        "raw_predictions\\forward_then_first_city_return_seed71001\\M3_FIFO.npz"
+      ]
+    },
+    {
+      "artifact": "tables/stage_city_ade_fde.csv",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 46368
+    },
+    {
+      "artifact": "tables/forgetting.csv",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 18678
+    },
+    {
+      "artifact": "reports/formal_report.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 461464
+    },
+    {
+      "artifact": "reports/primary_contrast.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 1417
+    },
+    {
+      "artifact": "reports/resource_report.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 1859
+    },
+    {
+      "artifact": "completion_manifest.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 6744
+    },
+    {
+      "artifact": "artifact_hashes.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 27638
+    },
+    {
+      "artifact": "run_attempt_index.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 2372
+    },
+    {
+      "artifact": "reports/independent_recomputation.json",
+      "produced_by": "scripts/recompute_formal.py",
+      "blocked_by": "formal report",
+      "present": true,
+      "count": 1,
+      "bytes": 3584
+    },
+    {
+      "artifact": "PACKAGE_VALIDATION_FORMAL.json",
+      "produced_by": "scripts/validate_package.py",
+      "blocked_by": "all of them",
+      "present": true,
+      "count": 1,
+      "bytes": 3580
+    },
+    {
+      "artifact": "reports/tables_and_figures.json",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": true,
+      "count": 1,
+      "bytes": 2113
+    },
+    {
+      "artifact": "source_identity.json",
+      "produced_by": "scripts/run_formal_with_identity.py",
+      "blocked_by": "run start",
+      "present": true,
+      "count": 1,
+      "bytes": 910
+    },
+    {
+      "artifact": "figures/fig1_stage_city_ade.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": true,
+      "count": 1,
+      "bytes": 140935
+    },
+    {
+      "artifact": "figures/fig2_retention_vs_adaptation.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": true,
+      "count": 1,
+      "bytes": 31718
+    },
+    {
+      "artifact": "figures/fig3_return_curve.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": true,
+      "count": 1,
+      "bytes": 93728
+    },
+    {
+      "artifact": "../RESULTS_FORMAL.md",
+      "produced_by": "written by hand from the records",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 14324
+    },
+    {
+      "artifact": "../EXPERIMENT_HANDOFF_FORMAL.md",
+      "produced_by": "written by hand from the records",
+      "blocked_by": "all units",
+      "present": true,
+      "count": 1,
+      "bytes": 9335
+    }
+  ],
+  "reading": "An owed artifact is not a failure: most are produced by the run at unit boundaries or after the last unit. What matters is that each owed item is attributed to a cause, so a missing file cannot be mistaken for a passing check. Regenerate this index after the matrix advances."
+}

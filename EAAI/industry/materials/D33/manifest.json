@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-14T11:28:51.870Z",
+  "request": {
+    "topic": "",
+    "title": "Li_Auto 2025 Annual Report",
+    "dois": [],
+    "pdf_url": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+    "si_requested": true,
+    "language_override": "",
+    "route_override": "",
+    "source_url": "",
+    "api_fallback_web": null,
+    "api_fallback_web_for": [],
+    "no_api_fallback_web_for": []
+  },
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 2.2
+  },
+  "results": [
+    {
+      "title": "Li_Auto 2025 Annual Report",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D33\\PDFs\\Li_Auto_2025_Annual_Report.pdf",
+      "bytes": 2970444,
+      "sha256": "562f87404cf29a7ea3c849113233f28090343fa7937e06d96516119b0a4da2c1",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-22",
+  "environment": "Windows Python 3.10; isolated validation environment; hardware not accessed",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_catalog.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "Catalog OK\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_repository.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"scope\": \"Repository integrity and current navigation; no training, hardware or external source re-review\",\n  \"imported_files_checked\": 2356,\n  \"legacy_files_checked\": 431,\n  \"papers\": 171,\n  \"claims\": 93,\n  \"current_local_links_checked\": 450,\n  \"errors\": [],\n  \"passed\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/recompute_e12_summary.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"scope\": \"Aggregate E1/E2 statistics only; original predictions and training not rerun\",\n  \"checks\": [\n    {\n      \"group\": \"E1\",\n      \"metric\": \"delta_E_m\",\n      \"mean\": 0.18807773786392581,\n      \"ci95\": [\n        0.15211097874823545,\n        0.22404449697961618\n      ],\n      \"seeds\": 5\n    },\n    {\n      \"group\": \"E1\",\n      \"metric\": \"delta_S_pp\",\n      \"mean\": 0.0,\n      \"ci95\": [\n        -2.166666666666667,\n        2.166666666666667\n      ],\n      \"seeds\": 5\n    },\n    {\n      \"group\": \"E2small\",\n      \"metric\": \"delta_E_m\",\n      \"mean\": 0.17438139038108705,\n      \"ci95\": [\n        0.1331618875118697,\n        0.2156008932503044\n      ],\n      \"seeds\": 5\n    },\n    {\n      \"group\": \"E2small\",\n      \"metric\": \"delta_S_pp\",\n      \"mean\": 1.6666666666666667,\n      \"ci95\": [\n        0.33333333333333337,\n        3.3333333333333335\n      ],\n      \"seeds\": 5\n    },\n    {\n      \"group\": \"E2large\",\n      \"metric\": \"delta_E_m\",\n      \"mean\": 0.01437802098939816,\n      \"ci95\": [\n        0.006214649598217671,\n        0.022071115582663982\n      ],\n      \"seeds\": 5\n    },\n    {\n      \"group\": \"E2large\",\n      \"metric\": \"delta_S_pp\",\n      \"mean\": 0.8333333333333333,\n      \"ci95\": [\n        -1.0,\n        3.3333333333333335\n      ],\n      \"seeds\": 5\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/test_e4_acceptance_contract.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.013s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "hil_v1/tests/test_guard.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "stdout": ".........................                                                [100%]\n25 passed in 0.04s\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}

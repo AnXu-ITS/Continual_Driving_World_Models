@@ -1,167 +1,32 @@
-<p align="center">
-  <img src="docs/cover.png" alt="Continual World Models for Autonomous Driving" width="100%">
-</p>
+# Continual Driving World Models
 
-<p align="center">
-  <a href="#overview"><b>English</b></a> · <a href="README.md"><b>中文</b></a>
-</p>
+[中文](README.md) · [Research status](EAAI/PROJECT_STATUS.md) · [Data availability](docs/DATA_AVAILABILITY.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Target-IEEE%20T--IV-3b82f6" alt="Target: IEEE T-IV">
-  <img src="https://img.shields.io/badge/Type-Narrative%20Survey-38bdf8" alt="Type: Narrative Survey">
-  <img src="https://img.shields.io/badge/Status-Proposal%20%2B%20Evidence%20%2B%20Experiment-f59e0b" alt="Status">
-  <img src="https://img.shields.io/badge/Repo-Private-ef4444" alt="Private repo">
-</p>
+Target venue: **Engineering Applications of Artificial Intelligence (EAAI)**. This is an engineering-oriented critical survey with bounded empirical diagnostics. Working title: *Continual Learning for World Models in Autonomous Driving: Deployment, Adaptation, and Post-update Verification*.
 
-# Continual Learning for World Models in Autonomous Driving (Research Project)
+The organizing question is how to validate retained capability, decision utility, and deployment constraints after a driving world model is updated. The synthesis connects **update object, deployment location, retention target, and verification interface** across academic mechanisms, industrial systems, and controlled experiments.
 
-> **Continual Learning for World Models in Autonomous Driving: A Narrative Survey**
-> Target venue: **IEEE Transactions on Vehicular Technology (TVT)** · Article type: **single narrative survey**
-
-This project is organized around one core question: **when driving conditions and the behavior of the driving system keep changing, how should an autonomous-driving world model update its predictive knowledge, retain the knowledge that is still valid, and provide evidence that its decisions remain usable after the update?**
-
-It is **not** a survey of continual world models across all domains, and it does not require delivering a new algorithm. Instead, it takes autonomous driving as the primary subject, treats continual learning as the analytical lens running through the whole paper, and selectively imports transferable world-model designs from other fields.
-
----
-
-## Overview
-
-World models give autonomous driving a unified predictive interface for scene forecasting, planning, policy learning, and simulation. Once deployed, however, they face mismatch caused by new environments, new policies, vehicle-dynamics drift, and changes in interaction behavior. This project studies how to localize those changes, which part of the world model should be updated, which existing capabilities should be retained, and how the update affects driving decisions and simulation trustworthiness.
-
-The paper follows a driving-problem chain:
-
-> **What mismatch do new environments/policies introduce → which part of the world model should be updated → which existing capabilities should still be retained → how does the update affect driving decisions and simulation credibility → how to validate the change under resource constraints.**
-
-### Research questions (RQ1–RQ4)
-
-| ID | Question | What it answers |
-|---|---|---|
-| RQ1 | What changes in driving require the model to learn? | Observation change, vehicle-dynamics change, interaction-behavior change, goal change, and distribution shift induced by policy updates |
-| RQ2 | Which predictive knowledge should be updated and retained? | Parameters, representations, dynamic modules, memory, temporal abstraction, and the model–policy interface |
-| RQ3 | Which cross-domain mechanisms are worth transferring? | Transferable modules, driving interfaces, conflicting assumptions, and validation conditions |
-| RQ4 | What evidence shows an update actually helps? | New-domain adaptation, retention in prior scenarios, closed-loop driving, independent evaluation, and cumulative resource cost |
-
-### Intended contributions (C1–C3)
-
-- **C1 — Driving-problem-oriented conceptual synthesis**: distinguishes inference, one-shot adaptation, continual learning, and policy learning.
-- **C2 — Transfer-conditioned design synthesis**: describes transferable predictive units, driving interfaces, failing assumptions, and evidence gaps rather than merely listing cross-domain methods.
-- **C3 — Time-indexed evidence and evaluation synthesis**: links new-domain adaptation, still-relevant historical knowledge, closed-loop results, simulator versions, and cumulative resource cost.
-
----
-
-## Repository layout
-
-```
-.
-├── README.md                                     # Chinese README (default GitHub landing page)
-├── README.en.md                                  # English README (this file)
-├── docs/
-│   └── cover.png                                 # Project cover image
-├── TIV_Continual_Driving_World_Models_Narrative_Proposal.md   # Main proposal (v2.0)
-├── TIV_Evidence_Synthesis_and_Driving_Experiment_Plan.md      # Evidence synthesis + experiment design
-├── Selected_Papers_Survey_v2.xlsx                # Selected study units
-│
-├── evidence/                                     # Literature evidence corpus (134 study units)
-│   ├── _INDEX.md                                 #   master index
-│   ├── _SCHEMA.md                                #   record spec + grading rubric
-│   ├── _LEDGER_CORRECTIONS.md                    #   coding corrections
-│   ├── evidence_ledger.csv                       #   filterable ledger
-│   ├── independent_evaluation_recoding.csv       #   independent-evaluation recoding
-│   ├── _worklist_ab.json / _worklist_cd.json     #   worklists
-│   ├── _md/                                      #   per-paper source-text representations
-│   └── A01.md … D08.md                           #   per-paper close-reading notes
-│
-├── Experiment/                                   # Controlled case study (toy + SUMO)
-│   ├── README.md                                 #   quick start
-│   ├── EXPERIMENT_PLAN.md                        #   experiment design
-│   ├── requirements.txt                          #   Python dependencies
-│   ├── config/                                   #   parameters + SUMO scenario files
-│   ├── src/                                      #   env / model / training / eval / pipeline
-│   ├── scripts/                                  #   run & plot scripts
-│   ├── tests/                                    #   smoke tests
-│   ├── results/                                  #   result JSON + paper figures
-│   ├── development_v0/ · development_v1/         #   archived development snapshots
-│   └── *.md                                      #   audit / repair / readiness reports
-│
-├── process/                                      # Evidence-building & coverage-audit scripts
-│   ├── *.py                                      #   build_*_index / prep_* / fix_* / merge_*
-│   ├── TIV_WM_Literature_Coverage_Audit.md/.xlsx #   literature coverage audit
-│   ├── Selected_Papers_Survey.xlsx               #   earlier selection table
-│   ├── To_Download_List.md                       #   download list
-│   └── _*.json                                   #   intermediate artifacts
-│
-└── Survey_paper/                                 # Manuscript directory (reserved, empty)
-```
-
-> **Note on README files:** `README.md` is the Chinese version (the default GitHub landing page); `README.en.md` is this English version. The two link to each other at the top.
-
----
-
-## Key documents
-
-| Document | Contents |
+| Resource | Contents |
 |---|---|
-| [`TIV_Continual_Driving_World_Models_Narrative_Proposal.md`](TIV_Continual_Driving_World_Models_Narrative_Proposal.md) | Main proposal: positioning, scope boundaries, narrative thread, review method, eight-chapter structure, and verified seed sources |
-| [`TIV_Evidence_Synthesis_and_Driving_Experiment_Plan.md`](TIV_Evidence_Synthesis_and_Driving_Experiment_Plan.md) | Evidence-synthesis conclusions, coding revisions, article thread, and single-experiment design |
-| [`Experiment/EXPERIMENT_PLAN.md`](Experiment/EXPERIMENT_PLAN.md) | Full controlled-case design (scenario, four-arm comparison, evaluation, discipline) |
-| [`Experiment/README.md`](Experiment/README.md) | Experiment quick start, layout, and status |
+| [Literature index](docs/LITERATURE_INDEX.md) / [portable CSV](catalog/literature.csv) | 171 registered items, 146 ledger records, 151 extracted texts; 170 PDFs retained locally. These are different denominators, not a systematic-review inclusion count. |
+| [Evidence notes](research/evidence/README.md) | Original assessments and extraction provenance; no new full-text-review claim from migration. |
+| [Industry synthesis](EAAI/industry/writing_corpus/SURVEY_ANALYSIS.md) | Deployment roles, algorithm mechanisms, retention questions and limitations. |
+| [Claim index](catalog/claims.csv) / [JSONL](EAAI/industry/writing_corpus/claims.jsonl) | 93 traceable claims, 42 archived material records and 66 overlapping source/check records. |
+| [Experiments](research/Experiment/README.md) | E1/E2 tables, E3/E4 delivered versions and audits, E5 v1 results and v2 stop evidence. |
+| [HIL development](hil_v1/README.md) | Host simulation and single-target development; independent dual-target preformal integration remains incomplete. |
+| [Archive](archive/README.md) | Byte-preserved pre-EAAI GitHub content with path mapping. |
 
----
-
-## Evidence corpus (`evidence/`)
-
-The corpus organizes 134 study units into four inclusion groups and records close-reading evidence per paper using a unified template, with a filterable `evidence_ledger.csv`.
-
-| Group | Meaning | Typical use |
-|---|---|---|
-| **A** | Direct driving evidence: adaptation / forgetting / retention / continual update / related failure of driving WMs | Establish the main facts and disputes |
-| **B** | Driving technical foundations: not validated for continual learning, but whose representation / physics decomposition / action interface / evaluation directly affects continual adaptation | Explain update targets and transferable interfaces |
-| **C** | Cross-domain transferable designs: concrete predictive mechanisms that can answer a specific driving question | Compare candidate mechanisms and transfer barriers |
-| **D** | Necessary background & adjacent evidence: continual-learning foundations, continual driving perception, neighboring surveys, evaluation protocols | Definitions, scope comparison, evaluation borrowing |
-
-Each note records `knowledge_changed` (what is updated) and `persistence_or_reset` (persistent across stages vs. reset per episode), to strictly separate **inference, one-shot adaptation, continual learning, and policy learning**. See [`evidence/_SCHEMA.md`](evidence/_SCHEMA.md) for the spec.
-
----
-
-## Controlled experiment (`Experiment/`)
-
-The experiment is the survey's **optional lightweight case study** (G2 check in proposal §12.2), not a standalone method paper. It answers one specific question:
-
-> After a single action-conditioned driving world model is updated sequentially, does lower prediction loss on a prior scenario also correspond to more correct lane-merging decisions?
-
-- **Scenario**: reactive on-ramp merging (SUMO + TraCI production implementation; `toy_env` dependency-free development implementation).
-- **Changed mechanism**: only the main-road vehicles' yield / no-yield response to the ego's merge intent (scenarios A/B), with main order `A→B→A`.
-- **Four-arm comparison**: `Frozen` / `Sequential` / `Recent-FIFO` / `Reservoir-Replay`.
-- **World model**: lightweight action-conditioned GRU+MLP probabilistic dynamics model with a kinematic prior.
-- **Evaluation**: version × scenario audit matrix (prediction `E` and decision `S` measured separately) and a candidate-ranking diagnostic.
+E1/E2 retain their historical acceptance within a local controlled setting. E3 supports offline cross-city prediction with provenance/licensing gaps. **E4 v1 is NOT_ACCEPTED** because age0 is missing and checkpoints were saved early; E4 v2 remains an unexecuted design. E5 v1 uses 23 deployment seed bundles sharing one base model. **E5 v2 is NO_GO_FORMAL** after Gate B failure. HIL v1 is **PREFORMAL_INCOMPLETE**, not a completed formal dual-target study. See the [machine-readable status](catalog/research_status.json) for evidence paths.
 
 ```bash
-cd Experiment
-pip install -r requirements.txt            # numpy / torch / pyyaml (install SUMO 1.18+ for SUMO scenarios)
-python scripts/check_reproducibility.py    # reproducibility gate
-python scripts/run_identifiability.py      # identifiability pre-gate
-python scripts/run_pipeline.py             # full pipeline
-python scripts/run_full_experiment.py --seeds 3 --orders ABA,BAB   # multi-seed × multi-order (toy)
-python scripts/make_figures.py --env toy   # generate paper figures from results/
-python -m pytest tests/ -q                 # smoke tests
+python scripts/build_catalog.py --check
+python scripts/verify_repository.py
+python -m pip install -r requirements-validation.txt
+python scripts/recompute_e12_summary.py
+python tools/test_e4_acceptance_contract.py
+python -m pytest hil_v1/tests/test_guard.py -q
 ```
 
----
+These commands validate catalog consistency, retained file hashes, aggregate E1/E2 statistics and software contracts. They do not train models, replay all raw trajectories, access hardware or reproduce corporate systems. Large checkpoints, raw streams, original third-party PDFs and vendor software are not distributed in this Git checkout; availability and hashes are recorded in [assets.json](catalog/assets.json).
 
-## Current status
-
-- ✅ **Research proposal** (v2.0) — scope, thread, method, structure, and seed sources verified.
-- ✅ **Evidence corpus** — close-reading notes, ledger, and index for 134 study units (coding revisions ongoing).
-- ✅ **Controlled experiment** — design + runnable skeleton + toy/SUMO demo-scale main comparison (figures produced).
-- ⏳ **Manuscript** — not yet started (`Survey_paper/` reserved).
-
-> This is a **research proposal and working draft**, not a finished survey. Labels such as "not yet verified", "researchable", or "to be validated" must be resolved through full-text checks before formal writing; the final literature-search cutoff date must be updated before submission.
-
-## Scholarly-integrity conventions
-
-- One-shot adaptation ≠ long-term retention; policy updates ≠ world-model updates; non-driving success ≠ driving validation; scaled/model vehicles ≠ road vehicles; prediction accuracy ≠ system safety.
-- Evidence grades S/A/B/C/D serve only as workflow priority, not as a capability ranking in the paper.
-
----
-
-*Repository for a private research project. 本仓库为私有研究仓库。*
+The release was organized on 2026-10-22. Industry evidence retains its 2026-10-16 verification date. Original materials remain in their source language. Repository visibility remains private; third-party materials retain their original rights and access conditions. There is no blanket license grant for the corpus or datasets.

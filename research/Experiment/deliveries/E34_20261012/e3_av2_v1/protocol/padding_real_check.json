@@ -1,0 +1,11 @@
+{
+  "script": "scripts/probe_padding_real.py",
+  "status": "DEVELOPMENT_ONLY_NOT_FROZEN",
+  "n_scenarios": 25,
+  "masked_steps_do_not_change_token": "25/25",
+  "valid_steps_do_change_token": "25/25",
+  "single_valid_point_immune_to_masked_values": "25/25",
+  "zero_history_slot_yields_zero_token": "25/25",
+  "failures": [],
+  "conclusion": "Padding does not update the hidden state on real fragmented tracks, including the single-valid-point case, because the encoder compacts and packs each actor's valid subsequence instead of masking after recurrence."
+}

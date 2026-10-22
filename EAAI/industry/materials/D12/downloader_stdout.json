@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "total": 1,
+    "downloaded": 1,
+    "seconds": 1.7
+  },
+  "manifest": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D12\\manifest.json",
+  "results": [
+    {
+      "title": "NIO 2025 Annual Report",
+      "status": "open_access_downloaded",
+      "provider": "direct_url",
+      "accessMode": "open_access",
+      "ok": true,
+      "file": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\EAAI\\industry\\materials\\D12\\PDFs\\NIO_2025_Annual_Report.pdf",
+      "bytes": 9161321,
+      "sha256": "c0726b2c4c8532a4062da996bbdd0f490d900f15bf4826e80a873368678f6305",
+      "contentType": "application/pdf",
+      "format": "pdf",
+      "source": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+      "si_requested": true,
+      "si": {
+        "status": "not_found",
+        "reason": "A direct PDF URL does not identify a supporting-information landing page"
+      }
+    }
+  ]
+}

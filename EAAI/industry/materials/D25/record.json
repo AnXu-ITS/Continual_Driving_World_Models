@@ -1,0 +1,26 @@
+{
+  "id": "D25",
+  "company": "Wayve",
+  "title": "Dreaming about driving - autonomous vehicles",
+  "url": "https://wayve.ai/thinking/dreaming-about-driving/",
+  "kind": "webpage",
+  "download_url": "https://wayve.ai/thinking/dreaming-about-driving/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D25/source.html",
+      "sha256": "a504818e2792a77c0f1ab3b78b8a09b8bcf330f47b11dc4776fd78a7f9491bcd",
+      "bytes": 66594,
+      "text_path": "EAAI/industry/materials/D25/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D25/reader.html",
+      "page_title": "Dreaming about driving - autonomous vehicles",
+      "text_characters": 12287,
+      "final_url": "https://wayve.ai/thinking/dreaming-about-driving/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

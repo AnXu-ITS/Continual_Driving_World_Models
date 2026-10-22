@@ -1,0 +1,26 @@
+{
+  "id": "D07",
+  "company": "XPENG",
+  "title": "X-Cache · Cross-Chunk Block Caching",
+  "url": "https://x-cache-1.github.io/en/",
+  "kind": "webpage",
+  "download_url": "https://x-cache-1.github.io/en/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D07/source.html",
+      "sha256": "bc426894ca09a60e44a0096588af14b08378b64153d9320d9a611fc1a04d3888",
+      "bytes": 63997,
+      "text_path": "EAAI/industry/materials/D07/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D07/reader.html",
+      "page_title": "X-Cache · Cross-Chunk Block Caching",
+      "text_characters": 9283,
+      "final_url": "https://x-cache-1.github.io/en/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

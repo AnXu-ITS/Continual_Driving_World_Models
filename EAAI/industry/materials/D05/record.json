@@ -1,0 +1,26 @@
+{
+  "id": "D05",
+  "company": "XPENG",
+  "title": "X-Foresight — A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+  "url": "https://x-foresight-1.github.io/en/",
+  "kind": "webpage",
+  "download_url": "https://x-foresight-1.github.io/en/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D05/source.html",
+      "sha256": "c2b9ad701f31f1a6bec72e713ab8c1ce2d425f846c1a8121a676e9f0b1832cf3",
+      "bytes": 29138,
+      "text_path": "EAAI/industry/materials/D05/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D05/reader.html",
+      "page_title": "X-Foresight — A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+      "text_characters": 13459,
+      "final_url": "https://x-foresight-1.github.io/en/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

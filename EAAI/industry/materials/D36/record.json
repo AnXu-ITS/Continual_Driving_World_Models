@@ -1,0 +1,51 @@
+{
+  "id": "D36",
+  "company": "NVIDIA",
+  "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+  "url": "https://arxiv.org/abs/2506.09042",
+  "kind": "paper",
+  "download_url": "https://arxiv.org/pdf/2506.09042",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "open_access_downloaded",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D36/source.html",
+      "sha256": "7711a60b936c615b90ea4efb408b1b8ccaf259828ebdbbee3f558263e49b9c7d",
+      "bytes": 44547,
+      "text_path": "EAAI/industry/materials/D36/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D36/reader.html",
+      "page_title": "[2506.09042] Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+      "text_characters": 5343,
+      "final_url": "https://arxiv.org/abs/2506.09042",
+      "status": "downloaded_html"
+    },
+    {
+      "path": "EAAI/industry/materials/D36/PDFs/Cosmos-Drive-Dreams_Scalable_Synthetic_Driving_Data_Generation_with_World_Foundation_Models.pdf",
+      "sha256": "9634ab6d4e3bbde1a526c880d06bd115fc3c818cba800155ebec0d783fc42d43",
+      "bytes": 24319933,
+      "pages": 28,
+      "text_path": "EAAI/industry/materials/D36/fulltext.txt",
+      "title_token_coverage": 1.0,
+      "identity_status": "title_text_matched",
+      "embedded_appendix_detected": true,
+      "appendix_keyword_pdf_pages": [
+        1
+      ]
+    }
+  ],
+  "publisher_title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+  "si_status": "appendix_or_supplement_in_full_pdf",
+  "si_inspected_project_records": [
+    "D35",
+    "D39"
+  ],
+  "si_scope": "Full PDF including embedded appendices retained; linked project pages inspected for separately designated supplementary documents. Public repository snapshots saved where available. Streaming demonstrations are indexed by their project pages; videos and model weights are not all downloaded.",
+  "observed_arxiv_versions": [
+    "2506.09042v1",
+    "2506.09042v2",
+    "2506.09042v3"
+  ],
+  "version_identity": "Downloaded bytes are frozen by SHA-256; landing-page versions recorded separately."
+}

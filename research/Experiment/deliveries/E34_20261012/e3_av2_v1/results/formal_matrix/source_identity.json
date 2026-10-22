@@ -1,0 +1,18 @@
+{
+  "artifact": "E3 formal matrix source identity",
+  "phase": "formal_operational",
+  "not_a_result": true,
+  "writing_authorized": false,
+  "expected_source_hash": "08b92ac432931a306fb3d4f640bdae924ad686018bb718cfa5ce28c8a80cb93b",
+  "actual_source_hash_at_start": "08b92ac432931a306fb3d4f640bdae924ad686018bb718cfa5ce28c8a80cb93b",
+  "actual_source_hash_at_end": "08b92ac432931a306fb3d4f640bdae924ad686018bb718cfa5ce28c8a80cb93b",
+  "source_hash_stable_for_the_whole_run": true,
+  "n_files_in_scope": 20,
+  "runner_exit_code": 0,
+  "started_at_local": "2026-09-24T16:30:08+0800",
+  "finished_at_local": "2026-09-24T16:48:39+0800",
+  "poll_seconds": 60,
+  "deviation": null,
+  "verdict": "PASS",
+  "consequence": "a deviation stops the queue and preserves completed units; the revision must be reconciled before any further unit runs, and no unit from a different revision may be mixed in"
+}

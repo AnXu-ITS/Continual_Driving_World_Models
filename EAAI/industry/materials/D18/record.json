@@ -1,0 +1,26 @@
+{
+  "id": "D18",
+  "company": "Huawei",
+  "title": "HUAWEI ADS™ - HUAWEI Intelligent Automotive Solution",
+  "url": "https://auto.huawei.com/en/ads",
+  "kind": "webpage",
+  "download_url": "https://auto.huawei.com/en/ads",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D18/source.html",
+      "sha256": "c42ac11bf5f52137dcc08c2f1346a055882e013be5dcf61885672b8b491aa5cb",
+      "bytes": 164141,
+      "text_path": "EAAI/industry/materials/D18/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D18/reader.html",
+      "page_title": "HUAWEI ADS™ - HUAWEI Intelligent Automotive Solution",
+      "text_characters": 6081,
+      "final_url": "https://auto.huawei.com/en/ads",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

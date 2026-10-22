@@ -1,0 +1,627 @@
+[
+  {
+    "id": "F01",
+    "entity": "Wayve",
+    "topic": "fleet_learning_loop",
+    "claim_zh": "官方技术页描述采集驾驶数据、云端训练、评估和部署更新的车队学习循环。",
+    "evidence_type": "reported_official_web",
+    "source_ids": [
+      "materials:D38"
+    ],
+    "source_urls": [
+      "https://wayve.ai/technology/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D38/fulltext.txt:L328-L348"
+    ],
+    "cl_status": "iteration_infrastructure_not_direct_CL",
+    "limitation": "没有给出参数更新规则、历史数据预算或遗忘指标。",
+    "survey_use": "把工程迭代循环与严格持续学习区分。"
+  },
+  {
+    "id": "F02",
+    "entity": "Wayve",
+    "topic": "early_model_based_RL",
+    "claim_zh": "2018 Dreaming about driving 使用离线真实数据训练 VAE 与概率 RNN，再在模型想象中训练策略；雨天演示披露转向扭矩限幅触发接管。",
+    "evidence_type": "reported_official_demo",
+    "source_ids": [
+      "materials:D25"
+    ],
+    "source_urls": [
+      "https://wayve.ai/thinking/dreaming-about-driving/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D25/fulltext.txt:L301-L342"
+    ],
+    "cl_status": "offline_model_learning_and_transfer",
+    "limitation": "概念演示不能证明在线参数学习、广域安全或长期保留；日期 2018-09-05 已核查。",
+    "survey_use": "说明真实交互与模型内策略学习的早期分离，并保留演示限制。"
+  },
+  {
+    "id": "F03",
+    "entity": "Wayve/MILE",
+    "topic": "joint_latent_dynamics_and_policy",
+    "claim_zh": "MILE 通过三维几何到 BEV 的观测编码、确定性历史与随机状态联合学习世界模型和策略；使用离线专家动作与 BEV 标签，不要求奖励函数或在线交互。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:L_B21",
+      "materials:D30"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2210.07729",
+      "https://github.com/wayveai/mile"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_B21/fulltext.txt:L115-L185 (PDF pp.3-4)",
+      "EAAI/industry/materials/L_B21/fulltext.txt:L296-L377 (PDF pp.5-6)",
+      "EAAI/industry/materials/L_B21/fulltext.txt:L699-L707 (PDF p.10)",
+      "EAAI/industry/materials/D30/repository_docs/README.md:L1-L18"
+    ],
+    "cl_status": "offline_joint_training_not_sequential_CL",
+    "limitation": "训练标签依赖未消除；作者把从专家数据推奖励以开展显式规划列为未来方向。",
+    "survey_use": "区别模型辅助模仿、模型内强化学习和搜索规划。"
+  },
+  {
+    "id": "F04",
+    "entity": "Wayve/MILE",
+    "topic": "state_update_vs_parameter_learning",
+    "claim_zh": "MILE recurrent 部署更新隐状态并丢弃过时观测信息，不应被解释为模型权重持续学习；更高维潜空间可能使先验—后验匹配与长期状态维护更困难。",
+    "evidence_type": "reported_paper_and_inferred_scope",
+    "source_ids": [
+      "materials:L_B21"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2210.07729"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_B21/fulltext.txt:L658-L696 (PDF p.10)"
+    ],
+    "cl_status": "state_adaptation_not_parameter_CL",
+    "limitation": "论文讨论单次运行的潜状态；不是跨任务知识遗忘实验。",
+    "survey_use": "在定义段避免将 temporal memory 与 lifelong learning 混用。"
+  },
+  {
+    "id": "F05",
+    "entity": "Wayve/MILE",
+    "topic": "CARLA_policy_evidence",
+    "claim_zh": "作者在 CARLA Town05 的10条路线、4种未见天气、3次运行平均设置中报告 MILE driving score 61.1、LAV 46.5，约31%相对改善；MILE训练使用8张V100、50000 iterations、batch64。",
+    "evidence_type": "reported_paper_quantitative",
+    "source_ids": [
+      "materials:L_B21"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2210.07729"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_B21/fulltext.txt:L384-L476 (PDF p.7; Table 1)"
+    ],
+    "cl_status": "single_training_generalization",
+    "limitation": "这是作者仿真测试，非实车事故改善；±统计量不擅自解释为置信区间，跨方法训练算力并未在该表统一。",
+    "survey_use": "作为有明确任务、基线和范围的策略闭环证据。"
+  },
+  {
+    "id": "F06",
+    "entity": "Wayve/GAIA-1",
+    "topic": "discrete_autoregression_diffusion_decoder",
+    "claim_zh": "GAIA-1 用视频、文本与动作 token 做自回归图像 token 预测，再以视频 diffusion decoder 渲染和时间上采样。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:D27"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2309.17080"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D27/fulltext.txt:L152-L174 (PDF p.3)",
+      "EAAI/industry/materials/D27/fulltext.txt:L198-L260 (PDF pp.4-5)"
+    ],
+    "cl_status": "generative_infrastructure",
+    "limitation": "动作条件生成和示例反应不等于驾驶策略已经在闭环学得新能力。",
+    "survey_use": "将世界建模目标和实际政策优化目标分别列明。"
+  },
+  {
+    "id": "F07",
+    "entity": "Wayve/GAIA-2",
+    "topic": "continuous_latent_control",
+    "claim_zh": "GAIA-2 改用连续视频潜空间中的时空分解 transformer 和 flow matching；动作通过 adaptive layer norm 注入，其余条件通过 cross-attention，显式编码相机几何与时间戳。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:D28"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2503.20523"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D28/fulltext.txt:L79-L138 (PDF pp.3-4)",
+      "EAAI/industry/materials/D28/fulltext.txt:L207-L234 (PDF p.6)"
+    ],
+    "cl_status": "generative_infrastructure",
+    "limitation": "此机制支持条件遵循，不直接确立因果辨识或道路风险校准。",
+    "survey_use": "解释表示和控制接口演进，而非只按模型代号排列。"
+  },
+  {
+    "id": "F08",
+    "entity": "Wayve/GAIA-2",
+    "topic": "held_out_generation_evaluation",
+    "claim_zh": "GAIA-2 采用地理区域留出，评价图像分布、运动分布以及条件框与生成语义分割的一致性。",
+    "evidence_type": "reported_paper_evaluation",
+    "source_ids": [
+      "materials:D28"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2503.20523"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D28/fulltext.txt:L357-L388 (PDF pp.8-9)",
+      "EAAI/industry/materials/D28/fulltext.txt:L580-L609 (PDF pp.13-14)"
+    ],
+    "cl_status": "held_out_generalization_not_retention",
+    "limitation": "作者自设留出集不是第三方独立验证；指标不直接测量部署策略闭环安全或旧域保留。",
+    "survey_use": "分清生成质量、泛化和持续学习三种证据。"
+  },
+  {
+    "id": "F09",
+    "entity": "Wayve/GAIA-2",
+    "topic": "long_horizon_and_efficiency_limits",
+    "claim_zh": "GAIA-2 作者承认复杂或长程场景存在时间/语义不一致，实时生成算力和细致交互建模仍待改进。",
+    "evidence_type": "reported_paper_limitation",
+    "source_ids": [
+      "materials:D28"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2503.20523"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D28/fulltext.txt:L729-L741 (PDF p.18)"
+    ],
+    "cl_status": "enabling_component_limit",
+    "limitation": "不能把论文愿景或未来优化写作已实现能力。",
+    "survey_use": "连接误差累积、条件冲突与有限训练/推理预算。"
+  },
+  {
+    "id": "F10",
+    "entity": "Wayve/GAIA-3",
+    "topic": "world_on_rails_and_embodiment_transfer",
+    "claim_zh": "2025-12-02 官方 GAIA-3 介绍用日志锚定的 ego 轨迹扰动保持其他参与者运动，并从少量非配对目标相机样本开展 embodiment transfer。",
+    "evidence_type": "reported_official_technical_article",
+    "source_ids": [
+      "materials:D29"
+    ],
+    "source_urls": [
+      "https://wayve.ai/thinking/gaia-3/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D29/fulltext.txt:L299-L323",
+      "EAAI/industry/materials/D29/fulltext.txt:L384-L388"
+    ],
+    "cl_status": "supports_counterfactual_evaluation_and_domain_transfer",
+    "limitation": "保持其他行为是条件假设；不是对所有交互的反应式仿真；跨相机转移不等于跨阶段无遗忘。",
+    "survey_use": "比较可重复测试与交互有效性的不同目标。"
+  },
+  {
+    "id": "F11",
+    "entity": "Wayve/GAIA-3",
+    "topic": "real_world_correlation_claim",
+    "claim_zh": "GAIA-3 官方文章称合成干预与道路实验有助于预测相对策略表现；公开正文没有给出可重算相关性所需的完整系数、样本范围和不确定性。",
+    "evidence_type": "reported_official_claim_with_evidence_gap",
+    "source_ids": [
+      "materials:D29"
+    ],
+    "source_urls": [
+      "https://wayve.ai/thinking/gaia-3/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D29/fulltext.txt:L372-L382"
+    ],
+    "cl_status": "evaluation_claim_not_CL_validation",
+    "limitation": "不能扩写为第三方验证、绝对风险估计或跨全部场景有效。",
+    "survey_use": "采用 Wayve reports 的归因措辞，同时列出校准证据缺口。"
+  },
+  {
+    "id": "F12",
+    "entity": "Wayve/GAIA-4",
+    "topic": "closed_loop_and_agent_modes",
+    "claim_zh": "2026-08-03 GAIA-4 说明驾驶策略动作改变下一时刻传感器输入，支持固定其他交通参与者日志行为以及选择性 reactive agents。",
+    "evidence_type": "reported_official_technical_article",
+    "source_ids": [
+      "materials:D40"
+    ],
+    "source_urls": [
+      "https://wayve.ai/thinking/gaia-4/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D40/fulltext.txt:L309-L354"
+    ],
+    "cl_status": "closed_loop_regression_infrastructure",
+    "limitation": "是企业公开机制说明；on-rails 的保守性不能无条件推为所有交互上的风险上界。",
+    "survey_use": "精确定义反馈闭环和反事实中被固定的变量。"
+  },
+  {
+    "id": "F13",
+    "entity": "Wayve/GAIA-4",
+    "topic": "camera_radar_generation",
+    "claim_zh": "GAIA-4 官方说明由同一世界模型生成 camera 与 radar，给出 Doppler/覆盖随 ego 动作变化及雷达影响闭环减速的案例。",
+    "evidence_type": "reported_official_demo",
+    "source_ids": [
+      "materials:D40"
+    ],
+    "source_urls": [
+      "https://wayve.ai/thinking/gaia-4/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D40/fulltext.txt:L395-L409",
+      "EAAI/industry/materials/D40/fulltext.txt:L429-L435"
+    ],
+    "cl_status": "sensor_simulation_support",
+    "limitation": "不可推断已公开 lidar 生成；案例不等于总体安全改善或抗遗忘证明。",
+    "survey_use": "将多模态保真度与决策相关性联系。"
+  },
+  {
+    "id": "F14",
+    "entity": "Wayve/GAIA-4",
+    "topic": "behavioral_fidelity",
+    "claim_zh": "GAIA-4 提出 outcome fidelity、closed-loop fidelity、component fidelity 三层检查，并描述在相同真实场景上复测候选驾驶模型。",
+    "evidence_type": "reported_official_evaluation_framework",
+    "source_ids": [
+      "materials:D40"
+    ],
+    "source_urls": [
+      "https://wayve.ai/thinking/gaia-4/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D40/fulltext.txt:L391-L437"
+    ],
+    "cl_status": "supports_regression_evaluation",
+    "limitation": "未公开完整样本覆盖、误差尾部、置信区间及长期版本保留矩阵；不引用定义不完整的改善倍数。",
+    "survey_use": "把外观、轨迹和结果有效性放入不同证据层。"
+  },
+  {
+    "id": "F15",
+    "entity": "Wayve",
+    "topic": "regression_library_vs_retention",
+    "claim_zh": "车队学习和 GAIA 场景库能在机制上支持历史失败回归，但目前材料未直接报告有界历史数据预算下跨版本知识保留。",
+    "evidence_type": "inferred_from_public_scope",
+    "source_ids": [
+      "materials:D38",
+      "materials:D40"
+    ],
+    "source_urls": [
+      "https://wayve.ai/technology/",
+      "https://wayve.ai/thinking/gaia-4/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D38/fulltext.txt:L328-L374",
+      "EAAI/industry/materials/D40/fulltext.txt:L358-L391"
+    ],
+    "cl_status": "CL_enabler_not_direct_evidence",
+    "limitation": "不能把未公开解释为内部不存在；不能把重复技术页当独立证据。",
+    "survey_use": "在持续学习讨论中标记可行基础设施与实验缺口。"
+  },
+  {
+    "id": "F16",
+    "entity": "Waymo/Waymax",
+    "topic": "object_level_simulation",
+    "claim_zh": "Waymax 以 WOMD 对象框和道路表示支持行为研究与闭环计划评价，使用 JAX 加速；它明确不提供原始传感器仿真。",
+    "evidence_type": "reported_paper_and_code",
+    "source_ids": [
+      "materials:L_X08",
+      "materials:D23",
+      "materials:D22"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2310.08710",
+      "https://github.com/waymo-research/waymax",
+      "https://waymo.com/intl/zh-cn/research/waymax/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_X08/fulltext.txt:L74-L109 (PDF p.2)",
+      "EAAI/industry/materials/D23/repository_docs/README.md:L11-L22"
+    ],
+    "cl_status": "simulation_infrastructure",
+    "limitation": "不能称为 Waymo World Model 开源版本，也不能直接验证相机感知端到端链。",
+    "survey_use": "按仿真表示层和可测故障类型分类。"
+  },
+  {
+    "id": "F17",
+    "entity": "Waymo/Waymax",
+    "topic": "logged_and_reactive_agents",
+    "claim_zh": "Waymax 可回放他车日志，也可让 IDM 沿日志路径调整速度，并允许用户自定义行为模型。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:L_X08",
+      "materials:D22"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2310.08710",
+      "https://waymo.com/intl/zh-cn/research/waymax/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_X08/fulltext.txt:L345-L359 (PDF pp.5-6)"
+    ],
+    "cl_status": "training_environment_not_CL_algorithm",
+    "limitation": "IDM 主要修改速度，不能代表所有协商/社会行为。",
+    "survey_use": "列清 interactive 的具体控制自由度。"
+  },
+  {
+    "id": "F18",
+    "entity": "Waymo/Waymax",
+    "topic": "simulator_exploitation",
+    "claim_zh": "Waymax 的 DQN agent 消融显示，在 IDM 对手上训练可能利用对手容易让行的行为，转到日志回放对手评价时碰撞表现恶化。",
+    "evidence_type": "reported_paper_ablation",
+    "source_ids": [
+      "materials:L_X08"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2310.08710"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_X08/fulltext.txt:L727-L763 (PDF p.9; Table 5)"
+    ],
+    "cl_status": "negative_transfer_across_sim_agents_not_forgetting",
+    "limitation": "是仿真响应模型迁移问题，不是顺序参数学习造成灾难性遗忘的直接证据。",
+    "survey_use": "论证必须跨行为模型测试，不能仅优化单一仿真闭环分数。"
+  },
+  {
+    "id": "F19",
+    "entity": "Waymo/Waymax",
+    "topic": "runtime_scope",
+    "claim_zh": "论文报告 NVIDIA V100、JIT、batch16、多agent且每场景最多128对象的 Step 用时2.86ms，包含状态更新及列明指标奖励计算。",
+    "evidence_type": "reported_paper_quantitative",
+    "source_ids": [
+      "materials:L_X08"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2310.08710"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_X08/fulltext.txt:L420-L533 (PDF p.7; Table 2)"
+    ],
+    "cl_status": "compute_enabler",
+    "limitation": "CPU 对照为 Intel Xeon W-2135@3.7GHz；不包含原始传感器渲染，不是端到端实车延迟；不同 batch/任务不能横向裸比。",
+    "survey_use": "说明每轮回归的工程成本及速度结论的边界。"
+  },
+  {
+    "id": "F20",
+    "entity": "Waymo/Waymax",
+    "topic": "sim_to_real_validity",
+    "claim_zh": "Waymax 作者明确指出，真实数据初始化并不能保证同等仿真性能和安全转移到真实道路。",
+    "evidence_type": "reported_paper_limitation",
+    "source_ids": [
+      "materials:L_X08"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2310.08710"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/L_X08/fulltext.txt:L784-L790 (PDF p.10)"
+    ],
+    "cl_status": "validity_gap",
+    "limitation": "无需把真实数据来源或仿真性能当作现实安全证明。",
+    "survey_use": "把现实校准列作世界模型辅助持续学习的必要外部检查。"
+  },
+  {
+    "id": "F21",
+    "entity": "Waymo World Model",
+    "topic": "general_video_prior_to_multisensor",
+    "claim_zh": "2026-02-06 官方介绍 Waymo World Model 基于 Genie3 并作驾驶领域后训练，生成 camera/lidar，支持动作、布局和语言控制。",
+    "evidence_type": "reported_official_technical_article",
+    "source_ids": [
+      "materials:D21"
+    ],
+    "source_urls": [
+      "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D21/fulltext.txt:L29-L39",
+      "EAAI/industry/materials/D21/fulltext.txt:L112-L127",
+      "EAAI/industry/materials/D21/fulltext.txt:L192-L207"
+    ],
+    "cl_status": "pretraining_and_posttraining_not_sequential_CL",
+    "limitation": "未披露完整架构损失、训练协议或保留实验；长尾生成演示不能量化事故风险改善。",
+    "survey_use": "讨论通用视频先验向传感器几何适配。"
+  },
+  {
+    "id": "F22",
+    "entity": "Waymo",
+    "topic": "sixth_generation_embodiment_context",
+    "claim_zh": "2026-02-12 第六代 Driver 公告说明多模态传感器和跨车辆平台配置，提供传感器/车型迁移的工业动机。",
+    "evidence_type": "reported_official_news",
+    "source_ids": [
+      "materials:D24"
+    ],
+    "source_urls": [
+      "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D24/fulltext.txt:L21-L60"
+    ],
+    "cl_status": "deployment_context_only",
+    "limitation": "不能把该事件推为当前完整公众部署状态；累计里程不能归因于 world model 或 CL；当前官方正文仍应与员工/访客范围共同阅读。",
+    "survey_use": "以新闻引出 embodiment shift，不以新闻替代算法证据。"
+  },
+  {
+    "id": "F23",
+    "entity": "NVIDIA/Cosmos-Drive-Dreams",
+    "topic": "SDG_pipeline",
+    "claim_zh": "Cosmos-Drive-Dreams 从结构标签或视频获得 HDMap 条件，再改写环境提示、生成单视角、扩展多视角并以 VLM 筛除伪影，形成下游训练数据。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:D36",
+      "materials:D35"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09042",
+      "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D36/fulltext.txt:L101-L136 (PDF p.2)",
+      "EAAI/industry/materials/D36/fulltext.txt:L540-L549 (PDF p.11)",
+      "EAAI/industry/materials/D36/fulltext.txt:L625-L632 (PDF p.14)"
+    ],
+    "cl_status": "data_generation_enabler",
+    "limitation": "自动筛选针对视觉异常，不直接保证物理正确或真实风险分布。",
+    "survey_use": "解释 world model 如何进入训练数据回路。"
+  },
+  {
+    "id": "F24",
+    "entity": "NVIDIA/Cosmos-Drive",
+    "topic": "control_and_label_alignment",
+    "claim_zh": "Cosmos 通过投影 HDMap/3D 框等结构条件与 ControlNet 对齐生成样本及标签；视图扩展联合处理干净条件 tokens 和去噪 tokens。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:D36"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09042"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D36/fulltext.txt:L270-L322 (PDF pp.5-6)"
+    ],
+    "cl_status": "posttraining_and_conditional_generation",
+    "limitation": "基础生成器冻结不能直接当作下游无遗忘证明；错误自动标签可能与生成共同一致。",
+    "survey_use": "比较可用于监督学习的数据生成和无标签视频合成。"
+  },
+  {
+    "id": "F25",
+    "entity": "NVIDIA/Cosmos-Drive",
+    "topic": "LiDAR_sensor_specific_modeling",
+    "claim_zh": "Cosmos 的 LiDAR 生成显式处理 range map、扫描角度、运动补偿和数值精度，并以 HDMap 或 RGB 条件生成 LiDAR。",
+    "evidence_type": "reported_paper_method",
+    "source_ids": [
+      "materials:D36"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09042"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D36/fulltext.txt:L476-L518 (PDF pp.9-10)"
+    ],
+    "cl_status": "multimodal_generation_support",
+    "limitation": "模态特定处理不等于跨硬件迁移已完成；无对应顺序保留报告。",
+    "survey_use": "说明生成传感器数据需要几何和测量机制。"
+  },
+  {
+    "id": "F26",
+    "entity": "NVIDIA/Cosmos-Drive-Dreams",
+    "topic": "policy_evaluation_scope",
+    "claim_zh": "论文 policy learning 用前视历史图像预测无路线/目标条件的未来轨迹，在不重叠 RDS-Bench[Policy] 上以5s minADE评价；目标场景增广也在离线预测上验证。",
+    "evidence_type": "reported_paper_evaluation",
+    "source_ids": [
+      "materials:D36"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09042"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D36/fulltext.txt:L1271-L1300 (PDF p.19)",
+      "EAAI/industry/materials/D36/fulltext.txt:L1367-L1374 (PDF p.20)"
+    ],
+    "cl_status": "single_training_generalization",
+    "limitation": "不能表述为闭环碰撞降低或实车安全改善；不重叠测试集由作者构建，不是第三方验证。",
+    "survey_use": "把论文笼统 policy learning 精确写成离线轨迹预测效用。"
+  },
+  {
+    "id": "F27",
+    "entity": "NVIDIA/Cosmos-Drive-Dreams",
+    "topic": "targeted_adaptation_vs_retention",
+    "claim_zh": "针对 VRU/急左转的少量目标增广同时检查目标集和整体集，可作为弱项驱动适配的例子；它未构成长期顺序学习保留实验证据。",
+    "evidence_type": "inferred_from_paper_protocol",
+    "source_ids": [
+      "materials:D36"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09042"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D36/fulltext.txt:L1290-L1300 (PDF p.19)",
+      "EAAI/industry/materials/D36/fulltext.txt:L1367-L1374 (PDF p.20)"
+    ],
+    "cl_status": "targeted_augmentation_not_longitudinal_CL",
+    "limitation": "单次重训后整体指标不降不等于多次更新后旧知识不忘。",
+    "survey_use": "在 CL 章节解释正迁移与抗遗忘需要不同试验。"
+  },
+  {
+    "id": "F28",
+    "entity": "cross_company",
+    "topic": "public_evidence_gap",
+    "claim_zh": "本次范围内资料主要报告生成、泛化、一次下游训练和工程迭代；未提供同时包含有序域流、历史数据预算、更新规则及跨阶段保留矩阵的完整公开 CL 协议。",
+    "evidence_type": "inferred_scope_limited_audit",
+    "source_ids": [
+      "materials:D21",
+      "materials:D26",
+      "materials:D27",
+      "materials:D28",
+      "materials:D29",
+      "materials:D38",
+      "materials:D40",
+      "materials:D36",
+      "materials:L_B21",
+      "materials:L_X08"
+    ],
+    "source_urls": [
+      "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+      "https://wayve.ai/labs/",
+      "https://arxiv.org/abs/2309.17080",
+      "https://arxiv.org/abs/2503.20523",
+      "https://wayve.ai/thinking/gaia-3/",
+      "https://wayve.ai/technology/",
+      "https://wayve.ai/thinking/gaia-4/",
+      "https://arxiv.org/abs/2506.09042",
+      "https://arxiv.org/abs/2210.07729",
+      "https://arxiv.org/abs/2310.08710"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D38/fulltext.txt:L328-L348",
+      "EAAI/industry/materials/D40/fulltext.txt:L391-L437",
+      "EAAI/industry/materials/D36/fulltext.txt:L1271-L1300",
+      "EAAI/industry/materials/L_B21/fulltext.txt:L699-L707",
+      "EAAI/industry/materials/L_X08/fulltext.txt:L768-L790"
+    ],
+    "cl_status": "no_direct_CL_retention_evidence_in_reviewed_scope",
+    "limitation": "结论限于所审材料；不是全网穷尽，也不证明企业内部没有 CL。",
+    "survey_use": "作为证据差距总结，后接可执行持续学习评价协议。"
+  },
+  {
+    "id": "F29",
+    "entity": "NVIDIA/Cosmos-Drive-Dreams",
+    "topic": "reproducibility_and_version_drift",
+    "claim_zh": "官方库发布模型/工具/数据入口；本地冻结 commit 915f79f2e34b5420c654ca9851e466c823409459，README 记载2025年10月新增LiDAR脚本和World Scenario Rendering，晚于2025年6月论文。",
+    "evidence_type": "reported_official_repository",
+    "source_ids": [
+      "materials:D39",
+      "materials:D36"
+    ],
+    "source_urls": [
+      "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+      "https://arxiv.org/abs/2506.09042"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D39/repository_docs/README.md:L15-L44",
+      "EAAI/industry/materials/D39/repository_docs/README.md:L109-L120",
+      "EAAI/industry/materials/D36/fulltext.txt:L1505-L1525 (PDF p.23)"
+    ],
+    "cl_status": "reproducibility_support_not_execution",
+    "limitation": "本次没有执行代码或下载权重；公开子集不等同内部完整训练集；后续代码功能不倒灌为原论文配置。",
+    "survey_use": "在复现性栏固定论文版本、代码 commit、数据与模型版本。"
+  },
+  {
+    "id": "F30",
+    "entity": "NVIDIA/Cosmos-Drive-Dreams",
+    "topic": "filter_bias_and_generation_cost",
+    "claim_zh": "VLM质量过滤应另行审计真实长尾误拒和错误样本漏过；自动条件/标签共错是需要测试的风险。论文明确承认扩散生成耗时耗资源。",
+    "evidence_type": "recommended_analysis_plus_reported_limitation",
+    "source_ids": [
+      "materials:D36"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2506.09042"
+    ],
+    "local_locators": [
+      "EAAI/industry/materials/D36/fulltext.txt:L625-L632 (PDF p.14)",
+      "EAAI/industry/materials/D36/fulltext.txt:L1521-L1525 (PDF p.23)"
+    ],
+    "cl_status": "open_research_problem",
+    "limitation": "筛选偏差为本survey提出的待验证风险，不是作者已经量化的失败事实。",
+    "survey_use": "提出长尾分层过滤审计、真实数据锚定和全流程成本核算。"
+  }
+]

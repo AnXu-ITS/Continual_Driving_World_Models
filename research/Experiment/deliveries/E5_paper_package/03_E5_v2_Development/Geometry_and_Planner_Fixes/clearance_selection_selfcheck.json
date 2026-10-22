@@ -1,0 +1,15 @@
+{
+  "steps": 360,
+  "mismatches": 0,
+  "reported_min": 31.25365691594243,
+  "reported_p01": 35.70142641798158,
+  "reported_p50": 74.5522829206709,
+  "lane_index_min": 31.25365691594243,
+  "lane_index_p01": 35.70142641798158,
+  "lane_index_below_3": 0,
+  "lane_index_below_8": 0,
+  "any_lane_min": -4.795698852088208,
+  "any_lane_below_3": 78,
+  "mid_lane_change_steps": 264,
+  "verdict": "S3 - distribution is genuine; round 6 stands"
+}

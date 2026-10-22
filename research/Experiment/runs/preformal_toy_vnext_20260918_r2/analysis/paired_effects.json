@@ -1,0 +1,21 @@
+{
+  "status": "paired_point_estimates_no_small_smoke_inference",
+  "rows": [
+    {
+      "seed": 41001,
+      "order": "ABA",
+      "checkpoint": 1,
+      "old_regime": "A",
+      "delta_E_m": 0.21000830498006606,
+      "delta_S_percentage_points": 0.0
+    },
+    {
+      "seed": 41001,
+      "order": "BAB",
+      "checkpoint": 1,
+      "old_regime": "B",
+      "delta_E_m": 0.04849881264898526,
+      "delta_S_percentage_points": 0.0
+    }
+  ]
+}

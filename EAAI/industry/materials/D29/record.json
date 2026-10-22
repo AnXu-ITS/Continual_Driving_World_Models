@@ -1,0 +1,26 @@
+{
+  "id": "D29",
+  "company": "Wayve",
+  "title": "GAIA-3: Scaling World Models to Power Safety and Evaluation - Wayve",
+  "url": "https://wayve.ai/thinking/gaia-3/",
+  "kind": "webpage",
+  "download_url": "https://wayve.ai/thinking/gaia-3/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D29/source.html",
+      "sha256": "a5a064435bfd0a6c11037137552f778d50b93aac102a09ffb18e36cb349a6e19",
+      "bytes": 99981,
+      "text_path": "EAAI/industry/materials/D29/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D29/reader.html",
+      "page_title": "GAIA-3: Scaling World Models to Power Safety and Evaluation - Wayve",
+      "text_characters": 25498,
+      "final_url": "https://wayve.ai/thinking/gaia-3/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

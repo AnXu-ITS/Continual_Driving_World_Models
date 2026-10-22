@@ -1,0 +1,11 @@
+{
+  "loss_all_ones_mse": 54.950374603271484,
+  "loss_all_ones_masked": 54.950374603271484,
+  "end_to_end_unmasked": 63.95946893078542,
+  "end_to_end_allones_masked": 63.95946893078542,
+  "end_to_end_real_mask": 86.62886950844212,
+  "mask_changes_loss": 22.669400577656702,
+  "failures": [],
+  "passed": true,
+  "note": "use_mask defaults to False and takes the original F.mse_loss branch, so v1 behaviour is unchanged; the all-ones mask reproduces it exactly in both loss and weights"
+}

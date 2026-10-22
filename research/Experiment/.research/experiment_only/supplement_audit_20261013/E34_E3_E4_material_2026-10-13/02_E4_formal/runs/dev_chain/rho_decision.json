@@ -1,0 +1,233 @@
+{
+  "task": "cbp_rho_decision",
+  "phase": "development",
+  "writing_authorized": false,
+  "not_a_result": true,
+  "citation_warning": "DEVELOPMENT artifact. It exists to expose resource risk and to verify recoverability and accounting. It must never be reported as an E4 result.",
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4"
+  },
+  "created_unix": 1789916794.6611857,
+  "candidates": [
+    1e-05,
+    0.0001
+  ],
+  "frozen_rho": 1e-05,
+  "decision_rule": "rho=1e-4 is cleared on some criteria but has the worse probe AULC and/or the worse final probe error beyond tolerance; a larger reset rate may not be frozen by paying for it with the plasticity outcomes themselves. The conservative rho=1e-5 is frozen.",
+  "tolerances": {
+    "aulc_m": 0.02,
+    "final_error_m": 0.02,
+    "retention_m": 0.02,
+    "reset_fraction": 0.01,
+    "wall_seconds_fraction": 0.1,
+    "compute": 0.1
+  },
+  "relative_differences": {
+    "aulc_m": 0.2804084510612596,
+    "final_error_m": 0.39301276539379965,
+    "retention_m": 0.2503961345511276,
+    "reset_fraction": 0.9411764705882353,
+    "compute": 0.003169870010239156
+  },
+  "absolute_differences": {
+    "aulc_m": 0.2857564662091642,
+    "final_error_m": 0.4823557961318228,
+    "retention_m": 0.2570242997244243,
+    "reset_fraction": 0.04,
+    "compute": 0.00123218715190887
+  },
+  "clear_difference": {
+    "aulc_m": true,
+    "final_error_m": true,
+    "retention_m": true,
+    "reset_fraction": true,
+    "compute": false
+  },
+  "no_clear_difference": false,
+  "data_used": {
+    "probe": "Pdev",
+    "formal_probes_touched": [],
+    "stream": "development stream only",
+    "adapt_transitions": 600,
+    "adapt_audit": {
+      "probe_id": "Pdev",
+      "backend": "sumo",
+      "seed": 81101,
+      "requested_transitions": 600,
+      "collected_valid_transitions": 600,
+      "n_segments": 19,
+      "n_episodes": 10,
+      "termination_reasons": {
+        "running": 9,
+        "done": 9,
+        "probe_budget_cutoff": 1
+      },
+      "segments_hash": "369aca268fe0567f1dfe47c105db8a651943e4ec829b83fe874a684d402de143"
+    },
+    "panel_origins": 10,
+    "m0_audit": {
+      "transitions_collected": 2000,
+      "segments_available": 61,
+      "updates": 200,
+      "valid_optimizer_updates": 200,
+      "final_loss_terms": {
+        "total": -5.524474620819092,
+        "posterior_reconstruction": -3.7419188022613525,
+        "kl": 0.04944868013262749,
+        "prior_rollout": -1.7875005006790161,
+        "prior_rollout_gap_mae_m": 19.719099044799805,
+        "rollout_targets": 750.0,
+        "valid_targets": 1530.0
+      },
+      "param_count": {
+        "encoder": 68096,
+        "gru": 3253248,
+        "prior_net": 557632,
+        "post_net": 688704,
+        "speed_hidden": 541184,
+        "speed_out": 2052,
+        "total": 5110916
+      }
+    }
+  },
+  "per_candidate": {
+    "rho=1e-05": {
+      "rho": 1e-05,
+      "maturity_updates_used": 50,
+      "cbp": {
+        "replacements": 1,
+        "reset_count": 1,
+        "reset_fraction": 0.0025,
+        "reset_fraction_per_unit": 4.8828125e-06,
+        "mature_units": 512,
+        "credit": 0.7966300000000037,
+        "update_index": 400
+      },
+      "probe": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          1.0749173378571868,
+          0.6116772358616193,
+          0.7449727758765221
+        ],
+        "E_start": 1.0749173378571868,
+        "E_end": 0.7449727758765221,
+        "absolute_improvement": 0.3299445619806647,
+        "aulc": 0.7333157661991815,
+        "n_points": 3
+      },
+      "retention_on_seen_mechanisms_m": 1.2834950165554917,
+      "compute": {
+        "updates": 400,
+        "wall_seconds": 155.9802794456482,
+        "mean_update_seconds": 0.38995069861412046
+      }
+    },
+    "rho=0.0001": {
+      "rho": 0.0001,
+      "maturity_updates_used": 50,
+      "cbp": {
+        "replacements": 17,
+        "reset_count": 17,
+        "reset_fraction": 0.0425,
+        "reset_fraction_per_unit": 8.30078125e-05,
+        "mature_units": 510,
+        "credit": 0.8923000000000063,
+        "update_index": 400
+      },
+      "probe": {
+        "updates": [
+          0,
+          10,
+          30
+        ],
+        "egap": [
+          0.8213656932943396,
+          0.9461368523796813,
+          1.2273285720083449
+        ],
+        "E_start": 0.8213656932943396,
+        "E_end": 1.2273285720083449,
+        "absolute_improvement": -0.40596287871400527,
+        "aulc": 1.0190722324083457,
+        "n_points": 3
+      },
+      "retention_on_seen_mechanisms_m": 1.0264707168310674,
+      "compute": {
+        "updates": 400,
+        "wall_seconds": 155.48740458488464,
+        "mean_update_seconds": 0.3887185114622116
+      }
+    }
+  },
+  "maturity_override": {
+    "value": 50,
+    "formal_value": 500,
+    "why": "The protocol maturity is 500 updates. A development stream of this size never reaches 500 valid updates per unit, so CBP would make exactly zero replacements and rho could not be compared at all. The override lowers maturity so the replacement machinery runs and the rho sensitivity is measurable; it is a STRESS setting, not a proposal to change the frozen value. If rho makes no difference when replacements are frequent, it certainly makes none when they are rare."
+  },
+  "direction_is_not_a_gate": "The rho choice is a development decision made before any formal result. It is recorded here and then removed from the list of things a formal result may change.",
+  "verdict": "PASS",
+  "wall_seconds": 574.12,
+  "decision_rule_revision_history": [
+    {
+      "previous": {
+        "frozen_rho": 0.0001,
+        "decision_rule": "clear differences favour rho=1e-4: rho=1e-4 retains the seen mechanisms better",
+        "clear_difference": {
+          "aulc_m": true,
+          "final_error_m": true,
+          "retention_m": true,
+          "reset_fraction": true,
+          "compute": false
+        }
+      },
+      "reason": "The first rule was asymmetric: it only counted criteria that favoured the larger rho, so rho=1e-4 could win on one beneficial retention difference while its clearly worse probe AULC and clearly worse final probe error were ignored. A larger reset rate exists to improve exactly those plasticity outcomes.",
+      "correction": "Attribution is symmetric across all five pre-declared criteria, with a plasticity veto. Applied to the SAME measured per-candidate numbers: no probe was re-run and no new data was generated.",
+      "revision_index": 1
+    }
+  ],
+  "criterion_attribution": {
+    "rho=1e-05": {
+      "aulc_m": "favourable",
+      "final_error_m": "favourable",
+      "retention_m": "unfavourable",
+      "reset_fraction": "favourable",
+      "compute": "indistinguishable"
+    },
+    "rho=0.0001": {
+      "aulc_m": "unfavourable",
+      "final_error_m": "unfavourable",
+      "retention_m": "favourable",
+      "reset_fraction": "unfavourable",
+      "compute": "indistinguishable"
+    }
+  },
+  "plasticity_veto_applies": true,
+  "favourable_criteria_count": {
+    "rho=1e-05": 3,
+    "rho=0.0001": 1
+  },
+  "decision_rule_revision": {
+    "previous": {
+      "frozen_rho": 0.0001,
+      "decision_rule": "clear differences favour rho=1e-4: rho=1e-4 retains the seen mechanisms better",
+      "clear_difference": {
+        "aulc_m": true,
+        "final_error_m": true,
+        "retention_m": true,
+        "reset_fraction": true,
+        "compute": false
+      }
+    },
+    "reason": "The first rule was asymmetric: it only counted criteria that favoured the larger rho, so rho=1e-4 could win on one beneficial retention difference while its clearly worse probe AULC and clearly worse final probe error were ignored. A larger reset rate exists to improve exactly those plasticity outcomes.",
+    "correction": "Attribution is symmetric across all five pre-declared criteria, with a plasticity veto. Applied to the SAME measured per-candidate numbers: no probe was re-run and no new data was generated.",
+    "revision_index": 1
+  }
+}

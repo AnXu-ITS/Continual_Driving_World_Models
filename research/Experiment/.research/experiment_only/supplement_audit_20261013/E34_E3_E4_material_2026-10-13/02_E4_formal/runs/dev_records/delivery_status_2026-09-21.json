@@ -1,0 +1,259 @@
+{
+  "artifact": "E4 delivery readiness index",
+  "phase": "formal_operational",
+  "not_a_result": true,
+  "writing_authorized": false,
+  "generated_at_local": "2026-09-21T11:19:50+0800",
+  "out_dir": "C:\\Users\\Sti\\Desktop\\E34\\continual_driving_extensions\\extensions\\e4_long_wm_v1\\results\\formal_matrix",
+  "summary": {
+    "expected_artifacts": 31,
+    "present": 2,
+    "owed": 29,
+    "units_completed": 0,
+    "units_expected": 15,
+    "failed_unit_records": [],
+    "blocked_by": [
+      "A20 rows",
+      "all chains and probes",
+      "all of the above",
+      "behaviour rows",
+      "each chain",
+      "each seed's probe matrix",
+      "formal report",
+      "history rows",
+      "probe rows",
+      "run start"
+    ],
+    "package_validation_present": false,
+    "unexpected_artifacts": []
+  },
+  "analysis_role_check": {
+    "available": false
+  },
+  "artifacts": [
+    {
+      "artifact": "freeze_verification.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "run start",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "units/<unit>.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each chain",
+      "present": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "artifact": "checkpoints/<unit>/age<k>.pt",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each chain",
+      "present": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "artifact": "history_eval.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each chain",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "behavior_eval.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each chain",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "probe_seed_<seed>.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each seed's probe matrix",
+      "present": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "artifact": "probe_stats_seed_<seed>.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "each seed's probe matrix",
+      "present": false,
+      "count": 0,
+      "examples": []
+    },
+    {
+      "artifact": "reports/formal_report.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "reports/probe_statistics.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "reports/primary_summary.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "reports/resource_report.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "completion_manifest.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "artifact_hashes.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "run_attempt_index.json",
+      "produced_by": "scripts/run_formal.py",
+      "blocked_by": "all chains and probes",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "reports/independent_recomputation.json",
+      "produced_by": "scripts/recompute_formal.py",
+      "blocked_by": "formal report",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "PACKAGE_VALIDATION_FORMAL.json",
+      "produced_by": "scripts/validate_package.py",
+      "blocked_by": "all of the above",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables_and_figures.json",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables/history_e_gap.csv",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "history rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables/probe_curves.csv",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "probe rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables/probe_aulc_decomposition.csv",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "probe rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables/closed_loop_behavior.csv",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "behaviour rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables/stationary_control.csv",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "A20 rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "tables/cost_accounting.csv",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "figures/fig1_history_e_gap_per_mechanism.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "history rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "figures/fig2_probe_curves.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "probe rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "figures/fig3_probe_aulc_decomposition.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "probe rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "figures/fig4_closed_loop_behavior.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "behaviour rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "figures/fig5_stationary_control.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "A20 rows",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "figures/fig6_cost_accounting.png",
+      "produced_by": "scripts/make_figures.py",
+      "blocked_by": "formal report",
+      "present": false,
+      "count": 0
+    },
+    {
+      "artifact": "../RESULTS_FORMAL.md",
+      "produced_by": "written by hand from the records",
+      "blocked_by": "all chains",
+      "present": true,
+      "count": 1,
+      "bytes": 5612
+    },
+    {
+      "artifact": "../EXPERIMENT_HANDOFF_FORMAL.md",
+      "produced_by": "written by hand from the records",
+      "blocked_by": "all chains",
+      "present": true,
+      "count": 1,
+      "bytes": 5968
+    }
+  ],
+  "reading": "15 units = 5 seeds x {O1, O2, A20}. An owed artifact is not a failure: most are produced at chain boundaries or after the last chain. The role check is the one item that must never be merely 'owed': if behaviour rows exist, B must not be inside the primary pooled number."
+}

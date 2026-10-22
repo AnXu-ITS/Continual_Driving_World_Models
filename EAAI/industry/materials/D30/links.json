@@ -1,0 +1,630 @@
+[
+  {
+    "url": "https://github.com/wayveai/mile#start-of-content",
+    "label": "Skip to content"
+  },
+  {
+    "url": "https://github.com/",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fwayveai%2Fmile",
+    "label": "Sign in"
+  },
+  {
+    "url": "https://github.com/features/copilot",
+    "label": "GitHub CopilotWrite better code with AI"
+  },
+  {
+    "url": "https://github.com/features/ai/github-app",
+    "label": "GitHub Copilot appDirect agents from issue to merge"
+  },
+  {
+    "url": "https://github.com/mcp",
+    "label": "MCP RegistryIntegrate external tools"
+  },
+  {
+    "url": "https://github.com/features/actions",
+    "label": "ActionsAutomate any workflow"
+  },
+  {
+    "url": "https://github.com/features/codespaces",
+    "label": "CodespacesInstant dev environments"
+  },
+  {
+    "url": "https://github.com/features/issues",
+    "label": "IssuesPlan and track work"
+  },
+  {
+    "url": "https://github.com/features/code-review",
+    "label": "Code ReviewManage code changes"
+  },
+  {
+    "url": "https://github.com/features/code-quality",
+    "label": "Code QualityEnforce quality at merge"
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "label": "GitHub Advanced SecurityFind and fix vulnerabilities"
+  },
+  {
+    "url": "https://github.com/security/advanced-security/code-security",
+    "label": "Code securitySecure your code as you build"
+  },
+  {
+    "url": "https://github.com/security/advanced-security/secret-protection",
+    "label": "Secret protectionStop leaks before they start"
+  },
+  {
+    "url": "https://github.com/why-github",
+    "label": "Why GitHub"
+  },
+  {
+    "url": "https://docs.github.com",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://github.blog",
+    "label": "Blog"
+  },
+  {
+    "url": "https://github.blog/changelog",
+    "label": "Changelog"
+  },
+  {
+    "url": "https://github.com/marketplace",
+    "label": "Marketplace"
+  },
+  {
+    "url": "https://github.com/features",
+    "label": "View all features"
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "label": "Enterprises"
+  },
+  {
+    "url": "https://github.com/team",
+    "label": "Small and medium teams"
+  },
+  {
+    "url": "https://github.com/enterprise/startups",
+    "label": "Startups"
+  },
+  {
+    "url": "https://github.com/solutions/industry/nonprofits",
+    "label": "Nonprofits"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/app-modernization",
+    "label": "App Modernization"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devsecops",
+    "label": "DevSecOps"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devops",
+    "label": "DevOps"
+  },
+  {
+    "url": "https://github.com/solutions/use-case/ci-cd",
+    "label": "CI/CD"
+  },
+  {
+    "url": "https://github.com/solutions/use-case",
+    "label": "View all use cases"
+  },
+  {
+    "url": "https://github.com/solutions/industry/healthcare",
+    "label": "Healthcare"
+  },
+  {
+    "url": "https://github.com/solutions/industry/financial-services",
+    "label": "Financial services"
+  },
+  {
+    "url": "https://github.com/solutions/industry/manufacturing",
+    "label": "Manufacturing"
+  },
+  {
+    "url": "https://github.com/solutions/industry/government",
+    "label": "Government"
+  },
+  {
+    "url": "https://github.com/solutions/industry",
+    "label": "View all industries"
+  },
+  {
+    "url": "https://github.com/solutions",
+    "label": "View all solutions"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=ai",
+    "label": "AI"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=software-development",
+    "label": "Software Development"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=devops",
+    "label": "DevOps"
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=security",
+    "label": "Security"
+  },
+  {
+    "url": "https://github.com/resources/articles",
+    "label": "View all topics"
+  },
+  {
+    "url": "https://github.com/customer-stories",
+    "label": "Customer stories"
+  },
+  {
+    "url": "https://github.com/resources/events",
+    "label": "Events & webinars"
+  },
+  {
+    "url": "https://github.com/resources/whitepapers",
+    "label": "Ebooks & reports"
+  },
+  {
+    "url": "https://github.com/solutions/executive-insights",
+    "label": "Business insights"
+  },
+  {
+    "url": "https://skills.github.com",
+    "label": "GitHub Skills"
+  },
+  {
+    "url": "https://docs.github.com",
+    "label": "Documentation"
+  },
+  {
+    "url": "https://support.github.com",
+    "label": "Customer support"
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions",
+    "label": "Community forum"
+  },
+  {
+    "url": "https://github.com/trust-center",
+    "label": "Trust center"
+  },
+  {
+    "url": "https://github.com/partners",
+    "label": "Partners"
+  },
+  {
+    "url": "https://github.com/resources",
+    "label": "View all resources"
+  },
+  {
+    "url": "https://github.com/open-source/sponsors",
+    "label": "GitHub SponsorsFund open source developers"
+  },
+  {
+    "url": "https://securitylab.github.com",
+    "label": "Security Lab"
+  },
+  {
+    "url": "https://maintainers.github.com",
+    "label": "Maintainer Community"
+  },
+  {
+    "url": "https://stars.github.com",
+    "label": "GitHub Stars"
+  },
+  {
+    "url": "https://archiveprogram.github.com",
+    "label": "Archive Program"
+  },
+  {
+    "url": "https://github.com/topics",
+    "label": "Topics"
+  },
+  {
+    "url": "https://github.com/trending",
+    "label": "Trending"
+  },
+  {
+    "url": "https://github.com/collections",
+    "label": "Collections"
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "label": "Enterprise platformAI-powered developer platform"
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "label": "GitHub Advanced SecurityEnterprise-grade security features"
+  },
+  {
+    "url": "https://github.com/features/copilot/copilot-business",
+    "label": "Copilot for BusinessEnterprise-grade AI features"
+  },
+  {
+    "url": "https://github.com/enterprise/premium-support",
+    "label": "Premium SupportEnterprise-grade 24/7 support"
+  },
+  {
+    "url": "https://github.com/pricing",
+    "label": "Pricing"
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fwayveai%2Fmile",
+    "label": "Sign in"
+  },
+  {
+    "url": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=wayveai%2Fmile",
+    "label": "Sign up"
+  },
+  {
+    "url": "https://github.com/wayveai",
+    "label": "wayveai"
+  },
+  {
+    "url": "https://github.com/wayveai/mile",
+    "label": "mile"
+  },
+  {
+    "url": "https://github.com/wayveai/mile",
+    "label": "Code"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/issues",
+    "label": "Issues26 (26)"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/pulls",
+    "label": "Pull requests"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/security",
+    "label": "Security and quality"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/pulse",
+    "label": "Insights"
+  },
+  {
+    "url": "https://github.com/wayveai/mile",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile",
+    "label": "mile"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fwayveai%2Fmile",
+    "label": "Notifications"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fwayveai%2Fmile",
+    "label": "Fork41 (41)"
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fwayveai%2Fmile",
+    "label": "Star437 (437)"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#readme-ov-file",
+    "label": "Readme"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#MIT-1-ov-file",
+    "label": "MIT license"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/activity",
+    "label": "Activity"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/custom-properties",
+    "label": "Custom properties"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/forks",
+    "label": "41 forks"
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fwayveai%2Fmile&report=wayveai+%28user%29",
+    "label": "Report repository"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/branches",
+    "label": "Branches"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tags",
+    "label": "Tags"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/branches",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tags",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile/commits/main/",
+    "label": "35 Commits"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/commits/main/",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/carla_gym",
+    "label": "carla_gym"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/carla_gym",
+    "label": "carla_gym"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/config",
+    "label": "config"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/config",
+    "label": "config"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/mile",
+    "label": "mile"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/mile",
+    "label": "mile"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/run",
+    "label": "run"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/run",
+    "label": "run"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/utils",
+    "label": "utils"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/tree/main/utils",
+    "label": "utils"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/.gitignore",
+    "label": ".gitignore"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/.gitignore",
+    "label": ".gitignore"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/DATASET.md",
+    "label": "DATASET.md"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/DATASET.md",
+    "label": "DATASET.md"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/LICENSE",
+    "label": "LICENSE"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/LICENSE",
+    "label": "LICENSE"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/README.md",
+    "label": "README.md"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/README.md",
+    "label": "README.md"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/data_collect.py",
+    "label": "data_collect.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/data_collect.py",
+    "label": "data_collect.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/environment.yml",
+    "label": "environment.yml"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/environment.yml",
+    "label": "environment.yml"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/evaluate.py",
+    "label": "evaluate.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/evaluate.py",
+    "label": "evaluate.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/submit.py",
+    "label": "submit.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/submit.py",
+    "label": "submit.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/train.py",
+    "label": "train.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/train.py",
+    "label": "train.py"
+  },
+  {
+    "url": "https://github.com/wayveai/mile",
+    "label": "README"
+  },
+  {
+    "url": "https://github.com/wayveai/mile",
+    "label": "MIT license"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#mile",
+    "label": ""
+  },
+  {
+    "url": "https://anthonyhu.github.io/",
+    "label": "Anthony Hu"
+  },
+  {
+    "url": "https://github.com/gianlucacorrado",
+    "label": "Gianluca Corrado"
+  },
+  {
+    "url": "https://github.com/nicolasgriffiths",
+    "label": "Nicolas Griffiths"
+  },
+  {
+    "url": "http://zak.murez.com/",
+    "label": "Zak Murez"
+  },
+  {
+    "url": "https://github.com/cgurau",
+    "label": "Corina Gurau"
+  },
+  {
+    "url": "https://github.com/huddyyeo",
+    "label": "Hudson Yeo"
+  },
+  {
+    "url": "https://alexgkendall.com/",
+    "label": "Alex Kendall"
+  },
+  {
+    "url": "https://mi.eng.cam.ac.uk/~cipolla/index.htm",
+    "label": "Roberto Cipolla"
+  },
+  {
+    "url": "https://jamie.shotton.org/",
+    "label": "Jamie Shotton"
+  },
+  {
+    "url": "https://arxiv.org/abs/2210.07729",
+    "label": "NeurIPS 2022"
+  },
+  {
+    "url": "https://wayve.ai/blog/learning-a-world-model-and-a-driving-policy/",
+    "label": "Blog post"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/releases/download/v1.0/mile_driving_in_imagination.gif",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile#-setup",
+    "label": ""
+  },
+  {
+    "url": "https://docs.conda.io/en/latest/miniconda.html",
+    "label": "conda"
+  },
+  {
+    "url": "https://github.com/carla-simulator/carla/releases/tag/0.9.11",
+    "label": "CARLA 0.9.11"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#-evaluation",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile/releases/download/v1.0/mile.ckpt",
+    "label": "pre-trained weights"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#-data-collection",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile#-training",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/wayveai/mile/blob/main/DATASET.md",
+    "label": "DATASET.md"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#-credits",
+    "label": ""
+  },
+  {
+    "url": "https://github.com/zhejz/carla-roach",
+    "label": "End-to-End Urban Driving by Imitating a Reinforcement Learning Coach"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#readme-ov-file",
+    "label": "Readme"
+  },
+  {
+    "url": "https://github.com/wayveai/mile#MIT-1-ov-file",
+    "label": "MIT license"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/activity",
+    "label": "Activity"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/custom-properties",
+    "label": "Custom properties"
+  },
+  {
+    "url": "https://github.com/wayveai/mile/forks",
+    "label": "41 forks"
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fwayveai%2Fmile&report=wayveai+%28user%29",
+    "label": "Report repository"
+  },
+  {
+    "url": "https://github.com",
+    "label": ""
+  },
+  {
+    "url": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "label": "Terms"
+  },
+  {
+    "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "label": "Privacy"
+  },
+  {
+    "url": "https://github.com/security",
+    "label": "Security"
+  },
+  {
+    "url": "https://www.githubstatus.com/",
+    "label": "Status"
+  },
+  {
+    "url": "https://github.community/",
+    "label": "Community"
+  },
+  {
+    "url": "https://docs.github.com/",
+    "label": "Docs"
+  },
+  {
+    "url": "https://support.github.com?tags=dotcom-footer",
+    "label": "Contact"
+  }
+]

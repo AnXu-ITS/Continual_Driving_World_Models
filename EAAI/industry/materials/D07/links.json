@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://x-cache-1.github.io/en/",
+    "label": ""
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#intro",
+    "label": "Intro"
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#principle",
+    "label": "Principle"
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#architecture",
+    "label": "Architecture"
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#demo",
+    "label": "Demos"
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#results",
+    "label": "Results"
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#paper",
+    "label": "Tech Report"
+  },
+  {
+    "url": "https://x-cache-1.github.io/zh/",
+    "label": "中文"
+  },
+  {
+    "url": "https://x-cache-1.github.io/en/#demo",
+    "label": "See the demos →"
+  },
+  {
+    "url": "https://arxiv.org/abs/2604.20289",
+    "label": "Read the report"
+  }
+]

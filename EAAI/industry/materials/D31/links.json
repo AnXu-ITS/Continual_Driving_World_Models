@@ -1,0 +1,406 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2605.18137#content",
+    "label": "Skip to main content"
+  },
+  {
+    "url": "https://arxiv.org/IgnoreMe",
+    "label": ""
+  },
+  {
+    "url": "https://arxiv.org/",
+    "label": ""
+  },
+  {
+    "url": "https://arxiv.org/search",
+    "label": "Search"
+  },
+  {
+    "url": "https://arxiv.org/user/create",
+    "label": "Submit"
+  },
+  {
+    "url": "https://info.arxiv.org/about/donate.html",
+    "label": "Donate"
+  },
+  {
+    "url": "https://arxiv.org/login",
+    "label": "Log in"
+  },
+  {
+    "url": "https://arxiv.org/search/advanced",
+    "label": "Advanced search"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137v1",
+    "label": "v1"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhou,+L",
+    "label": "Lijun Zhou"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Luo,+H",
+    "label": "Hongcheng Luo"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhu,+Z",
+    "label": "Zhenxin Zhu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Chi,+C",
+    "label": "Cheng Chi"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Tu,+M",
+    "label": "Mingfei Tu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Xiong,+K",
+    "label": "Kaixin Xiong"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Gong,+L",
+    "label": "Lei Gong"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Wu,+Z",
+    "label": "Zhanqian Wu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhang,+Z",
+    "label": "Zehan Zhang"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Li,+F",
+    "label": "Fangzhen Li"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Li,+H",
+    "label": "Hao Li"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Shen,+Y",
+    "label": "Yingying Shen"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=He,+J",
+    "label": "Jiale He"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhu,+H",
+    "label": "Haohui Zhu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhao,+S",
+    "label": "Shan Zhao"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Wang,+K",
+    "label": "Kai Wang"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhan,+Z",
+    "label": "Zhiwei Zhan"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Pu,+Y",
+    "label": "Yuechuan Pu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Tan,+K",
+    "label": "Kaiyuan Tan"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Yang,+R",
+    "label": "Ruiling Yang"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Wang,+X",
+    "label": "Xianqi Wang"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Yan,+T",
+    "label": "Tianyi Yan"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhou,+J",
+    "label": "Jiawei Zhou"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhang,+L",
+    "label": "Lei Zhang"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhao,+J",
+    "label": "Jingyang Zhao"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Zhou,+X",
+    "label": "Xi Zhou"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Sun,+C",
+    "label": "Chitian Sun"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Wu,+C",
+    "label": "Chenming Wu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Deng,+J",
+    "label": "Jiong Deng"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Xie,+H",
+    "label": "Hongwei Xie"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Lu,+M",
+    "label": "Ming Lu"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Ma,+K",
+    "label": "Kun Ma"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Chen,+L",
+    "label": "Long Chen"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Chen,+G",
+    "label": "Guang Chen"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Ye,+H",
+    "label": "Hangjun Ye"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Wang,+B",
+    "label": "Bing Wang"
+  },
+  {
+    "url": "https://arxiv.org/search/cs?searchtype=author&query=Sun,+H",
+    "label": "Haiyang Sun"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2605.18137",
+    "label": "View PDF"
+  },
+  {
+    "url": "https://arxiv.org/html/2605.18137v5",
+    "label": "HTML (experimental)"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137",
+    "label": "arXiv:2605.18137"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137v5",
+    "label": "arXiv:2605.18137v5"
+  },
+  {
+    "url": "https://doi.org/10.48550/arXiv.2605.18137",
+    "label": "https://doi.org/10.48550/arXiv.2605.18137"
+  },
+  {
+    "url": "https://arxiv.org/show-email/4ae68f4d/2605.18137",
+    "label": "view email"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137v1",
+    "label": "[v1]"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137v2",
+    "label": "[v2]"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137v3",
+    "label": "[v3]"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137v4",
+    "label": "[v4]"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2605.18137",
+    "label": "View PDF"
+  },
+  {
+    "url": "https://arxiv.org/html/2605.18137v5",
+    "label": "HTML (experimental)"
+  },
+  {
+    "url": "https://arxiv.org/src/2605.18137",
+    "label": "TeX Source"
+  },
+  {
+    "url": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "label": "view license"
+  },
+  {
+    "url": "https://arxiv.org/prevnext?id=2605.18137&function=prev&context=cs.CV",
+    "label": "< prev"
+  },
+  {
+    "url": "https://arxiv.org/prevnext?id=2605.18137&function=next&context=cs.CV",
+    "label": "next >"
+  },
+  {
+    "url": "https://arxiv.org/list/cs.CV/new",
+    "label": "new"
+  },
+  {
+    "url": "https://arxiv.org/list/cs.CV/recent",
+    "label": "recent"
+  },
+  {
+    "url": "https://arxiv.org/list/cs.CV/2026-05",
+    "label": "2026-05"
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.18137?context=cs",
+    "label": "cs"
+  },
+  {
+    "url": "https://ui.adsabs.harvard.edu/abs/arXiv:2605.18137",
+    "label": "NASA ADS"
+  },
+  {
+    "url": "https://scholar.google.com/scholar_lookup?arxiv_id=2605.18137",
+    "label": "Google Scholar"
+  },
+  {
+    "url": "https://api.semanticscholar.org/arXiv:2605.18137",
+    "label": "Semantic Scholar"
+  },
+  {
+    "url": "http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2605.18137&description=Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "label": ""
+  },
+  {
+    "url": "https://reddit.com/submit?url=https://arxiv.org/abs/2605.18137&title=Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "label": ""
+  },
+  {
+    "url": "https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer",
+    "label": "What is the Explorer?"
+  },
+  {
+    "url": "https://www.connectedpapers.com/about",
+    "label": "What is Connected Papers?"
+  },
+  {
+    "url": "https://www.litmaps.co/",
+    "label": "What is Litmaps?"
+  },
+  {
+    "url": "https://www.scite.ai/",
+    "label": "What are Smart Citations?"
+  },
+  {
+    "url": "https://alphaxiv.org/",
+    "label": "What is alphaXiv?"
+  },
+  {
+    "url": "https://www.catalyzex.com",
+    "label": "What is CatalyzeX?"
+  },
+  {
+    "url": "https://dagshub.com/",
+    "label": "What is DagsHub?"
+  },
+  {
+    "url": "http://gotit.pub/faq",
+    "label": "What is GotitPub?"
+  },
+  {
+    "url": "https://huggingface.co/huggingface",
+    "label": "What is Huggingface?"
+  },
+  {
+    "url": "https://sciencecast.org/welcome",
+    "label": "What is ScienceCast?"
+  },
+  {
+    "url": "https://replicate.com/docs/arxiv/about",
+    "label": "What is Replicate?"
+  },
+  {
+    "url": "https://huggingface.co/docs/hub/spaces",
+    "label": "What is Spaces?"
+  },
+  {
+    "url": "https://txyz.ai",
+    "label": "What is TXYZ.AI?"
+  },
+  {
+    "url": "https://influencemap.cmlab.dev/",
+    "label": "What are Influence Flowers?"
+  },
+  {
+    "url": "https://core.ac.uk/services/recommender",
+    "label": "What is CORE?"
+  },
+  {
+    "url": "https://info.arxiv.org/labs/index.html",
+    "label": "Learn more about arXivLabs"
+  },
+  {
+    "url": "https://arxiv.org/auth/show-endorsers/2605.18137",
+    "label": "Which authors of this paper are endorsers?"
+  },
+  {
+    "url": "https://info.arxiv.org/help/mathjax.html",
+    "label": "What is MathJax?"
+  },
+  {
+    "url": "https://info.arxiv.org/about/ourmembers.html",
+    "label": "member institutions"
+  },
+  {
+    "url": "https://info.arxiv.org/about",
+    "label": "About"
+  },
+  {
+    "url": "https://info.arxiv.org/help",
+    "label": "Help"
+  },
+  {
+    "url": "https://info.arxiv.org/help/contact.html",
+    "label": "Contact"
+  },
+  {
+    "url": "https://info.arxiv.org/help/subscribe",
+    "label": "Subscribe"
+  },
+  {
+    "url": "https://info.arxiv.org/help/license/index.html",
+    "label": "Copyright"
+  },
+  {
+    "url": "https://info.arxiv.org/help/policies/privacy_policy.html",
+    "label": "Privacy"
+  },
+  {
+    "url": "https://info.arxiv.org/help/web_accessibility.html",
+    "label": "Accessibility"
+  },
+  {
+    "url": "https://status.arxiv.org",
+    "label": "Operational Status (opens in new tab)"
+  },
+  {
+    "url": "https://www.simonsfoundation.org/",
+    "label": ""
+  },
+  {
+    "url": "https://www.sfi.org.bm/",
+    "label": ""
+  },
+  {
+    "url": "https://www.schmidtsciences.org/",
+    "label": ""
+  }
+]

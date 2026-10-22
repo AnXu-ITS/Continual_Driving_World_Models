@@ -1,0 +1,26 @@
+{
+  "id": "D22",
+  "company": "Waymo",
+  "title": "Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research",
+  "url": "https://waymo.com/intl/zh-cn/research/waymax/",
+  "kind": "webpage",
+  "download_url": "https://waymo.com/intl/zh-cn/research/waymax/",
+  "checked_date": "2026-10-14",
+  "si_requested": true,
+  "executed": false,
+  "status": "downloaded_html",
+  "assets": [
+    {
+      "path": "EAAI/industry/materials/D22/source.html",
+      "sha256": "c0d09596cc7232e56d4102b1576eebc499507830d830650bc36b8abd56dc6ba3",
+      "bytes": 101753,
+      "text_path": "EAAI/industry/materials/D22/fulltext.txt",
+      "reader_path": "EAAI/industry/materials/D22/reader.html",
+      "page_title": "Waymax: An Accelerated, Data-Driven Simulator forLarge-Scale Autonomous Driving Research",
+      "text_characters": 6411,
+      "final_url": "https://waymo.com/intl/zh-cn/research/waymax/",
+      "status": "downloaded_html"
+    }
+  ],
+  "si_status": "project_or_official_web_source"
+}

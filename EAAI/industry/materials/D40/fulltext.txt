@@ -1,0 +1,525 @@
+GAIA-4 World Model - Wayve
+
+ We use necessary cookies to make our site work and if you agree,
+ analytics cookies to analyse our website traffic and LinkedIn
+ tracking. The optional cookies are from Google.
+ For more detail, please see our
+ Cookies Policy
+
+ Essential only
+ Accept all
+ Settings
+
+ Necessary
+ These cookies are necessary for the website to
+ function and cannot be switched off
+
+Analytics
+ These cookies allow us to count visits and traffic
+ sources so we can measure and improve the performance of our site
+
+Embedded
+ These cookies are set when external content is embedded
+ in the site, for example videos that are hosted by third parties such as YouTube
+
+ Save settings
+ Accept all
+
+Rides
+
+Product
+
+Technology
+
+Wayve Labs
+
+Careers
+
+Company
+
+News
+
+Rides
+
+Wayve X Uber
+
+Wayve supervised autonomous rides. Now on Uber.
+
+Now on Uber
+
+Uber rides powered by Wayve. Now available in London.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Product
+
+Advanced AI technology for safer, smarter driving
+
+Wayve AI Driver
+
+Enabling automakers to unlock all levels of driving automation at scale.
+
+Global Road Trip
+
+See how Wayve is testing the generalization of its AI Driver worldwide.
+
+Wayve AI Driver
+
+Redefining all levels of assisted and self-driving technology.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology
+
+Pioneering Embodied AI for Autonomy
+
+AV2.0
+
+Next-gen autonomous driving technology based on end-to-end AI.
+
+Fleet learning loop
+
+Training, evaluating and deploying foundation models for autonomy.
+
+Safety 2.0 framework
+
+Embracing a new paradigm in AV safety
+
+AV2.0
+
+Pioneering a new way to solve self-driving with Embodied AI.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Wayve Labs
+
+Advancing embodied AI for the real world.
+
+GAIA
+
+Generative AI world model that can generate realistic driving videos from text
+
+LINGO
+
+Using natural language to train and explain AI driving models.
+
+WayveScenes101
+
+Publicly available benchmark dataset to support advancing novel view synthesis models
+
+GAIA
+
+Explore generative AI for autonomy: video generation models as world simulators.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Careers
+
+Wayve is a place where you can shape the future of autonomous mobility
+
+Our people
+
+Learn more about our team and why they joined Wayve.
+
+Our journey
+
+How we started and where we are today.
+
+Diversity, Equity, Inclusion & Belonging
+
+Learn more about our commitments to create a culture of inclusion and belonging.
+
+Join us
+
+All of our current open roles.
+
+Our People
+
+Pioneering the future of autonomous mobility.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Company
+
+We are proudly reimagining autonomous mobility.
+
+Leadership
+
+Meet the people leading Wayve.
+
+Locations
+
+See where Wayve operates
+
+Investors
+
+We’re proud to be backed by investors who share our vision
+
+Data Privacy
+
+How we protect individuals’ data
+
+Investors
+
+Scaling the global embodied AI platform.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+News
+
+Keep up to date with what’s new at Wayve.
+
+News
+
+Our latest news and announcements.
+
+Blog
+
+Insights. Ideas. Research.
+
+Press kit
+
+Access branding elements, images and videos for press
+
+Wayve and Mercedes-Benz
+
+Wayve and Mercedes-Benz sign definitive production agreement.
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+Technology
+
+Product
+
+News
+
+Contact
+
+ twitter
+linkedin
+youtube
+
+3 August 2026  |  Research
+
+GAIA-4: Multimodal World Models Powering Closed-Loop Simulation for Safe and Scalable Autonomy
+
+The latest evolution of GAIA puts the Wayve AI Driver in the loop, transforming world modeling from scene generation into a way to measure end-to-end safety at scale.
+
+Safety & simulation in the world of AV2.0
+
+Autonomous driving is shifting from modular stacks, i.e. separate perception and planning components, to end-to-end AI: driving models that map raw sensor inputs to driving decisions in a single network. This is AV2.0, and it’s what enables autonomy to generalize across cities, sensors, and vehicles in a way modular systems never could.
+
+But the very thing that makes an end-to-end model powerful – that it is one learned system, not separable parts – breaks many of the tools the industry has used historically to prove safety, including simulation. The cost, time, and credibility of the safety case are critical, and real-world testing alone is not sufficient: as a model’s performance improves, the miles needed to validate safety sharply increase, and almost all are uneventful. Simulation bridges the gap, but the simulation stack needed to prove end-to-end AI is safe needs to be rebuilt.
+
+Why driving models need a new kind of simulation
+
+Simulation 1.0 was designed for modular systems. When perception and planning are separate components, you can validate each on its own terms, namely detection accuracy and trajectory error, each with its own metrics and its own tests. You can even mix open-loop perception replay with closed-loop planning. Separability is what makes that tractable.
+
+In contrast, end-to-end driving models are not separable. There is no intermediate perception output to score and no planning module to test in isolation; behavior emerges from a single network. The only meaningful unit of evaluation is the whole system, judged by how it behaves. 
+
+That is a fundamentally different technical approach, and it requires a different set of simulation tools. We call this Simulation 2.0: simulation purpose-built to evaluate a driving model as one behavioral system.
+
+Two requirements follow. First, the simulator has to faithfully reproduce the full sensor experience the model actually drives on, across all sensor modalities, because a driving model consumes raw sensor data. Second, and more fundamentally: replay and open-loop evaluation are not enough. Showing a model a fixed recording tells you what it would predict, but its predictions never change what happens next, so the fixed recording has already decided the future. In order to know what the vehicle would actually do, you have to close the loop and let the model’s decisions change what it sees next.
+
+Closed-Loop vs. Open-Loop Replay
+
+ Closed-Loop
+Open-Loop
+
+Closed-Loop
+
+Open-Loop
+
+Introducing GAIA-4
+
+GAIA-4 is the world model at the core of Simulation 2.0, and the latest step in our GAIA line of world models. Critically, end-to-end learning applies to safety and simulation too, not just driving models. Just like driving, embodied AI safety improves faster with learned representations than with anything hand-engineered.
+
+Over the past 8 years, Wayve has pioneered the development of world models  to change how autonomous vehicles are trained and evaluated across the industry, starting with the first world model for autonomous driving in 2018, extending to enable simulated validation through GAIA-1, GAIA-2, and GAIA-3.
+
+Now with GAIA-4, we can close the loop, turning a recorded scene into the starting point for a new simulated run with the AI Driver back in the loop: as the model makes different driving decisions, the sensor inputs it receives change accordingly. If the AI Driver brakes, the simulated viewpoint slows; if it steers, the scene it sees next shifts with it. Rather than playing a fixed recording, the simulator generates the futures those decisions create, including futures that never occurred in the real world, while keeping the underlying scene anchored to what actually happened, providing a deterministic baseline to measure against.
+
+Counterfactual Example: GAIA simulates the outcome when the AI Driver chooses to proceed rather than yield, as it did in the real-world recording.
+
+ Real World
+GAIA
+
+Real World
+
+GAIA
+
+Closed-loop simulation grounded in the real world
+
+GAIA does not rely on HD maps, hand-built scene graphs, prompts or a separate annotation stack to construct the world. It generates the scene directly from recorded sensor data. Because GAIA is grounded in real recordings, we can keep the world faithful to what actually happened while letting only the ego vehicle change. We call this world-on-rails: the AI Driver’s actions drive the simulation forward — its position, its viewpoint, and the sensor stream it receives — but every other agent in the scene keeps the exact behavior it showed in the real-world log. The other road users do not react to the ego vehicle. A car that was going to enter the intersection still enters it; a cyclist crossing the street still crosses.
+
+That constraint gives the simulation two properties essential for validation. First, other road users stay grounded in real behavior because they continue to do what they actually did in the recorded drive. Second, the evaluation stays conservative: no vehicle, pedestrian, or cyclist changes its behavior in response to the AI Driver, preventing the simulator from altering a safety-critical outcome. Under the world-on-rails constraint, we can assess the safety outcome for any scenario, including those where the vehicle safety operator intervened. 
+
+Where world-on-rails matters: The videos below show the same scenario generated from ground truth with and without the world-on-rails constraint.
+
+ Without World-on-rails
+With World-on-rails
+
+Without World-on-rails
+
+Without world-on-rails, GAIA can model a forgiving future in which no car appears in the junction, as shown by the ghosted car in red – a useful capability for world models but one that completely changes the safety criticality of the event. 
+
+With World-on-rails
+
+With world-on-rails, GAIA faithfully recreates the original scene, with the corresponding cars and pedestrians highlighted in green in the second video.
+
+World-on-rails is a capability we can switch on, not a limitation of the world model. Relaxing this constraint gives us reactive agents, where other road users no longer simply replay the recording; they react to what the ego vehicle does, opening up scenarios that only real interaction can test, such as negotiated merges and give-and-take at junctions. The rest of the scene remains unchanged from the original recording. Reactive agents extends the world-on-rails capability. For safety validation, world-on-rails can provide a conservative, faithful recreation of the original scene. Reactive agents then extend the range of interactions we can evaluate by allowing the world to respond to the AI Driver. 
+
+Reactive agents: The videos below illustrate how reactive agents extend the world-on-rails capability.
+
+ Without Reactive Agents
+With Reactive Agents
+
+Without Reactive Agents
+
+World-on-rails means every road user follows its logged trajectory, producing a conservative replay used for validation. 
+
+With Reactive Agents
+
+Reactive agents are enabled for the car ahead, allowing it to respond to the ego vehicle, while the rest of the scene continues to follow the original recording.
+
+Because the simulated video is grounded in real recordings and trained to hold the rest of the world-on-rails, GAIA can reconstruct a recorded scene with higher fidelity and consistency than a general-purpose world model. Training GAIA for this task improves how faithfully it preserves the recorded world by 2.5x, turning the generator into a stable system that can be used as a closed-loop simulator.
+
+Counterfactuals: Understanding what the AI Driver would have done
+
+Closed-loop simulation grounded in real driving is one of the ways we can introspect and debug the AI Driver. We can take any real moment, change one thing, and watch what the AI Driver would have done. This enables us to better understand the model’s behavior. 
+
+We can debug and introspect the AI Driver with counterfactuals. Closing the loop lets us ask the questions that matter most for safety. What would the AI Driver have done if the vehicle safety operator had not intervened? How does a new model behave in exactly the situation that tripped up the last one? This is how we turn an on-road event into a repeatable diagnosis of the model’s behavior.
+
+In the scenarios below, a vehicle safety operator intervened on the road to ensure safety. With GAIA-4’s closed loop capability, we can take that exact moment and ask what the AI Driver would have done if the world had continued to unfold as observed.
+
+Safety-critical counterfactual: The videos below compare the real recording (left), in which a vehicle safety operator intervened, with the GAIA counterfactual (right), in which no intervention occurs and the AI Driver resolves the situation itself.
+
+ Real World
+GAIA
+
+Real World
+
+GAIA
+
+ Real World
+GAIA
+
+Real World
+
+GAIA
+
+ Real World
+GAIA
+
+Real World
+
+The real recording, in which the operator intervened.
+
+GAIA
+
+The corresponding GAIA-4 simulation, with no intervention. In simulation, the AI Driver’s own choices maintain a wider margin than the operator intervention.
+
+GAIA allows testing at scale and creates a flywheel. It runs many candidate driving models through a library of scenarios in closed loop, without re-driving. Because each predicted action feeds back into the generation, every run is a real test of what the model would do. Validation stops scaling with road miles and starts scaling with compute: efficient enough to run on every candidate model and fast enough to move deployment forward.
+
+A production driving system relies on several sensing modalities, such as cameras, radar, and lidar, and simulation becomes far more valuable when those signals are generated coherently, as part of the same world, rather than assembled separately. To validate an AI Driver, simulation must produce every modality it relies on, coherently, as part of the same world—another key element of GAIA-4’s closed loop features.
+
+Multimodality: bringing radar into the loop
+
+Useful simulation for autonomy needs to go beyond camera realism. GAIA-4 extends this capability with multimodal generation, bringing radar into the simulation alongside cameras, an industry-first for autonomous driving simulators. Radar is particularly important for redundancy and safety-critical sensing, providing robustness in adverse conditions such as fog, spray, and low light, where visibility is poor. 
+
+In the highway scene below, radar tracks the lead vehicle and an oncoming car, with color-coded Doppler measurements showing each object’s velocity relative to the ego vehicle. These detections are generated by the same world model that produces the video, rather than being added separately afterward.
+
+Generated radar: the videos below show a real-world highway scene (left) overlaid with front-facing radar detections showing on the lead vehicles ahead. The video on the right shows the faithful synthetic generation of these radar detections in GAIA Closed-Loop. 
+
+Generated radar: the videos below show a real-world highway scene (left) overlaid with front-facing radar detections showing Doppler on the lead vehicles ahead. The video on the right shows the faithful synthetic generation of these radar detections in GAIA Closed-Loop. 
+
+A multimodal world model brings simulation closer to the signals that drive real decisions, and it strengthens the case that the simulator produces usable model inputs. Here we observe a GAIA simulation with and without radar across a situation in which the vehicle failed to slow down. This enables us to ask: how would the AI Driver handle this scenario with radar? In this case, the addition of radar measurably shifts the closed-loop trajectory, providing evidence that the generated radar carries decision-relevant information and ensures the vehicle decelerates appropriately.
+
+Radar in closed-loop: A highway scene run in closed loop first using just cameras (top), and the same run with synthetic radar included. The resulting road positions relative to one another are shown on the right, highlighting the improved performance of the model with radar. 
+
+Radar in closed-loop: A highway scene run in closed loop first using just cameras (top), and the same run with synthetic radar included. The resulting road positions relative to one another are shown on the right, highlighting the improved performance of the model with radar. 
+
+Measuring the behavior fidelity of a simulator
+
+For autonomy validation, the simulator should be judged on behavior and outcomes alongside visual fidelity. We measure the simulator at three levels: outcome fidelity, closed-loop fidelity, and component fidelity.
+
+Outcome fidelity: Do the simulated runs reproduce the outcomes we observed in the real world? This is what ultimately matters: whether the simulation and the real-world results agree on what happened, and above all, on which scenarios are safety-critical. These outcomes are graded using the same metrics we use to evaluate real-world driving.
+
+Closed-loop fidelity: Are the system outputs in simulation consistent with on-road driving? This confirms how the AI Driver arrived at the outcome and makes any divergence interpretable. To confirm end-to-end closed-loop fidelity, we test the consistency of the trajectories’ outputs. One way to visualize this is by comparing the trajectory the AI Driver plans in simulation alongside the trajectory it planned on the road, frame by frame. With the same model, the two should agree, as shown below as a tight “ribbon” of convergence. 
+
+Trajectory fidelity: The trajectory planned in closed-loop simulation against the trajectory planned on the road, with the gap rendered as a coloured ribbon. 
+
+Component fidelity: Are the simulator components valid? This focuses on testing each aspect of the simulator individually, focusing on different aspects of the system and the model like 3D realism and radar fidelity. The accumulation of these metrics gives us confidence in the simulator’s overall fidelity. 
+
+3D realism is another important metric for visual fidelity testing each part of the generation on its own, like geometric consistency, assessing how faithfully we capture the fidelity of vulnerable road users (VRUs), traffic signs, speed limits, lane features, and other aspects of the scene. 
+
+Because the original recording captured what was actually happening, we can geometrically project every element in the scene from the original viewpoint into the new viewpoint, and check whether GAIA’s generation aligns with it. The video below shows a scenario where we perturb the pose of the ego vehicle to highlight the other vehicles and lane markings remain stable as the ego vehicle navigates through the scene.
+
+We also measure how far the ego vehicle can diverge from the original path while ensuring  cues such as traffic signs and roadside objects remain legible and correctly placed, providing independent evidence that the simulated world remains trustworthy. Traffic signs are particularly important for driving and are typically hard to recreate in simulation.
+
+An important aspect of simulator validation is testing that, when we deviate from the original viewpoint or trajectory, GAIA’s generation maintains high fidelity and important aspects of the scene remain as expected, such as the positions of vehicles and pedestrians, the way radar points track objects, and the legibility of traffic signs.
+
+One of the metrics for radar fidelity measures whether radar points continue to track important elements of the scene, like the front vehicle across different conditions. When we change the ego vehicle to accelerate and decelerate, GAIA generates in-distribution radar in response, with realistic changes in Doppler and coverage as we approach vehicles ahead.
+
+Radar under perturbations: The videos below show closed-loop counterfactuals in which the ego vehicle accelerates and the generated radar adapts accordingly, with Doppler and detections updating in step with the new ego vehicle motion. Note that as the ego vehicle approaches the lead vehicle, the radar’s Doppler reading, visualized by the color map, suggests elements of the scene approaching. 
+
+Radar under perturbations: The videos below show closed-loop counterfactuals in which the ego vehicle accelerates and the generated radar adapts accordingly, with Doppler and detections updating in step with the new ego vehicle motion. Note that as the ego vehicle approaches the lead vehicle, the radar’s Doppler reading, visualized by the color map, suggests elements of the scene approaching. 
+
+Taken together, the combination of outcome fidelity, closed-loop fidelity and the various aspects of component fidelity, assessed across many scenarios, gives us confidence in the simulator’s overall accuracy.
+
+The foundation for AI Driver validation
+
+GAIA-4 paves the path to a new way to validate autonomy. The shift to end-to-end driving models is an industry-wide one: any team credibly building end-to-end autonomy inherits a system that can no longer be taken apart and tested in pieces, and the simulation tools built for modular stacks cannot validate it. 
+
+GAIA-4, particularly its closed loop capability, turns an end-to-end AI Driver from a supposed “black box” into a system that can be examined, validated and trusted. Every intervention can be replayed and interrogated, every model change measured against the same real scenarios, and every sensor the vehicle depends on can be put under test. This introspection, repeatability, and evidence are the foundation of a rigorous safety case. Mapless, end-to-end AI is the most realistic path to autonomy at geographic scale, and closed-loop simulation grounded in the real world is what makes it possible to scale safely across millions of vehicles around the world with our automaker partners. 
+
+GAIA is one building block of Simulation 2.0, our broader framework for evaluating Wayve AI Driver for commercial deployment. There is much more to come — stay tuned.
+
+Acknowledgements
+
+GAIA-4 is enabled by the key research, engineering and evaluation contributions from Sofía Dudas, Sofi Toteva, Seva Konjahhin, Qianli Xing, Zhenya Kashin, Pragya Kale, Holly Garvey, Xabier Romero Sáenz, Arvind de menezes pereira, Nathan Tseng, Yibo Chen, Jayson Salkey, Vassia Simaiaki
+
+1 July 2026  |  Life at Wayve
+
+Wayve Announces $85M Employee Tender Offer
+
+Wayve is offering an $85 million employee tender to give current employees liquidity, as we continue executing on our ambitious long-term roadmap. 
+ Read more
+
+29 May 2026  |  Research
+
+Building Intelligence That Can Act in the World
+
+Frontier AI has made extraordinary progress by scaling digital intelligence. Much of the field is focused on making these systems more general-purpose, autonomous and useful across the digital world. Wayve Labs is focused on a different frontier: embodied AI.
+
+ Read more
+
+11 May 2026  |  Life at Wayve
+
+Life At Wayve: Inside Global Fleet Operations
+
+As Wayve moves from research to deployment, our global fleet operations ensure that autonomy is proven in the environments that matter most: real cities, real roads, real complexity.
+ Read more
+
+ Contact
+
+Headquarters, UK
+
+230-238 York Way
+
+London, N7 9AG
+
+United Kingdom
+
++44 20 4574 5971
+
+[email protected]
+
+ Newsletter
+
+ Careers
+
+Careers
+
+Jobs at Wayve
+
+Our people
+
+ Company
+
+Technology
+
+Product
+
+Leadership
+
+Investors
+
+News
+
+Responsible business
+
+Contact
+
+ © Wayve 2026. All rights reserved
+
+ Wayve Technologies Ltd. 
+
+ Registered in England Number: 10924127
+
+ twitter
+linkedin
+youtube
+
+Terms of use
+
+Privacy & Cookies

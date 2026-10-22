@@ -1,0 +1,286 @@
+{
+  "E": [
+    [
+      -1.5623325904210408,
+      -1.9139567613601685
+    ],
+    [
+      -1.7775209347407024,
+      -1.9167865912119548
+    ],
+    [
+      -1.9281543890635173,
+      -2.0092487732569375
+    ]
+  ],
+  "E_free": [
+    [
+      0.8134149917297893,
+      0.4555360163251559
+    ],
+    [
+      0.730557705130842,
+      0.4622528464843829
+    ],
+    [
+      0.5955865373214085,
+      0.3415956258773804
+    ]
+  ],
+  "E_gap": [
+    [
+      1.165752835571766,
+      0.6643358461558818
+    ],
+    [
+      1.0933086873756515,
+      0.6969850939388076
+    ],
+    [
+      0.871264205707444,
+      0.48365746891746914
+    ]
+  ],
+  "S": [
+    [
+      1.0,
+      0.6666666666666666
+    ],
+    [
+      1.0,
+      0.6666666666666666
+    ],
+    [
+      1.0,
+      0.6666666666666666
+    ]
+  ],
+  "S_violation": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "S_timeout": [
+    [
+      0.0,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.3333333333333333
+    ]
+  ],
+  "checkpoint_hashes": [
+    "b6c597f902bef67fdd0ec776b96d9d219e54c952e05ac049358247b854f919a3",
+    "28ac15c3a5538d0b7d95c828ccc8641aa6f1914dad0bdae677df76dff43f8125",
+    "91ebbaf7cac7877534a5e1afe86d6982ed323210eff740b6c2dd27e8d6b5cde2"
+  ],
+  "buffer_audits": [
+    {
+      "stream_position": 18,
+      "unique_segments_seen": 18,
+      "inserted_segments": 18,
+      "buffer_slots": 18,
+      "buffer_payload_bytes": 32202,
+      "buffer_total_estimate_bytes": 33354,
+      "capacity_bytes": 4000000,
+      "evictions": 0,
+      "replacements": 0,
+      "admissions_rejected": 0,
+      "first_eviction_at": null,
+      "first_replacement_at": null,
+      "segment_ages": [
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "segment_age_distribution": {
+        "11-100": 7,
+        "1-10": 10,
+        "0-0": 1
+      },
+      "source_phase_distribution": {
+        "B": 18
+      },
+      "replay_draw_source_counts": {},
+      "buffer_content_hash": "4ab661f9093de8a3d9a20793173fea39242e6787860d6f985742f5ec6f411749"
+    },
+    {
+      "stream_position": 36,
+      "unique_segments_seen": 36,
+      "inserted_segments": 36,
+      "buffer_slots": 36,
+      "buffer_payload_bytes": 64404,
+      "buffer_total_estimate_bytes": 66708,
+      "capacity_bytes": 4000000,
+      "evictions": 0,
+      "replacements": 0,
+      "admissions_rejected": 0,
+      "first_eviction_at": null,
+      "first_replacement_at": null,
+      "segment_ages": [
+        35,
+        34,
+        33,
+        32,
+        31,
+        30,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "segment_age_distribution": {
+        "11-100": 25,
+        "1-10": 10,
+        "0-0": 1
+      },
+      "source_phase_distribution": {
+        "B": 18,
+        "A": 18
+      },
+      "replay_draw_source_counts": {
+        "A": 465,
+        "B": 495
+      },
+      "buffer_content_hash": "18df77184f33a3548f53b60b9b5d26c66c23b4db2abffe5fab834166b8261c8a"
+    },
+    {
+      "stream_position": 48,
+      "unique_segments_seen": 48,
+      "inserted_segments": 48,
+      "buffer_slots": 48,
+      "buffer_payload_bytes": 85872,
+      "buffer_total_estimate_bytes": 88944,
+      "capacity_bytes": 4000000,
+      "evictions": 0,
+      "replacements": 0,
+      "admissions_rejected": 0,
+      "first_eviction_at": null,
+      "first_replacement_at": null,
+      "segment_ages": [
+        47,
+        46,
+        45,
+        44,
+        43,
+        42,
+        41,
+        40,
+        39,
+        38,
+        37,
+        36,
+        35,
+        34,
+        33,
+        32,
+        31,
+        30,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "segment_age_distribution": {
+        "11-100": 37,
+        "1-10": 10,
+        "0-0": 1
+      },
+      "source_phase_distribution": {
+        "B": 30,
+        "A": 18
+      },
+      "replay_draw_source_counts": {
+        "A": 827,
+        "B": 1093
+      },
+      "buffer_content_hash": "4ddb4d6f88f87c0b942861ebb8e643dc220d73471bec786507d1caeaa1d9922b"
+    }
+  ],
+  "mean_R": 0.0,
+  "pct_zero_R": 1.0,
+  "u_hat": [
+    19
+  ]
+}

@@ -1,0 +1,547 @@
+=== PDF PAGE 1 ===
+                     Benchmarking World Models
+                 for Continual Learning on Compositional Tasks
+
+
+                          Haoyu Zhou*, Joe Watson, Anson Lei, and Ingmar Posner
+
+
+         Abstract— A desirable property of a world model  is the                   Action-Composition Suite
+        ability to learn continually across  tasks, adapting to new      ?     different action, same perception    +   action composition
+       environments without forgetting what the agent has already
+        learnt. In particular, the ability to retain and reuse knowledge
+       obtained from prior experiences underpins an agent’s ability to
+         efficiently adapt to novel environments, as the dynamics of the
+        physical world can often be described in recurring mechanisms.
+       However, the world model’s measure of adaptation entangles
+      two abilities: the speed and capacity to learn unseen tasks,
+                                                                                   Perception-Composition Suite2026  and the reuse of knowledge already acquired, since incoming
+        tasks carry novel content alongside what recurs. In order to      ?     different perception, same action    +  percep. composition
+        isolate knowledge reuse from prior experiences, we propose a
+       compositional continual learning benchmark for world models inSep       robot manipulation. Specifically, we design each task curriculum
+18  within thecompositionalsequence. Wetasksfurtherthatfactorisecombinethisaspectscompositionof the tasksalongseenthe
+       axes of action and perception to better understand how different
+       input modalities bottleneck knowledge reuse. We evaluate state-                     Full-Composition Suite
+        of-the-art world models under canonical continual learning
+                                                                   ?   different perception, different action   +     full composition       methods, alongside a modular world model whose dynamics
+       backbone contains explicitly reusable components. Results show
+        that modularity balances reuse against forgetting better than[cs.LG]  conventional methods, but none solve the problem fully, leaving
+        clear room for continual world models built to reuse without
+        forgetting. More details are available on our project website.
+
+                                    I. INTRODUCTION                                                                          Forgetting                                                                                                     Continual
+         Agents should be able to solve a sequence of related tasks           +   Evaluation                                                                                                                  Reusing
+        efficiently by using and reusing their acquired knowledge.    World Models
+      Methods using world models are a natural solution, as the
+        learnt dynamics model is a persistent component across tasks.    Fig. 1.  Overview of our compositional continual learning benchmark
+                                                                                       for world models in robot manipulation. Top: Each task suite presents a
+       In this work, we propose a benchmark for evaluating contin-                                                                                 sequence of primitive manipulation tasks, ending with a composition task that
+       ual reinforcement learning with world models, specifically    recombines them across action, perception, or full composition axes. Bottom:
+       looking at robot manipulation due to its compositional nature.  We evaluate the continual learning ability of world models to efficiently
+                                                                                     adapt to the composition tasks through knowledge reuse, without forgetting
+          Existing continual learning benchmarks in robot manipula-                                                                                      previously learnt primitives along the sequence.
+        tion [1], [2] investigate how well models adapt to new tasks
+       without forgetting previous ones. Their measure of adaptation,   learning. We design task sequences that end with a com-arXiv:2609.22055v1
+       however, usually entangles the raw speed of learning new   position task built by recombining the primitive tasks that
+        interactions, and the ability to reuse previous knowledge.   precede  it, examining how well world models are able to
+       This entanglement arises because every task arriving in their   reuse without forgetting. We further factorise this composition
+       sequences carries novel, previously unseen content alongside   along the two inputs a world model is conditioned on, namely
+       the objects and actions that recur. In the context of world   action and perception, into separate task suites. The results
+       models, we argue that reuse is the main route to efficient    therefore reveal not only whether a model reuses, but also
+        adaptation, as the dynamics of the environment can often be   along which input modality that reuse succeeds or fails.
+       explained by a small set of reusable mechanisms [3]–[5].     We evaluate state-of-the-art world models paired with
+         In this light, we propose a benchmark that isolates the   conventional continual learning methods on our benchmark to
+        reusability of world models in model-based reinforcement   see how far they carry world models towards compositional
+                                                                        continual learning. Additionally, we look into a modular world
+           All authors are with the Applied  Artificial Intelligence (A2I) Lab,   model, whose dynamics are a mixture of experts rather than
+        Department of Engineering Science, University of Oxford. {haoyu,
+      joewatson, anson, ingmar}@robots.ox.ac.uk         a monolithic network. Such an explicitly factorised model
+          * Corresponding author                                                   is a direct architectural expression of our view, since its
+
+=== PDF PAGE 2 ===
+                                                TABLE I
+Comparison of robot manipulation benchmark designs. Task Suite Structure groups related tasks into suites, Compositional Structure exposes the model
+
+with primitive tasks then test compositional generalisation, Continual Learning Protocol forces the models to learn in a curriculum and evaluate forgetting
+  while adaptation happens, Dense, Monolithic Reward enables RL benchmarking, and Expert Demo/Policy provide expert demonstration for offline
+                                 training. While many benchmarks look at different bits, ours evaluates them comprehensively.
+
+                        Task Suite              Compositional               Continual Learning               Dense, Monolithic                 Expert
+                           Structure                  Structure                       Protocol                     Reward                   Demo/Policy
+BEHAVIOR-1K             ✗                     ✗                        ✗                          ✗                 ✓
+CALVIN              ✓               ✓                        ✗                          ✗                 ✓
+CausalWorld            ✓                    ✗                        ✗                   ✓                       ✗
+Colosseum                 ✗                     ✗                        ✗                          ✗                 ✓
+CompoSuite                ✗               ✓                        ✗                   ✓                 ✓
+Continual World         ✓                    ✗                  ✓                   ✓                       ✗
+CRIL               ✓                    ✗                  ✓                         ✗                 ✓
+Franka Kitchen             ✗               ✓                        ✗                          ✗                 ✓
+iManip               ✓                    ✗                  ✓                         ✗                 ✓
+LIBERO              ✓               ✓                  ✓                         ✗                 ✓
+ManiSkill3            ✓                    ✗                        ✗                   ✓                 ✓
+MetaWorld            ✓                    ✗                        ✗                   ✓                 ✓
+NBAgent             ✓                    ✗                  ✓                         ✗                 ✓
+RLBench             ✓                    ✗                        ✗                          ✗                 ✓
+RoboCasa365           ✓               ✓                  ✓                         ✗                 ✓
+RoboCerebra           ✓               ✓                        ✗                          ✗                 ✓
+RoboMimic                ✗                     ✗                        ✗                   ✓                 ✓
+VIMA-Bench           ✓               ✓                        ✗                          ✗                 ✓
+VLMbench                ✗               ✓                        ✗                          ✗                 ✓
+Ours                ✓               ✓                  ✓                   ✓                 ✓
+
+modules are candidate reusable components that mirror the    tary line focuses on demonstration-driven evaluation, offline
+compositional structure of the environment. Whether modular    learning, and long-horizon manipulation, from structured
+world models enable compositional continual learning is what   human demonstration datasets to kitchen-style and household
+our benchmark asks. We also introduce a principled way to    tasks [12], [13]. Together they provide rich task diversity,
+separate world models into a task-agnostic backbone and   abundant demonstrations, and vivid rendering, but target
+task-specific heads, applying continual learning only to the    single-task or multi-task learning rather than the sequential
+part meant to capture reusable mechanisms. In summary, our    task arrival a general-purpose robot meets over its lifetime.
+key contributions are:                                                                   b) Continual learning robot manipulation benchmarks:
+   • A compositional continual learning benchmark. We  A more closely  related  cluster of benchmarking works
+     build a benchmark for world models in robot manip-   directly evaluates the continual learning performance in
+     ulation, where each task sequence ends with a task   robot manipulation settings. Continual World [2] arranges
+     constructed by recombining previous primitives, and is   sequences of Meta-World [7] tasks and evaluates continual RL
+     factorised along action and perception, so that forward   agents through forward-transfer and forgetting metrics, but
+     transfer isolates reuse and localises where it fails.           its sequences are built from monolithic tasks, which does not
+   • A principled separation of world models for continual    align with evaluating the compositional aspect of continual
+     learning. We distinguish the task-agnostic backbone that    learning. LIBERO [1] extends continual robot learning with
+    must be learnt continually from the task-specific heads    task suites organised around spatial, object, goal, and mixed
+     that need not be, and apply continual learning methods    distribution shifts. However, these shifts are pairwise rather
+     only to the former.                                     than cumulative: each task varies relative to its neighbours,
+   • An evaluation of state-of-the-art world models. We   and no task is defined as a recombination of everything that
+     evaluate monolithic world models under canonical   precedes it. A model can score well by adapting to the most
+     continual learning methods to see how far they carry   recent shift alone, without ever reusing its full history.
+    world models towards compositional continual learning,                                                                       c) Composition robot manipulation benchmarks: A
+     alongside a continual variant we construct on a modular                                                                    third cluster targets compositional or causal generalisation
+    world model to see what modularity adds.                                                                          explicitly. CompoSuite [14] factorises 256 manipulation tasks
+                                                         along robot, object, objective and obstacle axes, exposing
+                        II. RELATED WORK
+                                                             shared components across tasks; VIMA-Bench [15] formalises
+     a) General-purpose robot manipulation benchmarks:    multimodal tasks under a four-level generalisation protocol;
+A first wave of manipulation benchmarks has emphasised  CALVIN [16] composes long-horizon language-conditioned
+broad task coverage, visual realism, and policy generalisation    skills across four environments; THE COLOSSEUM [17]
+in single or multi-task regimes. Several benchmarks provide    systematically perturbs RLBench tasks along fourteen environ-
+diverse manipulation suites with expert demonstrations or   mental axes; and VLMbench [18] provides a compositional
+meta-learning structure [6], [7], while others scale robot   vision-and-language manipulation suite. CausalWorld [19]
+learning through larger asset libraries, multiple embodiments,    sits adjacent to this line, enabling fine-grained interventions
+and more realistic household scenes [8]–[11]. A complemen-   over causal factors such as mass, colour, friction to study
+
+=== PDF PAGE 3 ===
+transfer. These benchmarks make the compositional structure        b) The world model architecture perspective (Section III-
+of manipulation explicit, but evaluate it only under a static   C): We partition a world model into the task-agnostic back-
+training regime. The agent is given the full task distribution   bone θ and the task-specific heads ϕt, e.g., state prediction
+up front, with no continual arrival nor measurement of    is task-agnostic while reward prediction is task-specific. This
+whether previously learnt content is retained while reusing.   detail motivates how we apply continual learning to world
+We summarise this comparison in Table I.                   models.
+                                                              Section III-D adapts our baselines to the benchmark
+       III. COMPOSITIONAL CONTINUAL LEARNING
+                                                                    interface, and Section III-E applies continual learning to
+        BENCHMARK FOR WORLD MODELS
+                                                             monolithic and modular world models, with a frozen-encoder
+A. Problem setting                                            diagnostic that isolates what modularity contributes.
+  We consider a curriculum of T tasks arriving in sequence,
+                                                             B. Factorising composition along action and perceptionwhere each task is a partially observed Markov decision
+process Tt =  (St, A, O, pt, rt, γ) with underlying states     At each step, a world model takes two inputs: an action to
+sh ∈St, actions ah ∈A, observations oh ∈O, transition   be taken, and current perception, which in our case consists
+distribution pt(sh+1  | sh, ah), reward rt and discount γ,   of multiple camera views and proprioception. The dynamics it
+where h indexes timesteps within an episode. The observation   must learn are therefore conditioned on both. This motivates
+space O and the continuous action space A are shared    the central design choice of our benchmark’s task suites, we
+across  all tasks. The goal  is to maximise the expected   compose primitive skills along these two input modalities,
+discounted return Ji(π) = E[Ph γhri(sh, ah)] on each task   yielding three task suite types:
+i ≤t encountered so  far, while only the current task’s        a) Action-composition: The perception context is held
+environment is available for the agent to interact with. We    fixed. The scene and objects stay consistent while the final
+solve each task using a parametric world model W = (θ, ϕt),   composition task combines action primitives learnt through
+where θ ∈Rm denotes the task-agnostic parameters capturing   the curriculum,  e.g., reaching and grasping. This design
+reusable environment dynamics, and ϕt ∈Rn represents the    isolates whether the model reuses across the action space
+task-specific parameters for each task. The task-agnostic part   under a familiar perception input.
+compresses perception into a latent zh ∈Z and predicts how        b) Perception-composition: The action primitives are
+that latent evolves, given very generally by                   held approximately fixed. The same manipulation is per-
+                                                       formed on objects with different visual appearances, and the
+ zh ∼eθ(· | zh−1, ah−1, oh),   ˆzh+1 ∼dθ(· | zh, ah), (1)                                                           composition task operates on an unseen combination of them.
+ where eθ encodes the current observation into the latent given   This design isolates whether the model reuses across the
+the preceding latent and action, and dθ predicts the next latent   perception space under a familiar action distribution.
+from the latent and action alone, enabling action-conditioned         c) Full composition: Both action and perception axes
+latent rollouts. A set of heads ϕt then consumes zh to produce   change simultaneously. The primitive tasks differ in both
+the quantities needed for control on task  t, e.g., reward,   action primitive and perception context, and the composition
+termination, value estimation, and a policy. The backbones    task combines both.
+we evaluate populate the general description in Equation 1    As discussed in Section II, no existing benchmark ends
+differently. DreamerV3 [20] carries the recurrence in eθ   a curriculum with a composition  task  that recombines
+through an explicit sequence model with a stochastic latent,   primitives preceding it to isolate reuse, let alone factorises that
+reconstructs observations with a decoder, and acts through its   composition by input modality. We construct our benchmark
+policy directly, while TD-MPC2 [21] and PWM [22] produce   using Meta-World’s [7] assets and environments, designing
+a deterministic latent through a feed-forward network, are    six composition task suites in total listed in Table II.
+decoder-free, and use the policy as a prior for planning. These
+                                                         C. Model separation and continual learning adaptationdifferences change which components instantiate (eθ, dθ, ϕt),
+but not the fact that every model in this family is an action-    Our second perspective is a structural way of applying
+and perception-conditioned latent predictor.                    continual learning in world models. As illustrated in Figure
+  Our problem formulation exposes two properties that our    2, a world model naturally partitions into two groups by
+benchmark builds on throughout: the two inputs a world   semantic role. The task-agnostic components capture how
+model is conditioned on, and the separation of its parameters.   the world evolves and how observations are generated, and
+     a) The world model input perspective (Section III-B):   should be independent of any specific task. The task-specific
+A world model is characterised by  its input modality at   components consume the latent representation produced by
+each step, namely action and perception. These modalities    the task-agnostic components to decide what the robot should
+enter the model through different components: perception is   do, and depend entirely on the task definition.
+consumed by the encoder before the dynamics are queried,     This partition is consequential for how we apply continual
+while the action conditions the dynamics model directly. This    learning, illustrated in Algorithm 1. When a new task arrives,
+perspective motivates us to factorise the composition task    the novel observations and dynamics must be absorbed by the
+suites along these two axes, resolving a single compositional    task-agnostic part of the world model continually. The task-
+score into where reuse breaks.                                    specific heads are instantiated for each task and re-initialised
+
+=== PDF PAGE 4 ===
+                     TABLE II
+                                                                                   Task Agnostic              Task SpecificThe six composition task suites. primitives are trained in the listed order,
+                    final composition task is shown in bold                                                                                   a1  r1 q1
+                                                                                                                                           enc.Suite          Primitive Tasks →Composition task                                                                                            a2  r2 q2
+Action composition                                                                                                                                                     dec.              a3  r3 q3
+Reach         reach in xy (plane) →reach in xz →reach in yz →reach in xyz                              dynamics              …
+Grasp         pick cube →place cube →pick and place cube
+
+Perception composition                                                              Fig. 2.  World model separation for continual learning. The task-agnostic
+BinPnP        pick and place cube from red bin to blue bin                           part captures how the world evolves and is learnt continually across the
+           →yellow to blue →red to purple →yellow to purple               curriculum. The task-specific heads consume the dynamics latent and are
+PnPBlock      pick and place red block →pick and place blue block                    re-initialised for each new task.
+           →stack the two blocks
+Full composition                                           Algorithm 1 Continual learning and evaluation protocol
+DrawerPnP    pick and place cube →open drawer                                  Input: T tasks; CL method C; World model W = (θ, ϕ)
+         →open drawer then pick and place cube inside                      1: initialise task-agnostic backbone θ
+PnPBoxClose  pick and place cube →close box →                                    2: for t = 1 to T do
+              pick and place cube inside box then close it                           3:      initialise fresh task-specific heads ϕt
+                                                                                     4:    while task t training do
+                                                                                     5:       θ ←C(θ)                  ▷update backbone continuallywhen the curriculum advances. This separation is because
+                                                                                     6:       ϕt ←update(ϕt)            ▷update heads independently
+different tasks can be modelled using a shared world model,     7:    end while
+while each has its own reward and optimal policy.                  8:     store ϕt                              ▷freeze head for task t
+                                                                                     9:     for i = 1 to t do
+D. Baseline world models and interface adaptation              10:       Ri(t) ←evaluate(θ, ϕi) on task i            ▷eval task i
+                                                                             11:    end for
+  We evaluate three world-model families under the model-    12: end for
+                                                                             13: return {Ri(t)}based reinforcement learning view introduced above, namely
+DreamerV3 [20], TD-MPC2 [21], and prismatic world model
+(PWM) [22]. The first two serve as our monolithic baselines,   and mix uniform samples from it into the backbone updates
+while PWM is our modular baseline.                            for the current task, so that earlier dynamics continue to be
+  We present all baselines with the same observation space O   rehearsed as new tasks arrive. Elastic weight consolidation
+and action space A. Observations ot ∈O consist of channel-  (EWC) [24] represents the regularisation family. After each
+                                                                     task, we estimate the diagonal Fisher information of thestacked images from three camera views (topview, frontview,
+gripperPOV) and a 7-D proprioceptive vector comprising   parameters to represent the importance of each parameter,
+                                                       and add a quadratic penalty that discourages important onesend-effector pose, velocity, and gripper status. The action
+space a ∈R4 comprises relative end-effector displacement   from drifting. PackNet [25] represents the parameter-isolation
+∆p ∈R3 and a scalar gripper command g ∈R. Each task    family. After training on each task, we prune the backbone to
+                                                                     retain 25% [25] of its remaining free parameters and freezehas a success-based absorbing state. We rescale the original
+reward of each task to [−1, 0] to encourage minimum-time    that subset as a protected sub-network. Together with naive
+                                                        Fine-tuning (FT), four continual learning paradigms aresolutions when combined with the absorbing state.
+                                                           adapted for each monolithic world model to benchmark.   Fitting each baseline to this interface requires three modifi-
+cations: (i) widening or replacing the visual encoder, typically        b) Modular world model: For the modular world model
+designed for a single low-resolution frame, so that it accepts   motivated in Secion I, we build upon the mixture-of-experts
+the 9-channel multi-camera image; (ii) adding an MLP branch   (MoE) world model PWM [22], which extends TD-MPC2
+for proprioception and a fusion step that combines the two    to multiple dynamics experts  that produce intermediate
+modalities before forming the latent state; and (iii) ensuring    representations, combined by a learnt soft router to produce
+that the action interface supports continuous control. Beyond    the final latent, making it a close counterpart to TD-MPC2.
+these changes, we preserve the native architecture, planning     The original PWM, however, is designed for multi-task
+or imagination procedure, and actor-critic training of each    learning.  It  trains on  all tasks  jointly and provides no
+baseline as faithfully as possible.                        mechanism for tasks that arrive in sequence, so we  first
+                                                                construct a continual variant by transferring the progressive
+E. Continual learning with world models                     mixture-of-experts idea from Wang et al. [26]. For each
+     a) Monolithic world model: Following the model sep-   incoming task we introduce K = 3 new trainable dynamics
+aration of Section III-C, we apply three popular continual    experts, while the experts of previous tasks are frozen. The
+learning methods to the task-agnostic parts, spanning the    router can access all experts activated up to the current task,
+canonical families of replay, regularisation, and parameter   so the model can reuse previously learnt dynamics while still
+isolation. The implementation follows their original formula-   introducing new capacity when needed.
+tions [23]–[25] in DreamerV3 and TD-MPC2: Experience         c) Frozen-encoder diagnostic: While our modification
+replay (ER) represents the replay family. We maintain a buffer    lets PWM’s dynamics model learn and combine experts
+holding 5% [23] of each previously seen task’s raw transitions   progressively along the curriculum, the results it produces
+
+=== PDF PAGE 5 ===
+                      Conventional continual learning on monolithic world models                Modular world model vs. Monolithic world model
+
+                   BWT (%) ↓                    FWT (%) ↑                    BWT (%) ↓           FWT (%) ↑
+
+        Reach
+
+
+
+
+        Grasp
+
+
+
+       BinPnP
+
+
+
+
+     PnPBlock
+
+
+
+   DrawerPnP
+
+
+
+  PnPBoxClose
+
+
+
+
+
+      Average
+
+
+
+
+
+                                                      DreamerV3     TD-MPC2    PWM        Best in family
+
+
+Fig. 3.  Continual learning performance on all six task suites. Task suites are shaded by composition type. Lower BWT and higher FWT are better,
+black outlines mark the best method within a backbone. Left: the monolithic backbones DreamerV3 (blue) and TD-MPC2 (orange) under four continual
+learning methods. Right: modular PWM (teal) against monolithic TD-MPC2 (orange), with a scratch or a pretrained frozen encoder. Bars show the mean
+over three random seeds with minimum and maximum scores indicated.
+
+do not yet isolate what the modular design contributes.   enabling FWT and BWT calculation. We  first report the
+Its encoder remains a single network that keeps updating  BWT and FWT scores of different backbones and methods
+throughout the curriculum. The experts therefore operate on   under our benchmark (Figure 3) and analyse the results based
+a latent representation that is itself drifting, and any result is   on our composition point of view in Section IV-A. Then we
+thus entangled with this encoder drift.                           investigate whether the modular world model actually reuses
+  To remove  this  effect and  isolate what the modular    its previously learnt components through visualisations and
+architecture contributes, we pretrain the encoder in PWM    ablations in Section IV-B. Further details on metric definitions,
+with a simple autoencoder reconstruction objective on expert    per-task absolute returns for each backbone, full numerical
+demonstrations of all tasks in our benchmark, then freeze it    results, and complete training curves are provided in the
+throughout sequential learning. To control for the contribution   appendix section on our project website.
+of this privileged encoder, we use the exact same encoder
+                                                             A. Baseline Performance and Comparison
+checkpoint on the monolithic TD-MPC2 for comparison,
+attributing any remaining performance gap to the modular        a) DreamerV3 outperforms TD-MPC2: Under naive
+dynamics design, up to the additional capacity it introduces.    fine-tuning and  all three conventional continual learning
+                                                        methods, DreamerV3 consistently outperforms TD-MPC2
+                    IV. EXPERIMENTS                    on both BWT and FWT, as shown in the left half of Figure 3.
+  Following the continual learning protocol discussed in  We attribute this to DreamerV3’s generative reconstruction
+Section III-C, we report two metrics:                           objective, which encourages its latent to encode the scene
+  Backward transfer (BWT) [27] measures how much   more broadly than the current task alone requires. In contrast,
+earlier tasks degrade after their training ends and new tasks  TD-MPC2 is decoder-free by design and shapes its latent only
+start. Lower BWT indicates less forgetting.                   through latent consistency, reward prediction and TDlearning,
+  Forward transfer (FWT) [2] measures how fast the final   none of which requires the representation to retain scene
+composition task is learnt relative to learning it from scratch.   detail the current task does not use.
+Higher FWT indicates more reuse. FWT is only measured        b) Conventional methods trade forward transfer against
+on the final composition task to evaluate reusing.            backward transfer: No conventional method achieves both,
+  Cumulative discounted returns achieved during training   each sits at a different point along the same trade-off.
+and evaluation are normalised between a failure floor of      Fine-tuning is second only to ER in forward transfer. When
+0 and a scripted oracle policy reference of 100, further    the composition task arrives, the backbone already encodes the
+
+=== PDF PAGE 6 ===
+required primitives, and every parameter is directly available.                        TABLE III
+But with no forgetting prevention, the parameters it reads       Performance by composition axis. BWT↓and FWT↑grouped by
+are the ones it writes, so nothing separates recombining a     composition type, each averaged over all four continual learning methods
+mechanism from overwriting it, giving the most forgetting.     and both task suites of that modality. Bold indicates the best performance
+  ER preserves what fine-tuning reuses, keeping predictions                  of each backbone across the composition axis.
+on earlier dynamics correct while parameters  still move
+                                                                                           Action            Perception             Full
+freely to recombine for the composition task. This yields the
+best forward transfer of all, with roughly half fine-tuning’s    Backbone   BWT↓  FWT↑  BWT↓   FWT↑  BWT↓  FWT↑
+forgetting. However, drift is only slowed rather than stopped,   DreamerV3     5.94     21.56    11.79    24.52    30.12    15.54
+and the buffer grows unbounded as more tasks arrive.        TD-MPC2     32.15     16.76    57.81   −1.88    68.68     1.54
+ EWC prevents forgetting through penalising updates to                                                        performance on that composition axis, in Table III. BWT
+the parameters holding prior knowledge. It can then neither                                                       worsens monotonically from action to perception to full
+move those parameters to recombine them, as fine-tuning                                                         composition on both backbones. FWT instead separates
+and ER do, nor fall back on free capacity to reuse them, as                                                         them. DreamerV3 stays within a narrow band across all
+PackNet does. It is the weakest method here, retaining less                                                                  three axes, whereas TD-MPC2 loses forward transfer entirely
+well than PackNet while leaving the model worse at learning                                                      once perception is involved. This ordering follows where
+the composition task than starting from scratch.                                                        each axis enters the model. Recombining actions under a
+  PackNet comes closest because freezing is paired with a                                                                 familiar scene leaves the dynamics model a shifted action
+pathway for reusing. While pruning and freezing one sub-                                                                     distribution over a stable visual latent, whereas a perception
+network per task, task t during inference activates every                                                                        shift lands on the encoder and also reaches the dynamics
+parameter allocated to tasks n ≤t, so primitives remain                                                   model through a drifting visual latent. Full composition
+available as reusable components, and the pruned remainder                                                               perturbs both inputs directly at once, and neither backbone
+is unpenalised from learning a combination over previous                                                               reuses without forgetting there.
+knowledge. PackNet therefore drives forgetting near zero
+while retaining competitive forward transfer. The escape is   B. Probing Reuse in the Modular World Model
+only partial, as model capacity shrinks along the sequence, so      Section IV-A showed that, under a frozen encoder, PWM
+forward transfer still trails fine-tuning and ER. Also, pruning    largely eliminates forgetting while retaining competitive
+allocates a fixed fraction per task and bounds curriculum   forward transfer. However,  it remains less clear whether
+length in advance, making PackNet the least scalable.         adaptation  is based on reusing previous experts or on
+     c) Explicit modularity pushes the frontier further: PWM    learning the newly introduced ones. Our benchmark’s explicit
+preserves reusable components and enables recombination   compositional structure allows us to examine this distinction
+through an explicit architectural structure in the dynamics    directly. We therefore probe the pretrained, frozen-encoder
+model. Each task adds its own dynamics experts, which we  PWM by first inspecting whether routing reflects the known
+fix at three, while previous ones are frozen, and a router   task composition, then ablating expert access and routing
+learns to combine over them. Comparing it against its direct    to test how prior experts, new experts, and learnt weighting
+monolithic counterpart TD-MPC2 under our frozen encoder    contribute to composition-task performance.
+diagnostic to isolate modular design contributions, we see        a) Router weights recover task-level reuse structure
+a sharp improvement, shown in the right half of Figure 3.   in several curricula:  Fig. 4 compares the compositional
+Averaged across the six task suites, PWM reaches BWT 3.85    structure between tasks with how PWM reallocates weight
+and FWT 36.18 against TD-MPC2’s 34.97 and 38.11, nearly    to previously introduced experts. Across several curricula,
+eliminating forgetting by freezing experts while matching    the learnt routing broadly follows the expected reuse pattern,
+how fast TD-MPC2 learns the composition task under fine-   particularly for the Reach, Grasp, and BinPnP suites.
+tuning, a stronger baseline for forward transfer. Adaptation   Experts associated with recurring components tend to retain
+survives because the router supplies combining capacity, and   more of their original weight, while unrelated experts are more
+unlike PackNet, this capacity is added with each task rather   strongly down-weighted. BinPnP provides a clear example
+than carved from a shrinking pool, making the method more   during primitive-task learning: on the third task, the router
+scalable. However, modularity does not push the reuse axis    increases the weight assigned to experts from an overlapping
+further, as forward transfer only matches what the monolithic    prior task to 1.20× while reducing that of a non-overlapping
+model already achieved. Moreover, PWM’s advantage holds   one to 0.57×. Similar trends in Grasp and Reach also
+only under the privileged frozen encoder, without which its   suggest that PWM selectively allocates weight to prior experts
+performance is on par with TD-MPC2. Therefore, a design   when their underlying components recur.
+that reuses components more effectively, and an encoder that        b) Task-level routing may limit temporal composition:
+supplies a stable representation without privileged access to   However,  this correspondence between routing and task
+the full task distribution, both remain open.                     structure is not consistent across all task suites. In particular,
+     d) Difficulty  rises along the composition axis: We  we do not observe the expected reuse pattern in PnPBlock
+average the two suites of each composition type over all   and the two full-composition suites after composition learning.
+four continual learning methods, to represent the overall  We attribute this to PWM’s router being task-conditioned
+
+=== PDF PAGE 7 ===
+             Task Composition Structure       Task Weight Relative Change                      Expert Weight Ratio
+
+
+
+      Reach
+
+
+
+       Grasp
+
+
+
+     BinPnP
+
+
+
+   PnPBlock
+
+
+
+  DrawerPnP
+
+
+
+PnPBoxClose
+
+                  none     full     partial
+                                                    0.25x    1x     1.75x                   0      0.5     1   2         4.5
+                 Task reuse structure                   Relative weight ratio                         Uniformed expert weight
+
+
+Fig. 4.  Task composition structure and expert routing dynamics. Left: Task-composition structure for each curriculum. For a matrix with rows i and
+columns j, entry (i, j) indicates whether task i contains a reusable component from task j along the corresponding action, perception, or full-composition
+axis. Middle: Relative change in the average routing weight assigned to the three experts introduced by each task. Each entry is expressed as a ratio to that
+task’s weight immediately after learning the corresponding task itself; 1× denotes no change, values below 1× indicate down-weighting, and values above
+1× indicate increased weighting. If PWM reuses experts according to the task-composition structure, the pattern in this panel should broadly correspond to
+that on the left. Right: Detailed routing weights over individual experts at each curriculum stage, normalised by the uniform allocation 1/Kactive, such that
+1.0 denotes uniform weighting. Each row shows the expert weight allocation after training on a task, while each column tracks the routing weight of a
+specific expert over the curriculum. The boxed final row shows routing after learning the composition task.
+
+rather than state-conditioned. A fixed expert allocation is    experts from primitive tasks, retaining only new experts for
+learnt for each task, preventing the router from varying   composition task, and uniformly weighting all, each relative to
+its allocation on-the-fly. This fixed router may limit  its    the full learnt mixture. Prior experts alone retain near-baseline
+suitability for temporally composed tasks, where different   performance on BinPnP, providing clear functional support
+primitives are required at different stages. Notably, the three    for our routing analysis. They also preserve substantial return
+suites without a clear routing correspondence involve such   on Reach and DrawerPnP, although prediction fidelity
+temporal composition. More generally, composition tasks may   drops more sharply. The DrawerPnP result demonstrates
+also introduce interactions that are not captured by either    that useful prior dynamics remain available even when routing
+primitive in isolation, such as transitions between them. These   does not clearly reflect expected compositional structure. New
+observations suggest that effective reuse may require both   experts alone perform poorly across suites, while uniform
+routing that adapts across stages of a task and additional    routing falls well below the full mixture, showing that having
+capacity to capture interactions between primitives.            experts is insufficient without learning their routing. Together,
+     c) Composition learning preserves expert-level prefer-   these results are consistent with functional reuse of prior
+ences: The right panel of Figure4 looks closer into the weight   dynamics through learnt routing.
+distribution for individual experts, and shows that expert-
+level preferences persist across all learning curriculums. The                       V. CONCLUSION
+highest-weighted expert within each primitive task remains
+top-ranked after composition learning in 13 out of 14 cases.    We propose a compositional continual learning benchmark
+Moreover, weight remains distributed across prior and new    for world models in robot manipulation, where each curricu-
+experts rather than concentrating exclusively on the newly   lum ends with a task built by recombining the primitives
+introduced capacity. This observation motivates us to design   preceding it, so that forward transfer isolates reuse from raw
+the following ablation to test whether their routing weights    learning speed. We also factorise the composition along action
+correspond to a functional contribution.                     and perception to localise where reuse without forgetting fails.
+     d) Expert ablation confirms functional reuse of prior ex-   Furthermore, we introduce a principled separation of world
+perts: To test whether routing patterns reflect functional reuse,   models into a continually learnt task-agnostic backbone and
+Figure 5 compares closed-loop return and open-loop latent    task-specific heads, giving a consistent way to apply continual
+prediction fidelity under three ablations: retaining only prior   learning across this model family.
+
+=== PDF PAGE 8 ===
+           Expert ablation on composition task                                REFERENCES
+
+     %
+                                                                                     [1] B. Liu, Y. Zhu, C. Gao, Y. Feng, Q. Liu et al., “LIBERO: Benchmarking
+                                                                      knowledge transfer for lifelong robot learning,” Advances in Neural
+                                                                                Information Processing Systems (NeurIPS), 2023.
+                                                                                     [2] M. Wołczyk, M. Zaj˛ac, R. Pascanu, Ł. Kuci´nski, and P. Miło´s, “Contin-
+                                                                                       ual World: A robotic benchmark for continual reinforcement learning,”
+                                                                         Advances in Neural Information Processing Systems (NeurIPS), 2021.
+                                                                                     [3] B. Schölkopf, F. Locatello, S. Bauer, N. R. Ke, N. Kalchbrenner et al.,
+                                                                        “Toward causal representation learning,” Proceedings of the IEEE, 2021.
+                                                                                     [4]  I. Posner, A. Lei, and B. Schölkopf, “From observation to insight:
+                                                                             Mechanistic world models and the quest for autonomous discovery,”
+                                                                              arXiv preprint arXiv:2607.12474, 2026.
+                                                                                     [5]  I. Momennejad and R. Raileanu, “A compositional framework for
+                                                                           open-ended intelligence,” arXiv preprint arXiv:2606.15386, 2026.
+                                                                                     [6]  S. James, Z. Ma, D. R. Arrojo, and A. J. Davison, “RLBench: The
+                                                                                 robot learning benchmark & learning environment,” IEEE Robotics
+                                                                      and Automation Letters, vol. 5, no. 2, pp. 3019–3026, 2020.
+                                                                                     [7]  T. Yu, D. Quillen, Z. He, R. Julian, K. Hausman et al., “Meta-World:
+                                               A benchmark and evaluation for multi-task and meta reinforcement
+                                                                                         learning,” in Conference on Robot Learning (CoRL), 2020.
+                                                                                     [8]  J. Gu, F. Xiang, X. Li, Z. Ling, X. Liu et al., “Maniskill2: A unified
+                                                                     benchmark for generalizable manipulation skills,” in International
+                                                                            Conference on Learning Representations (ICLR), 2023.
+                                                                                     [9]  S. Tao, F. Xiang, A. Shukla, Y. Qin, X. Hinrichsen et al., “ManiSkill3:
+                                                    GPU parallelized robotics simulation and rendering for generalizable
+                   Closed-loop return        Unablated baseline                        embodied AI,” arXiv preprint arXiv:2410.00425, 2024.
+                  Open-loop fidelity                                              [10]  S. Nasiriany, A. Maddukuri, L. Zhang, A. Parikh, A. Lo et  al.,
+                                                                      “RoboCasa: Large-scale simulation of everyday tasks for generalist
+Fig. 5.  Expert ablation on the composition task. Closed-loop return          robots,” in Robotics: Science and Systems (RSS), 2024.
+and open-loop latent prediction fidelity on the composition tasks when    [11] C. Li, R. Zhang, J. Wong, C. Gokmen, S. Srivastava et al., “BEHAVIOR-
+activating only prior experts, only new composition task experts, or uniformly        1K: A benchmark for embodied AI with 1,000 everyday activities and
+weighting all, relative to the full learnt mixture. Prior experts retain substantial            realistic simulation,” in Conference on Robot Learning (CoRL), 2023.
+performance, while new experts alone and uniform routing perform worse.    [12]  J. Fu, A. Kumar, O. Nachum, G. Tucker, and S. Levine, “D4RL:
+                                                                                  Datasets for deep data-driven reinforcement learning,” arXiv preprint
+  Our evaluation shows  that no conventional continual         arXiv:2004.07219, 2020.
+learning method solves reuse without forgetting, all trading    [13]  S. Han, B. Qiu, Y. Liao, S. Huang, C. Gao et al., “RoboCerebra: A large-
+one side of  it for the other, and this difficulty increases          scale benchmark for long-horizon robotic manipulation evaluation,”
+                                                                         Advances in Neural Information Processing Systems (NeurIPS), 2026.
+along the action, perception, and full composition axes. An                                                                              [14]  J. A. Mendez, M. Hussing, M. Gummadi, and E. Eaton, “CompoSuite:
+explicit modular dynamics model drives forgetting close to      A compositional reinforcement learning benchmark,” in Conference
+zero while matching the forward transfer of its monolithic        on Lifelong Learning Agents (CoLLAs), 2022.
+                                                                              [15] Y. Jiang, A. Gupta, Z. Zhang, G. Wang, Y. Dou et  al., “VIMA:
+counterpart, but only under a diagnostic encoder pretrained                                                                      Robot  manipulation  with  multimodal  prompts,”  arXiv  preprint
+on demonstrations of all tasks and then frozen. Without this         arXiv:2303.04141, 2023.
+privilege, it is on par with that counterpart throughout. We    [16] O. Mees, L. Hermann, E. Rosete-Beas, and W. Burgard, “CALVIN: A
+read this as evidence for what explicit reusable model design        benchmark for language-conditioned policy learning for long-horizon
+                                                                                 robot manipulation tasks,” IEEE Robotics and Automation Letters,
+can buy, rather than as a state-of-the-art result. These results           vol. 7, no. 3, pp. 7327–7334, 2022.
+motivate world models that can combine prior experts more    [17] W. Pumacay, I. Singh, J. Duan, R. Krishna, J. Thomason, and D. Fox,
+effectively, and leverage general pre-trained features such as       “THE COLOSSEUM: A benchmark for evaluating generalization for
+                                                                                      robotic manipulation,” in IEEE International Conference on Robotics
+the DINOv2 features used by DINO-WM [28], towards a        and Automation (ICRA), 2024.
+fully task-agnostic backbone that reuses without forgetting.     [18] K. Zheng, X. Chen, O. C. Jenkins, and X. Wang, “VLMBench:
+  We acknowledge several limitations of our benchmark     A compositional benchmark for vision-and-language manipulation,”
+                                                                         Advances in Neural Information Processing Systems (NeurIPS), 2022.
+that can be improved. Our evaluation is limited to simulated    [19] O. Ahmed,  F.  Träuble, A. Goyal, A.  Neitz,  Y. Bengio  et  al.,
+curricula, online MBRL world models, and a single model size         “CausalWorld: A robotic manipulation benchmark for causal structure
+or expert number per baseline without controlled parameter        and  transfer  learning,”  in International Conference on Learning
+                                                                                  Representations ICLR, 2021.
+or compute budgets. We omit real-robot deployment because                                                                              [20] D. Hafner, J. Pasukonis, J. Ba, and T. Lillicrap, “Mastering diverse
+online MBRL requires on the order of 105–106 environment         domains through world models,” Nature, vol. 640, pp. 647–653, 2025.
+steps per task, repeated across six suites, multiple backbones,    [21] N. Hansen, H. Su, and X. Wang, “TD-MPC2: Scalable, robust
+                                                                         world models for continuous control,” in International Conferencemethods and seeds, and because our protocol relies on dense                                                                      on Learning Representations (ICLR), 2024.
+rewards, oracle-normalised returns and automatic resets that    [22] M. Li, X. Zhang, C. Yang, Z. Zheng, and Y. Yang, “Prismatic
+are simulator affordances. Porting the compositional protocol         world model: Learning compositional dynamics for planning in hybrid
+to hardware therefore depends on offline-pretrained backbones          systems,” arXiv preprint arXiv:2512.08411, 2025.
+                                                                              [23] D. Rolnick, A. Ahuja, J. Schwarz, T. Lillicrap, and G. Wayne, “Expe-
+and learnt success detection, which we leave to future work.           rience replay for continual learning,” Advances in Neural Information
+                                                                               Processing Systems (NeurIPS), 2019.
+                                                                              [24]  J. Kirkpatrick, R. Pascanu, N. Rabinowitz, J. Veness, G. Desjardins,
+                                                                                                et al., “Overcoming catastrophic forgetting in neural networks,” Pro-
+                                                                                ceedings of the National Academy of Sciences (PNAS), 2017.
+
+=== PDF PAGE 9 ===
+[25] A. Mallya and S. Lazebnik, “PackNet: Adding multiple tasks to a single
+     network by iterative pruning,” in Proceedings of the IEEE Conference
+     on Computer Vision and Pattern Recognition (CVPR), 2018.
+[26]  Y. Wang, Y. Zhang, M. Huo, R. Tian, X. Zhang et al., “Sparse diffusion
+      policy: A sparse, reusable, and flexible policy for robot learning,” in
+     Conference on Robot Learning (CoRL), 2024.
+[27] D. Lopez-Paz and M. Ranzato, “Gradient episodic memory  for
+      continual learning,” Advances in Neural Information Processing Systems
+     (NeurIPS), 2017.
+[28] G. Zhou, H. Pan, Y. LeCun, and L. Pinto, “DINO-WM: World models
+     on pre-trained visual features enable zero-shot planning,” arXiv preprint
+     arXiv:2411.04983, 2024.

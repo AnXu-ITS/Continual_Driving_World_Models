@@ -1,0 +1,10 @@
+{
+  "mode": "wm",
+  "fault": "none",
+  "received_observation": true,
+  "planned_commands": 60,
+  "checkpoint": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\research\\Experiment\\runs\\preformal_toy_vnext_20260918_r2\\checkpoints\\41001\\BAB\\reservoir\\M0.pt",
+  "model_hash": "2bd9e899dbdda069bd390d8f126f2bf5f9ded5f98b2a83ea3702c0c047c0794c",
+  "scope": "SINGLE_REAL_TARGET_COLOCATED_SUPERVISOR",
+  "formal_started": false
+}

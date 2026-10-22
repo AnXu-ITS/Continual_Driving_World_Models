@@ -1,0 +1,12 @@
+{
+  "artifact_bytes_at_end": 449101595,
+  "raw_jsonl_bytes_at_end": 270763340,
+  "checkpoint_bytes": 163582796,
+  "measurement_scope": "before final status; shared filesystem copies not de-duplicated",
+  "pid": 5844,
+  "rss_bytes": 559235072,
+  "process_lifetime_peak_rss_bytes": 588152832,
+  "GPU_used_for_training": false,
+  "GPU_peak_allocated_bytes": null,
+  "energy_joules": null
+}

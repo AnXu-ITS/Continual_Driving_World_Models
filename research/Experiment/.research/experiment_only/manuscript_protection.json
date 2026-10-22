@@ -1,0 +1,20 @@
+{
+  "protected_since_utc": "2026-09-18T22:35:37.411870+00:00",
+  "files": {
+    "Survey_paper/Continual_Update_Empirical_Sections.md": "cf76a62c1cfccdea4566e7be172df8f82c2aa387697992d2c20d907887cb0811",
+    "Survey_paper/README.md": "dc2965ea2c649e1699c9463f0d4e3e2666729fb93815eed70ce7ee6a5b52faeb",
+    "Survey_paper/Selected_Papers_Survey_v2.xlsx": "2b0903fa59077270c7d4efd5ba061f5ff7aa641eeda2e1a4f6b8e28182c50b33",
+    "Survey_paper/Selected_Papers_Survey_v3.csv": "5e34ef0a35709ee25f10da9500e020490cbceb5d74e94182ddf77d2d6da44b92",
+    "Survey_paper/outputs/user-import-20260918/Selected_Papers_Survey_v3.xlsx": "1cb092f15e03f29c8f4f9312e57c73b5ff42ff41f4102f08c0537e7586a4efb3",
+    "Survey_paper/outputs/user-import-20260918/Selected_Papers_Survey_v3.xlsx.inspect.ndjson": "c6bd792581a6d6770ffe7e4ba899265b28a6c26341fa177486de99820159415e",
+    "PROJECT_MAP.md": "466a81b65518717c157616f97777bc94c1bdb1b1dd740487662332bf381c91cf",
+    "README.en.md": "175d890e07b0fba43c3651cbe167ddb85ed7435331739741a9d8260c0b3e3ec0",
+    "README.md": "3bb0a768cae849547c583aab9654ddde7dac9f105ed9c85ccf358a3f68a7e799",
+    "TIV_Continual_Driving_World_Models_Narrative_Proposal.md": "b61e2eebc64883ca82d17e1b2ad28979358313c9ac4a8857cbaf7d35291a6a94",
+    "TIV_Evidence_Synthesis_and_Driving_Experiment_Plan.md": "26592fc6f103172a6b3a9cc8cd7b1ccb7abec935ccd53161cb21083cabb60635"
+  },
+  "absent_paths": [
+    "Survey_paper/Experiment_Results_Integration.md"
+  ],
+  "policy": "no new or modified manuscript; only Experiment technical outputs"
+}

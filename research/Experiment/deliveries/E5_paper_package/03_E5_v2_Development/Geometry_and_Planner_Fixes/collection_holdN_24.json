@@ -1,0 +1,19 @@
+{
+  "tag": "holdN_24",
+  "style": "N",
+  "episodes": 24,
+  "steps": 1440,
+  "policy": "idm",
+  "targets": [
+    "bumper_gap_m",
+    "leader_rel_speed_ms",
+    "ego_speed_ms",
+    "ego_accel_ms2"
+  ],
+  "steps_with_leader": 899,
+  "steps_without_leader": 541,
+  "identity_changes": 22,
+  "closing_speeds_formed": 852,
+  "centre_minus_bumper_mean": 5.0,
+  "path": "/opt/e5/runs/v2_dev/episodes_holdN_24.pt"
+}

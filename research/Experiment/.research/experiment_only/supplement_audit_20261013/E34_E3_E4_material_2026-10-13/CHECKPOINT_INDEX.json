@@ -1,0 +1,1018 @@
+{
+  "artifact": "P2 checkpoint index - paths, sizes, SHA256",
+  "not_a_result": true,
+  "generated_at_local": "2026-10-13",
+  "payload_included": false,
+  "why_not_included": "Checklist P2 item 2 states these may stay on the experiment machine with an independent backup, and that a path/size/complete-SHA256 index is what is needed. Per the scope decision for this package, the ~24.48 GB payload is not copied; this index is the deliverable.",
+  "e3": {
+    "root": "results/formal_matrix/checkpoints",
+    "count": 50,
+    "total_bytes": 7431189387,
+    "expected_count": 50,
+    "expected_bytes": 7431189387,
+    "matches_checklist_expectation": true,
+    "entries": [
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71001/M0.npz",
+        "bytes": 150306818,
+        "sha256": "813a3b5edf4fde74c79eb9697a311ae0b72bba35dd9e48056454810c7487c890",
+        "sha256_recomputed": true,
+        "recorded_sha256": "813a3b5edf4fde74c79eb9697a311ae0b72bba35dd9e48056454810c7487c890",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71001/M1.npz",
+        "bytes": 158283417,
+        "sha256": "b327c5f9e176261c8c84355201828d0ecbe58350187db5b1046eee6d72458565",
+        "sha256_recomputed": true,
+        "recorded_sha256": "b327c5f9e176261c8c84355201828d0ecbe58350187db5b1046eee6d72458565",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71001/M2.npz",
+        "bytes": 151843233,
+        "sha256": "3150e47f92db13150cd6734d9e94d8a2b2b70f8b1bbf4447611c0db911f5e734",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3150e47f92db13150cd6734d9e94d8a2b2b70f8b1bbf4447611c0db911f5e734",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71001/M3.npz",
+        "bytes": 144364749,
+        "sha256": "d58a6407786b4351cf1e41d7f179cf4d5218d0004d9f4c234c99b29c597beead",
+        "sha256_recomputed": true,
+        "recorded_sha256": "d58a6407786b4351cf1e41d7f179cf4d5218d0004d9f4c234c99b29c597beead",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71001/M4.npz",
+        "bytes": 149769347,
+        "sha256": "912af7b718386b35565ba09ed163e8f8d532a24261a7a4d3910f2c4f8bb1c7b2",
+        "sha256_recomputed": true,
+        "recorded_sha256": "912af7b718386b35565ba09ed163e8f8d532a24261a7a4d3910f2c4f8bb1c7b2",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71002/M0.npz",
+        "bytes": 150151188,
+        "sha256": "eb26dc08abf9adf161edfbd118ddd2974edcc15481dfb54d79d94ed75e941842",
+        "sha256_recomputed": true,
+        "recorded_sha256": "eb26dc08abf9adf161edfbd118ddd2974edcc15481dfb54d79d94ed75e941842",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71002/M1.npz",
+        "bytes": 158021802,
+        "sha256": "5382e53411fbd8057a0587e2694fbdb2447100a1827a0f8c0e7252cf719f09e7",
+        "sha256_recomputed": true,
+        "recorded_sha256": "5382e53411fbd8057a0587e2694fbdb2447100a1827a0f8c0e7252cf719f09e7",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71002/M2.npz",
+        "bytes": 151448146,
+        "sha256": "3256e8219ab7422cbff11e946bab1df9fcd45d9d535acf9eec8ad9a858f1d2ea",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3256e8219ab7422cbff11e946bab1df9fcd45d9d535acf9eec8ad9a858f1d2ea",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71002/M3.npz",
+        "bytes": 144096294,
+        "sha256": "4641e464d5aa0ff3ee69b1e94a7c8fed55d299092bf0f24c95decc5aca7ec94f",
+        "sha256_recomputed": true,
+        "recorded_sha256": "4641e464d5aa0ff3ee69b1e94a7c8fed55d299092bf0f24c95decc5aca7ec94f",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71002/M4.npz",
+        "bytes": 149654310,
+        "sha256": "081513482a9a3a4218357543dc240fb556e0af75509fa4ea10aa623e53c8cc3e",
+        "sha256_recomputed": true,
+        "recorded_sha256": "081513482a9a3a4218357543dc240fb556e0af75509fa4ea10aa623e53c8cc3e",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71003/M0.npz",
+        "bytes": 150496836,
+        "sha256": "498d199b08683d29567160163a9c6c709c18dca440cb61f14db81cd4c5126094",
+        "sha256_recomputed": true,
+        "recorded_sha256": "498d199b08683d29567160163a9c6c709c18dca440cb61f14db81cd4c5126094",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71003/M1.npz",
+        "bytes": 158831181,
+        "sha256": "dd6ddbfe518c02da6c135b1a600f4680f7e362ecb8e5d85635cdf66c389ac8c7",
+        "sha256_recomputed": true,
+        "recorded_sha256": "dd6ddbfe518c02da6c135b1a600f4680f7e362ecb8e5d85635cdf66c389ac8c7",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71003/M2.npz",
+        "bytes": 152384302,
+        "sha256": "184022d58d8a3d30d4d0d7b73e92aa50515822a1d788c0ef39399b8d7355f5dc",
+        "sha256_recomputed": true,
+        "recorded_sha256": "184022d58d8a3d30d4d0d7b73e92aa50515822a1d788c0ef39399b8d7355f5dc",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71003/M3.npz",
+        "bytes": 144662842,
+        "sha256": "952af2b28788cf628ff28a21512b5eda90259ac4119259c02e09e19d81f33685",
+        "sha256_recomputed": true,
+        "recorded_sha256": "952af2b28788cf628ff28a21512b5eda90259ac4119259c02e09e19d81f33685",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71003/M4.npz",
+        "bytes": 149797514,
+        "sha256": "6a053d95916f901cd0c252f239843dd9a252f196e1183b95bd61bf26c69d477a",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6a053d95916f901cd0c252f239843dd9a252f196e1183b95bd61bf26c69d477a",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71004/M0.npz",
+        "bytes": 150465885,
+        "sha256": "9f31b3fc0e1886fe46a5e6fa48c9fea68a69af944d7536fe39e39ebb8b25e397",
+        "sha256_recomputed": true,
+        "recorded_sha256": "9f31b3fc0e1886fe46a5e6fa48c9fea68a69af944d7536fe39e39ebb8b25e397",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71004/M1.npz",
+        "bytes": 158798756,
+        "sha256": "f01e41c52c7d433c7f26dbd8c02bd3fe23e75e1eafe0652e614b5d2dcf3be045",
+        "sha256_recomputed": true,
+        "recorded_sha256": "f01e41c52c7d433c7f26dbd8c02bd3fe23e75e1eafe0652e614b5d2dcf3be045",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71004/M2.npz",
+        "bytes": 152825482,
+        "sha256": "b3b64ab9c0083e295afffce6e03affab8c60a530d56894f934d50a83da788fa4",
+        "sha256_recomputed": true,
+        "recorded_sha256": "b3b64ab9c0083e295afffce6e03affab8c60a530d56894f934d50a83da788fa4",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71004/M3.npz",
+        "bytes": 144835689,
+        "sha256": "c282e1d6057c801202a9343681f10cb63cc514124fe239f0bbbfbfb54eb1a311",
+        "sha256_recomputed": true,
+        "recorded_sha256": "c282e1d6057c801202a9343681f10cb63cc514124fe239f0bbbfbfb54eb1a311",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71004/M4.npz",
+        "bytes": 150286895,
+        "sha256": "46c15342cf5e834835f7bd685e57648bc1568a14b0e2e8b154abfdea6aa42124",
+        "sha256_recomputed": true,
+        "recorded_sha256": "46c15342cf5e834835f7bd685e57648bc1568a14b0e2e8b154abfdea6aa42124",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71005/M0.npz",
+        "bytes": 150209192,
+        "sha256": "c8f336930feeeda02cd171b61bb13d66831dc14cc43b0148f7d05d8bb1e978a0",
+        "sha256_recomputed": true,
+        "recorded_sha256": "c8f336930feeeda02cd171b61bb13d66831dc14cc43b0148f7d05d8bb1e978a0",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71005/M1.npz",
+        "bytes": 158406758,
+        "sha256": "914de4576fe4e5af51489fdaa9b5361af8ad188071152a6da2e6cb38493397b3",
+        "sha256_recomputed": true,
+        "recorded_sha256": "914de4576fe4e5af51489fdaa9b5361af8ad188071152a6da2e6cb38493397b3",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71005/M2.npz",
+        "bytes": 151688377,
+        "sha256": "7f490dde4c365822bed70ad7d0786b26e92c4398c1ad4c2bf19446ec52435e88",
+        "sha256_recomputed": true,
+        "recorded_sha256": "7f490dde4c365822bed70ad7d0786b26e92c4398c1ad4c2bf19446ec52435e88",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71005/M3.npz",
+        "bytes": 144122140,
+        "sha256": "402ff6a00da32bbe8fe023f766d032b2da23cc7f39183456ec5f4786d392b6d4",
+        "sha256_recomputed": true,
+        "recorded_sha256": "402ff6a00da32bbe8fe023f766d032b2da23cc7f39183456ec5f4786d392b6d4",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/forward_then_first_city_return_seed71005/M4.npz",
+        "bytes": 149534219,
+        "sha256": "a918199337f7414d403ecb89b66fd717fb778bc5001fbf7cb9a9ac300bffb789",
+        "sha256_recomputed": true,
+        "recorded_sha256": "a918199337f7414d403ecb89b66fd717fb778bc5001fbf7cb9a9ac300bffb789",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71001/M0.npz",
+        "bytes": 137969823,
+        "sha256": "fc00aeafc83972b6552fa3c4100ce2f076d16ffacf7b8a331b5045cd4774720b",
+        "sha256_recomputed": true,
+        "recorded_sha256": "fc00aeafc83972b6552fa3c4100ce2f076d16ffacf7b8a331b5045cd4774720b",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71001/M1.npz",
+        "bytes": 146125098,
+        "sha256": "a49c34082f3afbc1d84e7594d1b6841b71e8613f98a568bdd9f7ef4bfef24063",
+        "sha256_recomputed": true,
+        "recorded_sha256": "a49c34082f3afbc1d84e7594d1b6841b71e8613f98a568bdd9f7ef4bfef24063",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71001/M2.npz",
+        "bytes": 154661691,
+        "sha256": "24e02bc257bbd21d189757dc29bf46554787b5d594a1b4dbeccc25e542f6ba29",
+        "sha256_recomputed": true,
+        "recorded_sha256": "24e02bc257bbd21d189757dc29bf46554787b5d594a1b4dbeccc25e542f6ba29",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71001/M3.npz",
+        "bytes": 149280428,
+        "sha256": "19c8a421905629da571f3408d11176c669afc27b800b0eda7d356b6e83104b2d",
+        "sha256_recomputed": true,
+        "recorded_sha256": "19c8a421905629da571f3408d11176c669afc27b800b0eda7d356b6e83104b2d",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71001/M4.npz",
+        "bytes": 139993322,
+        "sha256": "3013d54e151ce06c0f7e441d8737f9bd0883f1f7e03284552d346f95f16ebe98",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3013d54e151ce06c0f7e441d8737f9bd0883f1f7e03284552d346f95f16ebe98",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71002/M0.npz",
+        "bytes": 138718254,
+        "sha256": "671dfd29f96b1ff48682c0a23991e09a21a0dd85ff543b4efe1464bee6da642c",
+        "sha256_recomputed": true,
+        "recorded_sha256": "671dfd29f96b1ff48682c0a23991e09a21a0dd85ff543b4efe1464bee6da642c",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71002/M1.npz",
+        "bytes": 147089957,
+        "sha256": "814d5a65ba95ec90cc14911cbfa2ea99a437c6edac41d0b8a465aff7001ba402",
+        "sha256_recomputed": true,
+        "recorded_sha256": "814d5a65ba95ec90cc14911cbfa2ea99a437c6edac41d0b8a465aff7001ba402",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71002/M2.npz",
+        "bytes": 155461924,
+        "sha256": "38aeb6e4c06aec9d491f9698acf77a02382b21de4a2876345433ff1d1002e909",
+        "sha256_recomputed": true,
+        "recorded_sha256": "38aeb6e4c06aec9d491f9698acf77a02382b21de4a2876345433ff1d1002e909",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71002/M3.npz",
+        "bytes": 149980276,
+        "sha256": "8adb51410a93de143031d00f9e005a88bdccf09ca16d944a6dfbc3b16da33a0d",
+        "sha256_recomputed": true,
+        "recorded_sha256": "8adb51410a93de143031d00f9e005a88bdccf09ca16d944a6dfbc3b16da33a0d",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71002/M4.npz",
+        "bytes": 141565073,
+        "sha256": "12c10ca7e3e306eca932516dc0ae0958d2f35570302436117403a6f39379c51c",
+        "sha256_recomputed": true,
+        "recorded_sha256": "12c10ca7e3e306eca932516dc0ae0958d2f35570302436117403a6f39379c51c",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71003/M0.npz",
+        "bytes": 138175251,
+        "sha256": "a4c470cb5ca1218d4e2920db173c8938bdbb9aee3822c25c14404bf3e751966d",
+        "sha256_recomputed": true,
+        "recorded_sha256": "a4c470cb5ca1218d4e2920db173c8938bdbb9aee3822c25c14404bf3e751966d",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71003/M1.npz",
+        "bytes": 147140864,
+        "sha256": "d5aa42559d4c15e5891d59ceaf5d8c7ceb32a0ea092c9abceef771fbf7f83e2c",
+        "sha256_recomputed": true,
+        "recorded_sha256": "d5aa42559d4c15e5891d59ceaf5d8c7ceb32a0ea092c9abceef771fbf7f83e2c",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71003/M2.npz",
+        "bytes": 155411682,
+        "sha256": "cc7a60beba2e6342c36039700b3687b27e42fac1b72c1e8f73632a38c1a4924f",
+        "sha256_recomputed": true,
+        "recorded_sha256": "cc7a60beba2e6342c36039700b3687b27e42fac1b72c1e8f73632a38c1a4924f",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71003/M3.npz",
+        "bytes": 149840610,
+        "sha256": "6813e25344d1aa1ddfbebf6fef2fc0d929e1302451deefc8f2c2fc959949d832",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6813e25344d1aa1ddfbebf6fef2fc0d929e1302451deefc8f2c2fc959949d832",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71003/M4.npz",
+        "bytes": 140790857,
+        "sha256": "8967503136dc7fe38e9264a8d121c6be0fe2f84729e5d00c5363e10347b4fa01",
+        "sha256_recomputed": true,
+        "recorded_sha256": "8967503136dc7fe38e9264a8d121c6be0fe2f84729e5d00c5363e10347b4fa01",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71004/M0.npz",
+        "bytes": 138781262,
+        "sha256": "125fc247a4cba0b2cc9fe8e7d83d2338dabee905e171bfc9af3e6f28f861b593",
+        "sha256_recomputed": true,
+        "recorded_sha256": "125fc247a4cba0b2cc9fe8e7d83d2338dabee905e171bfc9af3e6f28f861b593",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71004/M1.npz",
+        "bytes": 147361624,
+        "sha256": "943f7851d002f29932788282e0664f50f79e53ab7a8f25b5aea5915d75b8b0aa",
+        "sha256_recomputed": true,
+        "recorded_sha256": "943f7851d002f29932788282e0664f50f79e53ab7a8f25b5aea5915d75b8b0aa",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71004/M2.npz",
+        "bytes": 155999128,
+        "sha256": "9f2a73c0663a843a226d6ba60be275a0f281e790f8aa573478b10f620e427a54",
+        "sha256_recomputed": true,
+        "recorded_sha256": "9f2a73c0663a843a226d6ba60be275a0f281e790f8aa573478b10f620e427a54",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71004/M3.npz",
+        "bytes": 150134950,
+        "sha256": "4e59327ee67342b8d282c7cfc6b56327ba04fa3271930d60692092c34218a0b0",
+        "sha256_recomputed": true,
+        "recorded_sha256": "4e59327ee67342b8d282c7cfc6b56327ba04fa3271930d60692092c34218a0b0",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71004/M4.npz",
+        "bytes": 140717206,
+        "sha256": "e9f3e9a698c58b3a115aa1fdcb36514a9ec3bd83e346468209feeaebc8a3b4f9",
+        "sha256_recomputed": true,
+        "recorded_sha256": "e9f3e9a698c58b3a115aa1fdcb36514a9ec3bd83e346468209feeaebc8a3b4f9",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71005/M0.npz",
+        "bytes": 138515348,
+        "sha256": "bea0fbb4aa96d4b36623c665258bdeadf8ca9bcc377e890345fd2c188039cf2a",
+        "sha256_recomputed": true,
+        "recorded_sha256": "bea0fbb4aa96d4b36623c665258bdeadf8ca9bcc377e890345fd2c188039cf2a",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71005/M1.npz",
+        "bytes": 146499733,
+        "sha256": "3fc6270901857a14196e2a34df07bc3ef5098935e441781e23a1ebf3b9e2c959",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3fc6270901857a14196e2a34df07bc3ef5098935e441781e23a1ebf3b9e2c959",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71005/M2.npz",
+        "bytes": 155081411,
+        "sha256": "ac442e7f1ad8ff7df04f906193e64002958d8c9045ce8b32bd949bc9b1786dd0",
+        "sha256_recomputed": true,
+        "recorded_sha256": "ac442e7f1ad8ff7df04f906193e64002958d8c9045ce8b32bd949bc9b1786dd0",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71005/M3.npz",
+        "bytes": 149768380,
+        "sha256": "e480f8b2deec4468a63178124a685cc18f37fb784df126f79e7c0c28c9145082",
+        "sha256_recomputed": true,
+        "recorded_sha256": "e480f8b2deec4468a63178124a685cc18f37fb784df126f79e7c0c28c9145082",
+        "matches_record": true,
+        "seconds": 0.1
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/reverse_then_first_city_return_seed71005/M4.npz",
+        "bytes": 140839863,
+        "sha256": "ef379fa6ae4195772a9ed8a29fb52ca5ac1b245ae5581d8a2a41a3bc88aaa030",
+        "sha256_recomputed": true,
+        "recorded_sha256": "ef379fa6ae4195772a9ed8a29fb52ca5ac1b245ae5581d8a2a41a3bc88aaa030",
+        "matches_record": true,
+        "seconds": 0.1
+      }
+    ]
+  },
+  "e4": {
+    "root": "results/formal_matrix/checkpoints",
+    "count": 60,
+    "total_bytes": 17046903612,
+    "expected_count": 60,
+    "expected_bytes": 17046903612,
+    "matches_checklist_expectation": true,
+    "entries": [
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81001/age12.pt",
+        "bytes": 284026994,
+        "sha256": "47e2f088806c8aa93290129b95a94b002d4091da06b0f8d70bb9c48fd7636137",
+        "sha256_recomputed": true,
+        "recorded_sha256": "47e2f088806c8aa93290129b95a94b002d4091da06b0f8d70bb9c48fd7636137",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81001/age20.pt",
+        "bytes": 284326770,
+        "sha256": "7ac86dfeffd343dbe4f8ca2b0a5bc17b815f73c9558052127ad79da56fc5d541",
+        "sha256_recomputed": true,
+        "recorded_sha256": "7ac86dfeffd343dbe4f8ca2b0a5bc17b815f73c9558052127ad79da56fc5d541",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81001/age4.pt",
+        "bytes": 283227600,
+        "sha256": "a54a3efe117472159bb0243c3e3cb7fa5ccc752a1399cb8c1a04470c93967926",
+        "sha256_recomputed": true,
+        "recorded_sha256": "a54a3efe117472159bb0243c3e3cb7fa5ccc752a1399cb8c1a04470c93967926",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81001/age8.pt",
+        "bytes": 283892112,
+        "sha256": "3c7a9a47c41011faa1349fbf311be955285dbaa4585c99f20c6f5e24dcfb1e70",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3c7a9a47c41011faa1349fbf311be955285dbaa4585c99f20c6f5e24dcfb1e70",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81002/age12.pt",
+        "bytes": 284036402,
+        "sha256": "55f76d5f4e42aa65d6e6e3176580846e5e49015cd00a5d0341e1dbfe62b8e2fd",
+        "sha256_recomputed": true,
+        "recorded_sha256": "55f76d5f4e42aa65d6e6e3176580846e5e49015cd00a5d0341e1dbfe62b8e2fd",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81002/age20.pt",
+        "bytes": 284324594,
+        "sha256": "a133fd30545a708add7047c593ae6dfac3cd1ae532d5b310aa1f553fc919847a",
+        "sha256_recomputed": true,
+        "recorded_sha256": "a133fd30545a708add7047c593ae6dfac3cd1ae532d5b310aa1f553fc919847a",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81002/age4.pt",
+        "bytes": 283166160,
+        "sha256": "b58b6b195ea1cc919c1b884f55af495a0edbe6ec13c8f6be37643bdfcbdec19e",
+        "sha256_recomputed": true,
+        "recorded_sha256": "b58b6b195ea1cc919c1b884f55af495a0edbe6ec13c8f6be37643bdfcbdec19e",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81002/age8.pt",
+        "bytes": 283904784,
+        "sha256": "e3f959594150900aeef12c5cfb43123160c9f5780f11a306e5e0513432db75d1",
+        "sha256_recomputed": true,
+        "recorded_sha256": "e3f959594150900aeef12c5cfb43123160c9f5780f11a306e5e0513432db75d1",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81003/age12.pt",
+        "bytes": 284020338,
+        "sha256": "e16b1583bec69fc3bcb6024170ad92a0da5c3dbc641a58b493fe045b77cecf52",
+        "sha256_recomputed": true,
+        "recorded_sha256": "e16b1583bec69fc3bcb6024170ad92a0da5c3dbc641a58b493fe045b77cecf52",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81003/age20.pt",
+        "bytes": 284306738,
+        "sha256": "e48d357c70fa49e6342aded99f57514d417518080380c415bbf73ac32faddc37",
+        "sha256_recomputed": true,
+        "recorded_sha256": "e48d357c70fa49e6342aded99f57514d417518080380c415bbf73ac32faddc37",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81003/age4.pt",
+        "bytes": 283343312,
+        "sha256": "6ff6f952cdc29f530f8ccec28bc37a58d1a784a6e65a8d4452563476f9bc8962",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6ff6f952cdc29f530f8ccec28bc37a58d1a784a6e65a8d4452563476f9bc8962",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81003/age8.pt",
+        "bytes": 283878416,
+        "sha256": "2a11d23174f3b6dc6898d011b99bb4284086b6d6b5e22456a8faa397f5d25f69",
+        "sha256_recomputed": true,
+        "recorded_sha256": "2a11d23174f3b6dc6898d011b99bb4284086b6d6b5e22456a8faa397f5d25f69",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81004/age12.pt",
+        "bytes": 284044018,
+        "sha256": "738393a3d15c817de47ae4b42ba937d6ff951b93757ec169a4c6e525de27bf0d",
+        "sha256_recomputed": true,
+        "recorded_sha256": "738393a3d15c817de47ae4b42ba937d6ff951b93757ec169a4c6e525de27bf0d",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81004/age20.pt",
+        "bytes": 284357810,
+        "sha256": "dae163f938a852b790a858c88a1197196c7dee6f2b5efca1099d89ae8a3f767c",
+        "sha256_recomputed": true,
+        "recorded_sha256": "dae163f938a852b790a858c88a1197196c7dee6f2b5efca1099d89ae8a3f767c",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81004/age4.pt",
+        "bytes": 283233360,
+        "sha256": "47d4bca05b8f05d0e7665ca74bbe754a6d6e1502dcabe1849942d0fa3223d640",
+        "sha256_recomputed": true,
+        "recorded_sha256": "47d4bca05b8f05d0e7665ca74bbe754a6d6e1502dcabe1849942d0fa3223d640",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81004/age8.pt",
+        "bytes": 283910096,
+        "sha256": "6e8526ab15bbf82c902f37d2096c30b53945e6b44083b12eb2cb4b0b30f1673f",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6e8526ab15bbf82c902f37d2096c30b53945e6b44083b12eb2cb4b0b30f1673f",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81005/age12.pt",
+        "bytes": 284036978,
+        "sha256": "1cce2c29399b685d5fc2cf817d4084b2605b8e3715353d724be1edacf83c180f",
+        "sha256_recomputed": true,
+        "recorded_sha256": "1cce2c29399b685d5fc2cf817d4084b2605b8e3715353d724be1edacf83c180f",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81005/age20.pt",
+        "bytes": 284312242,
+        "sha256": "cb2be375f786d3026e2f6826d2a92fe3ff784f76fdb659d80d9557966be6c381",
+        "sha256_recomputed": true,
+        "recorded_sha256": "cb2be375f786d3026e2f6826d2a92fe3ff784f76fdb659d80d9557966be6c381",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81005/age4.pt",
+        "bytes": 283325456,
+        "sha256": "22d5acca4c921c85222a6bcad4cecca215b5b043a66e1e60d3f67a123964618e",
+        "sha256_recomputed": true,
+        "recorded_sha256": "22d5acca4c921c85222a6bcad4cecca215b5b043a66e1e60d3f67a123964618e",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/A20_81005/age8.pt",
+        "bytes": 283909008,
+        "sha256": "4dcc713d3b6d778dc6394b01e1bb7ea0125165545a291d749e6ccf942c71c4e3",
+        "sha256_recomputed": true,
+        "recorded_sha256": "4dcc713d3b6d778dc6394b01e1bb7ea0125165545a291d749e6ccf942c71c4e3",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81001/age12.pt",
+        "bytes": 284245042,
+        "sha256": "9cca631e94c1fdfdf26ca1cb5f954ea1d4d5aa0545f82fc8e4f1f21e1e4afb5b",
+        "sha256_recomputed": true,
+        "recorded_sha256": "9cca631e94c1fdfdf26ca1cb5f954ea1d4d5aa0545f82fc8e4f1f21e1e4afb5b",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81001/age20.pt",
+        "bytes": 284513778,
+        "sha256": "3ce9d4c7501c8fc40434352c013facf66093cf7a8ce68cad810cc2e3aaf8db93",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3ce9d4c7501c8fc40434352c013facf66093cf7a8ce68cad810cc2e3aaf8db93",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81001/age4.pt",
+        "bytes": 283969680,
+        "sha256": "6b33da5f6df4913cf010d9bd191dc2bcc6d16158c62aad5b63dae04c492aae80",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6b33da5f6df4913cf010d9bd191dc2bcc6d16158c62aad5b63dae04c492aae80",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81001/age8.pt",
+        "bytes": 284120336,
+        "sha256": "4af408c1c092663288c76bb73525340a1a5f701845be89596844f4295fb67493",
+        "sha256_recomputed": true,
+        "recorded_sha256": "4af408c1c092663288c76bb73525340a1a5f701845be89596844f4295fb67493",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81002/age12.pt",
+        "bytes": 284238066,
+        "sha256": "1aa6b9efcc4c0927812d7748677ab90db4c755d43c5d5bced5f11a59f40a0164",
+        "sha256_recomputed": true,
+        "recorded_sha256": "1aa6b9efcc4c0927812d7748677ab90db4c755d43c5d5bced5f11a59f40a0164",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81002/age20.pt",
+        "bytes": 284531890,
+        "sha256": "41842d6879598b7d9df813dc7812154d357a8abcae0ad78cbc9f77b34cdc2261",
+        "sha256_recomputed": true,
+        "recorded_sha256": "41842d6879598b7d9df813dc7812154d357a8abcae0ad78cbc9f77b34cdc2261",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81002/age4.pt",
+        "bytes": 283968592,
+        "sha256": "61889e6db6558426b7c5f17f4ca9ded6a7f6e7a80be1921b009c96222de08357",
+        "sha256_recomputed": true,
+        "recorded_sha256": "61889e6db6558426b7c5f17f4ca9ded6a7f6e7a80be1921b009c96222de08357",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81002/age8.pt",
+        "bytes": 284089040,
+        "sha256": "885d90e277d2f81ead8dbfb9a45159c02fa32bc63321b66744b84aacb48c0963",
+        "sha256_recomputed": true,
+        "recorded_sha256": "885d90e277d2f81ead8dbfb9a45159c02fa32bc63321b66744b84aacb48c0963",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81003/age12.pt",
+        "bytes": 284233650,
+        "sha256": "ab3d6d199ef5fcd51e389b54ebebefcb397ead3ae04a0a7c565e003e635ea88d",
+        "sha256_recomputed": true,
+        "recorded_sha256": "ab3d6d199ef5fcd51e389b54ebebefcb397ead3ae04a0a7c565e003e635ea88d",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81003/age20.pt",
+        "bytes": 284511154,
+        "sha256": "6550c004f35304537e27cb916ced99ff139779152e8ab30319099eaf0b29fe8c",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6550c004f35304537e27cb916ced99ff139779152e8ab30319099eaf0b29fe8c",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81003/age4.pt",
+        "bytes": 283951504,
+        "sha256": "6f4118f2ec78de9d51ded6e9a67a83a96a0c20ad67097972bbf1788685e88219",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6f4118f2ec78de9d51ded6e9a67a83a96a0c20ad67097972bbf1788685e88219",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81003/age8.pt",
+        "bytes": 284105232,
+        "sha256": "eebec9fdd83ad8a0655e4bf82deaab82dc0797c28b149dcac60830327d3fb9c8",
+        "sha256_recomputed": true,
+        "recorded_sha256": "eebec9fdd83ad8a0655e4bf82deaab82dc0797c28b149dcac60830327d3fb9c8",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81004/age12.pt",
+        "bytes": 284241074,
+        "sha256": "a81767cdf26f26f90a33eebbd4571d1aeb4f7b9d5baea0b3340e992ff26dc572",
+        "sha256_recomputed": true,
+        "recorded_sha256": "a81767cdf26f26f90a33eebbd4571d1aeb4f7b9d5baea0b3340e992ff26dc572",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81004/age20.pt",
+        "bytes": 284512754,
+        "sha256": "81653dc4f1c6c65c0c6e8b463f23893038874e17f109011293674569a140b59a",
+        "sha256_recomputed": true,
+        "recorded_sha256": "81653dc4f1c6c65c0c6e8b463f23893038874e17f109011293674569a140b59a",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81004/age4.pt",
+        "bytes": 283967760,
+        "sha256": "117c351d39e6c6ad83e43139c4028d07592b9ca7b0120612c8e7a426f2842505",
+        "sha256_recomputed": true,
+        "recorded_sha256": "117c351d39e6c6ad83e43139c4028d07592b9ca7b0120612c8e7a426f2842505",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81004/age8.pt",
+        "bytes": 284134864,
+        "sha256": "639eb30ab62ff5d575c414a8499691a704d15c3e5ee9a3111e3b91010805408e",
+        "sha256_recomputed": true,
+        "recorded_sha256": "639eb30ab62ff5d575c414a8499691a704d15c3e5ee9a3111e3b91010805408e",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81005/age12.pt",
+        "bytes": 284242226,
+        "sha256": "3b782f1e259433921961397a7c19ba001fc9192b234c7822af502ad898fba786",
+        "sha256_recomputed": true,
+        "recorded_sha256": "3b782f1e259433921961397a7c19ba001fc9192b234c7822af502ad898fba786",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81005/age20.pt",
+        "bytes": 284514354,
+        "sha256": "43aa12fab4f4d590a38edac00bbc42a9d32f8256bbf89e92a0099bd16a2b353b",
+        "sha256_recomputed": true,
+        "recorded_sha256": "43aa12fab4f4d590a38edac00bbc42a9d32f8256bbf89e92a0099bd16a2b353b",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81005/age4.pt",
+        "bytes": 283958544,
+        "sha256": "6072479e7cb6d0ba84252825938955c6906de78b2bc71545f475cb9ca9fdcf8e",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6072479e7cb6d0ba84252825938955c6906de78b2bc71545f475cb9ca9fdcf8e",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O1_81005/age8.pt",
+        "bytes": 284112656,
+        "sha256": "6ea9992442bf9e26244d6c107bd169b83a9ed12d55276cd57072ccd6d38dc3a6",
+        "sha256_recomputed": true,
+        "recorded_sha256": "6ea9992442bf9e26244d6c107bd169b83a9ed12d55276cd57072ccd6d38dc3a6",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81001/age12.pt",
+        "bytes": 284237874,
+        "sha256": "7f2a8481e5303eb73cf90ff59bf7007c518e162b76d7620993cdb5dc2ec8967b",
+        "sha256_recomputed": true,
+        "recorded_sha256": "7f2a8481e5303eb73cf90ff59bf7007c518e162b76d7620993cdb5dc2ec8967b",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81001/age20.pt",
+        "bytes": 284501938,
+        "sha256": "390efc5b6ebeb1dea0ecd8fe0c0619f9106520f8ae7c0de23db5720f228988d4",
+        "sha256_recomputed": true,
+        "recorded_sha256": "390efc5b6ebeb1dea0ecd8fe0c0619f9106520f8ae7c0de23db5720f228988d4",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81001/age4.pt",
+        "bytes": 284083600,
+        "sha256": "4985c717d2c5bf7a66d71da340dafa8c4d5ec4ce02b982cc233e06ee2a08c3fd",
+        "sha256_recomputed": true,
+        "recorded_sha256": "4985c717d2c5bf7a66d71da340dafa8c4d5ec4ce02b982cc233e06ee2a08c3fd",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81001/age8.pt",
+        "bytes": 284184528,
+        "sha256": "c6d3ec8198e86a82b8ec6a18c1bf8fba45620fba1857e6b01193cea91b1841ae",
+        "sha256_recomputed": true,
+        "recorded_sha256": "c6d3ec8198e86a82b8ec6a18c1bf8fba45620fba1857e6b01193cea91b1841ae",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81002/age12.pt",
+        "bytes": 284259506,
+        "sha256": "e8d99964570036eb7a58b48c24d09585710f433af25d996082cc70bb28ad9039",
+        "sha256_recomputed": true,
+        "recorded_sha256": "e8d99964570036eb7a58b48c24d09585710f433af25d996082cc70bb28ad9039",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81002/age20.pt",
+        "bytes": 284543282,
+        "sha256": "bd4688981dfe58e31d34a51bc0c3d44799d7d0bd7705577e06071a31ebc85b52",
+        "sha256_recomputed": true,
+        "recorded_sha256": "bd4688981dfe58e31d34a51bc0c3d44799d7d0bd7705577e06071a31ebc85b52",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81002/age4.pt",
+        "bytes": 284091920,
+        "sha256": "d140bc638344bb53ea851da7426a69c065a8e46faf2afc298ca927f32d4b06ce",
+        "sha256_recomputed": true,
+        "recorded_sha256": "d140bc638344bb53ea851da7426a69c065a8e46faf2afc298ca927f32d4b06ce",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81002/age8.pt",
+        "bytes": 284212432,
+        "sha256": "7ff505831fb5310f054b248607ee072d564768b40974b5954db521e12d86c290",
+        "sha256_recomputed": true,
+        "recorded_sha256": "7ff505831fb5310f054b248607ee072d564768b40974b5954db521e12d86c290",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81003/age12.pt",
+        "bytes": 284261234,
+        "sha256": "0ceac25bc2d8b5eaa5586c7619ca4fb32c3ca4498fa80bafa8b3a73dd91dcdd3",
+        "sha256_recomputed": true,
+        "recorded_sha256": "0ceac25bc2d8b5eaa5586c7619ca4fb32c3ca4498fa80bafa8b3a73dd91dcdd3",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81003/age20.pt",
+        "bytes": 284500274,
+        "sha256": "63e2fa1ed7c00aa0185bfafde349c54375005a6087de58465942dd339397fd95",
+        "sha256_recomputed": true,
+        "recorded_sha256": "63e2fa1ed7c00aa0185bfafde349c54375005a6087de58465942dd339397fd95",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81003/age4.pt",
+        "bytes": 284043856,
+        "sha256": "2670a53049e78f11d9fbd0e4ba63e1dd7dd8229036df2a82d093e64068f109cc",
+        "sha256_recomputed": true,
+        "recorded_sha256": "2670a53049e78f11d9fbd0e4ba63e1dd7dd8229036df2a82d093e64068f109cc",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81003/age8.pt",
+        "bytes": 284220368,
+        "sha256": "7b1c8becefc4ea70c889648e7d9970724f03f0968639e1fab274be18f28583d5",
+        "sha256_recomputed": true,
+        "recorded_sha256": "7b1c8becefc4ea70c889648e7d9970724f03f0968639e1fab274be18f28583d5",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81004/age12.pt",
+        "bytes": 284217522,
+        "sha256": "c862d621f173efebb06cba9adfa78858bcf0eeab27c88aebb711b68d8a072ead",
+        "sha256_recomputed": true,
+        "recorded_sha256": "c862d621f173efebb06cba9adfa78858bcf0eeab27c88aebb711b68d8a072ead",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81004/age20.pt",
+        "bytes": 284508722,
+        "sha256": "37a6c28204d354415f6e5069f93016543865e3a546141801af7ab89180fb5101",
+        "sha256_recomputed": true,
+        "recorded_sha256": "37a6c28204d354415f6e5069f93016543865e3a546141801af7ab89180fb5101",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81004/age4.pt",
+        "bytes": 284077648,
+        "sha256": "bfc9c63dd1dd3417333bcaafb966c4fbfed61b1d99967265e83e5e8c6e055a1d",
+        "sha256_recomputed": true,
+        "recorded_sha256": "bfc9c63dd1dd3417333bcaafb966c4fbfed61b1d99967265e83e5e8c6e055a1d",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81004/age8.pt",
+        "bytes": 284200080,
+        "sha256": "f82177625fe7cce03976743aedd45bc8b0dac86a5e3216e4b7362ec16d84c0be",
+        "sha256_recomputed": true,
+        "recorded_sha256": "f82177625fe7cce03976743aedd45bc8b0dac86a5e3216e4b7362ec16d84c0be",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81005/age12.pt",
+        "bytes": 284245874,
+        "sha256": "633142f5d0c0c5beee9cfdea1f72973482e3a51d6ccb8a1ac3cf984dff5ee647",
+        "sha256_recomputed": true,
+        "recorded_sha256": "633142f5d0c0c5beee9cfdea1f72973482e3a51d6ccb8a1ac3cf984dff5ee647",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81005/age20.pt",
+        "bytes": 284497394,
+        "sha256": "461f7c370be05bfec24889d7565870c25800ece49d16bbd271d6de27f00c49eb",
+        "sha256_recomputed": true,
+        "recorded_sha256": "461f7c370be05bfec24889d7565870c25800ece49d16bbd271d6de27f00c49eb",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81005/age4.pt",
+        "bytes": 284049936,
+        "sha256": "1c4638ecb74c140821f732cb0b82aa3318d12e82758e54e959094a3a37c2d9cd",
+        "sha256_recomputed": true,
+        "recorded_sha256": "1c4638ecb74c140821f732cb0b82aa3318d12e82758e54e959094a3a37c2d9cd",
+        "matches_record": true,
+        "seconds": 0.2
+      },
+      {
+        "path": "results/formal_matrix/checkpoints/O2_81005/age8.pt",
+        "bytes": 284220240,
+        "sha256": "8ee33b5f9466efddd01e20024378623eee616fda91c3f31e32edeb0df21dd4e8",
+        "sha256_recomputed": true,
+        "recorded_sha256": "8ee33b5f9466efddd01e20024378623eee616fda91c3f31e32edeb0df21dd4e8",
+        "matches_record": true,
+        "seconds": 0.2
+      }
+    ]
+  },
+  "combined_bytes": 24478092999
+}

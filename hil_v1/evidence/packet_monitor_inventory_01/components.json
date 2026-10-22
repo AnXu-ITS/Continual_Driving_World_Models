@@ -1,0 +1,5006 @@
+﻿[
+    {
+        "Group":"WAN Miniport (IPv6)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (IPv6)",
+                "DriverName":"ndiswan.sys",
+                "Type":"微型端口",
+                "Id":8,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{116610C6-FCA7-4D4A-AAFB-576810EC2824}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":4
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":40,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":4
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":46
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":39,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":46
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":4
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":47
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WANARPV6",
+                "DriverName":"wanarp.sys",
+                "Type":"协议",
+                "Id":98,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":4
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Bluetooth Device (Personal Area Network)",
+        "Components":[
+            {
+                "Name":"Bluetooth Device (Personal Area Network)",
+                "DriverName":"bthpan.sys",
+                "Type":"微型端口",
+                "Id":2,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"40-C7-3C-4D-63-99"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{1E79EEFA-1255-4875-A7F4-D72D946CBD4E}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":5
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":61,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":5
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":61,
+                "SecondaryId":119,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":5
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":5
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":61,
+                "SecondaryId":139,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.112.85"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":5
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":60,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":5
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":59,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":5
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":58,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":5
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":162,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.112.85"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":5
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (PPTP)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (PPTP)",
+                "DriverName":"raspptp.sys",
+                "Type":"微型端口",
+                "Id":11,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"面向连接的 WAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{2248CE88-3CBC-41FA-A201-7352DF55576E}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":6
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISWAN",
+                "DriverName":"ndiswan.sys",
+                "Type":"协议",
+                "Id":81,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":6
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":78,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":6
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":78,
+                "SecondaryId":79,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":6
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Microsoft Wi-Fi Direct Virtual Adapter #2",
+        "Components":[
+            {
+                "Name":"Microsoft Wi-Fi Direct Virtual Adapter #2",
+                "DriverName":"vwifimp.sys",
+                "Type":"微型端口",
+                "Id":4,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"42-C7-3C-4D-63-95"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"WLAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{3248B975-A8B3-4EE6-A56A-1BA54EC6D69A}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":27,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":36
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"Native WiFi Filter Driver",
+                "DriverName":"nwifi.sys",
+                "Type":"筛选器",
+                "Id":26,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":36
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":41
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":25,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":41
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":42
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":24,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":42
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":43
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":71,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":71,
+                "SecondaryId":129,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":71,
+                "SecondaryId":149,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::5bc2:eacc:27e6:3bbc"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":8
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":72,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":72,
+                "SecondaryId":121,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":72,
+                "SecondaryId":140,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.208.163"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":8
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":70,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":69,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":68,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":172,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::5bc2:eacc:27e6:3bbc"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":163,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.208.163"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":8
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (PPPOE)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (PPPOE)",
+                "DriverName":"raspppoe.sys",
+                "Type":"微型端口",
+                "Id":10,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"面向连接的 WAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{33C2C6D9-E203-49B3-BE78-53FADAB98CB4}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":9
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISWAN",
+                "DriverName":"ndiswan.sys",
+                "Type":"协议",
+                "Id":75,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":9
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":73,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":9
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":73,
+                "SecondaryId":74,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":9
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (Network Monitor)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (Network Monitor)",
+                "DriverName":"ndiswan.sys",
+                "Type":"微型端口",
+                "Id":7,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{457CC2E9-E0D8-41BA-BC4B-9BED50DCFF63}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":10
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":38,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":10
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":48
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":37,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":48
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":10
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":49
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Microsoft Wi-Fi Direct Virtual Adapter",
+        "Components":[
+            {
+                "Name":"Microsoft Wi-Fi Direct Virtual Adapter",
+                "DriverName":"vwifimp.sys",
+                "Type":"微型端口",
+                "Id":5,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"40-C7-3C-4D-63-96"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"WLAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{5AA10627-999B-4D8A-9E8B-C5DA6CCA43F0}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":31,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":37
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"Native WiFi Filter Driver",
+                "DriverName":"nwifi.sys",
+                "Type":"筛选器",
+                "Id":30,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":37
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":38
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":29,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":38
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":39
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":28,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":39
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":40
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":91,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":91,
+                "SecondaryId":130,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":91,
+                "SecondaryId":148,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::e227:afdf:fa15:f7cd"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":11
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":92,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":92,
+                "SecondaryId":122,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":92,
+                "SecondaryId":138,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.54.42"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":11
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":90,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":89,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":88,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":171,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::e227:afdf:fa15:f7cd"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":161,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.54.42"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":11
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"TAP-QuickFox",
+        "Components":[
+            {
+                "Name":"TAP-QuickFox",
+                "DriverName":"tap-quickfox.sys",
+                "Type":"微型端口",
+                "Id":17,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"00-FF-5D-68-E1-3A"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{5D68E13A-4053-44A6-8EBA-9D5FD2646609}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":48,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":25
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":47,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":25
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":26
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":46,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":26
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":27
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":114,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":114,
+                "SecondaryId":133,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":114,
+                "SecondaryId":146,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::3463:44ae:6f52:b2c6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":12
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":115,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":115,
+                "SecondaryId":125,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":115,
+                "SecondaryId":136,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.148.155"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":12
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"MSLLDP",
+                "DriverName":"mslldp.sys",
+                "Type":"协议",
+                "Id":109,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLDP"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":106,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":105,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":101,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":169,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::3463:44ae:6f52:b2c6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":159,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.148.155"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":12
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (IP)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (IP)",
+                "DriverName":"ndiswan.sys",
+                "Type":"微型端口",
+                "Id":9,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{6D081E62-8906-4F4A-98E3-0617FAFDBB57}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":13
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":42,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":13
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":44
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":41,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":44
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":13
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":45
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WANARP",
+                "DriverName":"wanarp.sys",
+                "Type":"协议",
+                "Id":99,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":13
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Killer(R) Wi-Fi 6E AX1675i 160MHz Wireless Network Adapter (211NGW)",
+        "Components":[
+            {
+                "Name":"Killer(R) Wi-Fi 6E AX1675i 160MHz Wireless Network Adapter (211NGW)",
+                "DriverName":"Netwtw14.sys",
+                "Type":"微型端口",
+                "Id":6,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"40-C7-3C-4D-63-95"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"WLAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{7616F49B-9E38-4CB4-95ED-88EB354EAFE9}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":36,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":31
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"Virtual WiFi Filter Driver",
+                "DriverName":"vwififlt.sys",
+                "Type":"筛选器",
+                "Id":35,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":31
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":32
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"Native WiFi Filter Driver",
+                "DriverName":"nwifi.sys",
+                "Type":"筛选器",
+                "Id":34,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":32
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":33
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":33,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":33
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":34
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":32,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":34
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":35
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":96,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":96,
+                "SecondaryId":131,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":96,
+                "SecondaryId":147,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::f3cd:2cbd:4e6e:fea5"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":14
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":97,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":97,
+                "SecondaryId":123,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":97,
+                "SecondaryId":137,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"192.168.10.114"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":14
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":95,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":94,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":93,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":170,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::f3cd:2cbd:4e6e:fea5"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":160,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"192.168.10.114"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":14
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (IKEv2)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (IKEv2)",
+                "DriverName":"AgileVpn.sys",
+                "Type":"微型端口",
+                "Id":13,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"面向连接的 WAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{9C817C64-5188-4D76-A65A-419D27890F2D}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":16
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISWAN",
+                "DriverName":"ndiswan.sys",
+                "Type":"协议",
+                "Id":87,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":16
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":85,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":16
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":85,
+                "SecondaryId":86,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":16
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (L2TP)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (L2TP)",
+                "DriverName":"rasl2tp.sys",
+                "Type":"微型端口",
+                "Id":12,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"面向连接的 WAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{B23EAEA4-FDC6-4660-82EA-5EECBA24D4BD}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":18
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISWAN",
+                "DriverName":"ndiswan.sys",
+                "Type":"协议",
+                "Id":80,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":18
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":76,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":18
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":76,
+                "SecondaryId":77,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":18
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"TAP-Windows Adapter V9",
+        "Components":[
+            {
+                "Name":"TAP-Windows Adapter V9",
+                "DriverName":"tap0901.sys",
+                "Type":"微型端口",
+                "Id":16,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"00-FF-CF-2F-2D-C1"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{CF2F2DC1-15C3-48C3-9E76-0857318BFB51}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":51,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":22
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":50,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":22
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":23
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":49,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":23
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":24
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":116,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":116,
+                "SecondaryId":134,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":116,
+                "SecondaryId":151,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::ac00:c083:360:670f"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":19
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":117,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":117,
+                "SecondaryId":126,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":117,
+                "SecondaryId":142,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.14.219"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":19
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"MSLLDP",
+                "DriverName":"mslldp.sys",
+                "Type":"协议",
+                "Id":111,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLDP"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":107,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":103,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":100,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":174,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::ac00:c083:360:670f"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":165,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.14.219"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":19
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Killer E3100G 2.5 Gigabit Ethernet Controller",
+        "Components":[
+            {
+                "Name":"Killer E3100G 2.5 Gigabit Ethernet Controller",
+                "DriverName":"e3k25cx21x64.sys",
+                "Type":"NetCx",
+                "Id":155,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"74-D4-DD-D0-98-10"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"Killer E3100G 2.5 Gigabit Ethernet Controller",
+                "DriverName":"netadaptercx.sys",
+                "Type":"微型端口",
+                "Id":15,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"74-D4-DD-D0-98-10"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{D6D554F1-3FF8-4D17-BAC7-0835F4F95D29}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":45,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":28
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":44,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":28
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":29
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":43,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":29
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":30
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":112,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":112,
+                "SecondaryId":132,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":112,
+                "SecondaryId":150,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::becf:5a92:e102:9811"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":113,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":113,
+                "SecondaryId":124,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":113,
+                "SecondaryId":141,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.215.184"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"MSLLDP",
+                "DriverName":"mslldp.sys",
+                "Type":"协议",
+                "Id":110,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLDP"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":108,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":104,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":102,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":173,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::becf:5a92:e102:9811"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":164,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.215.184"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":20
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"WAN Miniport (SSTP)",
+        "Components":[
+            {
+                "Name":"WAN Miniport (SSTP)",
+                "DriverName":"rassstp.sys",
+                "Type":"微型端口",
+                "Id":14,
+                "Properties":[
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"面向连接的 WAN"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{F0E61381-A414-48A5-BAD0-20C270554D51}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":21
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISWAN",
+                "DriverName":"ndiswan.sys",
+                "Type":"协议",
+                "Id":84,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":21
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":82,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":21
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDPROXY",
+                "DriverName":"NDProxy.sys",
+                "Type":"协议",
+                "Id":82,
+                "SecondaryId":83,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":21
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Realtek USB FE Family Controller",
+        "Components":[
+            {
+                "Name":"Realtek USB FE Family Controller",
+                "DriverName":"rtucx21x64.sys",
+                "Type":"NetCx",
+                "Id":156,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"00-E0-4B-16-73-C1"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"Realtek USB FE Family Controller",
+                "DriverName":"netadaptercx.sys",
+                "Type":"微型端口",
+                "Id":3,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"00-E0-4B-16-73-C1"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{D99D7098-6E84-4339-9CF3-FAC05BAD482A}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":23,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":51
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":22,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":51
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":52
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":21,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":52
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":53
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":66,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":66,
+                "SecondaryId":128,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":66,
+                "SecondaryId":152,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::d753:9926:c718:1c6d"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":67,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":67,
+                "SecondaryId":120,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":67,
+                "SecondaryId":143,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.113.70"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":65,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"MSLLDP",
+                "DriverName":"mslldp.sys",
+                "Type":"协议",
+                "Id":64,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLDP"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":63,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":62,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":175,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::d753:9926:c718:1c6d"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":166,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.113.70"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":50
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"Realtek USB FE Family Controller #2",
+        "Components":[
+            {
+                "Name":"Realtek USB FE Family Controller #2",
+                "DriverName":"rtucx21x64.sys",
+                "Type":"NetCx",
+                "Id":157,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"00-E0-3B-85-10-6A"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"Realtek USB FE Family Controller #2",
+                "DriverName":"netadaptercx.sys",
+                "Type":"微型端口",
+                "Id":1,
+                "Properties":[
+                    {
+                        "Name":"MAC 地址",
+                        "Value":"00-E0-3B-85-10-6A"
+                    },
+                    {
+                        "Name":"NdisMedium",
+                        "Value":"以太网"
+                    },
+                    {
+                        "Name":"ifGuid",
+                        "Value":"{6ABE5EF6-AD5A-46C7-BCEA-065696E26C5B}"
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP Native Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":20,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":55
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"QoS Packet Scheduler",
+                "DriverName":"pacer.sys",
+                "Type":"筛选器",
+                "Id":19,
+                "Properties":[
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":55
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":56
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"WFP 802.3 Filter",
+                "DriverName":"wfplwfs.sys",
+                "Type":"筛选器",
+                "Id":18,
+                "Properties":[
+                    {
+                        "Name":"选择数据路径",
+                        "Value":true
+                    },
+                    {
+                        "Name":"低 ifIndex",
+                        "Value":56
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"ifIndex",
+                        "Value":57
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    },
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCPIP6",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":56,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":56,
+                "SecondaryId":127,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv6"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv6 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":56,
+                "SecondaryId":153,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::4a61:bcfd:835c:b0b9"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"TCPIP",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":57,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L2",
+                "DriverName":"tcpip.sys",
+                "Type":"协议",
+                "Id":57,
+                "SecondaryId":118,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"ARP"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"IPv4"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    }
+                ]
+            },
+            {
+                "Name":"TCP/IPv4 - L3/L4",
+                "DriverName":"tcpip.sys",
+                "Type":"IP 接口",
+                "Id":57,
+                "SecondaryId":144,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.4.252"
+                    },
+                    {
+                        "Name":"分段 ID",
+                        "Value":"1"
+                    },
+                    {
+                        "Name":"IP ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    
+                ]
+            },
+            {
+                "Name":"RSPNDR",
+                "DriverName":"rspndr.sys",
+                "Type":"协议",
+                "Id":55,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLTD"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"MSLLDP",
+                "DriverName":"mslldp.sys",
+                "Type":"协议",
+                "Id":54,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"LLDP"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"LLTDIO",
+                "DriverName":"lltdio.sys",
+                "Type":"协议",
+                "Id":53,
+                "Properties":[
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"NDISUIO",
+                "DriverName":"ndisuio.sys",
+                "Type":"协议",
+                "Id":52,
+                "Properties":[
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.11i"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"VLAN"
+                    },
+                    {
+                        "Name":"EtherType",
+                        "Value":"802.1X"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    },
+                    {
+                        "Name":"Ndis 对象",
+                        "Value":true
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":176,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"fe80::4a61:bcfd:835c:b0b9"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            },
+            {
+                "Name":"HTTP",
+                "DriverName":"http.sys",
+                "Type":"HTTP",
+                "Id":167,
+                "Properties":[
+                    {
+                        "Name":"IP 地址",
+                        "Value":"169.254.4.252"
+                    },
+                    {
+                        "Name":"微型端口 ifIndex",
+                        "Value":54
+                    }
+                ],
+                "Counters":[
+                    {
+                        "Name":"Upper"
+                    },
+                    {
+                        "Name":"Lower"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"HTTP Message",
+        "Components":[
+            {
+                "Name":"HTTP Message",
+                "DriverName":"HTTP.SYS",
+                "Type":"HTTP 消息",
+                "Id":177,
+                "Properties":[
+                    
+                ],
+                "Counters":[
+                    {
+                        "Name":"Ssl"
+                    },
+                    {
+                        "Name":"HttpLow"
+                    },
+                    {
+                        "Name":"HttpUp"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Group":"IPSEC",
+        "Components":[
+            {
+                "Name":"IPSEC",
+                "DriverName":"tcpip.sys",
+                "Type":"13",
+                "Id":154,
+                "Properties":[
+                    
+                ],
+                "Counters":[
+                    
+                ]
+            }
+        ]
+    }
+]

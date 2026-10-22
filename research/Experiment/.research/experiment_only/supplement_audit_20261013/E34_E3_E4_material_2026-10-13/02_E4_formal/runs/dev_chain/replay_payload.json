@@ -1,0 +1,438 @@
+{
+  "task": "replay_payload_recomputation",
+  "phase": "development",
+  "writing_authorized": false,
+  "not_a_result": true,
+  "citation_warning": "DEVELOPMENT artifact. It exists to expose resource risk and to verify recoverability and accounting. It must never be reported as an E4 result.",
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4"
+  },
+  "created_unix": 1789907758.7098556,
+  "backend": "sumo",
+  "block_budget": {
+    "blocks": 20,
+    "transitions_per_block": 5680,
+    "transitions_total": 113600,
+    "transition_budget_version": "reduced-development"
+  },
+  "stream_audit": {
+    "n_transitions": 113600,
+    "n_episodes": 1604,
+    "n_segments": 3233,
+    "n_packets": 114,
+    "n_cutoffs": 20,
+    "n_segments_with_cutoff": 20,
+    "reason_counts": {
+      "running": 111996,
+      "timeout": 136,
+      "normal_arrival": 46,
+      "merged": 1402,
+      "collector_cutoff": 20
+    },
+    "blocks": [
+      {
+        "block_index": 0,
+        "regime_audit_only": "B",
+        "transitions": 5680,
+        "episodes_started": 41,
+        "episodes_ended_naturally": 40,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5639,
+          "timeout": 24,
+          "normal_arrival": 13,
+          "merged": 3,
+          "collector_cutoff": 1
+        },
+        "segments_released": 117,
+        "packets": 5
+      },
+      {
+        "block_index": 1,
+        "regime_audit_only": "C",
+        "transitions": 5680,
+        "episodes_started": 93,
+        "episodes_ended_naturally": 92,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5587,
+          "merged": 92,
+          "collector_cutoff": 1
+        },
+        "segments_released": 180,
+        "packets": 6
+      },
+      {
+        "block_index": 2,
+        "regime_audit_only": "D",
+        "transitions": 5680,
+        "episodes_started": 96,
+        "episodes_ended_naturally": 95,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5584,
+          "merged": 95,
+          "collector_cutoff": 1
+        },
+        "segments_released": 177,
+        "packets": 6
+      },
+      {
+        "block_index": 3,
+        "regime_audit_only": "A",
+        "transitions": 5680,
+        "episodes_started": 92,
+        "episodes_ended_naturally": 91,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5588,
+          "merged": 91,
+          "collector_cutoff": 1
+        },
+        "segments_released": 177,
+        "packets": 5
+      },
+      {
+        "block_index": 4,
+        "regime_audit_only": "B",
+        "transitions": 5680,
+        "episodes_started": 42,
+        "episodes_ended_naturally": 41,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5638,
+          "timeout": 25,
+          "normal_arrival": 10,
+          "merged": 6,
+          "collector_cutoff": 1
+        },
+        "segments_released": 118,
+        "packets": 6
+      },
+      {
+        "block_index": 5,
+        "regime_audit_only": "D",
+        "transitions": 5680,
+        "episodes_started": 94,
+        "episodes_ended_naturally": 93,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5586,
+          "merged": 93,
+          "collector_cutoff": 1
+        },
+        "segments_released": 174,
+        "packets": 6
+      },
+      {
+        "block_index": 6,
+        "regime_audit_only": "C",
+        "transitions": 5680,
+        "episodes_started": 92,
+        "episodes_ended_naturally": 91,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5588,
+          "merged": 91,
+          "collector_cutoff": 1
+        },
+        "segments_released": 175,
+        "packets": 5
+      },
+      {
+        "block_index": 7,
+        "regime_audit_only": "A",
+        "transitions": 5680,
+        "episodes_started": 91,
+        "episodes_ended_naturally": 90,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5589,
+          "merged": 90,
+          "collector_cutoff": 1
+        },
+        "segments_released": 176,
+        "packets": 6
+      },
+      {
+        "block_index": 8,
+        "regime_audit_only": "C",
+        "transitions": 5680,
+        "episodes_started": 90,
+        "episodes_ended_naturally": 89,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5590,
+          "merged": 89,
+          "collector_cutoff": 1
+        },
+        "segments_released": 176,
+        "packets": 6
+      },
+      {
+        "block_index": 9,
+        "regime_audit_only": "B",
+        "transitions": 5680,
+        "episodes_started": 42,
+        "episodes_ended_naturally": 41,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5638,
+          "timeout": 28,
+          "merged": 5,
+          "normal_arrival": 8,
+          "collector_cutoff": 1
+        },
+        "segments_released": 119,
+        "packets": 5
+      },
+      {
+        "block_index": 10,
+        "regime_audit_only": "D",
+        "transitions": 5680,
+        "episodes_started": 97,
+        "episodes_ended_naturally": 96,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5583,
+          "merged": 96,
+          "collector_cutoff": 1
+        },
+        "segments_released": 178,
+        "packets": 6
+      },
+      {
+        "block_index": 11,
+        "regime_audit_only": "A",
+        "transitions": 5680,
+        "episodes_started": 93,
+        "episodes_ended_naturally": 92,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5587,
+          "merged": 92,
+          "collector_cutoff": 1
+        },
+        "segments_released": 175,
+        "packets": 6
+      },
+      {
+        "block_index": 12,
+        "regime_audit_only": "C",
+        "transitions": 5680,
+        "episodes_started": 93,
+        "episodes_ended_naturally": 92,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5587,
+          "merged": 92,
+          "collector_cutoff": 1
+        },
+        "segments_released": 179,
+        "packets": 5
+      },
+      {
+        "block_index": 13,
+        "regime_audit_only": "D",
+        "transitions": 5680,
+        "episodes_started": 95,
+        "episodes_ended_naturally": 94,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5585,
+          "merged": 94,
+          "collector_cutoff": 1
+        },
+        "segments_released": 180,
+        "packets": 6
+      },
+      {
+        "block_index": 14,
+        "regime_audit_only": "B",
+        "transitions": 5680,
+        "episodes_started": 42,
+        "episodes_ended_naturally": 41,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5638,
+          "timeout": 29,
+          "normal_arrival": 7,
+          "merged": 5,
+          "collector_cutoff": 1
+        },
+        "segments_released": 118,
+        "packets": 6
+      },
+      {
+        "block_index": 15,
+        "regime_audit_only": "A",
+        "transitions": 5680,
+        "episodes_started": 94,
+        "episodes_ended_naturally": 93,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5586,
+          "merged": 93,
+          "collector_cutoff": 1
+        },
+        "segments_released": 173,
+        "packets": 5
+      },
+      {
+        "block_index": 16,
+        "regime_audit_only": "D",
+        "transitions": 5680,
+        "episodes_started": 96,
+        "episodes_ended_naturally": 95,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5584,
+          "merged": 95,
+          "collector_cutoff": 1
+        },
+        "segments_released": 179,
+        "packets": 6
+      },
+      {
+        "block_index": 17,
+        "regime_audit_only": "B",
+        "transitions": 5680,
+        "episodes_started": 39,
+        "episodes_ended_naturally": 38,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5641,
+          "timeout": 29,
+          "normal_arrival": 8,
+          "merged": 1,
+          "collector_cutoff": 1
+        },
+        "segments_released": 114,
+        "packets": 6
+      },
+      {
+        "block_index": 18,
+        "regime_audit_only": "C",
+        "transitions": 5680,
+        "episodes_started": 89,
+        "episodes_ended_naturally": 88,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5591,
+          "merged": 87,
+          "timeout": 1,
+          "collector_cutoff": 1
+        },
+        "segments_released": 175,
+        "packets": 5
+      },
+      {
+        "block_index": 19,
+        "regime_audit_only": "A",
+        "transitions": 5680,
+        "episodes_started": 93,
+        "episodes_ended_naturally": 92,
+        "collector_cutoffs": 1,
+        "reason_counts": {
+          "running": 5587,
+          "merged": 92,
+          "collector_cutoff": 1
+        },
+        "segments_released": 173,
+        "packets": 6
+      }
+    ],
+    "update_batches": 0,
+    "max_episode_len_seen": 150,
+    "min_episode_len_seen": 2
+  },
+  "packets": 114,
+  "segment_stats": {
+    "n_segments": 3233,
+    "payload_bytes_total": 6572689,
+    "payload_bytes_min": 2033,
+    "payload_bytes_max": 2033,
+    "payload_bytes_mean": 2033.0,
+    "payload_bytes_median": 2033.0,
+    "theoretical_full_segment_bytes": 2033,
+    "all_segments_full_length": false,
+    "n_full_length": 1821,
+    "n_short": 1412,
+    "valid_steps_total": 113600,
+    "metadata_bytes_estimate": 206912,
+    "metadata_note": "metadata (episode_id / arrival index / cutoff flag / reason string) is billed separately from the array payload, exactly as recorded"
+  },
+  "budget_bytes": 4000000,
+  "theoretical_capacity_slots": 1967,
+  "per_buffer": {
+    "reservoir": {
+      "capacity_bytes": 4000000,
+      "slots": 1967,
+      "capacity_slots_theoretical": 1967,
+      "payload_bytes": 3998911,
+      "payload_bytes_recomputed": 3998911,
+      "within_budget": true,
+      "unique_segments_seen": 3233,
+      "evictions": 297,
+      "replacements": 969,
+      "duplicates_rejected": 0,
+      "first_eviction_at": 2013,
+      "first_replacement_at": 1968,
+      "budget_observed_to_bind": true
+    },
+    "fifo": {
+      "capacity_bytes": 4000000,
+      "slots": 1967,
+      "capacity_slots_theoretical": 1967,
+      "payload_bytes": 3998911,
+      "payload_bytes_recomputed": 3998911,
+      "within_budget": true,
+      "unique_segments_seen": 3233,
+      "evictions": 1266,
+      "replacements": 0,
+      "duplicates_rejected": 0,
+      "first_eviction_at": 1968,
+      "first_replacement_at": null,
+      "budget_observed_to_bind": true
+    },
+    "dual": {
+      "capacity_bytes": 4000000,
+      "slots": 1966,
+      "capacity_slots_theoretical": 1967,
+      "payload_bytes": 3996878,
+      "payload_bytes_recomputed": 3996878,
+      "within_budget": true,
+      "unique_segments_seen": 3233,
+      "evictions": 3358,
+      "replacements": 1142,
+      "duplicates_rejected": 0,
+      "first_eviction_at": 492,
+      "first_replacement_at": 1476,
+      "budget_observed_to_bind": true,
+      "short_bytes": 1000000,
+      "long_bytes": 3000000,
+      "short_slots": 491,
+      "long_slots": 1475,
+      "duplicate_storage_is_physical": true,
+      "combined_within_total_budget": true
+    }
+  },
+  "projection": {
+    "segments_per_transition_measured": 0.028459507042253522,
+    "projected_segments_protocol_chain": 11383.802816901409,
+    "projected_payload_bytes_protocol_chain": 23143271.126760565,
+    "budget_binds_at_protocol_scale": true,
+    "measured_segments_reached_capacity": true
+  },
+  "criteria": {
+    "ledger_matches_recomputation": true,
+    "every_buffer_within_budget": true,
+    "no_segment_exceeds_theoretical_slot": true,
+    "dual_memory_within_combined_budget": true
+  },
+  "verdict": "PASS",
+  "wall_seconds": 425.04
+}

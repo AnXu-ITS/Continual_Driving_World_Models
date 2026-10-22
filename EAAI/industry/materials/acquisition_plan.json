@@ -1,0 +1,338 @@
+[
+  {
+    "id": "D01",
+    "company": "XPENG",
+    "title": "XPENG 019e95aed2899e8226228a028d650112",
+    "url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112",
+    "kind": "webpage",
+    "download_url": "https://www.xpeng.com/pressroom/news/019e95aed2899e8226228a028d650112"
+  },
+  {
+    "id": "D02",
+    "company": "XPENG",
+    "title": "X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling",
+    "url": "https://arxiv.org/abs/2605.24892",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2605.24892"
+  },
+  {
+    "id": "D03",
+    "company": "XPENG",
+    "title": "X-World: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving",
+    "url": "https://arxiv.org/abs/2603.19979",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2603.19979"
+  },
+  {
+    "id": "D04",
+    "company": "XPENG",
+    "title": "X-Cache: Cross-Chunk Block Caching for Few-Step Autoregressive World Models Inference",
+    "url": "https://arxiv.org/abs/2604.20289",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2604.20289"
+  },
+  {
+    "id": "D05",
+    "company": "XPENG",
+    "title": "XPENG en",
+    "url": "https://x-foresight-1.github.io/en/",
+    "kind": "webpage",
+    "download_url": "https://x-foresight-1.github.io/en/"
+  },
+  {
+    "id": "D06",
+    "company": "XPENG",
+    "title": "XPENG x-world-1.github.io",
+    "url": "https://x-world-1.github.io/",
+    "kind": "webpage",
+    "download_url": "https://x-world-1.github.io/"
+  },
+  {
+    "id": "D07",
+    "company": "XPENG",
+    "title": "XPENG en",
+    "url": "https://x-cache-1.github.io/en/",
+    "kind": "webpage",
+    "download_url": "https://x-cache-1.github.io/en/"
+  },
+  {
+    "id": "D08",
+    "company": "NIO",
+    "title": "NIO nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+    "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results",
+    "kind": "webpage",
+    "download_url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-first-quarter-2025-financial-results"
+  },
+  {
+    "id": "D09",
+    "company": "NIO",
+    "title": "NIO 20250525001",
+    "url": "https://www.nio.com/news/20250525001",
+    "kind": "webpage",
+    "download_url": "https://www.nio.com/news/20250525001"
+  },
+  {
+    "id": "D10",
+    "company": "NIO",
+    "title": "NIO nio-inc-provides-january-2026-delivery-update",
+    "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update",
+    "kind": "webpage",
+    "download_url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-january-2026-delivery-update"
+  },
+  {
+    "id": "D11",
+    "company": "NIO",
+    "title": "NIO nio-inc-provides-june-and-second-quarter-2026-delivery-update",
+    "url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/",
+    "kind": "webpage",
+    "download_url": "https://ir.nio.com/zh-hant/news-releases/news-release-details/nio-inc-provides-june-and-second-quarter-2026-delivery-update/"
+  },
+  {
+    "id": "D12",
+    "company": "NIO",
+    "title": "NIO 2025 Annual Report",
+    "url": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+    "kind": "annual_report",
+    "download_url": "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327"
+  },
+  {
+    "id": "D13",
+    "company": "Momenta",
+    "title": "Momenta technology.html",
+    "url": "https://momenta.cn/technology.html",
+    "kind": "webpage",
+    "download_url": "https://momenta.cn/technology.html"
+  },
+  {
+    "id": "D14",
+    "company": "Momenta",
+    "title": "Momenta 476.html",
+    "url": "https://www.momenta.cn/article/476.html",
+    "kind": "webpage",
+    "download_url": "https://www.momenta.cn/article/476.html"
+  },
+  {
+    "id": "D15",
+    "company": "Momenta",
+    "title": "Momenta 609.html",
+    "url": "https://www.momenta.cn/article/609.html",
+    "kind": "webpage",
+    "download_url": "https://www.momenta.cn/article/609.html"
+  },
+  {
+    "id": "D16",
+    "company": "Momenta",
+    "title": "Momenta 424.html",
+    "url": "https://www.momenta.ai/article/424.html",
+    "kind": "webpage",
+    "download_url": "https://www.momenta.ai/article/424.html"
+  },
+  {
+    "id": "D17",
+    "company": "Huawei",
+    "title": "Huawei huawei-qiankun-intelligent-technology-launch",
+    "url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch",
+    "kind": "webpage",
+    "download_url": "https://auto.huawei.com/cn/news/2025/huawei-qiankun-intelligent-technology-launch"
+  },
+  {
+    "id": "D18",
+    "company": "Huawei",
+    "title": "Huawei ads",
+    "url": "https://auto.huawei.com/en/ads",
+    "kind": "webpage",
+    "download_url": "https://auto.huawei.com/en/ads"
+  },
+  {
+    "id": "D19",
+    "company": "OpenDriveLab",
+    "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2606.19836",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2606.19836"
+  },
+  {
+    "id": "D20",
+    "company": "OpenDriveLab",
+    "title": "OpenDriveLab WorldEngine",
+    "url": "https://github.com/OpenDriveLab/WorldEngine",
+    "kind": "repository",
+    "download_url": "https://github.com/OpenDriveLab/WorldEngine"
+  },
+  {
+    "id": "D21",
+    "company": "Waymo",
+    "title": "Waymo the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation",
+    "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+    "kind": "webpage",
+    "download_url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/"
+  },
+  {
+    "id": "D22",
+    "company": "Waymo",
+    "title": "Waymo waymax",
+    "url": "https://waymo.com/intl/zh-cn/research/waymax/",
+    "kind": "webpage",
+    "download_url": "https://waymo.com/intl/zh-cn/research/waymax/"
+  },
+  {
+    "id": "D23",
+    "company": "Waymo",
+    "title": "Waymo waymax",
+    "url": "https://github.com/waymo-research/waymax",
+    "kind": "repository",
+    "download_url": "https://github.com/waymo-research/waymax"
+  },
+  {
+    "id": "D24",
+    "company": "Waymo",
+    "title": "Waymo ro-on-6th-gen-waymo-driver",
+    "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+    "kind": "webpage",
+    "download_url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/"
+  },
+  {
+    "id": "D25",
+    "company": "Wayve",
+    "title": "Wayve dreaming-about-driving",
+    "url": "https://wayve.ai/thinking/dreaming-about-driving/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/thinking/dreaming-about-driving/"
+  },
+  {
+    "id": "D26",
+    "company": "Wayve",
+    "title": "Wayve labs",
+    "url": "https://wayve.ai/labs/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/labs/"
+  },
+  {
+    "id": "D27",
+    "company": "Wayve",
+    "title": "GAIA-1: A Generative World Model for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2309.17080",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2309.17080"
+  },
+  {
+    "id": "D28",
+    "company": "Wayve",
+    "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2503.20523",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2503.20523"
+  },
+  {
+    "id": "D29",
+    "company": "Wayve",
+    "title": "Wayve gaia-3",
+    "url": "https://wayve.ai/thinking/gaia-3/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/thinking/gaia-3/"
+  },
+  {
+    "id": "D30",
+    "company": "Wayve",
+    "title": "Wayve mile",
+    "url": "https://github.com/wayveai/mile",
+    "kind": "repository",
+    "download_url": "https://github.com/wayveai/mile"
+  },
+  {
+    "id": "D31",
+    "company": "Xiaomi",
+    "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+    "url": "https://arxiv.org/abs/2605.18137",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2605.18137"
+  },
+  {
+    "id": "D32",
+    "company": "Xiaomi",
+    "title": "Xiaomi jointwm.github.io",
+    "url": "https://jointwm.github.io/",
+    "kind": "webpage",
+    "download_url": "https://jointwm.github.io/"
+  },
+  {
+    "id": "D33",
+    "company": "Li_Auto",
+    "title": "Li_Auto 2025 Annual Report",
+    "url": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b",
+    "kind": "annual_report",
+    "download_url": "https://ir.lixiang.com/static-files/fb9e1598-72c6-4d7e-8a5a-b125a759104b"
+  },
+  {
+    "id": "D34",
+    "company": "Tesla",
+    "title": "Tesla tesla-x-cvpr-2026",
+    "url": "https://www.tesla.com/event/tesla-x-cvpr-2026",
+    "kind": "webpage",
+    "download_url": "https://www.tesla.com/event/tesla-x-cvpr-2026"
+  },
+  {
+    "id": "D35",
+    "company": "NVIDIA",
+    "title": "NVIDIA cosmos_drive_dreams",
+    "url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/",
+    "kind": "webpage",
+    "download_url": "https://research.nvidia.com/labs/toronto-ai/cosmos_drive_dreams/"
+  },
+  {
+    "id": "D36",
+    "company": "NVIDIA",
+    "title": "Cosmos-Drive-Dreams: Scalable Synthetic Driving Data Generation with World Foundation Models",
+    "url": "https://arxiv.org/abs/2506.09042",
+    "kind": "paper",
+    "download_url": "https://arxiv.org/pdf/2506.09042"
+  },
+  {
+    "id": "D37",
+    "company": "Huawei",
+    "title": "Huawei 2025 Annual Report",
+    "url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf",
+    "kind": "annual_report",
+    "download_url": "https://www-file.huawei.com/admin/asset/v1/pro/view/dec782afd1544f558c32fc76e3141334.pdf"
+  },
+  {
+    "id": "D38",
+    "company": "Wayve",
+    "title": "Wayve technology",
+    "url": "https://wayve.ai/technology/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/technology/"
+  },
+  {
+    "id": "D39",
+    "company": "NVIDIA",
+    "title": "NVIDIA Cosmos-Drive-Dreams",
+    "url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams",
+    "kind": "repository",
+    "download_url": "https://github.com/nv-tlabs/Cosmos-Drive-Dreams"
+  },
+  {
+    "id": "D40",
+    "company": "Wayve",
+    "title": "Wayve gaia-4",
+    "url": "https://wayve.ai/thinking/gaia-4/",
+    "kind": "webpage",
+    "download_url": "https://wayve.ai/thinking/gaia-4/"
+  },
+  {
+    "id": "L_B21",
+    "company": "Wayve",
+    "title": "Model-Based Imitation Learning for Urban Driving",
+    "url": "",
+    "kind": "paper",
+    "reuse": "library/library/pdf/Model-Based_Imitation_Learning_for_Urban_Driving.pdf"
+  },
+  {
+    "id": "L_X08",
+    "company": "Waymo",
+    "title": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research",
+    "url": "",
+    "kind": "paper",
+    "reuse": "library/library/pdf/2023_X08_Waymax_An_Accelerated_Data_Driven_Simulator_for_Large_Scale_Autonomous_Driving_Research.pdf"
+  }
+]

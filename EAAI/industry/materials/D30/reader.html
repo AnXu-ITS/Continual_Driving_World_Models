@@ -1,0 +1,376 @@
+<!doctype html><meta charset="utf-8"><title>GitHub - wayveai/mile: PyTorch code for the paper &quot;Model-Based Imitation Learning for Urban Driving&quot;. · GitHub</title><style>body{max-width:950px;margin:40px auto;font:18px/1.7 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>GitHub - wayveai/mile: PyTorch code for the paper &quot;Model-Based Imitation Learning for Urban Driving&quot;. · GitHub</h1><p>Archived 2026-10-14 · <a href="https://github.com/wayveai/mile">Original source</a> · Text snapshot; online video and interactive content are not embedded.</p><pre>GitHub - wayveai/mile: PyTorch code for the paper &quot;Model-Based Imitation Learning for Urban Driving&quot;. · GitHub
+
+ Skip to content
+
+Navigation Menu
+
+Sign in
+Appearance settings
+
+Platform
+
+AI CODE CREATION
+GitHub CopilotWrite better code with AI
+GitHub Copilot appDirect agents from issue to merge
+MCP RegistryIntegrate external tools
+
+DEVELOPER WORKFLOWS
+ActionsAutomate any workflow
+CodespacesInstant dev environments
+IssuesPlan and track work
+Code ReviewManage code changes
+Code QualityEnforce quality at merge
+
+APPLICATION SECURITY
+GitHub Advanced SecurityFind and fix vulnerabilities
+Code securitySecure your code as you build
+Secret protectionStop leaks before they start
+
+EXPLORE
+Why GitHub
+Documentation
+Blog
+Changelog
+Marketplace
+View all features
+
+Solutions
+
+BY COMPANY SIZE
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+
+BY USE CASE
+App Modernization
+DevSecOps
+DevOps
+CI/CD
+View all use cases
+
+BY INDUSTRY
+Healthcare
+Financial services
+Manufacturing
+Government
+View all industries
+View all solutions
+
+Resources
+
+EXPLORE BY TOPIC
+AI
+Software Development
+DevOps
+Security
+View all topics
+
+EXPLORE BY TYPE
+Customer stories
+Events &amp; webinars
+Ebooks &amp; reports
+Business insights
+GitHub Skills
+
+SUPPORT &amp; SERVICES
+Documentation
+Customer support
+Community forum
+Trust center
+Partners
+View all resources
+
+Open Source
+
+COMMUNITY
+GitHub SponsorsFund open source developers
+
+PROGRAMS
+Security Lab
+Maintainer Community
+GitHub Stars
+Archive Program
+
+REPOSITORIES
+Topics
+Trending
+Collections
+
+Enterprise
+
+ENTERPRISE SOLUTIONS
+Enterprise platformAI-powered developer platform
+
+AVAILABLE ADD-ONS
+GitHub Advanced SecurityEnterprise-grade security features
+Copilot for BusinessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Pricing
+
+Search/
+
+Sign inSign up
+Appearance settings
+
+ You signed in with another tab or window. Reload to refresh your session.
+ You signed out in another tab or window. Reload to refresh your session.
+ You switched accounts on another tab or window. Reload to refresh your session.
+
+Dismiss alert
+
+{{ message }}
+
+wayveai
+mile
+
+Repository navigation
+
+Code
+Issues26 (26)
+Pull requests
+Security and quality
+Insights
+
+More items
+
+milePublic
+
+NotificationsYou must be signed in to change notification settings
+Fork41 (41)
+Star437 (437)You must be signed in to star a repository
+
+About
+PyTorch code for the paper &quot;Model-Based Imitation Learning for Urban Driving&quot;.
+Resources
+Readme
+MIT license
+
+Activity
+Custom properties
+
+Stars
+437 stars
+Watchers
+4 watching
+Forks
+41 forks
+Report repository
+
+main
+
+BranchesTags
+
+Go to fileCode
+Open more actions menu
+
+Latest commit
+
+History35 Commits
+
+35 Commits
+Folders and files
+
+NameName
+Last commit message
+Last commit date
+
+carla_gym
+
+carla_gym
+
+config
+
+config
+
+mile
+
+mile
+
+run
+
+run
+
+utils
+
+utils
+
+.gitignore
+
+.gitignore
+
+DATASET.md
+
+DATASET.md
+
+LICENSE
+
+LICENSE
+
+README.md
+
+README.md
+
+data_collect.py
+
+data_collect.py
+
+environment.yml
+
+environment.yml
+
+evaluate.py
+
+evaluate.py
+
+submit.py
+
+submit.py
+
+train.py
+
+train.py
+
+View all files
+
+Repository files navigation
+
+README
+MIT license
+
+More items
+
+MILE
+
+This is the PyTorch implementation for inference and training of the world model and driving policy as
+described in:
+
+Model-Based Imitation Learning for Urban Driving
+
+Anthony Hu,
+Gianluca Corrado,
+Nicolas Griffiths,
+Zak Murez,
+Corina Gurau,
+Hudson Yeo,
+Alex Kendall,
+Roberto Cipolla and
+Jamie Shotton.
+
+NeurIPS 2022
+
+Blog post
+
+ Our model can drive in the simulator with a driving plan predicted entirely from imagination.
+
+ From left to right we visualise: RGB input, ground truth bird&#x27;s-eye view semantic segmentation,
+ predicted bird&#x27;s-eye view segmentation.
+
+ When the RGB input becomes sepia-coloured, the model is driving in imagination.
+
+If you find our work useful, please consider citing:
+
+@inproceedings{mile2022,
+ title = {Model-Based Imitation Learning for Urban Driving},
+ author = {Anthony Hu and Gianluca Corrado and Nicolas Griffiths and Zak Murez and Corina Gurau
+ and Hudson Yeo and Alex Kendall and Roberto Cipolla and Jamie Shotton},
+ booktitle = {Advances in Neural Information Processing Systems ({NeurIPS})},
+ year = {2022}
+}
+
+⚙ Setup
+
+Create the conda environment by running conda env create.
+
+Download CARLA 0.9.11.
+
+Install the carla package by running conda activate mile followed by easy_install ${CARLA_ROOT}/PythonAPI/carla/dist/carla-0.9.11-py3.7-linux-x86_64.egg.
+
+We also need to add ${CARLA_ROOT}/PythonAPI/carla/ to the PYTHONPATH. This can be done by creating a file in the conda environment ~/miniconda3/envs/mile/etc/conda/activate.d/env_vars.sh containing:
+
+#!/bin/bash
+
+export CARLA_ROOT=&quot;&lt;path_to_carla_root&gt;&quot;
+export PYTHONPATH=&quot;${CARLA_ROOT}/PythonAPI/carla/&quot;
+
+🏄 Evaluation
+
+Download the model pre-trained weights.
+
+Run bash run/evaluate.sh ${CARLA_PATH} ${CHECKPOINT_PATH} ${PORT}, with
+${CARLA_PATH} the path to the CARLA .sh executable,
+${CHECKPOINT_PATH} the path to the
+pre-trained weights, and ${PORT} the port to run CARLA (usually 2000).
+
+📖 Data Collection
+
+Run bash run/data_collect.sh ${CARLA_PATH} ${DATASET_ROOT} ${PORT} ${TEST_SUITE}, with
+${CARLA_PATH} the path to the CARLA .sh executable,
+${DATASET_ROOT} the path where to save data, ${PORT} the port to run CARLA (usually 2000), and ${TEST_SUITE} the path to the config specifying from which town to collect data (e.g. config/test_suites/lb_data.yaml).
+
+🏊 Training
+
+To train the model from scratch:
+
+Organise the dataset folder as described in DATASET.md.
+
+Activate the environment with conda activate mile.
+
+Run python train.py --config mile/configs/mile.yml DATASET.DATAROOT ${DATAROOT}, with ${DATAROOT}
+the path to the dataset.
+
+🙌 Credits
+
+Thanks to the authors of End-to-End Urban Driving by Imitating a Reinforcement Learning Coach
+for providing a gym wrapper around CARLA making it easy to use, as well as an RL expert to collect data.
+
+About
+PyTorch code for the paper &quot;Model-Based Imitation Learning for Urban Driving&quot;.
+Resources
+Readme
+MIT license
+
+Activity
+Custom properties
+
+Stars
+437 stars
+Watchers
+4 watching
+Forks
+41 forks
+Report repository
+
+Releases
+
+Packages
+
+Contributors
+
+Languages
+
+Footer
+
+ © 2026 GitHub, Inc.
+
+Footer navigation
+
+ Terms
+
+ Privacy
+
+ Security
+
+ Status
+
+ Community
+
+ Docs
+
+ Contact
+
+ Manage cookies
+
+ Do not share my personal information
+
+ You can’t perform that action at this time.</pre>
