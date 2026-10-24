@@ -107,7 +107,7 @@ def build():
         'resource_evidence.csv':stream.getvalue(),
         'RESOURCE_TABLE.md':'\n'.join(table)+'\n',
         'derived_resource_checks.json':dump(checks),
-        'DERIVED_RESOURCE_CHECKS.md':'\n'.join(derived)+'\n',
+        'DERIVED_RESOURCE_CHECKS.md':'\n'.join(derived).rstrip()+'\n',
         'SOURCE_INDEX.md':'\n'.join(srcdoc)+'\n'
     }
 
