@@ -1,0 +1,95 @@
+{
+  "date": "2026-10-24",
+  "cases": [
+    {
+      "id": "IF01",
+      "system": "X-Foresight",
+      "source_ids": [
+        "materials:D02"
+      ],
+      "input_output": "history images/navigation/ego state → camera tokens/BEV/action; separate renderer consumes predicted tokens",
+      "updated_object": "LDM then renderer; stageIII LDM frozen",
+      "binding_condition": "renderer interface changes from action to latent tokens,12Hz to4Hz",
+      "compatibility_requirement": "coordinate/time/token meaning and decoder reference must remain compatible",
+      "claim_limit": "renderer/LDM visual agreement is a shared-representation consistency test, not independent physical truth"
+    },
+    {
+      "id": "IF02",
+      "system": "X-World / X-Cache",
+      "source_ids": [
+        "materials:D03",
+        "materials:D04"
+      ],
+      "input_output": "ego action/dynamic agents/map/text/camera geometry → video chunks",
+      "updated_object": "offline weights; runtime residual and KV state",
+      "binding_condition": "fixed FIFO cache and approximate block reuse",
+      "compatibility_requirement": "cache written under an earlier weight/condition/schema may require reset or migration after model update",
+      "claim_limit": "version-switch cache failure is our engineering hypothesis, not a reported X-Cache experiment"
+    },
+    {
+      "id": "IF03",
+      "system": "OmniDreams / AlpaSim",
+      "source_ids": [
+        "paper:N16"
+      ],
+      "input_output": "simulator world state+trajectory → encoded RGB chunks overgRPC → policy/traffic",
+      "updated_object": "offline generator training; runtime sessionKV; policy training separate",
+      "binding_condition": "policy and traffic commit trajectories per chunk; session IDs distinguish caches",
+      "compatibility_requirement": "timestamp order, rollout/session identity, trajectory grid, JPEG/network and chunk boundaries",
+      "claim_limit": "serving and rendering throughput do not establish deployment control deadlines"
+    },
+    {
+      "id": "IF04",
+      "system": "Waabi UniSim / DIO / TriO",
+      "source_ids": [
+        "paper:X09",
+        "paper:N13",
+        "paper:N14",
+        "paper:N15"
+      ],
+      "input_output": "camera/LiDAR reconstruction or point prompts → rendered sensors / occupancy / flow",
+      "updated_object": "scene/model fitting offline; no verified repeated domain retention protocol",
+      "binding_condition": "sensor calibration, ray sampling and unknown-space conventions",
+      "compatibility_requirement": "planner queries need time/coordinates/calibration and occupancy probability semantics",
+      "claim_limit": "occupancy query prompting is not necessarily ego-action-conditioned transition modeling"
+    },
+    {
+      "id": "IF05",
+      "system": "WorldEngine",
+      "source_ids": [
+        "materials:D19",
+        "materials:D20"
+      ],
+      "input_output": "policy failures → reconstructed scenes and behavior variants → mixed real/sim trajectories → policy adapter",
+      "updated_object": "paper policy post-training; archived public config freezes perception/BEV and usesplanning LoRA",
+      "binding_condition": "reward reference, replay mixture and simulator response mode",
+      "compatibility_requirement": "policy outputs must match controller/physics; reward/simulator versions must be frozen for attribution",
+      "claim_limit": "training behavior generator and reactive evaluation agent may differ; do not call every instability catastrophic forgetting"
+    },
+    {
+      "id": "IF06",
+      "system": "MindVLA-U1",
+      "source_ids": [
+        "paper:N17"
+      ],
+      "input_output": "current images/ego/historyFIFO → language + continuous action",
+      "updated_object": "offline weights; inferenceFIFO propagation",
+      "binding_condition": "mode-specific language decoding and bounded motion-aligned memory",
+      "compatibility_requirement": "ego-motion alignment, action timestamps, memory reset and output mode",
+      "claim_limit": "VLA policy boundary example; future WM expert slots are not implemented transition-model evidence"
+    },
+    {
+      "id": "IF07",
+      "system": "Pony / Aurora",
+      "source_ids": [
+        "industry:pony",
+        "industry:aurora"
+      ],
+      "input_output": "failure/intent diagnosis → selected data and regression cases → updated models",
+      "updated_object": "company-described workflow; parameter algorithm unspecified",
+      "binding_condition": "data collection/validation stages",
+      "compatibility_requirement": "test identity, historical cases and release decision records",
+      "claim_limit": "workflow disclosure cannot fill missing quantified computational or retention results"
+    }
+  ]
+}

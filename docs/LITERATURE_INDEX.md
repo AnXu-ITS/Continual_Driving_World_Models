@@ -2,7 +2,7 @@
 
 此页由 `python scripts/build_catalog.py` 生成。登记、编码、文本提取和 PDF 可用性分别计数；原始评审状态不因导入而提升。
 
-当前合并索引含新增来源、元数据修订和定向精读；历史表不改写。`当前编码`包括原146行账本和本轮编码的去重并集，不表示所有条目同深度审读。
+当前合并索引含新增来源、元数据修订和定向精读；历史表不改写。`当前编码`包括原146行账本、46项阅读包和ACME新增N21的去重并集，不表示所有条目同深度审读。
 
 | ID | 题名 | 当前编码 | 证据 | 提取文本 | 原始来源 |
 |---|---|---|---|---|---|
@@ -196,3 +196,4 @@
 | paper:N17 | MindVLA-U1: VLA Beats VA with Unified Streaming Architecture for Autonomous Driving | true | [笔记](../research/reading_20261024/notes/N17.md) | 未登记 | [来源](https://arxiv.org/abs/2605.12624v2) |
 | paper:N18 | Open-Vocabulary Predictive World Models from Sensor Observations | true | [笔记](../research/reading_20261024/notes/N18.md) | 未登记 | [来源](https://doi.org/10.3390/s24144735) |
 | paper:N20 | GR-CLN: A Generative-Rehearsal Continual Learning Network for Trajectory Prediction | true | [笔记](../research/reading_20261024/notes/N20.md) | 未登记 | [来源](https://doi.org/10.1109/tvt.2025.3631657) |
+| paper:N21 | Unified Framework and Survey for Model Verification, Validation and Uncertainty Quantification | true | [笔记](../ACME/analysis_20261024/notes/N21.md) | 未登记 | [来源](https://doi.org/10.1007/s11831-020-09473-7) |

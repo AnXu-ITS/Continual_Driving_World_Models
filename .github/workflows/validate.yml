@@ -16,6 +16,8 @@ jobs:
       - run: python scripts/build_catalog.py --check
       - run: python scripts/verify_repository.py
       - run: python scripts/verify_enrichment.py
+      - run: python scripts/build_acme_analysis.py --check
+      - run: python scripts/verify_acme_analysis.py
       - run: python scripts/recompute_e12_summary.py
       - run: python tools/test_e4_acceptance_contract.py
       - run: python -m pytest hil_v1/tests/test_guard.py -q

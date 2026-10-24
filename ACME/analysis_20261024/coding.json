@@ -1,0 +1,25 @@
+{
+  "N21": {
+    "review_scope": "Publisher PDF pp.1-2,4-8,23-28; section6 detailed derivations and cited primary-study corpus not fully re-audited",
+    "role": "computational_engineering_validation_foundation",
+    "method": "Modular organization of verification, calibration, validation, application prediction, and error/uncertainty aggregation",
+    "update_object": "Review framework; not a continual-driving learner",
+    "persistent": false,
+    "protocol": "Cross-field review with expert-judgment comparison; no new driving-world-model continual-retention benchmark",
+    "retention": "not_a_continual_retention_study",
+    "closed_loop": "reviewed_automotive_examples_not_new_WM_experiments",
+    "budget": "Qualitative comparison of computational demands and model-access requirements",
+    "finding": "Validity concerns an intended use and application domain; calibration, implementation agreement and physical validity provide different evidence",
+    "limitations": [
+      "Automotive coverage conclusions reflect the2020 source review, not automatically2026 conditions",
+      "Method scores are expert judgments, not objective universal rankings",
+      "Formal guarantees remain conditional on model/uncertainty sets and numerical assumptions",
+      "Our version-interface/cache/resource mapping is survey synthesis, not an experiment performed by N21"
+    ],
+    "locators": [
+      "PDF pp.4-8 sections2-3",
+      "PDF pp.23-24 section7.2",
+      "PDF pp.25-28 sections8-9"
+    ]
+  }
+}

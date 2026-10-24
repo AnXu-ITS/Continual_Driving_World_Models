@@ -1,0 +1,52 @@
+[
+  {
+    "path": "README.md",
+    "archive_path": "archive/before_acme_analysis_20261024/README.md",
+    "sha256": "fcb8bbd509d49be7c8f1ba45de4e9761381312bbe6d217741acf5800cc905326"
+  },
+  {
+    "path": "README.en.md",
+    "archive_path": "archive/before_acme_analysis_20261024/README.en.md",
+    "sha256": "1145ab1b6fd319eedd30387c56f11935dca37dc8c66486416866ff6e74d9a58c"
+  },
+  {
+    "path": "docs/RESEARCH_MAP.md",
+    "archive_path": "archive/before_acme_analysis_20261024/docs/RESEARCH_MAP.md",
+    "sha256": "454eea5f50a9e6b783a686185c5290aa9f9d5f28e3065290b8ce6814ab8aecef"
+  },
+  {
+    "path": "catalog/README.md",
+    "archive_path": "archive/before_acme_analysis_20261024/catalog/README.md",
+    "sha256": "66eb4f404af4e7ce30611e2241e3bee4d77cfc1271ea28b69ee9a47a6e3c3b85"
+  },
+  {
+    "path": "research/reading_20261024/METHODS.md",
+    "archive_path": "archive/before_acme_analysis_20261024/research/reading_20261024/METHODS.md",
+    "sha256": "dee31005041903034a3d430dd819a0d5b625e130af57f6439c83174f07f7c94e"
+  },
+  {
+    "path": "research/reading_20261024/README.md",
+    "archive_path": "archive/before_acme_analysis_20261024/research/reading_20261024/README.md",
+    "sha256": "e5fa6e953ef4a561ba493811ab4d92ebb17043629b68b70bdd6da3817a3d5d02"
+  },
+  {
+    "path": "EAAI/PROJECT_STATUS.md",
+    "archive_path": "archive/before_acme_analysis_20261024/EAAI/PROJECT_STATUS.md",
+    "sha256": "446e0814bfb69b8a301df13bba114f55606fce0f049ecf7469b494e0abb97942"
+  },
+  {
+    "path": "research/README.md",
+    "archive_path": "archive/before_acme_analysis_20261024/research/README.md",
+    "sha256": "d86fe69769264d617b68ded710c49ef75d25f757b9f2f47653617744cc04b790"
+  },
+  {
+    "path": "research/Survey_paper/README.md",
+    "archive_path": "archive/before_acme_analysis_20261024/research/Survey_paper/README.md",
+    "sha256": "036b8039cfaf5217aa354eb73bed4cf52601de1e0dbf7dfe8538e0509c9e3bb3"
+  },
+  {
+    "path": "docs/CORPUS_GUIDE.md",
+    "archive_path": "archive/before_acme_analysis_20261024/docs/CORPUS_GUIDE.md",
+    "sha256": "53fb6ac5da6141e96b4d0f14afb346a976ed639eccdf4e153221ba2d46afd536"
+  }
+]

@@ -1,5 +1,14 @@
 {
   "current_documents": [
+    "ACME/POSITIONING.md",
+    "ACME/README.md",
+    "ACME/analysis_20261024/COMPUTATIONAL_RESOURCES.md",
+    "ACME/analysis_20261024/DERIVED_RESOURCE_CHECKS.md",
+    "ACME/analysis_20261024/FORMALIZATION.md",
+    "ACME/analysis_20261024/README.md",
+    "ACME/analysis_20261024/RESOURCE_TABLE.md",
+    "ACME/analysis_20261024/SOURCE_INDEX.md",
+    "ACME/analysis_20261024/VALIDATION_UNCERTAINTY.md",
     "CONTRIBUTING.md",
     "EAAI/POSITIONING.md",
     "EAAI/PROJECT_STATUS.md",

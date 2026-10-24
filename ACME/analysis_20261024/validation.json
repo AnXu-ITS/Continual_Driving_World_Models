@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-24",
+  "scope": "Traceability, static document/link checks, source hashes and arithmetic consistency; no model experiments",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_catalog.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "Catalog OK\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/build_acme_analysis.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "ACME tables OK\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_repository.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"scope\": \"Repository integrity and current navigation; no training, hardware or external source re-review\",\n  \"imported_files_checked\": 2356,\n  \"legacy_files_checked\": 431,\n  \"papers\": 191,\n  \"claims\": 114,\n  \"current_local_links_checked\": 602,\n  \"errors\": [],\n  \"passed\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_enrichment.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"targeted_reviews\": 46,\n  \"new_papers\": 19,\n  \"local_source_pdfs_checked\": 0,\n  \"errors\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_acme_analysis.py",
+        "--local-sources"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"resource_rows\": 22,\n  \"interface_cases\": 7,\n  \"analysis_claims\": 12,\n  \"local_source_hashes_checked\": 27,\n  \"errors\": []\n}\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}

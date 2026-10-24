@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-24",
+  "claims": [
+    {
+      "id": "ACME01",
+      "evidence_type": "definition",
+      "claim_zh": "更新单位包含权重、预处理、标定、时钟、缓存和评价器版本。",
+      "source_ids": [
+        "materials:D02",
+        "paper:N16",
+        "paper:C86"
+      ],
+      "document": "FORMALIZATION.md",
+      "limit": "本文组织定义，不是已实施的行业标准。"
+    },
+    {
+      "id": "ACME02",
+      "evidence_type": "conditional_analysis",
+      "claim_zh": "交叉WM/policy版本比较以前置接口兼容为条件。",
+      "source_ids": [
+        "materials:D02",
+        "materials:D20",
+        "paper:X05"
+      ],
+      "document": "FORMALIZATION.md",
+      "limit": "相同latent维数不证明相同语义；适配器本身需验证。"
+    },
+    {
+      "id": "ACME03",
+      "evidence_type": "conditional_analysis",
+      "claim_zh": "局部误差可在有界敏感性前提下逐步传播，有限候选的统一代价误差界可控制决策遗憾。",
+      "source_ids": [
+        "paper:X05",
+        "paper:X04"
+      ],
+      "document": "FORMALIZATION.md",
+      "limit": "基本数学推演；未从企业模型估计常数，也不是新安全保证。"
+    },
+    {
+      "id": "ACME04",
+      "evidence_type": "author_report",
+      "claim_zh": "OmniDreams性能表的FPS按每相机定义，KV更新不在Total内。",
+      "source_ids": [
+        "paper:N16"
+      ],
+      "document": "COMPUTATIONAL_RESOURCES.md",
+      "limit": "只覆盖该表热路径；不能换算控制周期。"
+    },
+    {
+      "id": "ACME05",
+      "evidence_type": "arithmetic",
+      "claim_zh": "OmniDreams同族GPU扩展降低chunk时间但可能提高分配设备秒代理。",
+      "source_ids": [
+        "paper:N16"
+      ],
+      "document": "DERIVED_RESOURCE_CHECKS.md",
+      "limit": "由取整数值计算，代理不等于利用率、费用或能耗。"
+    },
+    {
+      "id": "ACME06",
+      "evidence_type": "source_scope_audit",
+      "claim_zh": "WorldEngine TableS3聚合壁钟、吞吐与GPU小时不能无条件解释为同一8GPU并行配置。",
+      "source_ids": [
+        "materials:D19"
+      ],
+      "document": "COMPUTATIONAL_RESOURCES.md",
+      "limit": "保留原文值并隔离聚合比较；不猜测实际设备调度。"
+    },
+    {
+      "id": "ACME07",
+      "evidence_type": "author_report",
+      "claim_zh": "X-Cache仅给出单PPU/BF16的DiT局部计时对照。",
+      "source_ids": [
+        "materials:D04"
+      ],
+      "document": "COMPUTATIONAL_RESOURCES.md",
+      "limit": "不含VAE、传输、加载、后处理及warmup，不能推全栈加速。"
+    },
+    {
+      "id": "ACME08",
+      "evidence_type": "survey_synthesis",
+      "claim_zh": "生命周期成本需包含历史状态、场景生产、训练、验证和维护。",
+      "source_ids": [
+        "materials:D19",
+        "paper:N05",
+        "paper:A12",
+        "paper:N20"
+      ],
+      "document": "COMPUTATIONAL_RESOURCES.md",
+      "limit": "不同硬件小时保留为向量；未报告项目不填零。"
+    },
+    {
+      "id": "ACME09",
+      "evidence_type": "survey_synthesis",
+      "claim_zh": "验证结论要绑定用途、应用域、关注量、参照和版本。",
+      "source_ids": [
+        "paper:N21",
+        "paper:N13"
+      ],
+      "document": "VALIDATION_UNCERTAINTY.md",
+      "limit": "N21是一般计算工程基础，不是WM持续学习实验。"
+    },
+    {
+      "id": "ACME10",
+      "evidence_type": "survey_synthesis",
+      "claim_zh": "内部一致、模拟器一致和物理有效性属于不同参照层。",
+      "source_ids": [
+        "materials:D02",
+        "paper:X09",
+        "paper:N13",
+        "paper:N16"
+      ],
+      "document": "VALIDATION_UNCERTAINTY.md",
+      "limit": "共享数据/模型会产生相关误差；不能简单相加置信度。"
+    },
+    {
+      "id": "ACME11",
+      "evidence_type": "proposed_assessment",
+      "claim_zh": "更新后的分层回归判断应保留独立统计单位、多次选择及有限样本不确定性。",
+      "source_ids": [
+        "paper:N21",
+        "paper:X04"
+      ],
+      "document": "VALIDATION_UNCERTAINTY.md",
+      "limit": "本文建议，没有已执行放行实验或统一阈值。"
+    },
+    {
+      "id": "ACME12",
+      "evidence_type": "survey_synthesis",
+      "claim_zh": "Pony/Aurora流程用于定义诊断与回归职责，不能填补未公开的参数和成本。",
+      "source_ids": [
+        "industry:pony",
+        "industry:aurora"
+      ],
+      "document": "VALIDATION_UNCERTAINTY.md",
+      "limit": "公司披露并非独立技术复现。"
+    }
+  ]
+}

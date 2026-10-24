@@ -84,6 +84,9 @@
     "type": "critical_engineering_survey",
     "original_experiments_in_article": false,
     "experiment_repair_required_for_writing": false,
-    "current_report": "docs/RESOLUTION_20261024.md"
+    "current_report": "docs/RESOLUTION_20261024.md",
+    "target_venue": "Archives of Computational Methods in Engineering (preparation)",
+    "previous_target_venue": "Engineering Applications of Artificial Intelligence",
+    "computational_analysis": "ACME/README.md"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-24",
+  "snapshot": "ACME analysis after the46-item reading package",
+  "additions": [
+    {
+      "id": "N21",
+      "title": "Unified Framework and Survey for Model Verification, Validation and Uncertainty Quantification",
+      "authors": "Stefan Riedmaier and Benedikt Danquah and Bernhard Schick and Frank Diermeyer",
+      "year": "2021",
+      "venue": "Archives of Computational Methods in Engineering28:2655-2688; online2020-08-07",
+      "identifier": "DOI:10.1007/s11831-020-09473-7",
+      "source_url": "https://doi.org/10.1007/s11831-020-09473-7",
+      "category": "review_validation_foundation",
+      "inclusion_status": "targeted_coding_complete_with_stated_scope",
+      "verification": "targeted_primary_source_review",
+      "review_status": "acme_targeted_source_review_20261024",
+      "reviewed_version": "Publisher34-page final,2021volume; online2020-08-07",
+      "verification_scope": "PDF pp.1-2,4-8,23-28: terminology, error sources, interfaces, automotive validation, comparison and limitations; section6 derivations not fully audited",
+      "portable_pdf_path": "library/updates_acme_20261024/N21.pdf",
+      "portable_evidence_path": "ACME/analysis_20261024/notes/N21.md",
+      "pdf_sha256": "9e03159c6f62def71ce04a5c3dcb7f9bb955d0de530d321fff50f86d0daa329d",
+      "core_claim_eligible": true,
+      "metadata_source": "https://api.crossref.org/works/10.1007/s11831-020-09473-7"
+    }
+  ]
+}

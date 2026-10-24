@@ -1,10 +1,10 @@
 # Continual Learning for Driving World Models
 
-An engineering-oriented critical survey for **Engineering Applications of Artificial Intelligence**, with no original model or hardware experiments included in the article.
+A computational-methods-oriented survey being prepared toward **Archives of Computational Methods in Engineering**, with no original model or hardware experiments in the article. [Three completed analysis modules](ACME/README.md). The earlier EAAI route remains preserved.
 
-The organizing questions concern the object of an update, persistent state, historical retention, decision interfaces, and resource conditions. [Chinese overview](README.md) · [Current scope](EAAI/POSITIONING.md).
+The organizing questions concern the object of an update, persistent state, historical retention, decision interfaces, and resource conditions. [Chinese overview](README.md) · [Current preparation scope](ACME/POSITIONING.md).
 
-- [Literature catalog](docs/LITERATURE_INDEX.md):190 registered items;170 preserved source extractions;188 local PDFs. N08 was reviewed in HTML; C90 has no verified full text and is excluded from central claims.
+- [Literature catalog](docs/LITERATURE_INDEX.md):191 registered items;170 preserved source extractions;189 local PDFs. N08 was reviewed in HTML; C90 has no verified full text and is excluded from central claims.
 - [2026-10-24 reading package](research/reading_20261024/README.md):46 targeted source reviews, including19 old pending items,8 core-source rechecks, and19 new entries. Exact reviewed sections are recorded; this is not a claim that all190 sources were reread.
 - [Evidence synthesis](research/reading_20261024/SYNTHESIS.md):neighboring-review comparison, mechanism/condition/cost table, evaluation interfaces, and claim-evidence links.
 - [Industry update](EAAI/industry/updates_20261024/ANALYSIS.md):six principal cases and three boundary checks;22 additional source records and21 claims. The combined catalog has114 industry claims; the old93-claim HTML remains a dated snapshot.

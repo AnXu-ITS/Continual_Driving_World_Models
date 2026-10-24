@@ -32,6 +32,9 @@ def build():
     updates = read_json('catalog/literature_updates_20261024.json')
     original_ids = {r['id'] for r in papers}
     papers += updates['additions']
+    acme = read_json('catalog/acme_extension_20261024.json')
+    papers += acme['additions']
+    acme_review_ids = set(read_json('ACME/analysis_20261024/coding.json'))
     coding = read_json('research/reading_20261024/coding.json')
     current_sources = {r['id']: r for r in read_json('research/reading_20261024/source_manifest.json')['papers']}
     ledger = {r['id']: r for r in read_csv('research/evidence/evidence_ledger.csv')}
@@ -51,7 +54,7 @@ def build():
         arxiv = re.search(r'(?:arxiv\s*:\s*|arxiv\.org/(?:abs|pdf)/)(\d{4}\.\d{4,5}(?:v\d+)?)', identifier, re.I)
         doi = re.search(r'(10\.\d{4,9}/[^\s|]+)', identifier, re.I)
         url = row.get('source_url') or ('https://arxiv.org/abs/' + arxiv[1] if arxiv else ('https://doi.org/' + doi[1] if doi else ''))
-        source_hash = current_sources.get(key, {}).get('source_sha256') or assets.get(pdf, {}).get('sha256', '')
+        source_hash = current_sources.get(key, {}).get('source_sha256') or row.get('pdf_sha256') or assets.get(pdf, {}).get('sha256', '')
         available = bool(pdf and pdf.lower().endswith('.pdf') and source_hash)
         literature.append({'paper_id': 'paper:' + key, 'original_id': key, 'title': row['title'],
             'category': row['category'], 'year': row['year'], 'authors': row['authors'],
@@ -64,8 +67,8 @@ def build():
             'verification_scope': row.get('verification_scope', 'Imported assessments; repository integrity check does not constitute new full-text review'),
             'review_status': row.get('review_status', 'inherited_assessment'),
             'reviewed_version': row.get('reviewed_version', 'See inherited source note'),
-            'freshly_coded': str(key in coding).lower(),
-            'current_coded': str(key in ledger or key in coding).lower(),
+            'freshly_coded': str(key in coding or key in acme_review_ids).lower(),
+            'current_coded': str(key in ledger or key in coding or key in acme_review_ids).lower(),
             'registered_in_snapshot': '2026-10-22' if key in original_ids else '2026-10-24',
             'core_claim_eligible': str(row.get('core_claim_eligible', key in ledger)).lower()})
     claim_rows = [{'claim_id': 'claim:' + c['id'], 'original_id': c['id'], 'entity': c['entity'],
@@ -85,7 +88,8 @@ def build():
             'cl_status': c['cl_status'], 'limitation': c['limitation'], 'survey_use': c['survey_use'],
             'checked_date': c['checked_date'], 'corpus_file': c['corpus_file']})
     summary = {'schema_version': 2, 'release_date': '2026-10-24',
-        'target_venue': 'Engineering Applications of Artificial Intelligence',
+        'target_venue': 'Archives of Computational Methods in Engineering (preparation)',
+        'previous_target_venue': 'Engineering Applications of Artificial Intelligence',
         'literature_registered': len(literature), 'literature_ledger_rows': len(ledger),
         'literature_with_evidence_paths': sum(bool(r['evidence_path']) for r in literature),
         'literature_with_extracted_text': sum(bool(r['extraction_path']) for r in literature),
@@ -95,14 +99,16 @@ def build():
         'industry_evidence_snapshot_date': sources['checked_date'],
         'review_count_definition': 'No blanket cover-to-cover claim: 46 targeted source reviews, exact sections in coding.json',
         'targeted_source_reviews_20261024': len(coding),
-        'newly_registered_papers_20261024': len(updates['additions']),
-        'current_distinct_coded_papers': len(set(ledger) | set(coding)),
+        'newly_registered_papers_20261024': len(updates['additions']) + len(acme['additions']),
+        'acme_additional_literature_reviews': len(acme_review_ids),
+        'current_distinct_coded_papers': len(set(ledger) | set(coding) | acme_review_ids),
+        'acme_analysis_package': 'ACME/README.md',
         'industry_additional_source_records_20261024': len(read_json('EAAI/industry/updates_20261024/sources.json')['sources']),
         'industry_additional_claims_20261024': len(new_claims),
         'survey_has_original_experiments': False,
         'new_training_runs': 0, 'new_hardware_runs': 0}
     table = ['# 文献与提取语料索引', '', '此页由 `python scripts/build_catalog.py` 生成。登记、编码、文本提取和 PDF 可用性分别计数；原始评审状态不因导入而提升。', '',
-        '当前合并索引含新增来源、元数据修订和定向精读；历史表不改写。`当前编码`包括原146行账本和本轮编码的去重并集，不表示所有条目同深度审读。', '',
+        '当前合并索引含新增来源、元数据修订和定向精读；历史表不改写。`当前编码`包括原146行账本、46项阅读包和ACME新增N21的去重并集，不表示所有条目同深度审读。', '',
         '| ID | 题名 | 当前编码 | 证据 | 提取文本 | 原始来源 |', '|---|---|---|---|---|---|']
     for r in literature:
         link = lambda p, label: f'[{label}](../{p})' if p else '未登记'
