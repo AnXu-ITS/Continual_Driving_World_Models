@@ -1,9 +1,10 @@
 # 研究资产
 
-当前方向见 [EAAI状态](../EAAI/PROJECT_STATUS.md)。
+当前文章为不包含自有实验的纯综述：[EAAI定位](../EAAI/POSITIONING.md)。
 
-- [学术证据与原文提取](evidence/README.md)：由统一文献索引访问。
-- [实验](Experiment/README.md)：E1–E5的源码、冻结配置、已有结果和审计。
-- [写作材料](Survey_paper/README.md)：历史选文表与实验章节素材，未作为已完成EAAI投稿稿件发布。
+- [本轮阅读和写作包](reading_20261024/README.md)：定向精读、比较表、来源链与工作引文。
+- [学术原始证据](evidence/README.md)：旧账本/笔记及原文提取，保留历史状态。
+- [历史实验](Experiment/README.md)：E1–E5源码、冻结配置、结果和审计，不作为本篇贡献。
+- [写作材料](Survey_paper/README.md)：当前纯综述入口与历史稿件素材。
 
-大型本地资产与缺失项见 [数据范围](../docs/DATA_AVAILABILITY.md)。当前导航优先于历史文档中的路径和状态。
+[数据可用性](../docs/DATA_AVAILABILITY.md)分别说明本地大文件和仓库资产。

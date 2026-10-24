@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-24",
+  "search_platform": "web search tool, followed by direct primary-source retrieval",
+  "scope": "Confirmable late-stage exact queries; earlier gap audit stores topic families, not fabricated exact history",
+  "total_database_hits": null,
+  "historical_PRISMA_available": false,
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "\"continual\" \"world model\" \"autonomous driving\"",
+      "screening_outcome": [
+        "A05 already registered",
+        "N18 new boundary-case source"
+      ]
+    },
+    {
+      "id": "Q02",
+      "query": "\"continual learning\" \"trajectory prediction\" \"2026\"",
+      "screening_outcome": [
+        "A11 publication metadata updated",
+        "N20 newly acquired/reviewed",
+        "N19 fulltext access blocked",
+        "S09 already registered"
+      ]
+    },
+    {
+      "id": "Q03",
+      "query": "\"driving world model\" benchmark retention forgetting",
+      "screening_outcome": [
+        "N02 already selected",
+        "B18 alternative-title family candidate"
+      ]
+    },
+    {
+      "id": "Q04",
+      "query": "site:developer.nvidia.com/blog \"AlpaGym\"",
+      "screening_outcome": [
+        "IND24_20 technical blog acquired",
+        "IND24_21 official downloads"
+      ]
+    },
+    {
+      "id": "Q05",
+      "query": "\"GR-CLN\" trajectory IEEE 2026",
+      "screening_outcome": [
+        "Crossref exact-title lookup then official IEEE PDF N20"
+      ]
+    },
+    {
+      "id": "Q06",
+      "query": "\"C2INet\" trajectory continual",
+      "screening_outcome": [
+        "Duplicate S09, no additional entry"
+      ]
+    },
+    {
+      "id": "Q07",
+      "query": "\"GR-CLN\" site:ieeexplore.ieee.org",
+      "screening_outcome": [
+        "Exact-title lookup continued via Crossref"
+      ]
+    },
+    {
+      "id": "Q08",
+      "query": "\"Open-World Pedestrian Trajectory Prediction\" arxiv",
+      "screening_outcome": [
+        "OpenReview primary source located; no accessible fulltext"
+      ]
+    },
+    {
+      "id": "Q09",
+      "query": "\"Open-Vocabulary Predictive World Models from Sensor Observations\"",
+      "screening_outcome": [
+        "PMC/MDPI N18 primary text located"
+      ]
+    },
+    {
+      "id": "Q10",
+      "query": "\"Open-World Pedestrian Trajectory Prediction\" site:proceedings.iclr.cc",
+      "screening_outcome": [
+        "No returned results in this bounded query"
+      ]
+    },
+    {
+      "id": "Q11",
+      "query": "\"GR-CLN\" \"11240564\"",
+      "screening_outcome": [
+        "No returned results in this bounded query; IEEE PDF separately acquired"
+      ]
+    },
+    {
+      "id": "Q12",
+      "query": "\"Open-World Pedestrian Trajectory Prediction\" site:arxiv.org",
+      "screening_outcome": [
+        "No returned results in this bounded query"
+      ]
+    },
+    {
+      "id": "Q13",
+      "query": "site:openaccess.thecvf.com \"Continual Learning for Motion Prediction Model via Meta-Representation\"",
+      "screening_outcome": [
+        "Correct Kang etal CVF source for A10"
+      ]
+    },
+    {
+      "id": "Q14",
+      "query": "site:arxiv.org \"Is Your Driving World Model an All-Around Player\" WorldLens",
+      "screening_outcome": [
+        "Related WorldLens record; no independent evidence count"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "paper_id": "B13",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Wang, Zhidong and Liang, Jingsong and Li, Zirui and Chen, Zhan and Yu, Han and Lv, Chen",
+    "source": "https://arxiv.org/abs/2607.13410v2",
+    "reviewed_version": "arXiv:2607.13410v2"
+  },
+  {
+    "paper_id": "B13",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2026",
+    "source": "https://arxiv.org/abs/2607.13410v2",
+    "reviewed_version": "arXiv:2607.13410v2"
+  },
+  {
+    "paper_id": "B13",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2607.13410v2",
+    "source": "https://arxiv.org/abs/2607.13410v2",
+    "reviewed_version": "arXiv:2607.13410v2"
+  },
+  {
+    "paper_id": "C08",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表 venue / arXiv 或 DOI / 采用版本 / 首发日期 / 来源 / 本地 PDF",
+    "after": "Mufti, Adeel and Penkov, Svetlin and Ramamoorthy, Subramanian",
+    "source": "https://arxiv.org/abs/1906.07248v1",
+    "reviewed_version": "arXiv:1906.07248v1"
+  },
+  {
+    "paper_id": "C08",
+    "field": "year",
+    "before": "作者 / 年份 / 发表 venue / arXiv 或 DOI / 采用版本 / 首发日期 / 来源 / 本地 PDF",
+    "after": "2019",
+    "source": "https://arxiv.org/abs/1906.07248v1",
+    "reviewed_version": "arXiv:1906.07248v1"
+  },
+  {
+    "paper_id": "C08",
+    "field": "venue",
+    "before": "作者 / 年份 / 发表 venue / arXiv 或 DOI / 采用版本 / 首发日期 / 来源 / 本地 PDF",
+    "after": "ICML 2019 Workshop on Multi-Task and Lifelong Reinforcement Learning",
+    "source": "https://arxiv.org/abs/1906.07248v1",
+    "reviewed_version": "arXiv:1906.07248v1"
+  },
+  {
+    "paper_id": "C08",
+    "field": "identifier",
+    "before": "",
+    "after": "arXiv:1906.07248v1",
+    "source": "https://arxiv.org/abs/1906.07248v1",
+    "reviewed_version": "arXiv:1906.07248v1"
+  },
+  {
+    "paper_id": "C18",
+    "field": "authors",
+    "before": "作者 / 年份 / venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Balloch, Jonathan and Lin, Zhiyu and Wright, Robert and Peng, Xiangyu and Hussain, Mustafa and Srinivas, Aarun and Kim, Julia and Riedl, Mark O.",
+    "source": "https://arxiv.org/abs/2301.06294v1",
+    "reviewed_version": "arXiv:2301.06294v1"
+  },
+  {
+    "paper_id": "C18",
+    "field": "year",
+    "before": "作者 / 年份 / venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2023",
+    "source": "https://arxiv.org/abs/2301.06294v1",
+    "reviewed_version": "arXiv:2301.06294v1"
+  },
+  {
+    "paper_id": "C18",
+    "field": "identifier",
+    "before": "作者 / 年份 / venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2301.06294v1",
+    "source": "https://arxiv.org/abs/2301.06294v1",
+    "reviewed_version": "arXiv:2301.06294v1"
+  },
+  {
+    "paper_id": "C27",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Pan, Minting and Zhang, Wendong and Chen, Geng and Zhu, Xiangming and Gao, Siyu and Wang, Yunbo and Yang, Xiaokang",
+    "source": "https://arxiv.org/abs/2303.06572v2",
+    "reviewed_version": "arXiv:2303.06572v2"
+  },
+  {
+    "paper_id": "C27",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2025",
+    "source": "https://arxiv.org/abs/2303.06572v2",
+    "reviewed_version": "arXiv:2303.06572v2"
+  },
+  {
+    "paper_id": "C27",
+    "field": "venue",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "ECML 2025 (acceptance stated in arXiv comments)",
+    "source": "https://arxiv.org/abs/2303.06572v2",
+    "reviewed_version": "arXiv:2303.06572v2"
+  },
+  {
+    "paper_id": "C27",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2303.06572v2",
+    "source": "https://arxiv.org/abs/2303.06572v2",
+    "reviewed_version": "arXiv:2303.06572v2"
+  },
+  {
+    "paper_id": "C29",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Wang, Zhizun and Meger, David",
+    "source": "https://arxiv.org/abs/2309.04615v2",
+    "reviewed_version": "arXiv:2309.04615v2"
+  },
+  {
+    "paper_id": "C29",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2023",
+    "source": "https://arxiv.org/abs/2309.04615v2",
+    "reviewed_version": "arXiv:2309.04615v2"
+  },
+  {
+    "paper_id": "C29",
+    "field": "venue",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv preprint; first2023, reviewed revision2025",
+    "source": "https://arxiv.org/abs/2309.04615v2",
+    "reviewed_version": "arXiv:2309.04615v2"
+  },
+  {
+    "paper_id": "C29",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2309.04615v2",
+    "source": "https://arxiv.org/abs/2309.04615v2",
+    "reviewed_version": "arXiv:2309.04615v2"
+  },
+  {
+    "paper_id": "C32",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Benechehab, Abdelhakim and Hili, Youssef Attia El and Odonnat, Ambroise and Zekri, Oussama and Thomas, Albert and Paolo, Giuseppe and Filippone, Maurizio and Redko, Ievgen and Kégl, Balázs",
+    "source": "https://arxiv.org/abs/2410.11711v2",
+    "reviewed_version": "arXiv:2410.11711v2"
+  },
+  {
+    "paper_id": "C32",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2025",
+    "source": "https://arxiv.org/abs/2410.11711v2",
+    "reviewed_version": "arXiv:2410.11711v2"
+  },
+  {
+    "paper_id": "C32",
+    "field": "venue",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "ICLR 2025",
+    "source": "https://arxiv.org/abs/2410.11711v2",
+    "reviewed_version": "arXiv:2410.11711v2"
+  },
+  {
+    "paper_id": "C32",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2410.11711v2",
+    "source": "https://arxiv.org/abs/2410.11711v2",
+    "reviewed_version": "arXiv:2410.11711v2"
+  },
+  {
+    "paper_id": "C48",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Zadem, Mehdi and Mover, Sergio and Nguyen, Sao Mai",
+    "source": "https://arxiv.org/abs/2401.09870v2",
+    "reviewed_version": "arXiv:2401.09870v2"
+  },
+  {
+    "paper_id": "C48",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2024",
+    "source": "https://arxiv.org/abs/2401.09870v2",
+    "reviewed_version": "arXiv:2401.09870v2"
+  },
+  {
+    "paper_id": "C48",
+    "field": "venue",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "ICLR 2024",
+    "source": "https://arxiv.org/abs/2401.09870v2",
+    "reviewed_version": "arXiv:2401.09870v2"
+  },
+  {
+    "paper_id": "C48",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2401.09870v2",
+    "source": "https://arxiv.org/abs/2401.09870v2",
+    "reviewed_version": "arXiv:2401.09870v2"
+  },
+  {
+    "paper_id": "C66",
+    "field": "authors",
+    "before": "作者 / 年份 / venue / arXiv / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Chen, Yuzhen and Zhou, KC",
+    "source": "https://arxiv.org/abs/2607.22999v2",
+    "reviewed_version": "arXiv:2607.22999v2"
+  },
+  {
+    "paper_id": "C66",
+    "field": "year",
+    "before": "作者 / 年份 / venue / arXiv / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2026",
+    "source": "https://arxiv.org/abs/2607.22999v2",
+    "reviewed_version": "arXiv:2607.22999v2"
+  },
+  {
+    "paper_id": "C66",
+    "field": "identifier",
+    "before": "作者 / 年份 / venue / arXiv / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2607.22999v2",
+    "source": "https://arxiv.org/abs/2607.22999v2",
+    "reviewed_version": "arXiv:2607.22999v2"
+  },
+  {
+    "paper_id": "C71",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Li, Anqi Peter and Kim, Kaden",
+    "source": "https://arxiv.org/abs/2609.10954v1",
+    "reviewed_version": "arXiv:2609.10954v1"
+  },
+  {
+    "paper_id": "C71",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2026",
+    "source": "https://arxiv.org/abs/2609.10954v1",
+    "reviewed_version": "arXiv:2609.10954v1"
+  },
+  {
+    "paper_id": "C71",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2609.10954v1",
+    "source": "https://arxiv.org/abs/2609.10954v1",
+    "reviewed_version": "arXiv:2609.10954v1"
+  },
+  {
+    "paper_id": "C82",
+    "field": "authors",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "Piriyakulkij, Wasu Top and Lehrach, Wolfgang and Ellis, Kevin and Murphy, Kevin",
+    "source": "https://arxiv.org/abs/2602.02799v2",
+    "reviewed_version": "arXiv:2602.02799v2"
+  },
+  {
+    "paper_id": "C82",
+    "field": "year",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "2026",
+    "source": "https://arxiv.org/abs/2602.02799v2",
+    "reviewed_version": "arXiv:2602.02799v2"
+  },
+  {
+    "paper_id": "C82",
+    "field": "identifier",
+    "before": "作者 / 年份 / 发表venue / arXiv或DOI / 采用版本 / 首发日期 / 来源 / 本地PDF",
+    "after": "arXiv:2602.02799v2",
+    "source": "https://arxiv.org/abs/2602.02799v2",
+    "reviewed_version": "arXiv:2602.02799v2"
+  },
+  {
+    "paper_id": "X01",
+    "field": "authors",
+    "before": "Boris Ivanovic; Marco Pavone",
+    "after": "Ivanovic, Boris and Pavone, Marco",
+    "source": "https://arxiv.org/abs/2110.03270v1",
+    "reviewed_version": "arXiv:2110.03270v1"
+  },
+  {
+    "paper_id": "X01",
+    "field": "identifier",
+    "before": "2110.0327",
+    "after": "arXiv:2110.03270v1",
+    "source": "https://arxiv.org/abs/2110.03270v1",
+    "reviewed_version": "arXiv:2110.03270v1"
+  },
+  {
+    "paper_id": "X08",
+    "field": "authors",
+    "before": "Cole Gulino; Justin Fu; Wenjie Luo; George Tucker; Eli Bronstein; Yiren Lu; Jean Harb; Xinlei Pan; Yan Wang; Xiangyu Chen; John D. Co-Reyes; Rishabh Agarwal; Rebecca Roelofs; Yao Lu; Nico Montali; Paul Mougin; Zoey Yang; Brandyn White; Aleksandra Faust; Rowan McAllister; Dragomir Anguelov; Benjamin Sapp",
+    "after": "Gulino, Cole and Fu, Justin and Luo, Wenjie and Tucker, George and Bronstein, Eli and Lu, Yiren and Harb, Jean and Pan, Xinlei and Wang, Yan and Chen, Xiangyu and Co-Reyes, John D. and Agarwal, Rishabh and Roelofs, Rebecca and Lu, Yao and Montali, Nico and Mougin, Paul and Yang, Zoey and White, Brandyn and Faust, Aleksandra and McAllister, Rowan and Anguelov, Dragomir and Sapp, Benjamin",
+    "source": "https://arxiv.org/abs/2310.08710v1",
+    "reviewed_version": "arXiv:2310.08710v1"
+  },
+  {
+    "paper_id": "X08",
+    "field": "identifier",
+    "before": "2310.0871",
+    "after": "arXiv:2310.08710v1",
+    "source": "https://arxiv.org/abs/2310.08710v1",
+    "reviewed_version": "arXiv:2310.08710v1"
+  },
+  {
+    "paper_id": "S05",
+    "field": "authors",
+    "before": "Peng Bao|Zonghai Chen|Jikai Wang|Deyun Dai|Hao Zhao",
+    "after": "Bao, Peng and Chen, Zonghai and Wang, Jikai and Dai, Deyun and Zhao, Hao",
+    "source": "https://arxiv.org/abs/2111.07511v1",
+    "reviewed_version": "arXiv2111.07511v1 (2021-11-15), not verified as identical to journal final"
+  },
+  {
+    "paper_id": "S05",
+    "field": "identifier",
+    "before": "10.1109/TITS.2023.3300545",
+    "after": "DOI:10.1109/TITS.2023.3300545; arXiv:2111.07511v1",
+    "source": "https://arxiv.org/abs/2111.07511v1",
+    "reviewed_version": "arXiv2111.07511v1 (2021-11-15), not verified as identical to journal final"
+  },
+  {
+    "paper_id": "S01",
+    "field": "authors",
+    "before": "Zirui Li|Yunlong Lin|Guodong Du|Xiaocong Zhao|Cheng Gong|Chen Lv|Chao Lu|Jianwei Gong",
+    "after": "Li, Zirui and Lin, Yunlong and Du, Guodong and Zhao, Xiaocong and Gong, Cheng and Lv, Chen and Lu, Chao and Gong, Jianwei",
+    "source": "https://arxiv.org/abs/2508.19597v2",
+    "reviewed_version": "arXiv:2508.19597v2"
+  },
+  {
+    "paper_id": "S01",
+    "field": "identifier",
+    "before": "10.48550/arXiv.2508.19597",
+    "after": "arXiv:2508.19597v2",
+    "source": "https://arxiv.org/abs/2508.19597v2",
+    "reviewed_version": "arXiv:2508.19597v2"
+  },
+  {
+    "paper_id": "S08",
+    "field": "authors",
+    "before": "Yunlong Lin|Chao Lu|Tongshuai Wu|Xiaocong Zhao|Guodong Du|Yanwei Sun|Zirui Li|Jianwei Gong",
+    "after": "Lin, Yunlong and Lu, Chao and Wu, Tongshuai and Zhao, Xiaocong and Du, Guodong and Sun, Yanwei and Li, Zirui and Gong, Jianwei",
+    "source": "https://arxiv.org/abs/2508.19571v1",
+    "reviewed_version": "arXiv:2508.19571v1"
+  },
+  {
+    "paper_id": "S08",
+    "field": "identifier",
+    "before": "10.48550/arXiv.2508.19571",
+    "after": "arXiv:2508.19571v1",
+    "source": "https://arxiv.org/abs/2508.19571v1",
+    "reviewed_version": "arXiv:2508.19571v1"
+  },
+  {
+    "paper_id": "X05",
+    "field": "authors",
+    "before": "Christopher Grimm; Andre Barreto; Satinder P. Singh; David Silver",
+    "after": "Grimm, Christopher and Barreto, André and Singh, Satinder and Silver, David",
+    "source": "https://arxiv.org/abs/2011.03506v1",
+    "reviewed_version": "arXiv:2011.03506v1"
+  },
+  {
+    "paper_id": "X05",
+    "field": "identifier",
+    "before": "2011.03506",
+    "after": "arXiv:2011.03506v1",
+    "source": "https://arxiv.org/abs/2011.03506v1",
+    "reviewed_version": "arXiv:2011.03506v1"
+  },
+  {
+    "paper_id": "X06",
+    "field": "authors",
+    "before": "Ran Wei; Nathan Lambert; Anthony McDonald; Alfredo Garcia; Roberto Calandra",
+    "after": "Wei, Ran and Lambert, Nathan and McDonald, Anthony and Garcia, Alfredo and Calandra, Roberto",
+    "source": "https://arxiv.org/abs/2310.06253v2",
+    "reviewed_version": "arXiv:2310.06253v2"
+  },
+  {
+    "paper_id": "X06",
+    "field": "identifier",
+    "before": "2310.06253",
+    "after": "arXiv:2310.06253v2",
+    "source": "https://arxiv.org/abs/2310.06253v2",
+    "reviewed_version": "arXiv:2310.06253v2"
+  },
+  {
+    "paper_id": "X07",
+    "field": "authors",
+    "before": "Christian Oefinger; Finn Rasmus Schafer; Korbinian Moller; Mattia Piccinini; Johannes Betz",
+    "after": "Oefinger, Christian and Schäfer, Finn Rasmus and Moller, Korbinian and Piccinini, Mattia and Betz, Johannes",
+    "source": "https://arxiv.org/abs/2607.07196v1",
+    "reviewed_version": "arXiv:2607.07196v1"
+  },
+  {
+    "paper_id": "X07",
+    "field": "identifier",
+    "before": "2607.07196",
+    "after": "arXiv:2607.07196v1",
+    "source": "https://arxiv.org/abs/2607.07196v1",
+    "reviewed_version": "arXiv:2607.07196v1"
+  },
+  {
+    "paper_id": "X10",
+    "field": "authors",
+    "before": "Christian Schlauch; Christian Wirth; Nadja Klein",
+    "after": "Schlauch, Christian and Wirth, Christian and Klein, Nadja",
+    "source": "https://arxiv.org/abs/2403.11966v1",
+    "reviewed_version": "arXiv:2403.11966v1"
+  },
+  {
+    "paper_id": "X10",
+    "field": "identifier",
+    "before": "10.3233/FAIA240843",
+    "after": "arXiv:2403.11966v1",
+    "source": "https://arxiv.org/abs/2403.11966v1",
+    "reviewed_version": "arXiv:2403.11966v1"
+  },
+  {
+    "paper_id": "A04",
+    "field": "authors",
+    "before": "Hang Wang、Xin Ye、Feng Tao、Chenbin Pan、Abhirup Mallik、Burhaneddin Yaman、Liu Ren、Junshan Zhang",
+    "after": "Wang, Hang and Ye, Xin and Tao, Feng and Pan, Chenbin and Mallik, Abhirup and Yaman, Burhaneddin and Ren, Liu and Zhang, Junshan",
+    "source": "https://arxiv.org/abs/2501.13072v2",
+    "reviewed_version": "arXiv:2501.13072v2"
+  },
+  {
+    "paper_id": "A04",
+    "field": "identifier",
+    "before": "",
+    "after": "arXiv:2501.13072v2",
+    "source": "https://arxiv.org/abs/2501.13072v2",
+    "reviewed_version": "arXiv:2501.13072v2"
+  },
+  {
+    "paper_id": "A11",
+    "field": "authors",
+    "before": "Yunlong Lin, Zirui Li, Guodong Du, Xiaocong Zhao, Cheng Gong, Xinwei Wang, Chao Lu, Jianwei Gong（共同一作：Yunlong Lin, Zirui Li）",
+    "after": "Lin, Yunlong and Li, Zirui and Du, Guodong and Zhao, Xiaocong and Gong, Cheng and Wang, Xinwei and Lu, Chao and Gong, Jianwei",
+    "source": "https://arxiv.org/abs/2508.01158v2",
+    "reviewed_version": "arXiv:2508.01158v2"
+  },
+  {
+    "paper_id": "A11",
+    "field": "year",
+    "before": "2025",
+    "after": "2026",
+    "source": "https://arxiv.org/abs/2508.01158v2",
+    "reviewed_version": "arXiv:2508.01158v2"
+  },
+  {
+    "paper_id": "A11",
+    "field": "venue",
+    "before": "arXiv preprint（IEEE 期刊双栏排版，含 Index Terms、NSFC 资助编号 52372405；正文未标注期刊名/DOI，疑似投稿 IEEE T-IV/T-ITS）",
+    "after": "IEEE Transactions on Intelligent Transportation Systems",
+    "source": "https://arxiv.org/abs/2508.01158v2",
+    "reviewed_version": "arXiv:2508.01158v2"
+  },
+  {
+    "paper_id": "A11",
+    "field": "identifier",
+    "before": "",
+    "after": "DOI:10.1109/TITS.2026.3679635; arXiv:2508.01158v2",
+    "source": "https://arxiv.org/abs/2508.01158v2",
+    "reviewed_version": "arXiv:2508.01158v2"
+  },
+  {
+    "paper_id": "A09",
+    "field": "authors",
+    "before": "Chun-Peng Chang, Chen-Yu Wang, Julian Schmidt, Holger Caesar, Alain Pagani",
+    "after": "Chang, Chun-Peng and Wang, Chen-Yu and Schmidt, Julian and Caesar, Holger and Pagani, Alain",
+    "source": "https://arxiv.org/abs/2508.16512v1",
+    "reviewed_version": "arXiv:2508.16512v1"
+  },
+  {
+    "paper_id": "A09",
+    "field": "identifier",
+    "before": "arXiv:2508.16512 · DOI: null",
+    "after": "arXiv:2508.16512v1",
+    "source": "https://arxiv.org/abs/2508.16512v1",
+    "reviewed_version": "arXiv:2508.16512v1"
+  },
+  {
+    "paper_id": "C86",
+    "field": "authors",
+    "before": "Zheyuan Zhang; Suyu Ye; Nakul Agarwal; Hossein Nourkhiz Mahjoub; Ehsan Moradi Pari; Daniel Khashabi; Tianmin Shu; Vaishnav Tadiparthi",
+    "after": "Zhang, Zheyuan and Ye, Suyu and Agarwal, Nakul and Mahjoub, Hossein Nourkhiz and Pari, Ehsan Moradi and Khashabi, Daniel and Shu, Tianmin and Tadiparthi, Vaishnav",
+    "source": "https://arxiv.org/abs/2610.00722v1",
+    "reviewed_version": "arXiv:2610.00722v1"
+  },
+  {
+    "paper_id": "C86",
+    "field": "identifier",
+    "before": "arXiv:2610.00722v1 | DOI:10.48550/arXiv.2610.00722",
+    "after": "arXiv:2610.00722v1",
+    "source": "https://arxiv.org/abs/2610.00722v1",
+    "reviewed_version": "arXiv:2610.00722v1"
+  },
+  {
+    "paper_id": "B18",
+    "field": "authors",
+    "before": "Ao Liang, Lingdong Kong, Tianyi Yan, Hongsi Liu, Wesley Yang, Ziqi Huang, Wei Yin, Jialong Zuo, Yixuan Hu, Dekai Zhu, Dongyue Lu, Youquan Liu, Guangfeng Jiang, Linfeng Li, Xiangtai Li, Long Zhuo, Lai Xing Ng, Benoit R. Cottereau, Changxin Gao, Liang Pan, Wei Tsang Ooi, Ziwei Liu（WorldBench Team）",
+    "after": "Liang, Ao and Kong, Lingdong and Yan, Tianyi and Liu, Hongsi and Yang, Wesley and Huang, Ziqi and Yin, Wei and Zuo, Jialong and Hu, Yixuan and Zhu, Dekai and Lu, Dongyue and Liu, Youquan and Jiang, Guangfeng and Li, Linfeng and Li, Xiangtai and Zhuo, Long and Ng, Lai Xing and Cottereau, Benoit R. and Gao, Changxin and Pan, Liang and Ooi, Wei Tsang and Liu, Ziwei",
+    "source": "https://arxiv.org/abs/2512.10958v2",
+    "reviewed_version": "arXiv:2512.10958v2"
+  },
+  {
+    "paper_id": "B18",
+    "field": "identifier",
+    "before": "",
+    "after": "arXiv:2512.10958v2",
+    "source": "https://arxiv.org/abs/2512.10958v2",
+    "reviewed_version": "arXiv:2512.10958v2"
+  },
+  {
+    "paper_id": "B30",
+    "field": "authors",
+    "before": "Hidehisa Arai, Keishi Ishihara, Tsubasa Takahashi, Yu Yamaguchi（Turing Inc.）",
+    "after": "Arai, Hidehisa and Ishihara, Keishi and Takahashi, Tsubasa and Yamaguchi, Yu",
+    "source": "https://arxiv.org/abs/2412.05337v1",
+    "reviewed_version": "arXiv:2412.05337v1"
+  },
+  {
+    "paper_id": "B30",
+    "field": "identifier",
+    "before": "arXiv:2412.05337v1 [cs.CV]，2024-12-06；DOI null",
+    "after": "arXiv:2412.05337v1",
+    "source": "https://arxiv.org/abs/2412.05337v1",
+    "reviewed_version": "arXiv:2412.05337v1"
+  },
+  {
+    "paper_id": "X04",
+    "field": "identifier",
+    "before": "",
+    "after": "arXiv:2207.12380",
+    "source": "https://arxiv.org/abs/2207.12380",
+    "reviewed_version": "archived CoRL2022 PDF"
+  },
+  {
+    "paper_id": "X09",
+    "field": "identifier",
+    "before": "2308.01898",
+    "after": "arXiv:2308.01898",
+    "source": "https://arxiv.org/abs/2308.01898",
+    "reviewed_version": "CVPR2023 source PDF"
+  },
+  {
+    "paper_id": "A10",
+    "field": "identifier",
+    "before": "arXiv 无；CVPR 2024 Open Access（openaccess.thecvf.com），IEEE Xplore 正式版",
+    "after": "CVPR2024:15438-15448; Kang/Kum/Kim",
+    "source": "https://openaccess.thecvf.com/content/CVPR2024/html/Kang_Continual_Learning_for_Motion_Prediction_Model_via_Meta-Representation_Learning_and_CVPR_2024_paper.html",
+    "reviewed_version": "CVF accepted version, CVPR2024 pp.15438-15448"
+  }
+]

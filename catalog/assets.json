@@ -2518,19 +2518,25 @@
     {
       "source": "EAAI/POSITIONING.md",
       "path": "EAAI/POSITIONING.md",
-      "bytes": 5133,
-      "sha256": "da23c49abc8edfeb053f47bbc69dcb5dff600a0eedacbece9de382e7d717761c",
-      "availability": "in_repository",
-      "reason": "research_text_or_metadata"
+      "bytes": 1996,
+      "sha256": "167b18f175dee3a6778179b84a12aaaf1b989d3ad785009a74e4f540b5250e7e",
+      "availability": "curated_in_repository",
+      "reason": "research_text_or_metadata",
+      "previous_snapshot_path": "archive/pre_pure_survey_20261024/EAAI/POSITIONING.md",
+      "previous_snapshot_sha256": "da23c49abc8edfeb053f47bbc69dcb5dff600a0eedacbece9de382e7d717761c",
+      "curation_reason": "Pure survey scope and2026-10-24 evidence update; original preserved"
     },
     {
       "source": "EAAI/PROJECT_STATUS.md",
       "path": "EAAI/PROJECT_STATUS.md",
-      "bytes": 4182,
-      "sha256": "8d18d0611ad83026603f417b29b9859f712b5e35d966c2e782c53d852e96cc11",
+      "bytes": 3488,
+      "sha256": "446e0814bfb69b8a301df13bba114f55606fce0f049ecf7469b494e0abb97942",
       "availability": "curated_in_repository",
       "reason": "Current navigation; original bytes retained under archive/navigation_before_20261022",
-      "source_sha256": "d4f60f07aae1a886574dfbc5fdd4e1de72d9a02923254f22650ea68aab43c6c8"
+      "source_sha256": "d4f60f07aae1a886574dfbc5fdd4e1de72d9a02923254f22650ea68aab43c6c8",
+      "previous_snapshot_path": "archive/pre_pure_survey_20261024/EAAI/PROJECT_STATUS.md",
+      "previous_snapshot_sha256": "8d18d0611ad83026603f417b29b9859f712b5e35d966c2e782c53d852e96cc11",
+      "curation_reason": "Pure survey scope and2026-10-24 evidence update; original preserved"
     },
     {
       "source": "EAAI/SPEEDGOAT_RESEARCH_PROPOSAL.md",
@@ -5184,11 +5190,14 @@
     {
       "source": "research/Survey_paper/README.md",
       "path": "research/Survey_paper/README.md",
-      "bytes": 812,
-      "sha256": "caf7d40c53fbe9af0aab893d6bf148b1829a26f753e45767019ca5a57b9c4e78",
+      "bytes": 912,
+      "sha256": "036b8039cfaf5217aa354eb73bed4cf52601de1e0dbf7dfe8538e0509c9e3bb3",
       "availability": "curated_in_repository",
       "reason": "Current navigation; original bytes retained under archive/navigation_before_20261022",
-      "source_sha256": "c104b8748bb7ff0013bfd371e6893f872b1b2f19d03f2ce364aa193f10aee5b2"
+      "source_sha256": "c104b8748bb7ff0013bfd371e6893f872b1b2f19d03f2ce364aa193f10aee5b2",
+      "previous_snapshot_path": "archive/pre_pure_survey_20261024/research/Survey_paper/README.md",
+      "previous_snapshot_sha256": "caf7d40c53fbe9af0aab893d6bf148b1829a26f753e45767019ca5a57b9c4e78",
+      "curation_reason": "Pure survey writing navigation2026-10-24"
     },
     {
       "source": "research/Survey_paper/Selected_Papers_Survey_v2.xlsx",

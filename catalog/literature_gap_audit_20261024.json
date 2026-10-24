@@ -1,0 +1,302 @@
+{
+  "date": "2026-10-24",
+  "decision": "Ready to begin a non-experimental critical survey; final evidence tables still need targeted closure",
+  "user_scope": "No new experiments for this survey; historical E1-E5/HIL work is not a writing prerequisite",
+  "search_scope": "Targeted primary-source gap check, not an exhaustive systematic review",
+  "dedup_scope": "171-item literature registry plus industry archived-material and checked-source registries; reference-list mentions are not independent coding",
+  "local_library_audit": {
+    "date": "2026-10-24",
+    "registered_papers": 171,
+    "ledger_rows": 146,
+    "ledger_category_counts": {
+      "D": 12,
+      "A": 10,
+      "B": 35,
+      "C": 89
+    },
+    "pending_six": [
+      "S01",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08"
+    ],
+    "metadata_year_placeholders": [
+      "B13",
+      "C08",
+      "C18",
+      "C27",
+      "C29",
+      "C32",
+      "C48",
+      "C66",
+      "C71",
+      "C82"
+    ],
+    "unregistered_search_candidates": [
+      {
+        "candidate": "DrivingGen",
+        "registry_matches": []
+      },
+      {
+        "candidate": "VehDyn",
+        "registry_matches": []
+      },
+      {
+        "candidate": "CoTTA",
+        "registry_matches": []
+      },
+      {
+        "candidate": "EATA",
+        "registry_matches": []
+      },
+      {
+        "candidate": "NCRL",
+        "registry_matches": []
+      },
+      {
+        "candidate": "DefinitionRoadmap",
+        "registry_matches": []
+      },
+      {
+        "candidate": "BenchmarkSurvey",
+        "registry_matches": []
+      },
+      {
+        "candidate": "LatentSurvey2026",
+        "registry_matches": []
+      },
+      {
+        "candidate": "Traversability",
+        "registry_matches": []
+      },
+      {
+        "candidate": "DriveLaW",
+        "registry_matches": []
+      },
+      {
+        "candidate": "BottleneckSurvey",
+        "registry_matches": []
+      }
+    ],
+    "pdf_spot_checks": [
+      {
+        "id": "S01",
+        "path": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\library\\library\\pdf\\2025_S01_Complementary_Learning_System_Empowers_Online_Continual_Learning_of_Vehicle_Motion_Forecasting_in_Smart_C.pdf",
+        "pages": 19,
+        "sha256": "03ac9368120f76c83c2f34546faa8e2c89b941ceb16ae3c4a00d366121182ba5",
+        "scope": "Text extraction and selected methods/protocol pages; not new complete coding"
+      },
+      {
+        "id": "S08",
+        "path": "C:\\Users\\xuan1\\Desktop\\continental_WM_AD\\library\\library\\pdf\\2025_S08_Escaping_Stability_Plasticity_Dilemma_in_Online_Continual_Learning_for_Motion_Forecasting_via_Synergetic_.pdf",
+        "pages": 15,
+        "sha256": "e51b689dea4aac67fb5e42f910f0748a74f6d0817b77d8f1b1df1bfb945d2da3",
+        "scope": "Text extraction and selected methods/protocol pages; not new complete coding"
+      }
+    ]
+  },
+  "priority_addition_count": 8,
+  "candidates": [
+    {
+      "audit_id": "GAP20261024_01",
+      "priority": "P0",
+      "title": "DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving",
+      "identifier_or_alias": "2601.01528",
+      "publication_status": "ICLR 2026; arXiv v2",
+      "source_url": "https://arxiv.org/html/2601.01528v2",
+      "checked_date": "2026-10-24",
+      "read_scope": "Publisher conference record and selected full-text sections 3/6",
+      "claim_boundary": "Open-loop generative evaluation; not continual-learning or closed-loop evidence",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_02",
+      "priority": "P0",
+      "title": "VehDyn: A Driving World Model Benchmark for Vehicle Dynamics",
+      "identifier_or_alias": "2609.33264",
+      "publication_status": "2026 preprint v1",
+      "source_url": "https://arxiv.org/html/2609.33264v1",
+      "checked_date": "2026-10-24",
+      "read_scope": "Abstract, introduction, evaluation structure and release statement",
+      "claim_boundary": "CARLA-CarSim reference and generated video; data release is promised after acceptance",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_03",
+      "priority": "P0",
+      "title": "What-If World: A Causal Benchmark for General World Models in Embodied Scenarios",
+      "identifier_or_alias": "2605.27589",
+      "publication_status": "2026 preprint v1",
+      "source_url": "https://arxiv.org/abs/2605.27589",
+      "checked_date": "2026-10-24",
+      "read_scope": "Author abstract and version metadata",
+      "claim_boundary": "Paired physical-prompt intervention; no sequential-update retention protocol established here",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_04",
+      "priority": "P0",
+      "title": "Continual Test-Time Domain Adaptation",
+      "identifier_or_alias": "CoTTA",
+      "publication_status": "CVPR 2022",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Continual_Test-Time_Domain_Adaptation_CVPR_2022_paper.html",
+      "checked_date": "2026-10-24",
+      "read_scope": "CVF record and original abstract",
+      "claim_boundary": "Classification/segmentation mechanism reference; not a driving world-model validation",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_05",
+      "priority": "P0",
+      "title": "Efficient Test-Time Model Adaptation without Forgetting",
+      "identifier_or_alias": "EATA",
+      "publication_status": "ICML 2022",
+      "source_url": "https://proceedings.mlr.press/v162/niu22a.html",
+      "checked_date": "2026-10-24",
+      "read_scope": "PMLR record and mechanism overview",
+      "claim_boundary": "Classification evidence; adaptation cost and forgetting cannot be transferred as measured driving outcomes",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_06",
+      "priority": "P1",
+      "title": "Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data",
+      "identifier_or_alias": "2502.19544",
+      "publication_status": "ICLR 2026; arXiv v3",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7ff013b7e372ba5b790352ccd6908f03-Abstract-Conference.html",
+      "checked_date": "2026-10-24",
+      "read_scope": "Official conference record, abstract and arXiv versions",
+      "claim_boundary": "Offline-to-online robotics transfer; full continual-retention claims require protocol review",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_07",
+      "priority": "P1",
+      "title": "A Definition and Roadmap for World Models",
+      "identifier_or_alias": "2607.06401",
+      "publication_status": "2026 technical report v1",
+      "source_url": "https://arxiv.org/abs/2607.06401",
+      "checked_date": "2026-10-24",
+      "read_scope": "Author abstract and version metadata",
+      "claim_boundary": "Definition/roadmap; not evidence that continual learning is effective",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_08",
+      "priority": "P0_novelty",
+      "title": "A Survey of World Model Benchmarks",
+      "identifier_or_alias": "A Survey of World Model Benchmarks",
+      "publication_status": "2026 manuscript/project page",
+      "source_url": "https://world-model-benchmarks.github.io/",
+      "checked_date": "2026-10-24",
+      "read_scope": "Author project taxonomy and publication-status statement",
+      "claim_boundary": "Manuscript identifier not finalized; full comparison pending",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_09",
+      "priority": "P2",
+      "title": "DriveLaW: Unifying Planning and Video Generation in a Latent Driving World",
+      "identifier_or_alias": "DriveLaW",
+      "publication_status": "CVPR 2026",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html",
+      "checked_date": "2026-10-24",
+      "read_scope": "Official CVF abstract",
+      "claim_boundary": "Planning interface background; no continual-learning claim",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_10",
+      "priority": "P2",
+      "title": "Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation",
+      "identifier_or_alias": "2609.17141",
+      "publication_status": "RA-L 2025; arXiv uploaded in 2026",
+      "source_url": "https://arxiv.org/abs/2609.17141",
+      "checked_date": "2026-10-24",
+      "read_scope": "Author abstract, journal reference and upload date",
+      "claim_boundary": "Skid-steering robot terrain adaptation; not road-driving validation",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_11",
+      "priority": "P2_novelty",
+      "title": "State, Action, and Transition: An Application-Oriented Bottleneck-Driven Survey of World Models",
+      "identifier_or_alias": "State, Action, and Transition",
+      "publication_status": "Eng 2026, 7(10), 561",
+      "source_url": "https://www.mdpi.com/2673-4117/7/10/561",
+      "checked_date": "2026-10-24",
+      "read_scope": "Publisher search excerpt; direct access returned 429",
+      "claim_boundary": "Full-text comparison pending",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    },
+    {
+      "audit_id": "GAP20261024_12",
+      "priority": "IDENTITY_CHECK",
+      "title": "Latent World Models for Autonomous Driving: A Taxonomy and Survey",
+      "identifier_or_alias": "3736451",
+      "publication_status": "IEEE TSMC Systems Early Access, 2026-09-30",
+      "source_url": "https://ieeexplore.ieee.org/abstract/document/11716190",
+      "checked_date": "2026-10-24",
+      "read_scope": "IEEE publisher search record; direct access blocked",
+      "claim_boundary": "Author identity and relation to existing D01 version unresolved; not counted as confirmed independent addition",
+      "existing_registry_matches": [],
+      "full_text_coding_complete": false,
+      "added_to_main_literature_registry": false
+    }
+  ],
+  "already_collected_priority_reading": [
+    "S01",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "X01",
+    "X04",
+    "X05",
+    "X06",
+    "X07"
+  ],
+  "current_status_unchanged": true,
+  "new_experiments_run": false,
+  "query_families": [
+    "continual world models and driving adaptation",
+    "continual motion forecasting",
+    "driving world-model evaluation benchmarks",
+    "continual test-time adaptation and anti-forgetting",
+    "offline-to-online world-model adaptation",
+    "adjacent surveys and world-model definitions",
+    "EAAI review-article scope"
+  ],
+  "access_limits": [
+    "ScienceDirect Guide for Authors: 403",
+    "IEEE new latent survey direct page: 418",
+    "MDPI bottleneck survey direct page: 429",
+    "Some OpenReview pages require verification"
+  ],
+  "report": "docs/WRITING_READINESS_20261024.md"
+}

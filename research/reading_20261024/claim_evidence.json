@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-24",
+  "type": "bounded_survey_synthesis_not_original_experimental_findings",
+  "claims": [
+    {"id":"CLM01","claim":"Driving prediction studies directly measure historical errors after sequential updates.","paper_ids":["A10","A11","S01","S08","N20"],"limit":"Component-level retention; not complete driving-world-model safety."},
+    {"id":"CLM02","claim":"New-domain closed-loop improvement and multi-stage historical retention are distinct evidence requirements.","paper_ids":["A04","C86"],"limit":"Separate adaptation tasks or one fixed shifted dynamics do not establish repeated-shift retention."},
+    {"id":"CLM03","claim":"Frozen-expert retention depends on routing and capacity conditions.","paper_ids":["A12"],"limit":"Task-unknown routing retains nonzero forgetting and incurs extra computation."},
+    {"id":"CLM04","claim":"Not retaining raw historical data can still require generators, conditioning state or source statistics.","paper_ids":["S06","X12","N05"],"limit":"Do not infer zero model-state cost or bounded total memory."},
+    {"id":"CLM05","claim":"Visual, actor-semantic, action-response and physical-consistency metrics measure different properties.","paper_ids":["A09","B30","N01","N02","N03"],"limit":"No single score establishes general safety; learned evaluators can err."},
+    {"id":"CLM06","claim":"Prediction utility depends on the cost, policy and evaluation interface.","paper_ids":["X01","X04","X05","X06"],"limit":"Lower ADE and anomaly-detection bounds are not end-to-end collision-risk guarantees."},
+    {"id":"CLM07","claim":"Simulator references and policy feedback must be interpreted within their scenario and measurement scope.","paper_ids":["X08","X09","N13","N16"],"limit":"Simulator agreement and preserved policy ranking do not by themselves establish road equivalence."},
+    {"id":"CLM08","claim":"Public industrial iteration workflows motivate requirements but do not substitute for retention protocols.","paper_ids":[],"industry_claim_ids":["UPD24_01","UPD24_05","UPD24_08","UPD24_16"],"limit":"Do not equate product releases or data feedback with continual-learning efficacy."},
+    {"id":"CLM09","claim":"Runtime context state and learned parameters are different update objects.","paper_ids":["N17","C86"],"limit":"FIFO/KV state updates are not deployment-time gradient learning."},
+    {"id":"CLM10","claim":"Cost comparisons require data, model state, selection, optimization and evaluation conditions.","paper_ids":["S01","N05","A12","N16","N20"],"limit":"Fewer samples or low-rank updates alone do not establish lower lifecycle cost."}
+  ]
+}

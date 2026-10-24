@@ -2,20 +2,22 @@
 
 此页由 `python scripts/build_catalog.py` 生成。登记、编码、文本提取和 PDF 可用性分别计数；原始评审状态不因导入而提升。
 
-| ID | 题名 | 编码账本 | 证据 | 提取文本 | 原始来源 |
+当前合并索引含新增来源、元数据修订和定向精读；历史表不改写。`当前编码`包括原146行账本和本轮编码的去重并集，不表示所有条目同深度审读。
+
+| ID | 题名 | 当前编码 | 证据 | 提取文本 | 原始来源 |
 |---|---|---|---|---|---|
 | paper:A01 | Neurosymbolic Meta-Reinforcement Lookahead Learning Achieves Safe Self-Driving in Non-Stationary Environments | true | [笔记](../research/evidence/A01.md) | [文本](../research/evidence/_md/A01.md) | [来源](https://arxiv.org/abs/2309.02328) |
 | paper:A02 | Stackelberg Driver Model for Continual Policy Improvement in Scenario-Based Closed-Loop Autonomous Driving | true | [笔记](../research/evidence/A02.md) | [文本](../research/evidence/_md/A02.md) | [来源](https://arxiv.org/abs/2309.14235) |
 | paper:A03 | Incorporating Recurrent Reinforcement Learning into Model Predictive Control for Faster Adaption in Autonomous Driving | true | [笔记](../research/evidence/A03.md) | [文本](../research/evidence/_md/A03.md) | [来源](https://arxiv.org/abs/2301.13313v2) |
-| paper:A04 | AdaWM: Adaptive World Model based Planning for Autonomous Driving | true | [笔记](../research/evidence/A04.md) | [文本](../research/evidence/_md/A04.md) | 见原始标识 |
+| paper:A04 | AdaWM: Adaptive World Model based Planning for Autonomous Driving | true | [笔记](../research/reading_20261024/notes/A04.md) | [文本](../research/evidence/_md/A04.md) | [来源](https://arxiv.org/abs/2501.13072v2) |
 | paper:A05 | Self-Aware Active Learning Enables Continual Improvement in Autonomous Driving | true | [笔记](../research/evidence/A05.md) | [文本](../research/evidence/_md/A05.md) | [来源](https://arxiv.org/abs/2608.29772) |
 | paper:A06 | Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback | true | [笔记](../research/evidence/A06.md) | [文本](../research/evidence/_md/A06.md) | 见原始标识 |
 | paper:A07 | Locally Weighted Regression Pseudo-Rehearsal for Online Learning of Vehicle Dynamics | true | [笔记](../research/evidence/A07.md) | [文本](../research/evidence/_md/A07.md) | [来源](https://arxiv.org/abs/1905.05162) |
 | paper:A08 | Online Adaptation of Learned Vehicle Dynamics Model with Meta-Learning Approach | true | [笔记](../research/evidence/A08.md) | [文本](../research/evidence/_md/A08.md) | 见原始标识 |
-| paper:A09 | Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation | true | [笔记](../research/evidence/A09.md) | [文本](../research/evidence/_md/A09.md) | [来源](https://arxiv.org/abs/2508.16512) |
-| paper:A10 | Continual Learning for Motion Prediction Model via Meta-Representation Learning and Optimal Memory Buffer Retention Strategy | true | [笔记](../research/evidence/A10.md) | [文本](../research/evidence/_md/A10.md) | 见原始标识 |
-| paper:A11 | H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving | true | [笔记](../research/evidence/A11.md) | [文本](../research/evidence/_md/A11.md) | 见原始标识 |
-| paper:A12 | Toward zero-forget continual learning for interactive trajectory prediction: A dynamically expandable approach | true | [笔记](../research/evidence/A12.md) | [文本](../research/evidence/_md/A12.md) | [来源](https://doi.org/10.26599/COMMTR.2026.9640015) |
+| paper:A09 | Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation | true | [笔记](../research/reading_20261024/notes/A09.md) | [文本](../research/evidence/_md/A09.md) | [来源](https://arxiv.org/abs/2508.16512v1) |
+| paper:A10 | Continual Learning for Motion Prediction Model via Meta-Representation Learning and Optimal Memory Buffer Retention Strategy | true | [笔记](../research/reading_20261024/notes/A10.md) | [文本](../research/evidence/_md/A10.md) | [来源](https://openaccess.thecvf.com/content/CVPR2024/html/Kang_Continual_Learning_for_Motion_Prediction_Model_via_Meta-Representation_Learning_and_CVPR_2024_paper.html) |
+| paper:A11 | H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving | true | [笔记](../research/reading_20261024/notes/A11.md) | [文本](../research/evidence/_md/A11.md) | [来源](https://doi.org/10.1109/TITS.2026.3679635) |
+| paper:A12 | Toward zero-forget continual learning for interactive trajectory prediction: A dynamically expandable approach | true | [笔记](../research/reading_20261024/notes/A12.md) | [文本](../research/evidence/_md/A12.md) | [来源](https://doi.org/10.26599/COMMTR.2026.9640015) |
 | paper:B01 | CarDreamer: Open-Source Learning Platform for World Model Based Autonomous Driving | true | [笔记](../research/evidence/B01.md) | [文本](../research/evidence/_md/B01.md) | [来源](https://arxiv.org/abs/2405.09111) |
 | paper:B02 | Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability | true | [笔记](../research/evidence/B02.md) | [文本](../research/evidence/_md/B02.md) | [来源](https://arxiv.org/abs/2405.17398) |
 | paper:B03 | From Imitation to Exploration: End-to-end Autonomous Driving based on World Model | true | [笔记](../research/evidence/B03.md) | [文本](../research/evidence/_md/B03.md) | [来源](https://arxiv.org/abs/2410.02253) |
@@ -28,12 +30,12 @@
 | paper:B10 | Raw2Drive: Reinforcement Learning with Aligned World Models for End-to-End Autonomous Driving (in CARLA v2) | true | [笔记](../research/evidence/B10.md) | [文本](../research/evidence/_md/B10.md) | [来源](https://arxiv.org/abs/2505.16394v2) |
 | paper:B11 | ReSim: Reliable World Simulation for Autonomous Driving | true | [笔记](../research/evidence/B11.md) | [文本](../research/evidence/_md/B11.md) | [来源](https://arxiv.org/abs/2506.09981) |
 | paper:B12 | WorldRFT: Latent World Model Planning with Reinforcement Fine-Tuning for Autonomous Driving | true | [笔记](../research/evidence/B12.md) | [文本](../research/evidence/_md/B12.md) | [来源](https://arxiv.org/abs/2512.19133v1) |
-| paper:B13 | Ego-Dynamics-Augmented World Model for Autonomous Driving with Zero-Shot Cross-Embodiment Adaptation | true | [笔记](../research/evidence/B13.md) | [文本](../research/evidence/_md/B13.md) | 见原始标识 |
+| paper:B13 | Ego-Dynamics-Augmented World Model for Autonomous Driving with Zero-Shot Cross-Embodiment Adaptation | true | [笔记](../research/evidence/B13.md) | [文本](../research/evidence/_md/B13.md) | [来源](https://arxiv.org/abs/2607.13410v2) |
 | paper:B14 | Vehicle Dynamics Embedded World Models for Autonomous Driving | true | [笔记](../research/evidence/B14.md) | [文本](../research/evidence/_md/B14.md) | 见原始标识 |
 | paper:B15 | Think2Drive: Efficient Reinforcement Learning by Thinking in Latent World Model for Quasi-Realistic Autonomous Driving (in CARLA-v2) | true | [笔记](../research/evidence/B15.md) | [文本](../research/evidence/_md/B15.md) | 见原始标识 |
 | paper:B16 | OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving | true | [笔记](../research/evidence/B16.md) | [文本](../research/evidence/_md/B16.md) | 见原始标识 |
 | paper:B17 | End-to-End Driving with Online Trajectory Evaluation via BEV World Model | true | [笔记](../research/evidence/B17.md) | [文本](../research/evidence/_md/B17.md) | 见原始标识 |
-| paper:B18 | WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World | true | [笔记](../research/evidence/B18.md) | [文本](../research/evidence/_md/B18.md) | 见原始标识 |
+| paper:B18 | WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World | true | [笔记](../research/reading_20261024/notes/B18.md) | [文本](../research/evidence/_md/B18.md) | [来源](https://arxiv.org/abs/2512.10958v2) |
 | paper:B19 | Uncertainty-Aware Model-Based Reinforcement Learning with Application to Autonomous Driving | true | [笔记](../research/evidence/B19.md) | [文本](../research/evidence/_md/B19.md) | [来源](https://arxiv.org/abs/2106.12194) |
 | paper:B20 | InDRiVE: Reward-Free World-Model Pretraining for Autonomous Driving via Latent Disagreement | true | [笔记](../research/evidence/B20.md) | [文本](../research/evidence/_md/B20.md) | [来源](https://arxiv.org/abs/2512.18850v2) |
 | paper:B21 | Model-Based Imitation Learning for Urban Driving | true | [笔记](../research/evidence/B21.md) | [文本](../research/evidence/_md/B21.md) | 见原始标识 |
@@ -45,7 +47,7 @@
 | paper:B27 | Drive-HWM: Hierarchical World Models for Dynamic-Latent Guided Autonomous Driving | true | [笔记](../research/evidence/B27.md) | [文本](../research/evidence/_md/B27.md) | 见原始标识 |
 | paper:B28 | Risk-Aware World Model Predictive Control for Generalizable End-to-End Autonomous Driving | true | [笔记](../research/evidence/B28.md) | [文本](../research/evidence/_md/B28.md) | 见原始标识 |
 | paper:B29 | How Can Driving World Models Do Counterfactual Prediction? | true | [笔记](../research/evidence/B29.md) | [文本](../research/evidence/_md/B29.md) | [来源](https://arxiv.org/abs/2608.11601v1) |
-| paper:B30 | ACT-Bench: Towards Action Controllable World Models for Autonomous Driving | true | [笔记](../research/evidence/B30.md) | [文本](../research/evidence/_md/B30.md) | [来源](https://arxiv.org/abs/2412.05337v1) |
+| paper:B30 | ACT-Bench: Towards Action Controllable World Models for Autonomous Driving | true | [笔记](../research/reading_20261024/notes/B30.md) | [文本](../research/evidence/_md/B30.md) | [来源](https://arxiv.org/abs/2412.05337v1) |
 | paper:C01 | One-Shot Reinforcement Learning for Robot Navigation with Interactive Replay | true | [笔记](../research/evidence/C01.md) | [文本](../research/evidence/_md/C01.md) | [来源](https://arxiv.org/abs/1711.10137) |
 | paper:C02 | World Models | true | [笔记](../research/evidence/C02.md) | [文本](../research/evidence/_md/C02.md) | [来源](https://arxiv.org/abs/1803.10122) |
 | paper:C03 | Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL | true | [笔记](../research/evidence/C03.md) | [文本](../research/evidence/_md/C03.md) | [来源](https://arxiv.org/abs/1812.07671) |
@@ -53,7 +55,7 @@
 | paper:C05 | Continual Learning Using World Models for Pseudo-Rehearsal | true | [笔记](../research/evidence/C05.md) | [文本](../research/evidence/_md/C05.md) | 见原始标识 |
 | paper:C06 | Non-Stationary Markov Decision Processes: a Worst-Case Approach using Model-Based Reinforcement Learning | true | [笔记](../research/evidence/C06.md) | [文本](../research/evidence/_md/C06.md) | [来源](https://arxiv.org/abs/1904.10090v4) |
 | paper:C07 | Adaptive Online Planning for Continual Lifelong Learning | true | [笔记](../research/evidence/C07.md) | [文本](../research/evidence/_md/C07.md) | 见原始标识 |
-| paper:C08 | Iterative Model-Based Reinforcement Learning Using Simulations in the Differentiable Neural Computer | true | [笔记](../research/evidence/C08.md) | [文本](../research/evidence/_md/C08.md) | 见原始标识 |
+| paper:C08 | Iterative Model-Based Reinforcement Learning Using Simulations in the Differentiable Neural Computer | true | [笔记](../research/evidence/C08.md) | [文本](../research/evidence/_md/C08.md) | [来源](https://arxiv.org/abs/1906.07248v1) |
 | paper:C09 | A Perspective on Objects and Systematic Generalization in Model-Based RL | true | [笔记](../research/evidence/C09.md) | [文本](../research/evidence/_md/C09.md) | 见原始标识 |
 | paper:C10 | COBRA: Data-Efficient Model-Based RL through Unsupervised Object Discovery and Curiosity-Driven Exploration | true | [笔记](../research/evidence/C10.md) | [文本](../research/evidence/_md/C10.md) | 见原始标识 |
 | paper:C11 | Action and Perception as Divergence Minimization | true | [笔记](../research/evidence/C11.md) | [文本](../research/evidence/_md/C11.md) | 见原始标识 |
@@ -63,7 +65,7 @@
 | paper:C15 | Dynamic Horizon Value Estimation for Model-based Reinforcement Learning | true | [笔记](../research/evidence/C15.md) | [文本](../research/evidence/_md/C15.md) | 见原始标识 |
 | paper:C16 | Adapting User Interfaces with Model-based Reinforcement Learning | true | [笔记](../research/evidence/C16.md) | [文本](../research/evidence/_md/C16.md) | [来源](https://doi.org/10.1145/3411764.3445497) |
 | paper:C17 | The Effectiveness of World Models for Continual Reinforcement Learning | true | [笔记](../research/evidence/C17.md) | [文本](../research/evidence/_md/C17.md) | 见原始标识 |
-| paper:C18 | Neuro-Symbolic World Models for Adapting to Open World Novelty | true | [笔记](../research/evidence/C18.md) | [文本](../research/evidence/_md/C18.md) | 见原始标识 |
+| paper:C18 | Neuro-Symbolic World Models for Adapting to Open World Novelty | true | [笔记](../research/evidence/C18.md) | [文本](../research/evidence/_md/C18.md) | [来源](https://arxiv.org/abs/2301.06294v1) |
 | paper:C19 | Data-Efficient Task Generalization via Probabilistic Model-Based Meta Reinforcement Learning | true | [笔记](../research/evidence/C19.md) | [文本](../research/evidence/_md/C19.md) | 见原始标识 |
 | paper:C20 | Dynamic Update-to-Data Ratio: Minimizing World Model Overfitting | true | [笔记](../research/evidence/C20.md) | [文本](../research/evidence/_md/C20.md) | 见原始标识 |
 | paper:C21 | End-to-end Reinforcement Learning for Time-Optimal Quadcopter Flight | true | [笔记](../research/evidence/C21.md) | [文本](../research/evidence/_md/C21.md) | [来源](https://arxiv.org/abs/2311.16948) |
@@ -72,12 +74,12 @@
 | paper:C24 | Hieros: Hierarchical Imagination on Structured State Space Sequence World Models | true | [笔记](../research/evidence/C24.md) | [文本](../research/evidence/_md/C24.md) | 见原始标识 |
 | paper:C25 | Structured World Models from Human Videos | true | [笔记](../research/evidence/C25.md) | [文本](../research/evidence/_md/C25.md) | 见原始标识 |
 | paper:C26 | Harnessing Discrete Representations for Continual Reinforcement Learning | true | [笔记](../research/evidence/C26.md) | [文本](../research/evidence/_md/C26.md) | 见原始标识 |
-| paper:C27 | Continual Visual Reinforcement Learning with A Life-Long World Model | true | [笔记](../research/evidence/C27.md) | [文本](../research/evidence/_md/C27.md) | 见原始标识 |
+| paper:C27 | Continual Visual Reinforcement Learning with A Life-Long World Model | true | [笔记](../research/evidence/C27.md) | [文本](../research/evidence/_md/C27.md) | [来源](https://arxiv.org/abs/2303.06572v2) |
 | paper:C28 | Replay Buffer with Local Forgetting for Adapting to Local Environment Changes in Deep Model-Based Reinforcement Learning | true | [笔记](../research/evidence/C28.md) | [文本](../research/evidence/_md/C28.md) | 见原始标识 |
-| paper:C29 | VDFD: Multi-Agent Value Decomposition Framework with Disentangled World Model | true | [笔记](../research/evidence/C29.md) | [文本](../research/evidence/_md/C29.md) | 见原始标识 |
+| paper:C29 | VDFD: Multi-Agent Value Decomposition Framework with Disentangled World Model | true | [笔记](../research/evidence/C29.md) | [文本](../research/evidence/_md/C29.md) | [来源](https://arxiv.org/abs/2309.04615v2) |
 | paper:C30 | RePo: Resilient Model-Based Reinforcement Learning by Regularizing Posterior Predictability | true | [笔记](../research/evidence/C30.md) | [文本](../research/evidence/_md/C30.md) | 见原始标识 |
 | paper:C31 | Unsupervised Meta-Testing With Conditional Neural Processes for Hybrid Meta-Reinforcement Learning | true | [笔记](../research/evidence/C31.md) | [文本](../research/evidence/_md/C31.md) | 见原始标识 |
-| paper:C32 | Zero-shot Model-based Reinforcement Learning using Large Language Models | true | [笔记](../research/evidence/C32.md) | [文本](../research/evidence/_md/C32.md) | 见原始标识 |
+| paper:C32 | Zero-shot Model-based Reinforcement Learning using Large Language Models | true | [笔记](../research/evidence/C32.md) | [文本](../research/evidence/_md/C32.md) | [来源](https://arxiv.org/abs/2410.11711v2) |
 | paper:C33 | Scaling Offline Model-Based RL via Jointly-Optimized World-Action Model Pretraining | true | [笔记](../research/evidence/C33.md) | [文本](../research/evidence/_md/C33.md) | 见原始标识 |
 | paper:C34 | Learning World Models for Unconstrained Goal Navigation | true | [笔记](../research/evidence/C34.md) | [文本](../research/evidence/_md/C34.md) | 见原始标识 |
 | paper:C35 | Adaptive World Models: Learning Behaviors by Latent Imagination Under Non-Stationarity | true | [笔记](../research/evidence/C35.md) | [文本](../research/evidence/_md/C35.md) | 见原始标识 |
@@ -93,7 +95,7 @@
 | paper:C45 | Augmenting Replay in World Models for Continual Reinforcement Learning | true | [笔记](../research/evidence/C45.md) | [文本](../research/evidence/_md/C45.md) | 见原始标识 |
 | paper:C46 | t-DGR: A Trajectory-Based Deep Generative Replay Method for Continual Learning in Decision Making | true | [笔记](../research/evidence/C46.md) | [文本](../research/evidence/_md/C46.md) | 见原始标识 |
 | paper:C47 | ADAM: An Embodied Causal Agent in Open-World Environments | true | [笔记](../research/evidence/C47.md) | [文本](../research/evidence/_md/C47.md) | 见原始标识 |
-| paper:C48 | Reconciling Spatial and Temporal Abstractions for Goal Representation | true | [笔记](../research/evidence/C48.md) | [文本](../research/evidence/_md/C48.md) | 见原始标识 |
+| paper:C48 | Reconciling Spatial and Temporal Abstractions for Goal Representation | true | [笔记](../research/evidence/C48.md) | [文本](../research/evidence/_md/C48.md) | [来源](https://arxiv.org/abs/2401.09870v2) |
 | paper:C49 | Debiased Offline Representation Learning for Fast Online Adaptation in Non-stationary Dynamics | true | [笔记](../research/evidence/C49.md) | [文本](../research/evidence/_md/C49.md) | [来源](https://arxiv.org/abs/2402.11317) |
 | paper:C50 | Decentralized Transformers with Centralized Aggregation are Sample-Efficient Multi-Agent World Models | true | [笔记](../research/evidence/C50.md) | [文本](../research/evidence/_md/C50.md) | [来源](https://arxiv.org/abs/2406.15836) |
 | paper:C51 | Training Agents Inside of Scalable World Models | true | [笔记](../research/evidence/C51.md) | [文本](../research/evidence/_md/C51.md) | 见原始标识 |
@@ -111,12 +113,12 @@
 | paper:C63 | WMPO: World Model-based Policy Optimization for Vision-Language-Action Models | true | [笔记](../research/evidence/C63.md) | [文本](../research/evidence/_md/C63.md) | 见原始标识 |
 | paper:C64 | ARROW: Augmented Replay for RObust World models | true | [笔记](../research/evidence/C64.md) | [文本](../research/evidence/_md/C64.md) | 见原始标识 |
 | paper:C65 | Non-Stationary Functional Bilevel Optimization | true | [笔记](../research/evidence/C65.md) | [文本](../research/evidence/_md/C65.md) | 见原始标识 |
-| paper:C66 | WCM: World-Cognition Model for Generalizable Human-Robot Interaction | true | [笔记](../research/evidence/C66.md) | [文本](../research/evidence/_md/C66.md) | 见原始标识 |
+| paper:C66 | WCM: World-Cognition Model for Generalizable Human-Robot Interaction | true | [笔记](../research/evidence/C66.md) | [文本](../research/evidence/_md/C66.md) | [来源](https://arxiv.org/abs/2607.22999v2) |
 | paper:C67 | Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control | true | [笔记](../research/evidence/C67.md) | [文本](../research/evidence/_md/C67.md) | [来源](https://arxiv.org/abs/2607.03964v1) |
 | paper:C68 | Model-Based Reinforcement Learning for Control under Time-Varying Dynamics | true | [笔记](../research/evidence/C68.md) | [文本](../research/evidence/_md/C68.md) | 见原始标识 |
 | paper:C69 | Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation | true | [笔记](../research/evidence/C69.md) | [文本](../research/evidence/_md/C69.md) | 见原始标识 |
 | paper:C70 | World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy | true | [笔记](../research/evidence/C70.md) | [文本](../research/evidence/_md/C70.md) | 见原始标识 |
-| paper:C71 | Measuring the Value of World-Model Updates: A Counterfactual Utility Protocol for Continual Adaptation | true | [笔记](../research/evidence/C71.md) | [文本](../research/evidence/_md/C71.md) | 见原始标识 |
+| paper:C71 | Measuring the Value of World-Model Updates: A Counterfactual Utility Protocol for Continual Adaptation | true | [笔记](../research/evidence/C71.md) | [文本](../research/evidence/_md/C71.md) | [来源](https://arxiv.org/abs/2609.10954v1) |
 | paper:C72 | Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics | true | [笔记](../research/evidence/C72.md) | [文本](../research/evidence/_md/C72.md) | 见原始标识 |
 | paper:C73 | In-Context Planning with Latent Temporal Abstractions | true | [笔记](../research/evidence/C73.md) | [文本](../research/evidence/_md/C73.md) | 见原始标识 |
 | paper:C74 | Reward-Free Continual Adaptation for Resilient Space Robots | true | [笔记](../research/evidence/C74.md) | [文本](../research/evidence/_md/C74.md) | [来源](https://arxiv.org/abs/2608.23452v1) |
@@ -127,7 +129,7 @@
 | paper:C79 | Continual Reinforcement Learning by Planning with Online World Models | true | [笔记](../research/evidence/C79.md) | [文本](../research/evidence/_md/C79.md) | 见原始标识 |
 | paper:C80 | AdaJEPA: An Adaptive Latent World Model | true | [笔记](../research/evidence/C80.md) | [文本](../research/evidence/_md/C80.md) | 见原始标识 |
 | paper:C81 | Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments | true | [笔记](../research/evidence/C81.md) | [文本](../research/evidence/_md/C81.md) | 见原始标识 |
-| paper:C82 | Joint Learning of Hierarchical Neural Options and Abstract World Model | true | [笔记](../research/evidence/C82.md) | [文本](../research/evidence/_md/C82.md) | 见原始标识 |
+| paper:C82 | Joint Learning of Hierarchical Neural Options and Abstract World Model | true | [笔记](../research/evidence/C82.md) | [文本](../research/evidence/_md/C82.md) | [来源](https://arxiv.org/abs/2602.02799v2) |
 | paper:C83 | The World Model Remembers, the Actor Forgets: Dream Rehearsal for Continual Model-Based RL | true | [笔记](../research/evidence/C83.md) | [文本](../research/evidence/_md/C83.md) | 见原始标识 |
 | paper:C84 | Continual learning-based trajectory prediction with memory augmented networks | true | [笔记](../research/evidence/C84.md) | [文本](../research/evidence/_md/C84.md) | [来源](https://doi.org/10.1016/j.knosys.2022.110022) |
 | paper:D01 | Latent World Models for Automated Driving: A Unified Taxonomy, Evaluation Framework, and Open Challenges | true | [笔记](../research/evidence/D01.md) | [文本](../research/evidence/_md/D01.md) | 见原始标识 |
@@ -138,34 +140,34 @@
 | paper:D06 | Post-Training in End-to-End Autonomous Driving: A Unified View | true | [笔记](../research/evidence/D06.md) | [文本](../research/evidence/_md/D06.md) | [来源](https://arxiv.org/abs/2607.08072v2) |
 | paper:D07 | Progressive Robustness-Aware World Models in Autonomous Driving: A Review and Outlook | true | [笔记](../research/evidence/D07.md) | [文本](../research/evidence/_md/D07.md) | [来源](https://doi.org/10.36227/techrxiv.176523308.84756413/v1) |
 | paper:D08 | LiloDriver: A Lifelong Learning Framework for Closed-loop Motion Planning in Long-tail Autonomous Driving Scenarios | true | [笔记](../research/evidence/D08.md) | [文本](../research/evidence/_md/D08.md) | 见原始标识 |
-| paper:S01 | Complementary Learning System Empowers Online Continual Learning of Vehicle Motion Forecasting in Smart Cities | false | 未登记 | 未登记 | [来源](https://doi.org/10.48550/arXiv.2508.19597) |
+| paper:S01 | Complementary Learning System Empowers Online Continual Learning of Vehicle Motion Forecasting in Smart Cities | true | [笔记](../research/reading_20261024/notes/S01.md) | [文本](../research/evidence/_md/S01.md) | [来源](https://arxiv.org/abs/2508.19597v2) |
 | paper:S02 | Rethinking Trajectory Prediction in Real-World Applications: An Online Task-Free Continual Learning Perspective | false | [笔记](../research/evidence/S02.md) | [文本](../research/evidence/_md/S02.md) | [来源](https://doi.org/10.1109/ITSC57777.2023.10421951) |
 | paper:S03 | DESN: A Continual Interactive Behavior Learning Network for Vehicle Trajectory Prediction | false | [笔记](../research/evidence/S03.md) | [文本](../research/evidence/_md/S03.md) | [来源](https://doi.org/10.2139/ssrn.6178780) |
-| paper:S04 | Continual Interactive Behavior Learning With Traffic Divergence Measurement: A Dynamic Gradient Scenario Memory Approach | false | 未登记 | 未登记 | [来源](https://doi.org/10.1109/TITS.2023.3324983) |
-| paper:S05 | Lifelong Vehicle Trajectory Prediction Framework Based on Generative Replay | false | 未登记 | 未登记 | [来源](https://doi.org/10.1109/TITS.2023.3300545) |
-| paper:S06 | Continual Multi-Agent Interaction Behavior Prediction With Conditional Generative Memory | false | 未登记 | 未登记 | [来源](https://doi.org/10.1109/LRA.2021.3104334) |
-| paper:S07 | Continual driver behaviour learning for connected vehicles and intelligent transportation systems: Framework, survey and challenges | false | 未登记 | 未登记 | [来源](https://doi.org/10.1016/j.geits.2023.100103) |
-| paper:S08 | Escaping Stability-Plasticity Dilemma in Online Continual Learning for Motion Forecasting via Synergetic Memory Rehearsal | false | 未登记 | 未登记 | [来源](https://doi.org/10.48550/arXiv.2508.19571) |
+| paper:S04 | Continual Interactive Behavior Learning With Traffic Divergence Measurement: A Dynamic Gradient Scenario Memory Approach | true | [笔记](../research/reading_20261024/notes/S04.md) | [文本](../research/evidence/_md/S04.md) | [来源](https://doi.org/10.1109/TITS.2023.3324983) |
+| paper:S05 | Lifelong Vehicle Trajectory Prediction Framework Based on Generative Replay | true | [笔记](../research/reading_20261024/notes/S05.md) | [文本](../research/evidence/_md/S05.md) | [来源](https://doi.org/10.1109/TITS.2023.3300545) |
+| paper:S06 | Continual Multi-Agent Interaction Behavior Prediction With Conditional Generative Memory | true | [笔记](../research/reading_20261024/notes/S06.md) | [文本](../research/evidence/_md/S06.md) | [来源](https://doi.org/10.1109/LRA.2021.3104334) |
+| paper:S07 | Continual driver behaviour learning for connected vehicles and intelligent transportation systems: Framework, survey and challenges | true | [笔记](../research/reading_20261024/notes/S07.md) | [文本](../research/evidence/_md/S07.md) | [来源](https://doi.org/10.1016/j.geits.2023.100103) |
+| paper:S08 | Escaping Stability-Plasticity Dilemma in Online Continual Learning for Motion Forecasting via Synergetic Memory Rehearsal | true | [笔记](../research/reading_20261024/notes/S08.md) | [文本](../research/evidence/_md/S08.md) | [来源](https://arxiv.org/abs/2508.19571v1) |
 | paper:S09 | C2INet: Continual Causal Intervention with memorizable priors for incremental trajectory forecasting | false | [笔记](../research/evidence/S09.md) | [文本](../research/evidence/_md/S09.md) | [来源](https://doi.org/10.1016/j.patcog.2026.113829) |
-| paper:X01 | Injecting Planning-Awareness into Prediction and Detection Evaluation | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X02 | Measuring What Matters: Scenario-Driven Evaluation for Trajectory Predictors in Autonomous Driving | false | 未登记 | 未登记 | [来源](https://doi.org/10.1609/aaai.v40i1.36978) |
-| paper:X03 | Benchmarking Behavior Prediction Models in Gap Acceptance Scenarios | false | 未登记 | 未登记 | [来源](https://doi.org/10.1109/TIV.2023.3244280) |
-| paper:X04 | Task-Relevant Failure Detection for Trajectory Predictors in Autonomous Vehicles | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X05 | The Value Equivalence Principle for Model-Based Reinforcement Learning | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X06 | A Unified View on Solving Objective Mismatch in Model-Based Reinforcement Learning | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X07 | Validate the Dream Before You Trust Its Verdict: Admissibility for World-Model Simulators | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X08 | Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X09 | UniSim: A Neural Closed-Loop Sensor Simulator | false | 未登记 | 未登记 | 见原始标识 |
-| paper:X10 | Informed Spectral Normalized Gaussian Processes for Trajectory Prediction | false | 未登记 | 未登记 | [来源](https://doi.org/10.3233/FAIA240843) |
+| paper:X01 | Injecting Planning-Awareness into Prediction and Detection Evaluation | true | [笔记](../research/reading_20261024/notes/X01.md) | [文本](../research/evidence/_md/X01.md) | [来源](https://arxiv.org/abs/2110.03270v1) |
+| paper:X02 | Measuring What Matters: Scenario-Driven Evaluation for Trajectory Predictors in Autonomous Driving | true | [笔记](../research/reading_20261024/notes/X02.md) | [文本](../research/evidence/_md/X02.md) | [来源](https://doi.org/10.1609/aaai.v40i1.36978) |
+| paper:X03 | Benchmarking Behavior Prediction Models in Gap Acceptance Scenarios | true | [笔记](../research/reading_20261024/notes/X03.md) | [文本](../research/evidence/_md/X03.md) | [来源](https://doi.org/10.1109/TIV.2023.3244280) |
+| paper:X04 | Task-Relevant Failure Detection for Trajectory Predictors in Autonomous Vehicles | true | [笔记](../research/reading_20261024/notes/X04.md) | [文本](../research/evidence/_md/X04.md) | [来源](https://arxiv.org/abs/2207.12380) |
+| paper:X05 | The Value Equivalence Principle for Model-Based Reinforcement Learning | true | [笔记](../research/reading_20261024/notes/X05.md) | [文本](../research/evidence/_md/X05.md) | [来源](https://arxiv.org/abs/2011.03506v1) |
+| paper:X06 | A Unified View on Solving Objective Mismatch in Model-Based Reinforcement Learning | true | [笔记](../research/reading_20261024/notes/X06.md) | [文本](../research/evidence/_md/X06.md) | [来源](https://arxiv.org/abs/2310.06253v2) |
+| paper:X07 | Validate the Dream Before You Trust Its Verdict: Admissibility for World-Model Simulators | true | [笔记](../research/reading_20261024/notes/X07.md) | [文本](../research/evidence/_md/X07.md) | [来源](https://arxiv.org/abs/2607.07196v1) |
+| paper:X08 | Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research | true | [笔记](../research/reading_20261024/notes/X08.md) | [文本](../research/evidence/_md/X08.md) | [来源](https://arxiv.org/abs/2310.08710v1) |
+| paper:X09 | UniSim: A Neural Closed-Loop Sensor Simulator | true | [笔记](../research/reading_20261024/notes/X09.md) | [文本](../research/evidence/_md/X09.md) | [来源](https://arxiv.org/abs/2308.01898) |
+| paper:X10 | Informed Spectral Normalized Gaussian Processes for Trajectory Prediction | true | [笔记](../research/reading_20261024/notes/X10.md) | [文本](../research/evidence/_md/X10.md) | [来源](https://arxiv.org/abs/2403.11966v1) |
 | paper:X11 | A trajectory prediction method based on continual learning with dynamic adjustment of feature weights | false | [笔记](../research/evidence/X11.md) | [文本](../research/evidence/_md/X11.md) | [来源](https://doi.org/10.1016/j.cacaie.2026.100057) |
-| paper:X12 | Continual Pedestrian Trajectory Learning With Social Generative Replay | false | 未登记 | 未登记 | [来源](https://doi.org/10.1109/LRA.2022.3231833) |
-| paper:X13 | World Models for Autonomous Driving: From Future Generation to Decision Making | false | 未登记 | 未登记 | [来源](https://doi.org/10.2139/ssrn.6827179) |
-| paper:X14 | A Survey on Concept Drift Adaptation | false | 未登记 | 未登记 | [来源](https://doi.org/10.1145/2523813) |
+| paper:X12 | Continual Pedestrian Trajectory Learning With Social Generative Replay | true | [笔记](../research/reading_20261024/notes/X12.md) | [文本](../research/evidence/_md/X12.md) | [来源](https://doi.org/10.1109/LRA.2022.3231833) |
+| paper:X13 | World Models for Autonomous Driving: From Future Generation to Decision Making | true | [笔记](../research/reading_20261024/notes/X13.md) | [文本](../research/evidence/_md/X13.md) | [来源](https://doi.org/10.2139/ssrn.6827179) |
+| paper:X14 | A Survey on Concept Drift Adaptation | true | [笔记](../research/reading_20261024/notes/X14.md) | [文本](../research/evidence/_md/X14.md) | [来源](https://doi.org/10.1145/2523813) |
 | paper:X15 | Loss of plasticity in deep continual learning | false | [笔记](../research/evidence/X15.md) | [文本](../research/evidence/_md/X15.md) | [来源](https://doi.org/10.1038/s41586-024-07711-7) |
 | paper:U01 | From Foresight to Reactive Traffic Worlds: A Survey of Driving World Models for Closed-Loop Simulation | false | [笔记](../research/evidence/U01.md) | [文本](../research/evidence/_md/U01.md) | [来源](https://doi.org/10.2139/ssrn.7383662) |
 | paper:D09 | What Should World Models Forget? Stratified Retention for Continual Adaptation | true | [笔记](../research/evidence/D09.md) | [文本](../research/evidence/_md/D09.md) | [来源](https://arxiv.org/abs/2610.03713v1) |
 | paper:C85 | Benchmarking World Models for Continual Learning on Compositional Tasks | true | [笔记](../research/evidence/C85.md) | [文本](../research/evidence/_md/C85.md) | [来源](https://arxiv.org/abs/2609.22055v1) |
-| paper:C86 | JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts | true | [笔记](../research/evidence/C86.md) | [文本](../research/evidence/_md/C86.md) | [来源](https://arxiv.org/abs/2610.00722v1) |
+| paper:C86 | JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts | true | [笔记](../research/reading_20261024/notes/C86.md) | [文本](../research/evidence/_md/C86.md) | [来源](https://arxiv.org/abs/2610.00722v1) |
 | paper:B31 | D-JEPA: A Decision-Aligned Latent World Model | true | [笔记](../research/evidence/B31.md) | [文本](../research/evidence/_md/B31.md) | [来源](https://arxiv.org/abs/2609.24749v1) |
 | paper:B32 | AD-E2E-JEPA: A Joint-Embedding Predictive Architecture For End-to-End Autonomous Driving | true | [笔记](../research/evidence/B32.md) | [文本](../research/evidence/_md/B32.md) | [来源](https://arxiv.org/abs/2609.34085v1) |
 | paper:C87 | Dream to Remember: Continual Steering of Generalist Robot Policies with World Models | true | [笔记](../research/evidence/C87.md) | [文本](../research/evidence/_md/C87.md) | [来源](https://arxiv.org/abs/2610.13816v1) |
@@ -174,4 +176,23 @@
 | paper:C88 | ALRA: Action-Latent Residual Adaptation for World Models | true | [笔记](../research/evidence/C88.md) | [文本](../research/evidence/_md/C88.md) | 见原始标识 |
 | paper:C89 | CausalVAE as a Plug-in for World Models: Towards Reliable Counterfactual Dynamics | true | [笔记](../research/evidence/C89.md) | [文本](../research/evidence/_md/C89.md) | [来源](https://arxiv.org/abs/2604.07712v1) |
 | paper:D10 | Towards a Belief-Based World Model for LLM Agents | true | [笔记](../research/evidence/D10.md) | [文本](../research/evidence/_md/D10.md) | [来源](https://arxiv.org/abs/2609.00455v2) |
-| paper:C90 | Dream to Explore: Discovering Latent Dynamical Regimes with Sticky Nonparametric World Models | true | [笔记](../research/evidence/C90.md) | 未登记 | 见原始标识 |
+| paper:C90 | Dream to Explore: Discovering Latent Dynamical Regimes with Sticky Nonparametric World Models | true | [笔记](../research/evidence/C90.md) | 未登记 | [来源](https://openreview.net/forum?id=qn20QuYDVm) |
+| paper:N01 | DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving | true | [笔记](../research/reading_20261024/notes/N01.md) | 未登记 | [来源](https://arxiv.org/abs/2601.01528v2) |
+| paper:N02 | VehDyn: A Driving World Model Benchmark for Vehicle Dynamics | true | [笔记](../research/reading_20261024/notes/N02.md) | 未登记 | [来源](https://arxiv.org/abs/2609.33264v1) |
+| paper:N03 | What-If World: A Causal Benchmark for General World Models in Embodied Scenarios | true | [笔记](../research/reading_20261024/notes/N03.md) | 未登记 | [来源](https://arxiv.org/abs/2605.27589v1) |
+| paper:N04 | Continual Test-Time Domain Adaptation | true | [笔记](../research/reading_20261024/notes/N04.md) | 未登记 | [来源](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Continual_Test-Time_Domain_Adaptation_CVPR_2022_paper.html) |
+| paper:N05 | Efficient Test-Time Model Adaptation without Forgetting | true | [笔记](../research/reading_20261024/notes/N05.md) | 未登记 | [来源](https://proceedings.mlr.press/v162/niu22a.html) |
+| paper:N06 | Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data | true | [笔记](../research/reading_20261024/notes/N06.md) | 未登记 | [来源](https://arxiv.org/abs/2502.19544v3) |
+| paper:N07 | A Definition and Roadmap for World Models | true | [笔记](../research/reading_20261024/notes/N07.md) | 未登记 | [来源](https://arxiv.org/abs/2607.06401v1) |
+| paper:N08 | A Survey of World Model Benchmarks | true | [笔记](../research/reading_20261024/notes/N08.md) | 未登记 | [来源](https://www.preprints.org/manuscript/202609.0665/v1) |
+| paper:N09 | DriveLaW: Unifying Planning and Video Generation in a Latent Driving World | true | [笔记](../research/reading_20261024/notes/N09.md) | 未登记 | [来源](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html) |
+| paper:N10 | Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation | true | [笔记](../research/reading_20261024/notes/N10.md) | 未登记 | [来源](https://arxiv.org/abs/2609.17141v1) |
+| paper:N11 | State, Action, and Transition: An Application-Oriented Bottleneck-Driven Survey of World Models | true | [笔记](../research/reading_20261024/notes/N11.md) | 未登记 | [来源](https://doi.org/10.3390/eng7100561) |
+| paper:N12 | Latent World Models for Autonomous Driving: A Taxonomy and Survey | true | [笔记](../research/reading_20261024/notes/N12.md) | 未登记 | [来源](https://doi.org/10.1109/tsmc.2026.3736451) |
+| paper:N13 | Towards Zero Domain Gap: A Comprehensive Study of Realistic LiDAR Simulation for Autonomy Testing | true | [笔记](../research/reading_20261024/notes/N13.md) | 未登记 | [来源](https://openaccess.thecvf.com/content/ICCV2023/html/Manivasagam_Towards_Zero_Domain_Gap_A_Comprehensive_Study_of_Realistic_LiDAR_ICCV_2023_paper.html) |
+| paper:N14 | DIO: Decomposable Implicit 4D Occupancy-Flow World Model | true | [笔记](../research/reading_20261024/notes/N14.md) | 未登记 | [来源](https://waabi.ai/research/dio) |
+| paper:N15 | TriO: Tri-Modal Unsupervised Occupancy World Model for Anything Perception | true | [笔记](../research/reading_20261024/notes/N15.md) | 未登记 | [来源](https://waabi.ai/research/trio-tri-modal-unsupervised-occupancy-world-model-for-anything-perception) |
+| paper:N16 | NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation | true | [笔记](../research/reading_20261024/notes/N16.md) | 未登记 | [来源](https://arxiv.org/abs/2606.03159v3) |
+| paper:N17 | MindVLA-U1: VLA Beats VA with Unified Streaming Architecture for Autonomous Driving | true | [笔记](../research/reading_20261024/notes/N17.md) | 未登记 | [来源](https://arxiv.org/abs/2605.12624v2) |
+| paper:N18 | Open-Vocabulary Predictive World Models from Sensor Observations | true | [笔记](../research/reading_20261024/notes/N18.md) | 未登记 | [来源](https://doi.org/10.3390/s24144735) |
+| paper:N20 | GR-CLN: A Generative-Rehearsal Continual Learning Network for Trajectory Prediction | true | [笔记](../research/reading_20261024/notes/N20.md) | 未登记 | [来源](https://doi.org/10.1109/tvt.2025.3631657) |

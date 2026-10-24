@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-24",
+  "scope": "Catalog/schema/source integrity; no model training or hardware run",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_catalog.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "Catalog OK\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_repository.py"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"scope\": \"Repository integrity and current navigation; no training, hardware or external source re-review\",\n  \"imported_files_checked\": 2356,\n  \"legacy_files_checked\": 431,\n  \"papers\": 190,\n  \"claims\": 114,\n  \"current_local_links_checked\": 563,\n  \"errors\": [],\n  \"passed\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_enrichment.py",
+        "--local-sources"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"passed\": true,\n  \"targeted_reviews\": 46,\n  \"new_papers\": 19,\n  \"local_source_pdfs_checked\": 45,\n  \"errors\": []\n}\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}

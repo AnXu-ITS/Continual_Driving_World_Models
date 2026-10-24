@@ -40,12 +40,14 @@ def verify():
     require(len({r['claim_id'] for r in claims}) == len(claims), 'Duplicate claim IDs')
     registry = read_json('EAAI/industry/writing_corpus/source_registry.json')
     source_ids = {r['id'] for group in ('archived_materials', 'current_checks_and_academic_sources') for r in registry[group]}
+    source_ids.update(r['id'] for r in read_json('EAAI/industry/updates_20261024/sources.json')['sources'])
     for row in claims:
         for sid in json.loads(row['source_ids']):
             require(sid in source_ids, 'Unresolved claim source: ' + row['claim_id'] + ' -> ' + sid)
         require(bool(row['limitation']), 'Missing claim limit: ' + row['claim_id'])
     status = read_json('catalog/research_status.json')
     states = {r['id']: r for r in status['components']}
+    require(status.get('article_scope', {}).get('original_experiments_in_article') is False, 'Current article must remain a pure survey')
     require(states['E4_v1']['status'] == 'NOT_ACCEPTED', 'E4 v1 must retain audit rejection')
     require(states['E5_v2']['status'] == 'NO_GO_FORMAL', 'E5 v2 must retain stop decision')
     require(states['HIL_v1']['status'] == 'PREFORMAL_INCOMPLETE', 'HIL must not be promoted to formal')

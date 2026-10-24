@@ -78,5 +78,12 @@
         "hil_v1/evidence/live_session_01/session_final.json"
       ]
     }
-  ]
+  ],
+  "article_scope": {
+    "date": "2026-10-24",
+    "type": "critical_engineering_survey",
+    "original_experiments_in_article": false,
+    "experiment_repair_required_for_writing": false,
+    "current_report": "docs/RESOLUTION_20261024.md"
+  }
 }

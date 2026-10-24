@@ -1,50 +1,32 @@
-# 自动驾驶世界模型：持续学习、产业应用与更新后验证
+# 自动驾驶世界模型：持续更新、知识保持与工程验证
 
-[English](README.en.md) · [研究状态](EAAI/PROJECT_STATUS.md) · [语料使用指南](docs/CORPUS_GUIDE.md) · [数据与复现范围](docs/DATA_AVAILABILITY.md)
+[English](README.en.md) · [逐项处理报告](docs/RESOLUTION_20261024.md) · [写作证据综合](research/reading_20261024/SYNTHESIS.md) · [研究状态](EAAI/PROJECT_STATUS.md)
 
-**目标期刊：Engineering Applications of Artificial Intelligence（EAAI）。** 当前定位为工程导向的批判性综述，结合有边界的受控实证诊断。工作题目：*Continual Learning for World Models in Autonomous Driving: Deployment, Adaptation, and Post-update Verification*。
+**目标期刊：Engineering Applications of Artificial Intelligence（EAAI）。当前为不包含自有实验的工程导向批判性综述。** 工作题目：*Continual Learning for World Models in Autonomous Driving: Deployment, Adaptation, and Post-update Verification*。
 
-研究主问题：**驾驶世界模型持续更新后，如何验证旧能力保持、当前决策效用与部署资源约束？** 以“更新对象—部署位置—保持对象—验证接口”串联学术机制、产业实践和本项目实验。研究方向见 [POSITIONING](EAAI/POSITIONING.md)，章节与证据对应见 [研究地图](docs/RESEARCH_MAP.md)。
+主问题：驾驶世界模型更新后，哪些证据能说明新情境适应、旧能力保持、当前决策效用与部署资源满足要求？以更新对象、部署位置、保持对象和评价接口组织学术研究与产业材料。[当前定位](EAAI/POSITIONING.md) · [已核对的投稿要求](EAAI/VENUE_REQUIREMENTS_20261024.md)。
 
-## 从这里开始
+| 工作入口 | 当前内容 |
+|---|---|
+| [文献索引](docs/LITERATURE_INDEX.md) / [CSV](catalog/literature.csv) | 190条登记、170 份提取文本；188份PDF本地保存，N08用HTML，C90全文缺失并排除核心论证 |
+| [本轮阅读包](research/reading_20261024/README.md) | 46项定向原文核读：19项旧待办、8项已有重点复核、19项新增；每项记录实际范围 |
+| [比较表与论断链](research/reading_20261024/SYNTHESIS.md) | 近邻综述差异、机制条件/成本、评价接口及10条核心论断 |
+| [产业补充分析](EAAI/industry/updates_20261024/ANALYSIS.md) | 六个主体案例与三个次级案例；22条新来源记录、21条新论断 |
+| [全部产业论断](catalog/claims.csv) | 114条，保留来源日期与边界；[旧93条检索页](EAAI/industry/writing_corpus/index.html)仍是历史快照 |
+| [文献方法](research/reading_20261024/METHODS.md) / [引文库](research/reading_20261024/reviewed_sources.bib) | 实际定向检索、纳排、版本关系与工作BibTeX；不宣称穷尽系统综述 |
+| [历史实验](research/Experiment/README.md) / [HIL](hil_v1/README.md) | 原数据与审计保留；不作为本篇贡献或开写前提 |
+| [数据可用性](docs/DATA_AVAILABILITY.md) / [旧路径](catalog/legacy_path_map.json) | 原始来源、存储与许可边界 |
 
-| 研究任务 | 入口 | 当前内容 |
-|---|---|---|
-| 查论文与提取文本 | [文献目录](docs/LITERATURE_INDEX.md) / [CSV](catalog/literature.csv) | 171 条登记、146 条编码账本记录、151 份提取文本；170 份 PDF 保存在本地，C90 正文缺失 |
-| 查逐篇证据与纳入边界 | [学术证据库](research/evidence/README.md) | 原始评审状态、方法与评价编码；登记数不等于全文纳入数 |
-| 查企业算法与部署用途 | [产业分析](EAAI/industry/writing_corpus/SURVEY_ANALYSIS.md) / [产业入口](EAAI/industry/README.md) | 整车企业、供应商、自动驾驶开发者及研究平台，按部署环节组织 |
-| 找可用于写作的论断 | [93 条论断 CSV](catalog/claims.csv) / [JSONL](EAAI/industry/writing_corpus/claims.jsonl) / [离线检索页](EAAI/industry/writing_corpus/index.html) | 42 条归档来源、66 条含重叠的核查记录；来源、定位、限制及建议写作位置逐项保留 |
-| 看已经完成的数据与审计 | [实验入口](research/Experiment/README.md) | E1/E2 统计表；E3/E4 交付与审计；E5 v1 数据和 v2 停止记录 |
-| 看实时更新验收进度 | [HIL v1](hil_v1/README.md) | 主机模拟和单目标开发记录；双独立目标预实验未完成 |
-| 复查旧版本 | [历史归档](archive/README.md) / [旧路径映射](catalog/legacy_path_map.json) | 旧 GitHub 提案、语料、实验和过程文件按原字节归档 |
+旧结构化账本146行保持原样；与本轮编码的去重并集为184项，不能等同184次本轮通读。另6项已有专项笔记但未映入旧账本。统计口径见[catalog/summary.json](catalog/summary.json)。
 
-## 实验状态必须连同限制阅读
-
-| 分支 | 当前判断 | 可支持的范围 |
-|---|---|---|
-| E1 / E2 | 历史验收完成，三组各 5 个种子；跨组共享种子 | 局部受控预测与决策诊断；E2 的 4 MB 设置在 M1 未触发容量限制 |
-| E3 AV2 | 已有离线统计与历史复算；来源/许可、交付版本链仍有缺口 | 离线跨城预测，不能外推为闭环驾驶或道路安全收益 |
-| E4 v1 | **NOT_ACCEPTED** | 缺 age0、检查点提前保存；旧数据仅作有协议偏离的诊断 |
-| E4 v2 | DESIGN / NOT EXECUTED | 独立重做方案，尚无新正式结果 |
-| E5 v1 | 23 个部署随机种子包的受限诊断 | 共用一个基础模型；读出、规划耦合与事前溯源存在限制 |
-| E5 v2 | **NO_GO_FORMAL** | Gate B 失败并停止；没有正式矩阵 |
-| HIL v1 | **PREFORMAL_INCOMPLETE** | 有主机模拟与单目标硬件开发证据；没有双独立目标正式验证 |
-
-[完整状态及原始依据](EAAI/PROJECT_STATUS.md) · [机器可读状态](catalog/research_status.json)。论文正文、正式实验结果与企业披露分别记录。OTA、缓存更新、策略更新、预测模型持续学习不能混用；预测改善不能自动推导驾驶安全收益。
-
-## 本地使用与维护
-
-克隆后可直接阅读 Markdown、CSV 和 JSON。下载仓库后在浏览器打开产业语料 `index.html` 即可离线搜索；GitHub 文件页面本身不会执行 HTML。
+## 使用与校验
 
 ```bash
 python scripts/build_catalog.py --check
 python scripts/verify_repository.py
-python -m pip install -r requirements-validation.txt
-python scripts/recompute_e12_summary.py
-python tools/test_e4_acceptance_contract.py
-python -m pytest hil_v1/tests/test_guard.py -q
+python scripts/verify_enrichment.py
 ```
 
-上述命令检查索引、文件完整性、E1/E2 聚合统计和验收逻辑，不启动训练或连接设备。完整重训需要另行准备数据、权重、环境及相应分支的运行条件。更新流程见 [CONTRIBUTING](CONTRIBUTING.md)。
+以上是资料完整性、索引与引用关系检查，不启动训练或设备连接。[语料指南](docs/CORPUS_GUIDE.md)说明新旧层；[维护流程](CONTRIBUTING.md)保留原始资产。
 
-仓库整理日期：2026-10-22。产业论断的来源核查日期保留为 2026-10-16；本次重构没有重新核查全部外部网页。旧仓库名 `TIV_Continual_Driving_World_Models_Survey` 保存在溯源记录中，当前研究名称不绑定期刊。仓库保持私有；原论文、网页、模型和数据的权利与许可不因入库而改变。
+2026-10-24补充。旧产业语料核查日期2026-10-16保留，未把全库外部来源统一重标为今天。原E4 v1的NOT_ACCEPTED、E5 v2的NO_GO_FORMAL和HIL的PREFORMAL_INCOMPLETE状态不改变。仓库保持私有；第三方全文的权利不因入库而改变。

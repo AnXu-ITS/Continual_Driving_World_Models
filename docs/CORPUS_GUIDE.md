@@ -1,28 +1,13 @@
-# 语料与证据使用指南
+# 当前语料使用指南
 
-本仓库提供文献登记、逐篇证据、提取文本、产业来源和原创写作论断。各层用途不同，读取顺序应从论断回到原始来源。
+原始层保留，当前索引采用覆盖层合并。190条登记不等于190篇本轮全文通读；146行旧账本也不等于所有已写笔记。统计见[summary.json](../catalog/summary.json)。
 
-| 层 | 路径 | 适合做什么 | 不能据此声称什么 |
-|---|---|---|---|
-| 文献登记 | [literature.csv](../catalog/literature.csv) | 按 ID、题名、类别、状态定位 | 171 条全部已完成全文审读 |
-| 编码账本 | [evidence_ledger.csv](../research/evidence/evidence_ledger.csv) | 比较更新、保持、决策、独立评价、成本字段 | 146 条编码与 171 条登记是一组同口径统计 |
-| 证据笔记 | [文献目录](LITERATURE_INDEX.md) | 阅读方法、结果、证据等级和限制 | 笔记可替代论文原文 |
-| PDF 提取文本 | [原文提取目录](../research/evidence/_md) | 搜索、定位、辅助写作 | 公式、表格和分页提取无误；151 份文本等于151项新全文编码 |
-| 产业资料 | [catalog.csv](../EAAI/industry/materials/catalog.csv) | 定位42条归档来源、版本与获取状态 | 所有来源互相独立或所有资料都开放再分发 |
-| 产业论断 | [claims.csv](../catalog/claims.csv) | 查93条事实/作者报告/推断/建议及限制 | 企业披露是独立复现、企业发布等于持续学习有效 |
+1. 从[写作综合](../research/reading_20261024/SYNTHESIS.md)确定论断，再查[46项本轮编码](../research/reading_20261024/coding.json)。
+2. 打开对应笔记，连同版本、页码、限制和实际核读范围阅读。旧笔记不被覆盖；当前索引指向本轮更新。
+3. [文献索引](LITERATURE_INDEX.md)包括19项新增；170份仓库文本是用户既有论文的提取，188份PDF留在本地。N08用HTML、C90无正文，均不能冒充PDF可用。
+4. [产业论断CSV](../catalog/claims.csv)合并旧93条和新21条；[新来源](../EAAI/industry/updates_20261024/sources.json)22条含同公司多种材料，不作为独立研究计数。[旧HTML](../EAAI/industry/writing_corpus/index.html)保留旧快照。
+5. 引用论文或官方来源，不引用助手笔记作为外部研究；[工作引文库](../research/reading_20261024/reviewed_sources.bib)保留审读版本，终稿按实际引用校对。
 
-## ID 与版本
+`paper:A01`与`claim:A01`是不同命名空间。产业旧42条归档材料与66条核查记录有重叠，不相加充作独立来源。新旧访问日期分别保留。
 
-`paper:A01` 指学术文献；`claim:A01` 指产业语料中的学术桥接论断。二者不是同一个对象。原文件中的 A01 保持原样；统一索引使用命名空间。论断 `source_ids` 中的 `materials:`、`literature:`、`method:` 是来源定位键。
-
-42 条归档来源与 66 条后续核查记录有重叠，不能相加称为 108 篇独立文献。原记录的 `checked_date`、访问日期与版本说明保留，本次仓库整理日期不覆盖来源核查日期。
-
-## 写作流程
-
-1. 在[研究地图](RESEARCH_MAP.md)确定章节和论证功能。
-2. 从 claims 检索1–3条论断，连同 `limitation` 和 `cl_status` 阅读。
-3. 打开公司分册、证据笔记及来源 URL，核对被引用版本与页码/行号。
-4. 引用原论文或公告；原创英文段落是工作草稿，不是外部学术来源。
-5. 将关键方法、数据、主要结果和限制留在正文；附录承载可选细节。
-
-本地 PDF 未随 Git 分发时，`pdf_local_path` 与 `pdf_sha256` 用于原工作区核验。不能把历史绝对路径当作当前机器路径。新派生索引不修改原始登记表。
+[文献方法与限制](../research/reading_20261024/METHODS.md) · [数据可用性](DATA_AVAILABILITY.md) · [问题处理结果](RESOLUTION_20261024.md)。

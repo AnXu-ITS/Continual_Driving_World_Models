@@ -1,0 +1,176 @@
+{
+  "date": "2026-10-24",
+  "admitted": [
+    {
+      "id": "N01",
+      "title": "DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving",
+      "decision": "include_with_role_and_scope",
+      "reason": "driving_video_evaluation",
+      "note": "research/reading_20261024/notes/N01.md"
+    },
+    {
+      "id": "N02",
+      "title": "VehDyn: A Driving World Model Benchmark for Vehicle Dynamics",
+      "decision": "include_with_role_and_scope",
+      "reason": "driving_dynamics_evaluation",
+      "note": "research/reading_20261024/notes/N02.md"
+    },
+    {
+      "id": "N03",
+      "title": "What-If World: A Causal Benchmark for General World Models in Embodied Scenarios",
+      "decision": "include_with_role_and_scope",
+      "reason": "counterfactual_prompt_evaluation",
+      "note": "research/reading_20261024/notes/N03.md"
+    },
+    {
+      "id": "N04",
+      "title": "Continual Test-Time Domain Adaptation",
+      "decision": "include_with_role_and_scope",
+      "reason": "continual_test_time_perception_reference",
+      "note": "research/reading_20261024/notes/N04.md"
+    },
+    {
+      "id": "N05",
+      "title": "Efficient Test-Time Model Adaptation without Forgetting",
+      "decision": "include_with_role_and_scope",
+      "reason": "test_time_adaptation_retention_cost_reference",
+      "note": "research/reading_20261024/notes/N05.md"
+    },
+    {
+      "id": "N06",
+      "title": "Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data",
+      "decision": "include_with_role_and_scope",
+      "reason": "cross_domain_world_model_adaptation",
+      "note": "research/reading_20261024/notes/N06.md"
+    },
+    {
+      "id": "N07",
+      "title": "A Definition and Roadmap for World Models",
+      "decision": "include_with_role_and_scope",
+      "reason": "definition_position_paper",
+      "note": "research/reading_20261024/notes/N07.md"
+    },
+    {
+      "id": "N08",
+      "title": "A Survey of World Model Benchmarks",
+      "decision": "include_with_role_and_scope",
+      "reason": "adjacent_benchmark_survey",
+      "note": "research/reading_20261024/notes/N08.md"
+    },
+    {
+      "id": "N09",
+      "title": "DriveLaW: Unifying Planning and Video Generation in a Latent Driving World",
+      "decision": "include_with_role_and_scope",
+      "reason": "planning_generation_latent_interface",
+      "note": "research/reading_20261024/notes/N09.md"
+    },
+    {
+      "id": "N10",
+      "title": "Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation",
+      "decision": "include_with_role_and_scope",
+      "reason": "cross_domain_real_robot_continual_dynamics_component",
+      "note": "research/reading_20261024/notes/N10.md"
+    },
+    {
+      "id": "N11",
+      "title": "State, Action, and Transition: An Application-Oriented Bottleneck-Driven Survey of World Models",
+      "decision": "include_with_role_and_scope",
+      "reason": "adjacent_application_world_model_survey",
+      "note": "research/reading_20261024/notes/N11.md"
+    },
+    {
+      "id": "N12",
+      "title": "Latent World Models for Autonomous Driving: A Taxonomy and Survey",
+      "decision": "include_with_role_and_scope",
+      "reason": "adjacent_latent_driving_survey",
+      "note": "research/reading_20261024/notes/N12.md"
+    },
+    {
+      "id": "N13",
+      "title": "Towards Zero Domain Gap: A Comprehensive Study of Realistic LiDAR Simulation for Autonomy Testing",
+      "decision": "include_with_role_and_scope",
+      "reason": "sensor_simulation_domain_gap_diagnostic",
+      "note": "research/reading_20261024/notes/N13.md"
+    },
+    {
+      "id": "N14",
+      "title": "DIO: Decomposable Implicit 4D Occupancy-Flow World Model",
+      "decision": "include_with_role_and_scope",
+      "reason": "occupancy_flow_prediction_component",
+      "note": "research/reading_20261024/notes/N14.md"
+    },
+    {
+      "id": "N15",
+      "title": "TriO: Tri-Modal Unsupervised Occupancy World Model for Anything Perception",
+      "decision": "include_with_role_and_scope",
+      "reason": "multisensor_occupancy_prediction_component",
+      "note": "research/reading_20261024/notes/N15.md"
+    },
+    {
+      "id": "N16",
+      "title": "NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation",
+      "decision": "include_with_role_and_scope",
+      "reason": "action_conditioned_generative_sensor_simulator",
+      "note": "research/reading_20261024/notes/N16.md"
+    },
+    {
+      "id": "N17",
+      "title": "MindVLA-U1: VLA Beats VA with Unified Streaming Architecture for Autonomous Driving",
+      "decision": "include_with_role_and_scope",
+      "reason": "streaming_policy_boundary_case",
+      "note": "research/reading_20261024/notes/N17.md"
+    },
+    {
+      "id": "N18",
+      "title": "Open-Vocabulary Predictive World Models from Sensor Observations",
+      "decision": "include_with_role_and_scope",
+      "reason": "spatial_completion_world_model_boundary_case",
+      "note": "research/reading_20261024/notes/N18.md"
+    },
+    {
+      "id": "N20",
+      "title": "GR-CLN: A Generative-Rehearsal Continual Learning Network for Trajectory Prediction",
+      "decision": "include_with_role_and_scope",
+      "reason": "continual_vehicle_trajectory_prediction_component",
+      "note": "research/reading_20261024/notes/N20.md"
+    }
+  ],
+  "not_used_for_core_claims": [
+    {
+      "id": "C90",
+      "title": "Inherited record; see original register",
+      "decision": "retain_metadata_exclude_core",
+      "reason": "Official PDF/API403; fulltext not verified",
+      "source": "https://openreview.net/forum?id=qn20QuYDVm"
+    },
+    {
+      "id": "N19_reserved_candidate",
+      "title": "Open-World Pedestrian Trajectory Prediction",
+      "decision": "not_added_to_main_register",
+      "reason": "OpenReview challenge/403; title/abstract alone insufficient for method coding; no acceptance claim from aggregators",
+      "source": "https://openreview.net/forum?id=M5TPYxgmd2"
+    }
+  ],
+  "duplicates_or_related": [
+    {
+      "id": "A05",
+      "source": "https://arxiv.org/abs/2608.29772",
+      "decision": "already_registered"
+    },
+    {
+      "id": "S09",
+      "source": "https://doi.org/10.1016/j.patcog.2026.113829",
+      "decision": "already_registered"
+    },
+    {
+      "id": "B18",
+      "source": "https://arxiv.org/abs/2605.10858",
+      "decision": "WorldLens overlapping family, do_not_double_count; exact equivalence not asserted"
+    },
+    {
+      "id": "N12",
+      "related": "D01",
+      "decision": "distinct authors/DOI; N12 citesD01; admit separately"
+    }
+  ]
+}

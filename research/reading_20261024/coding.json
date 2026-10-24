@@ -1,0 +1,1060 @@
+{
+  "S04": {
+    "review_scope": "Archived publisher full text, pp.1-13: definitions, method, protocol, results, conclusion; appendices not used for added claims",
+    "role": "driving_trajectory_component",
+    "method": "Social-STGCNN with GEM gradient projection; weighted conditional KL estimates scenario divergence and allocates replay samples to prior tasks",
+    "update_object": "predictor parameters and selected replay samples",
+    "persistent": true,
+    "protocol": "INTERACTION scenarios, 3/4/5-stage sequences; current scenario dataset fully available; 250 epochs per training stage; 2s history to4s forecast",
+    "retention": "all previously seen scenario test sets after each stage; ADE/FDE",
+    "closed_loop": "not_reported",
+    "budget": "Repository total M shared as M/c; training allocation cap Mcl=3500; dynamic sampled counts need not equal stored memory size",
+    "finding": "Replay/projection improves reported prediction retention over sequential vanilla; dynamic allocation reduces relative epoch-time and selected-data cost to about0.4-0.5 of equal-allocation GSM in tested4/5-scenario groups",
+    "limitations": [
+      "Scenario identity/grouping is supplied; not task-free one-pass streaming",
+      "250-epoch incremental training is not training-free",
+      "Joint training is not a mathematical performance bound; authors observe it is not best in3/4-scenario comparisons",
+      "No independent real-road or closed-loop safety validation"
+    ],
+    "locators": [
+      "PDF pp.3-4 sectionII",
+      "pp.5-7 sectionIII, Eqs.11-21",
+      "pp.9-10 sectionIV-A/B",
+      "pp.12-13 TableIV and Fig.10"
+    ]
+  },
+  "S05": {
+    "review_scope": "Archived arXiv:2111.07511v1 (2021-11-15), main method/results pp.1,3-9; journal DOI identifies later publication but final-version equivalence unverified",
+    "role": "driving_trajectory_component",
+    "method": "Conditional R2GAN generates multi-vehicle trajectories; LDM merges old generated trajectories with current real data; LTM merges old and newly trained temporary generators; LSTM task predictor trains on replay",
+    "update_object": "generator and trajectory predictor",
+    "persistent": true,
+    "protocol": "US101-1 -> I801 -> highD20 -> INTERACTION inter5d -> US101-2; distinct sources pooled into5 stages, not online sensor deployment",
+    "retention": "RMSE curves on prior datasets across stages; final TableIII at1-5s horizons",
+    "closed_loop": "not_reported",
+    "budget": "Avoids retaining all raw trajectories but retains generative models and task conditions; fixed wall-clock/total-state budget not established",
+    "finding": "Generative replay reduces the severe retained-task error seen with fine-tuning on dissimilar earlier data, while matching joint-training performance only approximately and task-dependently",
+    "limitations": [
+      "Archived2021 preprint cannot silently be cited as read2023 final",
+      "Text says four datasets, but protocol lists five subsets from NGSIM/highD/INTERACTION; describe named sequence rather than resolve this inconsistency by assumption",
+      "No uncertainty estimate or significance claim from similar point scores",
+      "Joint training is reference, not an achieved mathematical lower bound",
+      "Not an action-conditioned interactive simulator or closed-loop driving test"
+    ],
+    "locators": [
+      "PDF p.1 version banner",
+      "pp.4-6 generator/discriminator and LDM/LTM",
+      "pp.6-7 dataset setup, Eq.9",
+      "pp.8-9 Fig.7/TableIII"
+    ]
+  },
+  "S06": {
+    "review_scope": "Archived RA-L publisher version, pp.1,3-7 method, protocol, results and implementation",
+    "role": "driving_multiagent_prediction_component",
+    "method": "Frenet/GNN probabilistic predictor plus graph-CVAE conditional generative memory and episodic condition buffer",
+    "update_object": "predictor, generator, episodic condition buffer",
+    "persistent": true,
+    "protocol": "Four locations each split into three time periods, yielding12 stage updates; INTERACTION and RounD/InD groups; five randomly initialized models; four-order ablation",
+    "retention": "scenario-by-stage ADE/FDE; AER over lower-triangle evaluations, FGT relative to first learned score",
+    "closed_loop": "not_reported",
+    "budget": "Stores initial graph information for10% of cases from each new dataset, including current/history/goal states and map/reference; about87% lower stored-data usage than full-trajectory replay in the tested comparison",
+    "finding": "Conditional memory beats uncontrolled Gaussian replay in reported retained-task prediction; no-CL predictor ablation helps separate predictor design from memory benefit",
+    "limitations": [
+      "Not zero-memory: episodic graph conditions include a future goal from stored past data",
+      "Ten percent per dataset does not establish a globally fixed lifelong memory budget",
+      "All-scenario average includes unseen scenarios early; do not label that whole metric historical retention",
+      "Frenet reference encoding differs across baseline mechanisms; ablations are more informative than whole-model ranking",
+      "No planning or real-road safety efficacy"
+    ],
+    "locators": [
+      "PDF pp.3-4 sectionIV-A/B",
+      "p.5 sectionIV-C and Eq.9",
+      "pp.5-7 sectionV",
+      "p.7 sectionVI"
+    ]
+  },
+  "S01": {
+    "review_scope": "Archived arXiv2508.19597v2; results pp.4-7, methods pp.10-14, algorithm/figure captions pp.8-9; supplement details not assumed",
+    "role": "driving_motion_forecasting_component",
+    "method": "Dual-LS combines reservoir and gradient-diversity buffers with working/fast/slow models; EMA teachers provide per-memory-sample heatmap targets selected by label-based loss",
+    "update_object": "working predictor parameters, two teacher states, two replay buffers",
+    "persistent": true,
+    "protocol": "Eight INTERACTION scenario stages; task labels/boundaries hidden from learner, but used for evaluation; one update per current training encounter; UQnet1s input to3s goal distribution",
+    "retention": "prior-scenario FDE/MR and error-based backward transfer; ten repeated experiments reported",
+    "closed_loop": "not_reported",
+    "budget": "Bounded replay, but total implementation state also includes two buffers and three model copies; Fig.3 cumulative processed data/relative resources are not automatically physical GPU-memory or energy measurements",
+    "finding": "Authors report stronger retained prediction than sequential learning and compare reservoir/diversity/teacher mechanisms; the evidence concerns offline recorded driving streams, not live vehicle deployment",
+    "limitations": [
+      "No driving policy/controller closed loop",
+      "Metrics and resource denominators require their own definitions; do not reuse headline percentages as safety or energy gains",
+      "The fast/slow probability text has a potentially confusing pF<pS statement; cite equations/mechanism rather than infer update rates",
+      "Shares authors/research lineage with SyReM but uses different buffers/models and8 rather than11 scenarios; not an independent replication"
+    ],
+    "locators": [
+      "PDF pp.4-7 Figs.3-4",
+      "pp.11-13 Eqs.10-17",
+      "p.14 Eqs.18-24"
+    ]
+  },
+  "S08": {
+    "review_scope": "Archived arXiv2508.19571v1; problem/method pp.3-6, experiment setup pp.7-9, results and ablation pp.9-13",
+    "role": "driving_motion_forecasting_component",
+    "method": "SyReM uses reservoir long-term memory plus preceding-batch temporary memory; gradient-cosine similarity selects replay data; separate average-memory gradient projection protects retention",
+    "update_object": "motion predictor weights and replay state",
+    "persistent": true,
+    "protocol": "One-pass stream over11 INTERACTION scenarios, UQnet1s history/3s future,1000-case buffer, batch8,16 replay candidates, Adam1e-3",
+    "retention": "FDE/MR backward-transfer matrix over already learned scenarios; current-task scores quantify author's plasticity proxy; unseen-task error reported separately",
+    "closed_loop": "not_reported",
+    "budget": "1000 stored cases plus temporary batch; number of stored cases is not a byte or runtime budget",
+    "finding": "Reported average MR-BWT is near zero while stage-level TableII still contains positive forgetting; selective replay chiefly improves current-task outcomes over random-replay ablation",
+    "limitations": [
+      "Average near-zero BWT is not zero forgetting at every stage or scenario",
+      "FWT here is mean unseen-task error, not necessarily improvement relative to a random-initialized baseline",
+      "Joint test set includes unseen tasks and is not a pure retention metric",
+      "Current-task endpoint accuracy is a proxy for plasticity, not a direct general proof of persistent learnability",
+      "No closed-loop or real-road efficacy and no independent replication"
+    ],
+    "locators": [
+      "PDF pp.4-6 Fig.2 and Eqs.7-18",
+      "pp.8-9 setup and Eqs.23-25",
+      "pp.10-12 TablesII-IV",
+      "p.13 ablation"
+    ]
+  },
+  "S07": {
+    "review_scope": "Archived published review; main framework/method categories and embedded case pp.1,3,5-9; challenges pp.9-10",
+    "role": "adjacent_survey",
+    "method": "Driver-behaviour-learning taxonomy plus continual driver behaviour learning framework; discusses rehearsal, generative replay, regularization and architecture strategies",
+    "update_object": "Review-level discussion of behaviour prediction and driving models",
+    "persistent": "varies_by_reviewed_study",
+    "protocol": "Embedded D-GSM case uses3/4 INTERACTION scenarios,250 epochs per stage and previously learned-scenario ADE/FDE",
+    "retention": "D-GSM case revisits prior scenarios; otherwise a secondary synthesis",
+    "closed_loop": "not_established_by_embedded_case",
+    "budget": "Method-dependent; review highlights storage and generation/architecture costs",
+    "finding": "Already connects driver behaviour and continual-learning mechanisms; our survey must distinguish its WM component/deployment/evidence-interface scope rather than claim first driving CL synthesis",
+    "limitations": [
+      "Embedded D-GSM case cites same-lineage work; do not count as independent replication of S04",
+      "No general action-conditioned WM lifecycle framework or production-retention validation established",
+      "Some broad algorithm assertions, such as restricting EWC to one network family, need primary-method verification and are not adopted as facts"
+    ],
+    "locators": [
+      "PDF p.5 section3",
+      "pp.6-7 method families",
+      "pp.7-9 section3.6 and Table2",
+      "pp.9-10 section4"
+    ]
+  },
+  "N01": {
+    "review_scope": "arXiv2601.01528v2 PDF pp.3-10, benchmark construction, metrics, results and explicit limitations",
+    "role": "driving_video_evaluation",
+    "method": "DrivingGen separates distribution, visual/trajectory quality, temporal consistency and ego-trajectory alignment; uses reconstructed motion plus learned visual/judge components",
+    "update_object": "none; evaluates fixed generators",
+    "persistent": false,
+    "protocol": "400 cases:200 open-domain and200 ego-conditioned;14 models;100-frame horizon; single front-view camera",
+    "retention": "not_measured",
+    "closed_loop": "explicitly_not_evaluated",
+    "budget": "Inference/evaluation resource reporting in appendix; no bounded continual-training comparison",
+    "finding": "Model rankings vary across appearance, trajectory adherence and participant consistency; no single metric captures all reported failure types",
+    "limitations": [
+      "Trajectory errors combine generated-motion failure with visual-odometry/reconstruction failure",
+      "Learned detector/tracker/VLM judge introduces evaluator error and dependencies",
+      "No downstream policy testing, explicit counterfactual evaluation or sequential updating",
+      "Average rank is a summary, not a universal capability or safety score"
+    ],
+    "locators": [
+      "PDF pp.5-6 section3.1",
+      "pp.6-8 section3.2",
+      "pp.8-9 section4",
+      "p.10 section6"
+    ]
+  },
+  "N02": {
+    "review_scope": "arXiv2609.33264v1 PDF pp.3-8, construction, metrics and evaluation; release statement from abstract",
+    "role": "driving_dynamics_evaluation",
+    "method": "CARLA rendering coupled to CarSim dynamics; DPVO motion reconstruction compared with synchronized states; trajectory, kinematics, friction-circle and condition-response metrics",
+    "update_object": "benchmark post-training for most evaluated generators; no sequential update protocol",
+    "persistent": false,
+    "protocol": "10080 factorial configurations with10 episodes each =100800 samples; sequence split80/10/10; twelve models, eleven post-trained and one zero-shot reference; third-person camera rigidly attached to vehicle",
+    "retention": "not_measured",
+    "closed_loop": "closed_loop_data_collection_not_closed_loop_generator_policy_test",
+    "budget": "Post-training reported on8 A10080GB; inference configurations in appendix; no lifelong budget",
+    "finding": "Physical-feasibility compliance and response to changed friction/speed can disagree; visual fidelity is weakly related to the reported dynamics scores",
+    "limitations": [
+      "10080 configurations must not be confused with100800 episodes",
+      "Results predominantly evaluate benchmark-adapted models, not all zero-shot models",
+      "Simulated ground truth and recovered camera motion are conditional references, not real-road certification",
+      "Equal-weight level aggregation and reconstruction pipeline affect scores",
+      "v1 promises data/metrics release after acceptance; availability not assumed"
+    ],
+    "locators": [
+      "PDF p.4 section2.1",
+      "pp.5-6 section3",
+      "p.7 section4.1",
+      "p.8 section4.2"
+    ]
+  },
+  "N03": {
+    "review_scope": "arXiv2605.27589v1 PDF pp.2-9, construction, rubric, experiment and results",
+    "role": "counterfactual_prompt_evaluation",
+    "method": "What-If World anchors two generated videos to a shared image/context and changes one semantic physical-variable prompt; APEO separately scores adherence, physics, environment and outcome",
+    "update_object": "none; fixed video models",
+    "persistent": false,
+    "protocol": "319 prompt pairs from nuScenes/DROID across six physical primitive categories; nine models, one video per prompt; Gemini3.1-Pro judge compared with421 human-annotated samples",
+    "retention": "not_measured",
+    "closed_loop": "not_reported",
+    "budget": "Generation/evaluation study, not online-learning resource benchmark",
+    "finding": "Individually plausible generations can fail paired response checks; the authors show single-video and paired rankings differ",
+    "limitations": [
+      "Prompt-level intervention approximates ceteris paribus and is not ground-truth physical intervention identification",
+      "One generation per condition does not characterize stochastic-response uncertainty",
+      "Judge agreement is imperfect and human agreement is not external road outcome validation",
+      "Paired counterfactual evaluation is distinct from old-domain retention or policy utility"
+    ],
+    "locators": [
+      "PDF pp.3-5 section3.1/3.2",
+      "pp.6-7 Table1 and VLM validation",
+      "pp.7-9 Table2 and analysis"
+    ]
+  },
+  "N04": {
+    "review_scope": "CVPR2022 accepted PDF pp.2-8; settings, full mechanism, protocols, ablations and results",
+    "role": "continual_test_time_perception_reference",
+    "method": "CoTTA refines teacher pseudo-labels with EMA and confidence-gated augmentation averaging; randomly restores student weight elements to source initialization",
+    "update_object": "all trainable student weights and EMA teacher; source reference retained",
+    "persistent": true,
+    "protocol": "Sequential corruption classification; Cityscapes-to-ACDC segmentation cycles fog/night/rain/snow10 times;400 images per condition; no source training examples during adaptation",
+    "retention": "Revisited-condition performance and collapse avoidance; not full arbitrary past-domain retention matrix",
+    "closed_loop": "not_reported",
+    "budget": "32 classification augmentations when gated on; student/teacher/source model state; restoration probability0.01; these costs matter for WM transfer",
+    "finding": "Repeated-domain adaptation benefits from both pseudo-label refinement and restoration; resetting comparison methods receive boundary information unavailable to the continual learner",
+    "limitations": [
+      "Classification/segmentation is not predictive dynamics or planning",
+      "Repeated finite image sequences do not establish lifelong driving robustness",
+      "Source-free data does not mean no stored source model",
+      "Confidence and augmentation assumptions may fail for changed physical dynamics or action semantics"
+    ],
+    "locators": [
+      "PDF pp.3-5 Table1/Algorithm1",
+      "p.6 implementation and ACDC protocol",
+      "pp.7-8 Tables2-6"
+    ]
+  },
+  "N05": {
+    "review_scope": "ICML2022 PMLR PDF pp.2-8; sample selection, Fisher initialization, evaluation settings and ablations",
+    "role": "test_time_adaptation_retention_cost_reference",
+    "method": "EATA filters unreliable high-entropy and redundant outputs before entropy adaptation, and penalizes changes to important parameters via a diagonal-Fisher regularizer",
+    "update_object": "batch-normalization affine parameters; Fisher/source parameters and running prediction average retained",
+    "persistent": "reset_and_lifelong_variants_reported",
+    "protocol": "CIFAR10-C, ImageNet-C/R; clean-ID and corrupted-OOD evaluation; reset between corruption types and never-reset lifelong variants distinguished",
+    "retention": "Clean-source accuracy after OOD adaptation; not comprehensive retention of every previous target domain",
+    "closed_loop": "not_reported",
+    "budget": "Default Fisher estimate uses2000 unlabeled ID samples with pseudolabels and2000 extra forward/backward passes; ordinary batch64; batch1 requires sliding-window adaptation",
+    "finding": "Selecting adaptation samples reduces backward passes, while regularization protects reported ID accuracy; efficient update and retention are separable components",
+    "limitations": [
+      "Requires suitable unlabeled ID examples for Fisher estimation despite no labeled training data",
+      "Only BN-affine adaptation in tested implementation; not directly a generic world-model adaptation recipe",
+      "Fewer backward passes are not total-system energy or end-to-end deadline evidence",
+      "Lifelong variant must not be conflated with reset-per-corruption results"
+    ],
+    "locators": [
+      "PDF pp.4-5 section4/Eqs.3-9",
+      "p.6 implementation/evaluation",
+      "pp.7-8 Fig.3 and ablations"
+    ]
+  },
+  "X01": {
+    "review_scope": "Archived full text, pp.2-6 planning sensitivity, proxy objective and experiments",
+    "role": "planning_aware_evaluation",
+    "method": "Learn a proxy planning cost by continuous inverse optimal control, then weight prediction/detection errors by cost sensitivity",
+    "update_object": "none; metric construction",
+    "persistent": false,
+    "protocol": "Illustrative collision-avoidance simulation and nuScenes;128 scenes used for cost learning, separate validation",
+    "retention": "not_measured",
+    "closed_loop": "illustrative_simulation_and_offline_dataset_diagnostics",
+    "budget": "Metric computation, not continual-update cost",
+    "finding": "Equal geometric errors can have different planning relevance; sensitivity weighting distinguishes them",
+    "limitations": [
+      "Planner-agnostic does not mean independent of the selected proxy cost and human local-optimality assumption",
+      "Not a universal safety metric or evidence that improving weighted error necessarily improves deployed control",
+      "No sequential model updates"
+    ],
+    "locators": [
+      "PDF p.3 sectionIV",
+      "pp.4-5 sectionV",
+      "p.6 discussion"
+    ]
+  },
+  "X02": {
+    "review_scope": "Archived full text pp.2-7, framework, experiment setup, evaluation and ablation",
+    "role": "scenario_aware_prediction_evaluation",
+    "method": "ED-Eva combines geometric error and Gaussian-mixture area diversity using a learned scenario-criticality weight",
+    "update_object": "none; evaluates predictors with a fixed planner",
+    "persistent": false,
+    "protocol": "Reported9059 nuScenes evaluation cases; predictors trained through UniTraj on Waymo; implementation describes Frenet planner and six prediction modes; ScenarioNN trained on MetaDrive",
+    "retention": "not_measured",
+    "closed_loop": "author_reported_simulated_predictor_planner_evaluation",
+    "budget": "No online-update or complete deployment cost established",
+    "finding": "Scenario-conditioned error/diversity scores align better with reported downstream composite performance than raw displacement error in this setup",
+    "limitations": [
+      "Do not turn evaluated case count into independent road-trip count",
+      "Abstract mentions multiple planners, but supplied implementation description centers on Frenet; no unrestricted planner generalization claim",
+      "Diversity can reward implausible spread without physical constraints",
+      "Classifier calibration and evaluator learning may shift across domains"
+    ],
+    "locators": [
+      "PDF pp.4-5 Fig.4/method",
+      "pp.5-6 setup and Table1",
+      "p.7 classifier/ablation/limitations"
+    ]
+  },
+  "X03": {
+    "review_scope": "Publisher PDF with repository cover; physical pp.4-12 framework, implementation, results and limitations",
+    "role": "gap_acceptance_benchmark",
+    "method": "Align prediction time to gap-opening/constant-gap/last-useful-decision events; compare binary, timing and trajectory outputs under random and extreme splits",
+    "update_object": "none",
+    "persistent": false,
+    "protocol": "highD full/restricted, rounD and simulator L-GAP; six models;80/20 train/test; varying observation lengths",
+    "retention": "not_measured",
+    "closed_loop": "not_an_integrated_controller_validation",
+    "budget": "No continual-resource claim",
+    "finding": "Performance rankings depend on scenario, prediction timing, split and metric; difficult critical-gap cases remain weak even for complex predictors",
+    "limitations": [
+      "TNR under perfect recall chooses threshold to achieve recall on the evaluated test set; not a prospective safety guarantee",
+      "Timing-based filtering changes class balance and may remove accepted gaps",
+      "Small datasets and limited models constrain generality",
+      "Binary-to-trajectory transformations introduce auxiliary model assumptions"
+    ],
+    "locators": [
+      "PDF pp.5-7 event definitions/extraction",
+      "pp.8-9 datasets/splits/metrics",
+      "pp.10-12 results and AppendixA"
+    ]
+  },
+  "X04": {
+    "review_scope": "Archived CoRL2022 paper, pp.2-6 definition, theorem conditions, calibration and evaluation",
+    "role": "task_relevant_failure_monitor",
+    "method": "Compare subsequently observed planning cost with ranks of costs from sampled trajectory predictions to flag p-quantile anomalies",
+    "update_object": "none; runtime monitor",
+    "persistent": false,
+    "protocol": "nuPlan teaser reactive scenarios and log filtering;260 scenarios/2568 prediction horizons; task-relevant labels from visual inspection",
+    "retention": "not_measured",
+    "closed_loop": "simulated_runtime_monitoring_not_verified_update_benefit",
+    "budget": "Reported detector overhead below0.1ms excludes prediction generation and separate planning-cost evaluation",
+    "finding": "Cost-relative failures are more task-specific than generic low prediction likelihood; analytical sampling bounds support calibration",
+    "limitations": [
+      "Bounds concern quantile-anomaly detection under stated sampling assumptions, not collision risk or end-to-end safety",
+      "The presented FPR/FNR upper bounds sum to1, so they cannot both be made small by that analysis",
+      "Observed-cost monitoring is not an oracle for every future hazard",
+      "Only3.5% positive labels in the reported set; class imbalance matters"
+    ],
+    "locators": [
+      "PDF p.3 Definition1",
+      "pp.4-5 theorem/calibration",
+      "p.6 runtime setup and imbalance"
+    ]
+  },
+  "X05": {
+    "review_scope": "Archived NeurIPS2020 paper, main theory/model-learning sections pp.2-7; experimental design reviewed, appendix proofs not rederived",
+    "role": "decision_aware_model_theory",
+    "method": "Value equivalence identifies models that agree on Bellman updates for specified policy and value-function classes",
+    "update_object": "model training objective, not continual state",
+    "persistent": false,
+    "protocol": "Theoretical model classes and illustrative four-rooms/catch/cart-pole experiments with finite model capacity",
+    "retention": "not_measured",
+    "closed_loop": "non_driving_control_examples",
+    "budget": "Capacity restrictions studied; no driving lifecycle budget",
+    "finding": "Best one-step likelihood need not yield best task-relevant planning model; equivalence is relative to policy/function classes",
+    "limitations": [
+      "No guarantee for policies or value functions outside the specified class",
+      "Changing policy, reward or planning interface can invalidate an earlier equivalence relation",
+      "Illustrative experiments do not establish production driving or lifelong retention"
+    ],
+    "locators": [
+      "PDF pp.2-4 definitions/properties",
+      "pp.5-6 objective and Proposition3/4",
+      "p.7 experimental design"
+    ]
+  },
+  "X06": {
+    "review_scope": "Archived review, pp.2-7 scope/taxonomy and representative derivation; synthesis used as secondary evidence",
+    "role": "adjacent_objective_mismatch_survey",
+    "method": "Four-family taxonomy: distribution correction, control-as-inference, value equivalence and differentiable planning",
+    "update_object": "reviewed model/policy objectives",
+    "persistent": "varies_by_study",
+    "protocol": "Authors report85 initial records and46 included papers from their own search; these counts are not this survey's search results",
+    "retention": "not_a_unified_continual_retention_study",
+    "closed_loop": "varies_by_reviewed_method",
+    "budget": "Method-dependent",
+    "finding": "Model-data distribution, policy-data distribution and decision objective must be distinguished when interpreting prediction improvements",
+    "limitations": [
+      "No new cross-method performance result may be attributed to this review",
+      "Do not copy its search counts into our methodology",
+      "Our contribution must add sequential update/retention and deployment evidence rather than claim discovery of objective mismatch"
+    ],
+    "locators": [
+      "PDF pp.2-4 problem",
+      "p.5 search/scope",
+      "pp.6-7 taxonomy/model-policy shift"
+    ]
+  },
+  "X07": {
+    "review_scope": "Archived arXiv2607.07196; main pp.1-4 and empirical appendix pp.8-10",
+    "role": "simulator_credibility_protocol",
+    "method": "Proposed L0-L4 admissibility ladder separates generation, action response, declared envelope, failure attribution and real-world verdict transfer",
+    "update_object": "none; proposed validation framework",
+    "persistent": false,
+    "protocol": "Illustrative Vista/Epona evaluation on400 stratified ACT-Bench nuScenes clips; measures L0/L1 and action-following horizon component of L2",
+    "retention": "not_measured",
+    "closed_loop": "oracle_admissibility_proposal_with_lower_rung_tests",
+    "budget": "Pinned experiments; no formal certification or lifecycle training budget",
+    "finding": "Visual quality and action-following rankings reverse for the two models; the authors explicitly do not establish the validity/OOD core of L2 or L3/L4",
+    "limitations": [
+      "Author-proposed ladder is not an adopted safety standard",
+      "Action-following horizon is not validated physical-dynamics horizon",
+      "Mean ADE lane-width threshold is not per-trajectory lane safety",
+      "Different rollout sources/adapters and estimator error limit symmetry",
+      "Claims that classical simulation is trusted by construction or novel-future gaps are immeasurable are author framing, not accepted universal facts"
+    ],
+    "locators": [
+      "PDF pp.3-4 TableI and open questions",
+      "pp.8-9 protocol/TableII",
+      "p.10 limitations"
+    ]
+  },
+  "X08": {
+    "review_scope": "Existing full-paper evidence crosschecked against PDF pp.7-10 interfaces, runtime and sim-agent ablations",
+    "role": "object_level_driving_simulator",
+    "method": "Waymax JAX object-state simulation with logged or reactive agents and configurable ego action/dynamics interfaces",
+    "update_object": "policy training in simulator; simulator not shown to learn continually",
+    "persistent": false,
+    "protocol": "WOMD scenarios, IDM/logged-agent train-evaluation cross-comparison;BC and DQN baselines; three training seeds where reported",
+    "retention": "not_measured",
+    "closed_loop": "object_state_simulation",
+    "budget": "Runtime tied to V100/CPU, batch size, JIT and included metric computations; no sensor rendering",
+    "finding": "An IDM-trained DQN can exploit yielding behavior and degrade under logged-agent evaluation; response model is part of the evidence scope",
+    "limitations": [
+      "Not a camera/LiDAR world model or the open-source version of Waymo World Model",
+      "No direct sim-to-real safety guarantee",
+      "Do not interpret train/eval agent swap as proof of real-world collision change",
+      "Zero-sum or weak baseline choices do not rank commercial systems"
+    ],
+    "locators": [
+      "PDF p.7 Table2/interfaces",
+      "pp.8-9 Tables3-5",
+      "p.10 limitations"
+    ]
+  },
+  "X09": {
+    "review_scope": "CVPR2023 source PDF pp.3-8, representation, losses, domain-gap tests and closed-loop demonstration",
+    "role": "neural_sensor_reconstruction_simulator",
+    "method": "UniSim decomposes static background and actors into neural feature fields; jointly renders camera/LiDAR and supports scene/viewpoint editing",
+    "update_object": "scene reconstruction fit; not demonstrated lifelong parameter learning",
+    "persistent": false,
+    "protocol": "PandaSet103 logs; interpolation and lane-shift tests; camera comparison on10 scenes;79/24 train/validation logs for perception transfer; qualitative closed-loop examples",
+    "retention": "not_measured",
+    "closed_loop": "sensor_level_closed_loop_demonstrations",
+    "budget": "Scene fitting/rendering, no continual-training budget",
+    "finding": "Sensor-domain agreement and downstream perception/planning consistency can be tested separately; modified-view rendering enables policy feedback",
+    "limitations": [
+      "Quantitative domain-gap table is open-loop; closed-loop capability demonstration is not comprehensive safety validation",
+      "Recorded-scene reconstruction has limited unseen-content/lighting/weather coverage",
+      "Waabi paper is a component, not complete Waabi World production source",
+      "Per-scene learned geometry is not evidence of sequence-level anti-forgetting"
+    ],
+    "locators": [
+      "PDF pp.3-5 representation/losses",
+      "pp.6-7 data/evaluation",
+      "p.8 Tables4-6 and Fig.6"
+    ]
+  },
+  "X10": {
+    "review_scope": "Archived preprint2403.11966, pp.2-7 mechanism, two-task setup and experiments",
+    "role": "prior_knowledge_transfer_prediction_component",
+    "method": "CoverNet-SNGP transfers drivable-area knowledge via Laplace/Fisher-style posterior regularization; spectral-normalized encoder plus Fourier-feature GP head",
+    "update_object": "predictor weights and prior/precision state",
+    "persistent": true,
+    "protocol": "Two sequential label tasks on closely related inputs: drivable candidates then observed trajectory;nuScenes/AV2 low-data and location-transfer tests; five repeats except specified costly baseline",
+    "retention": "prior_drivability_compliance_not_long_multidomain_matrix",
+    "closed_loop": "not_reported",
+    "budget": "Single-pass uncertainty inference; initialization/training cost remains;1024 Fourier features; finite candidate sets",
+    "finding": "Protecting learned drivability priors can improve data efficiency and calibration under tested transfer settings",
+    "limitations": [
+      "Two knowledge tasks are not a long task-free domain stream",
+      "DAC is a prior-compliance proxy, not vehicle safety",
+      "Finite candidate-set coverage imposes irreducible trajectory error",
+      "A long-sequence decay parameter exists but gamma=1 is used; do not infer long-horizon validation"
+    ],
+    "locators": [
+      "PDF pp.3-4 method",
+      "p.5 two-task protocol",
+      "pp.6-7 setup/results"
+    ]
+  },
+  "X12": {
+    "review_scope": "RA-L2023 publisher PDF, physical pp.3-8 methods/protocol/results and ablations",
+    "role": "pedestrian_prediction_continual_component",
+    "method": "Social-GR generates observed trajectory scenes from noise and current-scene information; frozen previous predictor supplies future pseudo-labels; both models train on current and replay data",
+    "update_object": "generator and trajectory predictor",
+    "persistent": true,
+    "protocol": "ETH,UCY,inD,INTERACTION pedestrian-only tasks;70/10/20 split;3.2s history/4.8s future;400epochs/task; multiple orders and STGAT ablation",
+    "retention": "APE/BWT/NBWT over previous test sets",
+    "closed_loop": "not_reported",
+    "budget": "No explicit old raw-scene buffer for proposed method, but retains generator/predictor state and uses current-scene conditioning",
+    "finding": "Scene-level incomplete replay avoids storing prior trajectory conditions in this setup; full-trajectory replay and random-noise ablations perform differently",
+    "limitations": [
+      "Not one-pass online learning; selects best validation model after400epochs",
+      "Current-scene conditioning can constrain replayed historical coverage",
+      "Generated labels inherit predecessor predictor errors",
+      "Paper's prose calls ADE an MSE; do not pool values across papers without checking metric implementation",
+      "Individual training and no-replay are empirical references, not mathematical error bounds"
+    ],
+    "locators": [
+      "PDF pp.4-6 Fig.2 and method",
+      "pp.6-7 benchmark/training",
+      "p.8 ablations/retention tradeoff"
+    ]
+  },
+  "X13": {
+    "review_scope": "Archived PDF pp.2-4 and13-14, scope/taxonomy/MPC interface and outlook; not all model descriptions reread",
+    "role": "adjacent_planning_review",
+    "method": "Organizes future generation and decision coupling through action-conditioned rollout, cost, constraints, uncertainty and replanning",
+    "update_object": "review taxonomy",
+    "persistent": false,
+    "protocol": "Review; no new continual-driving experiment",
+    "retention": "discussed_as_future_requirement",
+    "closed_loop": "reviewed_not_independently_validated",
+    "budget": "engineering constraints discussed",
+    "finding": "Prediction-to-planning integration is already an established review axis; frozen regression-tested safety paths and updateable predictors also appear in its outlook",
+    "limitations": [
+      "Do not claim our novelty is merely connecting prediction and planning",
+      "Publication status cannot be inferred from a TITS manuscript template",
+      "Our distinction must be study-level sequential-update/retention/resource evidence"
+    ],
+    "locators": [
+      "PDF pp.2-4 taxonomy and MPC lens",
+      "pp.13-14 outlook"
+    ]
+  },
+  "X14": {
+    "review_scope": "Archived concept-drift survey PDF pp.3-6 and25-27, drift definitions and evaluation",
+    "role": "stream_evaluation_foundation",
+    "method": "Distinguishes real conditional drift, virtual covariate drift, recurring concepts and prequential evaluation",
+    "update_object": "stream learner in reviewed literature",
+    "persistent": false,
+    "protocol": "Predict before delayed label and update; distinguish fixed holdout from current-concept evaluation",
+    "retention": "evaluation_principle_not_driving_result",
+    "closed_loop": "not_driving_evidence",
+    "budget": "stream constraints considered conceptually",
+    "finding": "Random cross-validation and aggregate averages can hide temporal adaptation/forgetting; detecting drift does not establish update benefit",
+    "limitations": [
+      "Noise/outliers are not automatically drift",
+      "Controlled permutations must preserve meaningful local order",
+      "2014 general stream review, not a driving world-model validation"
+    ],
+    "locators": [
+      "PDF pp.3-6 definitions",
+      "pp.25-27 evaluation"
+    ]
+  },
+  "N06": {
+    "review_scope": "arXiv2502.19544v3 main pp.3-10, mechanism, benchmark design and continual extension",
+    "role": "cross_domain_world_model_adaptation",
+    "method": "NCRL pretrains RSSM on non-curated in-domain data, retrieves relevant transitions with encoder/Faiss, and guides imagination with a behavioral prior",
+    "update_object": "world model and actor/critic weights plus replay data",
+    "persistent": true,
+    "protocol": "60k trajectories/10M transitions, six embodiments, up to280M RSSM;72-task main comparison at150k online samples/3 seeds; six-task Quadruped continual extension at300k steps/task",
+    "retention": "adaptation_returns_not_fixed_memory_all_history_matrix",
+    "closed_loop": "non_driving_simulated_control",
+    "budget": "All previous data and weights available in continual extension; one world model per benchmark",
+    "finding": "Retrieval and rollout guidance reduce offline-to-online distribution mismatch in tested tasks",
+    "limitations": [
+      "Non-curated is not out-of-domain unrestricted data",
+      "Six-task demonstration uses smaller Quadruped-only pretraining",
+      "Some baseline curves imported; do not infer matched end-to-end compute",
+      "Not evidence for bounded-memory driving retention"
+    ],
+    "locators": [
+      "PDF pp.3-6 method",
+      "pp.7-9 main experiments",
+      "p.10 continual experiment"
+    ]
+  },
+  "N07": {
+    "review_scope": "arXiv2607.06401v1 pp.2-5 definitions and motivation; roadmap sections located but not fully line-by-line reviewed",
+    "role": "definition_position_paper",
+    "method": "Defines physical world models through compression of state transitions under finite computation; discusses partial observation, locality and asynchronous modalities",
+    "update_object": "definition/roadmap",
+    "persistent": false,
+    "protocol": "Position and synthesis, not a continual-driving protocol",
+    "retention": "not_empirically_established",
+    "closed_loop": "not_an_empirical_comparison",
+    "budget": "finite computation is a conceptual requirement",
+    "finding": "Helps distinguish an operational driving component from a universal physical world-model ambition",
+    "limitations": [
+      "Omnimodal criteria are author proposals, not mandatory inclusion rules for every driving model",
+      "Data-diversity ceiling thesis is a position rather than a proved universal theorem",
+      "Only cited definitional sections are coded"
+    ],
+    "locators": [
+      "PDF pp.2-5"
+    ]
+  },
+  "N08": {
+    "review_scope": "Preprints.org202609.0665v1 HTML abstract, introduction, section2.3 selection/coding, taxonomy, limitations and conclusion; PDF download blocked",
+    "role": "adjacent_benchmark_survey",
+    "method": "Target-Protocol-Metrics-Data framework for comparing world-model benchmarks",
+    "update_object": "review taxonomy",
+    "persistent": false,
+    "protocol": "Source reports102 benchmarks and85 multi-category items, cutoff2026-08-31; these are not our search counts",
+    "retention": "benchmark_taxonomy_not_update_retention_validation",
+    "closed_loop": "differentiated_in_review_not_independent_test",
+    "budget": "resource comparability is a review concern",
+    "finding": "Evaluation-interface mapping alone cannot serve as a first-of-kind contribution for our survey",
+    "limitations": [
+      "Posted2026-09-08 preprint; no peer-review claim",
+      "HTML focused review is not a complete audit of all102 underlying benchmarks",
+      "Do not copy its corpus counts into our search flow"
+    ],
+    "locators": [
+      "HTML section2.3",
+      "Target-Protocol-Metrics-Data taxonomy",
+      "Limitations and conclusion"
+    ]
+  },
+  "N09": {
+    "review_scope": "CVPR2026 source PDF pp.3-8, architecture, training stages and evaluation",
+    "role": "planning_generation_latent_interface",
+    "method": "DriveLaW couples a2B video DiT with a133M diffusion planner through cached early-layer latent features",
+    "update_object": "three-stage offline video/action training",
+    "persistent": false,
+    "protocol": "Long low-resolution121-frame training, short high-resolution25-frame training, then joint action fine-tuning; NAVSIM PDMS and nuScenes open-loop",
+    "retention": "not_measured",
+    "closed_loop": "NAVSIM_non_reactive_pseudo_simulation",
+    "budget": "Architecture-specific cached-feature inference; not continual-update cost",
+    "finding": "Shared future representations support planning evaluation beyond visual generation metrics",
+    "limitations": [
+      "NAVSIM official definition is non-reactive pseudo-simulation despite this paper's closed-loop wording",
+      "Three training stages do not establish continual learning or historical retention",
+      "No reactive road-safety inference"
+    ],
+    "locators": [
+      "PDF pp.3-5 method",
+      "pp.6-8 experiments",
+      "NAVSIM official paper arXiv2406.15349 abstract"
+    ]
+  },
+  "N10": {
+    "review_scope": "RA-L2025 article uploaded as arXiv2609.17141v1, PDF pp.2-7",
+    "role": "cross_domain_real_robot_continual_dynamics_component",
+    "method": "Five-member probabilistic traction ensemble uses terrain/DINOv2/velocity inputs; CVAE feature replay, previous predictor targets and uncertainty-filtered JS distillation",
+    "update_object": "traction predictor and replay generator weights",
+    "persistent": true,
+    "protocol": "Five terrain stages with about10 minutes manual collection each;10 training runs; NLL and forgetting over earlier test sets; Jackal navigation after final stage",
+    "retention": "historical_test_NLL_forgetting_matrix",
+    "closed_loop": "real_robot_navigation_demonstration_not_quantified_road_safety",
+    "budget": "Jetson AGX Orin; MPC30steps at0.1s/1024 rollouts/10Hz; stagewise training separate from control",
+    "finding": "Uncertainty-aware generative replay can retain learned terrain traction across tested deployment batches",
+    "limitations": [
+      "Skid-steer robot evidence does not directly transfer to passenger-car tire dynamics",
+      "Old-environment navigation is qualitative",
+      "Uncertainty filtering may remove difficult but valid historical samples",
+      "No raw historical data does not mean no retained model state"
+    ],
+    "locators": [
+      "PDF pp.2-4 method",
+      "pp.5-7 evaluation"
+    ]
+  },
+  "N11": {
+    "review_scope": "Final MDPI43-page PDF, pp.2-6 scope/method and30-34 engineering synthesis/limitations/conclusion",
+    "role": "adjacent_application_world_model_survey",
+    "method": "State-Action-Transition diagnostic chain from design through failure, observable consequence, evaluation and remedy",
+    "update_object": "review taxonomy and research agenda",
+    "persistent": false,
+    "protocol": "Source reports137 references with82 technical/simulator-reference and55 supporting items; purposive collection plus targeted update, not exhaustive PRISMA",
+    "retention": "explicitly_discussed_in_staged_integration_agenda",
+    "closed_loop": "separates_offline_simulator_real_system_evidence",
+    "budget": "latency/memory/training and sampling costs discussed",
+    "finding": "SAT bottlenecks, physical validity, decision utility, resource constraints and earlier-capability retention are already discussed; our difference is detailed sequential-update evidence coding in driving",
+    "limitations": [
+      "Do not claim SAT decomposition, safety-interface mapping, or forgetting concerns are absent from adjacent work",
+      "Source explicitly lacks exhaustive historical search/inter-rater agreement",
+      "Review synthesis does not validate proposed AIL/PLI/PSI agendas",
+      "Use final43-page article, not earlier9-page SSRN draft as equivalent"
+    ],
+    "locators": [
+      "PDF pp.2-6 scope and corpus",
+      "pp.30-32 application/retention/compute",
+      "pp.33-34 limits and conclusion"
+    ]
+  },
+  "N12": {
+    "review_scope": "IEEE accepted final17-page PDF, pp.1-4 and12-14 definitions/taxonomy/evaluation/outlook",
+    "role": "adjacent_latent_driving_survey",
+    "method": "Feature, value and behavior alignment taxonomy for latent world models in autonomous driving",
+    "update_object": "review taxonomy",
+    "persistent": false,
+    "protocol": "Review, not a new continual-driving evaluation",
+    "retention": "drift_and_misalignment_discussed_not_sequential_result",
+    "closed_loop": "review_evaluation_categories",
+    "budget": "deployment constraints discussed",
+    "finding": "Independent publication by Changjie Liu etal; explicitly cites D01 by Zeng and Dong, so it is not a duplicate version",
+    "limitations": [
+      "Do not claim latent/planning alignment taxonomy is novel to our survey",
+      "No new validated historical-retention results",
+      "Only specified sections have been freshly reviewed"
+    ],
+    "locators": [
+      "PDF pp.1-4",
+      "pp.12-14",
+      "DOI10.1109/TSMC.2026.3736451"
+    ]
+  },
+  "N13": {
+    "review_scope": "ICCV2023 PDF pp.3-8 methods, paired real/sim setup and downstream error analysis",
+    "role": "sensor_simulation_domain_gap_diagnostic",
+    "method": "Paired real/sim LiDAR comparisons with oracle Drop/Add/ModifyPoints isolate sensor effects on perception, prediction and planning",
+    "update_object": "none; simulator diagnostic",
+    "persistent": false,
+    "protocol": "20 US101 snippets of20seconds with three spinning time-of-flight LiDARs; paired open-loop autonomy outputs",
+    "retention": "not_measured",
+    "closed_loop": "open_loop_paired_diagnostic",
+    "budget": "No continual-update budget",
+    "finding": "Matching aggregate detection AP does not imply matching per-example downstream predictions/plans",
+    "limitations": [
+      "Real-input autonomy outputs often serve as reference, not physical ground truth",
+      "Oracle edits use real counterparts and are not a deployable learned simulator",
+      "Narrow location/sensor protocol; not evidence of zero actual domain gap",
+      "No sequential learning or closed-loop retention"
+    ],
+    "locators": [
+      "PDF pp.3-5 method and data",
+      "pp.6-8 downstream analyses"
+    ]
+  },
+  "N14": {
+    "review_scope": "DIO author PDF pp.3-8 method, supervision, evaluation and limits; supplement acquired but not fully reviewed",
+    "role": "occupancy_flow_prediction_component",
+    "method": "Sparse LiDAR encoder and source/query-point prompting predict decomposable continuous4D occupancy and flow; scene ray self-supervision plus instance boxes",
+    "update_object": "offline predictor fit",
+    "persistent": false,
+    "protocol": "AV2 Sensor700train/150val;3s history/3s forecast; completion with40% current points held out; held-out Bicyclist/Stopsign/Dog classes",
+    "retention": "not_measured",
+    "closed_loop": "not_reported",
+    "budget": "50k iterations/batch16; spatial query density changes evaluation cost",
+    "finding": "Separating instance and scene metrics exposes easy-negative and box-shape biases; prompts enable object-specific forecasting",
+    "limitations": [
+      "Still needs bounding-box annotations; not wholly unsupervised",
+      "Occupancy labels are ray/box pseudo-labels and unknown space is ignored",
+      "Source-point prompting is not ego-action conditioning",
+      "Held-out classes are zero-shot generalization, not sequential forgetting"
+    ],
+    "locators": [
+      "PDF pp.3-5 method",
+      "pp.6-8 evaluation/limitations"
+    ]
+  },
+  "N15": {
+    "review_scope": "TriO author ECCV2026 PDF pp.2-14 method, data, zero-shot and fine-tuning experiments",
+    "role": "multisensor_occupancy_prediction_component",
+    "method": "Fuses camera/LiDAR/RADAR; geometry-based obstacle pseudo-labels and Doppler radial-velocity supervision for continuous occupancy, segmentation and flow",
+    "update_object": "offline pretraining/fine-tuning",
+    "persistent": false,
+    "protocol": "AV2 700/150; all22 labelled STU sequences only for zero-shot testing; unreleased LRR2280sequences for long-range radar",
+    "retention": "not_measured",
+    "closed_loop": "not_reported",
+    "budget": "Label-efficiency comparisons not total compute or ongoing-update savings",
+    "finding": "Sensor/modal supervision changes long-range occupancy and flow behavior; additional camera input can trade better occupancy for worse flow",
+    "limitations": [
+      "AV2/STU lack radar; tri-modal claim is not allthree modalities in every experiment",
+      "Metric3Dv2 pretraining includes partially human-annotated data despite no direct annotation in pipeline",
+      "Zero-shot and fine-tuning are not demonstrated continuous retention",
+      "Private LRR constrains independent reproduction",
+      "Anything-perception means geometric path-blocking segmentation, not understanding every possible road hazard"
+    ],
+    "locators": [
+      "PDF pp.3-9 method/annotation footnote",
+      "pp.10-14 datasets/results"
+    ]
+  },
+  "N16": {
+    "review_scope": "OmniDreams arXiv2606.03159v3 PDF pp.4-12 and19-27, architecture/data/evaluation; other optimization sections not fully audited",
+    "role": "action_conditioned_generative_sensor_simulator",
+    "method": "Cosmos-derived causal video diffusion with structured world-scenario conditioning, rolling KV cache and self-forcing distillation, integrated with AlpaSim",
+    "update_object": "offline mid/post-training and optional targeted fine-tuning; runtime KV state",
+    "persistent": false,
+    "protocol": "RDS/RDS-HQ-1M training;5000held-out clips;1000quality evaluation clips;501shared NuRec-compatible scenes/20s closed-loop with four related policy configurations",
+    "retention": "no_historical_domain_retention_matrix",
+    "closed_loop": "sensor_feedback_simulation_with_external_physics_and_traffic",
+    "budget": "Report68FPS single camera720p on1GB300 and up to105FPS fourcamera on16GB300; policy replanning533ms; generation higher cost than reconstruction",
+    "finding": "Same-stack sensor-backend swap tests policy-ranking consistency; generation quality and closed-loop behavior are evaluated separately",
+    "limitations": [
+      "Incident counting restricted to ego within4m of logged trajectory; coverage and censoring constrain conclusions",
+      "NuRec agreement is a simulator-to-simulator reference, not measured real-world safety equivalence",
+      "Four policy classes include three camera subsets of the same Alpamayo family; limited independent diversity",
+      "Runtime cache/multistage training do not establish continual parameter learning",
+      "Off-trajectory FVD measures visual distribution, not verified dynamics",
+      "Technical report version-specific; not synonymous with older Cosmos-Drive-Dreams"
+    ],
+    "locators": [
+      "PDF pp.4-12 architecture/data",
+      "pp.20-22 quality",
+      "pp.23-26 closed-loop protocol and limitations"
+    ]
+  },
+  "N17": {
+    "review_scope": "MindVLA-U1 arXiv2605.12624v2 PDF pp.3-10 architecture, training, benchmark metrics and ablations",
+    "role": "streaming_policy_boundary_case",
+    "method": "Shared VLM backbone for autoregressive language and continuous action flow matching; bounded motion-aligned FIFO memory; intent-conditioned guidance",
+    "update_object": "runtime memory state at inference; weights trained offline",
+    "persistent": false,
+    "protocol": "WOD-E2E logged trajectories/Rater Feedback Score; validation/test separated; basic VQA+official3class intent used for reported cotraining, richer MindLabel outputs future work",
+    "retention": "no_sequential_domain_retention_protocol",
+    "closed_loop": "logged_open_loop_and_rater_reference_metrics",
+    "budget": "50epochs about7h on8H200; latency on1H200 differs greatly for language-decoding and fast modes",
+    "finding": "Streaming context improves reported planning proxies but is not a learned future-transition world model or evidence of continual weight updates",
+    "limitations": [
+      "RFS above logged human reference is not evidence of safer than human driving",
+      "Additional world-model/safety experts are proposed extensions, not implemented components here",
+      "Li Auto author affiliation does not prove this exact checkpoint deployed in production MindVLA",
+      "Rich synthetic trajectory pipeline outputs are not all used for reported results",
+      "No detached-gradient memory ablation in reported comparison"
+    ],
+    "locators": [
+      "PDF pp.3-6 architecture/setup",
+      "pp.6-7 RFS definition",
+      "pp.8-10 ablations and extension boundaries"
+    ]
+  },
+  "A04": {
+    "review_scope": "Recheck archived PDF physical pp.5-10 against existing evidence note; theory/algorithm and CARLA protocol, not full appendix proof audit",
+    "role": "driving_world_model_policy_adaptation",
+    "method": "Mismatch diagnosis chooses low-rank dynamics or convex-combination policy updates",
+    "update_object": "world-model dynamics or policy parameters",
+    "persistent": false,
+    "protocol": "Pre-RTM03 checkpoint followed by separate new-task fine-tuning;12h pretraining and1h fine-tuning onV100; four main tasks and additional scenarios",
+    "retention": "not_measured_after_adaptation",
+    "closed_loop": "CARLA_external_environment",
+    "budget": "Fine-tuning hours and low-rank design reported; not total lifecycle cost",
+    "finding": "Model/policy mismatch distinction supports selecting update objects; new-task improvement is not multi-domain retention",
+    "limitations": [
+      "VAD/UniAD pretrained-only baselines do not receive matched adaptation; within-AdaWM strategy ablations are the stronger mechanism comparison",
+      "TV mismatch estimates are practical proxies under theoretical assumptions",
+      "Pretraining-task column is not post-adaptation old-task retest",
+      "External simulator reference is not third-party independent replication"
+    ],
+    "locators": [
+      "PDF pp.5-7 assumptions/Algorithm1",
+      "pp.8-10 Tables2-4"
+    ]
+  },
+  "A10": {
+    "review_scope": "Recheck CVPR2024 PDF pp.5-8 against existing note",
+    "role": "continual_motion_prediction_component",
+    "method": "Sparse meta-representation and similarity-based memory sampling",
+    "update_object": "representation/prediction parameters plus sample buffer",
+    "persistent": true,
+    "protocol": "400nuScenes scenes pretraining then50stage updates; adaptation50samples including buffer, evaluation20;10epochs/stage; five seeds",
+    "retention": "ADE_based_RA_BTI_historical_test",
+    "closed_loop": "not_reported",
+    "budget": "Buffer20/30/40; stage training-time comparison;4RTX3080Ti",
+    "finding": "Explicit historical evaluation supports component-level retention with a small stored-sample budget",
+    "limitations": [
+      "RA is an error-valued metric here; lower is better despite accuracy name",
+      "Not one-pass and not a deployed vehicle online-training test",
+      "Representation similarity is not proof of complete historical-distribution coverage",
+      "Joint retraining time comparison does not prove every deployment budget feasible"
+    ],
+    "locators": [
+      "PDF pp.5-6 protocol/metrics",
+      "pp.7-8 runtime and ablations"
+    ]
+  },
+  "A11": {
+    "review_scope": "Recheck H2C archived PDF pp.6-8 algorithms and information permissions; existing results note retained",
+    "role": "task_free_continual_prediction_component",
+    "method": "Diversity-gradient separation buffer plus reservoir completion buffer; label replay and initial-response distillation",
+    "update_object": "predictor parameters and two memory buffers",
+    "persistent": true,
+    "protocol": "INTERACTION task streams of5/6/7/8 scenarios; one observation per training sample; historical test after each stage;10 repeats with within-task shuffle",
+    "retention": "FDE_and_MR_error_increment_BWT",
+    "closed_loop": "not_reported",
+    "budget": "Buffer samples and hardware reported; gradient-based selection also costs compute",
+    "finding": "Trainer lacks task IDs while evaluator uses IDs to stratify history; those permissions are compatible",
+    "limitations": [
+      "Endpoint minFDE/miss thresholds are not collision-risk measures",
+      "Do not reverse BWT sign when comparing reward-based CL papers",
+      "Dual-LS/SyReM share authors/research lineage; not external replications",
+      "Current recheck covers mechanism/protocol, not a fresh audit of every result cell"
+    ],
+    "locators": [
+      "PDF pp.6-7 algorithms/loss",
+      "p.8 task-ID protocol and metrics"
+    ]
+  },
+  "A12": {
+    "review_scope": "Recheck final Communications in Transportation Research PDF pp.7-10 evaluation, routing, cost and limits",
+    "role": "expandable_continual_prediction_component",
+    "method": "Frozen experts with dynamic expansion and familiarity-autoencoder routing",
+    "update_object": "new expert and routing models; prior experts frozen",
+    "persistent": true,
+    "protocol": "Ten INTERACTION datasets from recurring scenarios; historical/current tests at each stage; task-known and task-unknown routing compared",
+    "retention": "AE_AF_AFR_dataset_and_case_level",
+    "closed_loop": "not_reported",
+    "budget": "Four experts across10datasets,2.4MB base expanded model;5.6ms known-task and23.5ms FAE routing onM1Pro; routing state extra",
+    "finding": "Zero-forgetting is conditional on correct expert selection; task-free variant retains a nonzero forgetting ratio",
+    "limitations": [
+      "Unknown task at inference does not establish unknown boundaries during training",
+      "Growth and routing cost can accumulate outside the tested recurring stream",
+      "Frozen experts forfeit beneficial backward transfer",
+      "AFR1.5m threshold is author-chosen, not a safety certificate",
+      "Storage table excludes joint-training dataset storage, so do not equate it with full training-memory cost"
+    ],
+    "locators": [
+      "PDF pp.7-9 metrics/routing/thresholds",
+      "p.10 runtime/storage/limits"
+    ]
+  },
+  "A09": {
+    "review_scope": "Recheck archived preprint PDF pp.4-8 semantic-critical-actor definition and evaluation",
+    "role": "video_finetuning_semantic_regression_diagnostic",
+    "method": "Compare pretrained and driving-finetuned generators using visual metrics and SAM2 actor presence/shape/position; replay variant",
+    "update_object": "offline video-generator fine-tuning",
+    "persistent": false,
+    "protocol": "nuScenes,5000visual-evaluation samples,25frames;200manually selected traffic-sign cases; action information withheld in semantic comparisons",
+    "retention": "pre_vs_post_semantic_regression_not_long_stream_matrix",
+    "closed_loop": "not_reported",
+    "budget": "No complete ongoing-update budget",
+    "finding": "Visual quality gains can coexist with worse actor-level semantic proxies in the tested adaptation setting",
+    "limitations": [
+      "Objective-alignment regression differs from classical repeated-task forgetting",
+      "SAM2 and GPT4o evaluations introduce estimator/judge error",
+      "Withheld action conditioning and selected scenarios limit transfer to full conditioned-control systems",
+      "Traffic-rule video plausibility is not evidence of driving policy safety",
+      "Driving visual monotony explanation is a hypothesis, not established causal identification"
+    ],
+    "locators": [
+      "PDF pp.4-6 scope/protocol",
+      "pp.7-8 visual/actor/sign comparisons"
+    ]
+  },
+  "C86": {
+    "review_scope": "Recheck arXiv2610.00722v1 pp.4-8 method and exact deployment protocol",
+    "role": "cross_domain_persistent_test_time_world_model_adaptation",
+    "method": "Frozen encoder/reward head, CEM planning, predictor-only updates with dense accumulated transition replay",
+    "update_object": "predictor weights, optimizer state and growing replay buffer across episodes",
+    "persistent": true,
+    "protocol": "Four continuous-control tasks×two dynamics shifts; each deployment500episodes under ONE fixed shifted dynamics;100held-out episodes every50; three runs",
+    "retention": "persistence_under_single_shift_not_return_to_old_dynamics",
+    "closed_loop": "non_driving_simulated_control",
+    "budget": "At most one AdamW update/replanning; dense/sparse comparisons match cumulative updates, growing buffer",
+    "finding": "Persistent test-time updates can recover planning under a fixed changed dynamics model without reward/goal-image input at test time",
+    "limitations": [
+      "Cross-episode persistence does not establish multi-shift anti-forgetting",
+      "Growing buffer is not bounded-memory retention",
+      "Frozen score head isolates objective but assumes score/observation mapping remains applicable",
+      "No road-driving evidence"
+    ],
+    "locators": [
+      "PDF p.4 single-shift definition",
+      "pp.5-7 frozen interfaces/replay",
+      "p.8 evaluation protocol"
+    ]
+  },
+  "B18": {
+    "review_scope": "Recheck WorldLens arXiv2512.10958v2 pp.3-7 framework and evaluator definitions;80-page appendix not fully reread",
+    "role": "multilayer_world_model_evaluation",
+    "method": "Generation/reconstruction/action-following/downstream/human-preference suite with learned perception evaluators and preference-aligned judge",
+    "update_object": "evaluation framework",
+    "persistent": false,
+    "protocol": "Distinct open-loop PDMS and generative-simulator route/ADS interfaces;26808human scoring records from ten annotators",
+    "retention": "not_a_sequential_update_benchmark",
+    "closed_loop": "framework_includes_simulated_closed_loop",
+    "budget": "Evaluator reconstruction/annotation costs exist; not ongoing-update budget",
+    "finding": "Metric names must be tied to their actual interface and evaluator: appearance, reconstructability, planner agreement and closed-loop control are distinct",
+    "limitations": [
+      "Title 'in real world' is not evidence of real-vehicle closed-loop tests",
+      "Learned depth, detection, segmentation and reward judges are fallible references",
+      "26808scoring records are not26808independent videos or road trials",
+      "Agreement with perceived safety is not measured road safety"
+    ],
+    "locators": [
+      "PDF pp.3-5 framework",
+      "p.6 open/closed-loop distinction",
+      "p.7 human annotation"
+    ]
+  },
+  "B30": {
+    "review_scope": "Recheck ACT-Bench arXiv2412.05337v1 pp.4-7 data filtering, estimator validation and model comparisons",
+    "role": "action_fidelity_benchmark",
+    "method": "ACT-ESTIMATOR classifies action and regresses ego trajectory from video, yielding IEC and trajectory alignment",
+    "update_object": "evaluation framework",
+    "persistent": false,
+    "protocol": "2286video-trajectory pairs/nine maneuvers; filter initial-speed mismatch and confounding front interactions;8407random validation samples for learned estimator",
+    "retention": "not_measured",
+    "closed_loop": "open_loop_video_action_fidelity",
+    "budget": "Estimator training fourH100, not model-update budget",
+    "finding": "Instruction adherence is distinct from visual quality; control-interface frequency affects observed model ranking",
+    "limitations": [
+      "Vista once-per-round and TERRA every-frame conditioning are not matched action interfaces",
+      "Estimator error and generated-vs-real domain shift limit inferred trajectories",
+      "Interaction filtering narrows applicability to safety-critical interactive scenes",
+      "High estimator classification accuracy is not generated-world physical correctness"
+    ],
+    "locators": [
+      "PDF pp.4-5 benchmark/metrics",
+      "p.6 estimator validation",
+      "p.7 conditioning-frequency caveat"
+    ]
+  },
+  "N18": {
+    "review_scope": "Sensors2024 publisher PDF pp.15-18 and22 training, experiment setup, results and conclusion; architectural definition additionally read in PMC fulltext sections3-4",
+    "role": "spatial_completion_world_model_boundary_case",
+    "method": "Dual-encoder hierarchical VAE predicts open-vocabulary BEV semantic completion from partial observations, supervised by subsequently accumulated observations",
+    "update_object": "offline HVAE parameters; observation accumulation at inference",
+    "persistent": false,
+    "protocol": "CARLA0.9.15 four training towns, separateTown04 evaluation;7145train/178eval;180kiterations; six queried semantics; best-of-N sampling",
+    "retention": "no_sequential_domain_forgetting_test",
+    "closed_loop": "explicitly_future_work",
+    "budget": "Four days/sixA6000; best-of32 incurs sampling cost",
+    "finding": "Paper proposes a continual-learning direction but supplied experiment establishes spatial completion/generalization, not continuous adaptation and retention",
+    "limitations": [
+      "Dynamic objects filtered from point clouds",
+      "Ideal semantic labels used in CARLA setup rather than complete noisy real-perception pipeline",
+      "69.19mIoU uses oracle best-of32, not one deterministic deployment prediction",
+      "No direct matched baselines; comparison with earlier closed-set result crosses datasets",
+      "Do not infer TierIV production use from one author's employment disclosure"
+    ],
+    "locators": [
+      "PDF pp.15-16 model/training",
+      "pp.17-18 evaluation limits",
+      "p.22 conclusion"
+    ]
+  },
+  "N20": {
+    "review_scope": "IEEE TVT final15-page article, pp.1-13 main method/protocol/cost/ablations; final references not audited",
+    "role": "continual_vehicle_trajectory_prediction_component",
+    "method": "GR-CLN combines kinematic midpoint/endpoint-conditioned marginal trajectory generation, decoder reconstruction, frozen-decoder encoder updates with GEM and divergence-based memory allocation",
+    "update_object": "generator/decoder/encoder parameters, kinematic configuration statistics and sample repository",
+    "persistent": true,
+    "protocol": "INTERACTION five-scenario stream, NGSIM six time/location subsets, five-stage MIX stream acrossNGSIM/highD/INTERACTION;250epochs; three backbones and task-order ablations",
+    "retention": "historical_AER_FGT_and_case_miss_proxies",
+    "closed_loop": "not_reported",
+    "budget": "2080Ti/64GBRAM; default3500sample pool and memory sweeps; cost includes generator/decoder/encoder but time saving uses scenario-encoder parallelism assumptions",
+    "finding": "Hybrid replay complements earlier S04/S05/S06/X12 lines, with explicit old-task error and resource tradeoffs",
+    "limitations": [
+      "Eq13 calls half(KL(P||Q)+KL(Q||P)) JSD; displayed formula is symmetrized KL, not Jensen-Shannon divergence; use formula-specific wording",
+      "Not one-pass or task-boundary-free deployment",
+      "7m/8m miss thresholds are not collision safety criteria",
+      "Reported sample savings exclude retained models/statistics; do not state equal total bytes",
+      "Normalized seconds-per-epoch and concurrent encoder scheduling cannot be read as hardware-independent lifecycle speedup",
+      "Individual/joint and naive methods are empirical references, not mathematical bounds",
+      "Intro production/safety percentages are not measured by this paper and are not adopted"
+    ],
+    "locators": [
+      "PDF pp.4-7 method/Eq13/Algorithm1",
+      "p.8 data/training/metrics",
+      "pp.10-13 retention/cost/ablation"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-24",
+  "relationships": [
+    {
+      "ids": [
+        "S01",
+        "S08",
+        "A11"
+      ],
+      "relation": "overlapping_authorship_research_lineage_not_independent_replication"
+    },
+    {
+      "ids": [
+        "S04",
+        "S07"
+      ],
+      "relation": "review_reuses_method_case_not_new_replication"
+    },
+    {
+      "ids": [
+        "D01",
+        "N12"
+      ],
+      "relation": "distinct_publications"
+    },
+    {
+      "ids": [
+        "B18"
+      ],
+      "related_source": "https://arxiv.org/abs/2605.10858",
+      "relation": "overlapping_WorldLens_taxonomy_and_corpus_do_not_double_count"
+    },
+    {
+      "ids": [
+        "S05"
+      ],
+      "relation": "journal2023_metadata_but_reviewed2021v1"
+    },
+    {
+      "ids": [
+        "A11"
+      ],
+      "relation": "journal2026_metadata_but_reviewed2025v2"
+    }
+  ]
+}

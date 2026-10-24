@@ -1,9 +1,11 @@
 # 稿件与写作材料
 
-当前目标为EAAI，研究主线与章节安排见 [定位](../../EAAI/POSITIONING.md) 和 [研究地图](../../docs/RESEARCH_MAP.md)。本目录的已有文字是工作材料，不作为完成的EAAI投稿稿件发布。
+当前目标为EAAI纯综述，不包含自有模型实验。正文组织见[定位](../../EAAI/POSITIONING.md)。
 
-- [原始171条选文登记](Selected_Papers_Survey_v3.csv)：保留原绝对路径和状态；跨机器使用请读[便携目录](../../catalog/literature.csv)。
-- [既有实验章节素材](Continual_Update_Empirical_Sections.md)：使用前逐项对照[当前实验状态](../../EAAI/PROJECT_STATUS.md)，尤其E4和E5的后续审计。
-- [产业写作段落](../../EAAI/industry/writing_corpus/WRITING_PARAGRAPHS.md)：原创草稿，引用需回到原始来源。
+- [当前证据综合](../reading_20261024/SYNTHESIS.md)：近邻综述、机制条件、评价接口和核心论断。
+- [阅读包与引文](../reading_20261024/README.md)：46项定向核读和190项当前登记。
+- [产业补充分析](../../EAAI/industry/updates_20261024/ANALYSIS.md)：六个主体案例及证据边界。
+- [原始171条登记](Selected_Papers_Survey_v3.csv)：历史原表，当前状态以[合并索引](../../catalog/literature.csv)为准。
+- [既有实验章节素材](Continual_Update_Empirical_Sections.md)：历史保留，排除本篇结果贡献；原审计见[状态](../../EAAI/PROJECT_STATUS.md)。
 
-本次更新只重构仓库与导航，没有改写稿件正文或生成新实验结论。
+这些仍是写作材料，未被标为完成的投稿稿件。正文引用原论文与公司一手来源，关键限制放正文。

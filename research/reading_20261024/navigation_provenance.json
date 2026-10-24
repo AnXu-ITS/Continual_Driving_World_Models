@@ -1,0 +1,67 @@
+[
+  {
+    "path": "README.md",
+    "archive_path": "archive/pre_pure_survey_20261024/README.md",
+    "original_sha256": "4562577cf4c3f0e39cf90c656f658043951134f1e57cb63064b8dd43b18d14d1"
+  },
+  {
+    "path": "README.en.md",
+    "archive_path": "archive/pre_pure_survey_20261024/README.en.md",
+    "original_sha256": "a0d104a9a7191753cb8407ead91c64be5593fde5f642a47c92aece28dcd99084"
+  },
+  {
+    "path": "EAAI/POSITIONING.md",
+    "archive_path": "archive/pre_pure_survey_20261024/EAAI/POSITIONING.md",
+    "original_sha256": "da23c49abc8edfeb053f47bbc69dcb5dff600a0eedacbece9de382e7d717761c"
+  },
+  {
+    "path": "EAAI/PROJECT_STATUS.md",
+    "archive_path": "archive/pre_pure_survey_20261024/EAAI/PROJECT_STATUS.md",
+    "original_sha256": "8d18d0611ad83026603f417b29b9859f712b5e35d966c2e782c53d852e96cc11"
+  },
+  {
+    "path": "docs/RESEARCH_MAP.md",
+    "archive_path": "archive/pre_pure_survey_20261024/docs/RESEARCH_MAP.md",
+    "original_sha256": "70424e9e42c64c8ecf315c50f63d0375fadddffdaf32e10031ebc26acc2f369b"
+  },
+  {
+    "path": "docs/CORPUS_GUIDE.md",
+    "archive_path": "archive/pre_pure_survey_20261024/docs/CORPUS_GUIDE.md",
+    "original_sha256": "f3e8f4dc2536ec8bb167df999035d1a3ae93c35cd8a9873e689268834203197a"
+  },
+  {
+    "path": "EAAI/industry/README.md",
+    "archive_path": "archive/pre_pure_survey_20261024/EAAI/industry/README.md",
+    "original_sha256": "7bb486370a8fe18bba4fd1a71c62140c465aa26b40d2fb592f65ca3aac7a8f1a"
+  },
+  {
+    "path": "research/evidence/README.md",
+    "archive_path": "archive/pre_pure_survey_20261024/research/evidence/README.md",
+    "original_sha256": "f08e7d74f8e7bb644bcb4894419d784203b0aa9fa60ee2c9454602275f409741"
+  },
+  {
+    "path": "docs/DATA_AVAILABILITY.md",
+    "archive_path": "archive/pre_pure_survey_20261024/docs/DATA_AVAILABILITY.md",
+    "original_sha256": "b2f1b361212b03d16575ffa80cd037b756b0b7f6552d01c0773afd8589c36e20"
+  },
+  {
+    "path": "catalog/README.md",
+    "archive_path": "archive/pre_pure_survey_20261024/catalog/README.md",
+    "original_sha256": "e8a228e5316ff0df7d0c3ea98c7217dfef0fe79c88ee67ddb1bfd9c469aac29b"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "archive_path": "archive/pre_pure_survey_20261024/CONTRIBUTING.md",
+    "original_sha256": "1901231a29dfdf71fa4df1a362300a51ef3f457f8896fdb28ed93a9bc4749189"
+  },
+  {
+    "path": "research/README.md",
+    "archive_path": "archive/pre_pure_survey_20261024/research/README.md",
+    "original_sha256": "4eeeb3bbb940174a318f2184dcfaf0d0541309f822435fc0fd90a3c82dfc9114"
+  },
+  {
+    "path": "research/Survey_paper/README.md",
+    "archive_path": "archive/pre_pure_survey_20261024/research/Survey_paper/README.md",
+    "original_sha256": "caf7d40c53fbe9af0aab893d6bf148b1829a26f753e45767019ca5a57b9c4e78"
+  }
+]
