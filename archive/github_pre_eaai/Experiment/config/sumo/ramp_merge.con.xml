@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<connections>
-  <connection from="main_in" to="main_out" fromLane="0" toLane="0"/>
-  <connection from="ramp" to="main_out" fromLane="0" toLane="1"/>
-</connections>

@@ -1,5 +1,7 @@
 # ACME计算方法综述准备
 
+全篇以[写作蓝图](WRITING_BLUEPRINT.md)与[当前状态](PROJECT_STATUS.md)为入口：AD范围、机器人迁移、产业约束和持续学习能力贯穿各章。
+
 2026-10-24。面向Archives of Computational Methods in Engineering，补齐模型形式化、计算资源和验证/不确定性三项分析。文章保持不包含自有模型或硬件实验的综述路线；本目录是正文材料，不是已完成投稿稿件。
 
 | 正文模块 | 已完成内容 |

@@ -1,15 +1,16 @@
 # Continual Learning for Driving World Models
 
-A computational-methods-oriented survey being prepared toward **Archives of Computational Methods in Engineering**, with no original model or hardware experiments in the article. [Three completed analysis modules](ACME/README.md). The earlier EAAI route remains preserved.
+[中文](README.md) · [Writing blueprint](ACME/WRITING_BLUEPRINT.md) · [Current status](ACME/PROJECT_STATUS.md)
 
-The organizing questions concern the object of an update, persistent state, historical retention, decision interfaces, and resource conditions. [Chinese overview](README.md) · [Current preparation scope](ACME/POSITIONING.md).
+A critical computational-methods review being prepared for **Archives of Computational Methods in Engineering (ACME)**. The article contains no original model, simulation, or hardware experiments.
 
-- [Literature catalog](docs/LITERATURE_INDEX.md):191 registered items;170 preserved source extractions;189 local PDFs. N08 was reviewed in HTML; C90 has no verified full text and is excluded from central claims.
-- [2026-10-24 reading package](research/reading_20261024/README.md):46 targeted source reviews, including19 old pending items,8 core-source rechecks, and19 new entries. Exact reviewed sections are recorded; this is not a claim that all190 sources were reread.
-- [Evidence synthesis](research/reading_20261024/SYNTHESIS.md):neighboring-review comparison, mechanism/condition/cost table, evaluation interfaces, and claim-evidence links.
-- [Industry update](EAAI/industry/updates_20261024/ANALYSIS.md):six principal cases and three boundary checks;22 additional source records and21 claims. The combined catalog has114 industry claims; the old93-claim HTML remains a dated snapshot.
-- [Methods](research/reading_20261024/METHODS.md):targeted search and single-assistant coding, without retrospective PRISMA counts or invented independent replication.
+The central question is how driving world models can acquire new experience, retain still-valid capabilities, and remain useful for driving decisions after updates. Autonomous driving defines the scope; robotics supplies transferable mechanisms; public OEM and algorithm-company evidence supplies deployment constraints.
 
-Original evidence tables, source notes and experiment results remain preserved. Historical E1–E5/HIL assets do not establish this article's contributions or block writing. [Status](EAAI/PROJECT_STATUS.md) · [Data availability](docs/DATA_AVAILABILITY.md).
+- [Blueprint](ACME/WRITING_BLUEPRINT.md): capability dimensions, robotics-to-driving transfer, industry gaps, research agenda, and chapter plan.
+- [Computational analyses](ACME/README.md): formalization, interfaces, resource conditions, validation, and uncertainty.
+- [Literature catalog](docs/LITERATURE_INDEX.md): 191 records, 170 extracted texts, and 189 local PDFs. N08 uses HTML; C90 is excluded from core claims.
+- [Evidence synthesis](research/reading_20261024/SYNTHESIS.md) and [methods](research/reading_20261024/METHODS.md): 46 targeted reviews, plus one ACME foundation source. Counts do not imply uniform full-text review.
+- [Industry evidence](industry/README.md): 114 traceable claims with source-specific dates and limitations.
+- [Cleanup record](docs/CLEANUP_20261024.md) and [historical experiments](archive/EXPERIMENT_HISTORY.md): retired from the current tree, preserved in local archives and immutable Git history.
 
-Run `python scripts/build_catalog.py --check`, `python scripts/verify_repository.py`, and `python scripts/verify_enrichment.py` for documentation/data integrity. These commands do not train models or connect hardware.
+The repository remains private. Third-party rights are unchanged. `EAAI/industry` and `EAAI/literature` are retained provenance paths, not the current venue. Run the six checks listed in the Chinese README; they require Python's standard library and do not execute experiments.

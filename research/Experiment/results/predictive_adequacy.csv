@@ -1,5 +1,0 @@
-model,nll_learned,rmse_vt_ms,rmse_vl_ms,mae_vt_ms,mae_vl_ms,sigma_mean_vt_ms,sigma_mean_vl_ms,min_std_hit_rate,n_test_segments
-fixed_delta0,0.9190,,,,,,,,24
-current_state,-2.0252,0.1758,0.2228,0.1327,0.1719,0.6250,0.6250,1.000,24
-history,-1.9779,0.2964,0.2581,0.2537,0.2140,0.6250,0.6250,1.000,24
-labeled_upper,-2.0259,0.1813,0.2162,0.1516,0.1755,0.6250,0.6250,1.000,24

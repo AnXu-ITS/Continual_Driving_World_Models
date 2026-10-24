@@ -21,4 +21,4 @@ ACME的[官方范围](https://link.springer.com/journal/11831/aims-and-scope)强
 
 新增N21提供计算工程验证基础；其他案例按实际核读范围使用。尚未公开的长期回归、尾部延迟或生产部署细节记为缺失证据，不能通过综述推论补成实测结果。发表状态、预印本和在线技术文档的最终引用方式仍须按终稿选择与期刊规则逐项校对。
 
-此前[EAAI定位](../EAAI/POSITIONING.md)作为原路线记录保留；历史E1–E5/HIL数据和状态不被本轮方法综合替代，也不作为本篇贡献或必须补做的实验。
+此前[EAAI定位](https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/EAAI/POSITIONING.md)作为原路线记录保留；历史E1–E5/HIL数据和状态不被本轮方法综合替代，也不作为本篇贡献或必须补做的实验。

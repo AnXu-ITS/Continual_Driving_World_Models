@@ -13,6 +13,7 @@ def verify():
         if not condition:
             errors.append(message)
     manifest = read_json('catalog/assets.json')['files']
+    retired = {r['old_path']: r for r in read_json('catalog/retired_assets_20261024.json')['files']}
     imported = [r for r in manifest if r['availability'] in ('in_repository', 'curated_in_repository')]
     for r in imported:
         path = ROOT / r['path']
@@ -21,8 +22,17 @@ def verify():
             require(hashlib.sha256(path.read_bytes()).hexdigest() == r['sha256'], 'Changed imported bytes: ' + r['path'])
     legacy = read_json('catalog/legacy_path_map.json')['files']
     for r in legacy:
-        path = ROOT / r['archive_path']
-        require(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == r['sha256'], 'Legacy archive mismatch: ' + r['old_path'])
+        saved = retired.get(r['archive_path'], {})
+        require(r.get('availability') == 'archived_locally'
+                and saved.get('sha256') == r['sha256']
+                and saved.get('archive_path') == r.get('archive_workspace_path'),
+                'Legacy archive reference mismatch: ' + r['old_path'])
+    for r in manifest:
+        if r['availability'] == 'archived_locally':
+            saved = retired.get(r['path'], {})
+            require(saved.get('sha256') == r['sha256']
+                    and saved.get('archive_path') == r.get('archive_workspace_path'),
+                    'Retired asset reference mismatch: ' + r['path'])
     for rel, text in build().items():
         require((ROOT / rel).read_text(encoding='utf-8') == text, 'Stale generated index: ' + rel)
     papers = read_csv('catalog/literature.csv')
@@ -52,8 +62,13 @@ def verify():
     require(states['E5_v2']['status'] == 'NO_GO_FORMAL', 'E5 v2 must retain stop decision')
     require(states['HIL_v1']['status'] == 'PREFORMAL_INCOMPLETE', 'HIL must not be promoted to formal')
     for component in states.values():
-        for rel in component['evidence_paths']:
-            require((ROOT / rel).exists(), 'Missing status evidence: ' + rel)
+        require([r['original_path'] for r in component.get('archived_evidence', [])] == component['evidence_paths'],
+                'Historical evidence mapping incomplete: ' + component['id'])
+        for ref in component.get('archived_evidence', []):
+            saved = retired.get(ref['original_path'], {})
+            require(saved.get('sha256') == ref['sha256']
+                    and saved.get('archive_path') == ref['archive_workspace_path'],
+                    'Missing archived status evidence: ' + ref['original_path'])
     navigation = read_json('catalog/navigation.json')['current_documents']
     link_count = 0
     for rel in navigation:
@@ -68,7 +83,8 @@ def verify():
             link_count += 1
             require((path.parent / target).exists(), f'Broken current link: {rel} -> {target}')
     report = {'scope': 'Repository integrity and current navigation; no training, hardware or external source re-review',
-        'imported_files_checked': len(imported), 'legacy_files_checked': len(legacy),
+        'imported_files_checked': len(imported), 'legacy_archive_references_checked': len(legacy),
+        'local_archive_bytes_checked': False,
         'papers': len(papers), 'claims': len(claims), 'current_local_links_checked': link_count,
         'errors': errors, 'passed': not errors}
     print(json.dumps(report, ensure_ascii=False, indent=2))

@@ -1,2 +1,1 @@
-numpy>=1.24,<3
-pytest>=8,<10
+# The current survey validators use only the Python standard library.

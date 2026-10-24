@@ -1,15 +1,14 @@
-> **ACME方向补充**：[统一形式化、资源条件与验证/不确定性分析](../ACME/README.md)已完成，新增N21进入当前191条登记。以下保留前一阶段章节材料映射。
-
 # 当前写作与证据地图
 
-2026-10-24，纯综述路线。原实验地图保留在[快照](../archive/pre_pure_survey_20261024/docs/RESEARCH_MAP.md)。
+全篇叙事以[ACME写作蓝图](../ACME/WRITING_BLUEPRINT.md)为准。
 
-| 要写的内容 | 可直接使用的材料 |
+| 章节任务 | 资料 |
 |---|---|
-|定义/方法|[METHODS](../research/reading_20261024/METHODS.md)、逐篇角色字段|
-|与近邻综述差异|[SYNTHESIS第1节](../research/reading_20261024/SYNTHESIS.md)|
-|机制与条件|SYNTHESIS第2节、[46项矩阵](../research/reading_20261024/evidence_matrix.csv)|
-|预测与决策评价|SYNTHESIS第3–4节，X01/X04/X05、B30、N01/N02/N03/N13/N16|
-|产业部署|[六案例分析](../EAAI/industry/updates_20261024/ANALYSIS.md)、[论断目录](../catalog/claims.csv)|
-|引文/版本|[reviewed_sources.bib](../research/reading_20261024/reviewed_sources.bib)、[元数据修改](../research/reading_20261024/metadata_changes.json)|
-|历史实验|[历史状态](../EAAI/PROJECT_STATUS.md)，本篇不采用其数值作为贡献|
+| 定义、范围与综述方法 | [文献方法](../research/reading_20261024/METHODS.md)、[近邻综述和机制综合](../research/reading_20261024/SYNTHESIS.md) |
+| 持续学习能力与计算对象 | [形式化](../ACME/analysis_20261024/FORMALIZATION.md)、[逐研究矩阵](../research/reading_20261024/evidence_matrix.csv) |
+| 机器人学向AD迁移 | 蓝图第4节；N06/N10/C86/X05/X06及各自笔记 |
+| 产业约束与产学缺口 | [产业入口](../industry/README.md)、[资源分析](../ACME/analysis_20261024/COMPUTATIONAL_RESOURCES.md) |
+| 更新后验证与研究方向 | [验证/不确定性](../ACME/analysis_20261024/VALIDATION_UNCERTAINTY.md)、蓝图第6–7节 |
+| 引文版本 | [工作引文库](../research/reading_20261024/working_library.bib)、[来源索引](../ACME/analysis_20261024/SOURCE_INDEX.md) |
+
+历史实验不参与当前文章贡献；其[状态与恢复位置](../archive/EXPERIMENT_HISTORY.md)独立保留。

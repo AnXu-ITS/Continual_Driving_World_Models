@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-24",
+  "article_type": "review_without_original_experiments",
+  "baseline_commit": "09f5ed4044c3b788c208719e36f53f00ef4d59bd",
+  "retired_file_count": 2175,
+  "retired_bytes": 144304081,
+  "recycled_run_files": 1869,
+  "recycled_run_bytes": 8682892004,
+  "retained_run_zip": "archive/migration_packages/verified_20261014/TIV_Migration_Part2_Experiment_Data.zip",
+  "retained_run_zip_sha256": "82cc01a045f841ee709dd99247d41ed59cd2336a3d570abf8f60c582add45889",
+  "method": "Each recycled run file was SHA-256 matched against the retained ZIP before Windows Recycle Bin transfer; Git files were matched against a complete Git archive before moves.",
+  "source_counts_unchanged": {
+    "literature": 191,
+    "extracted_texts": 170,
+    "local_pdfs": 189,
+    "industry_claims": 114
+  },
+  "navigation_snapshots": [
+    {
+      "path": "README.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/README.md",
+      "sha256": "bfd6c80d08e1bec3db969f39bd0294b8983d5f2d4d97d75eeb901fe30236846e"
+    },
+    {
+      "path": "README.en.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/README.en.md",
+      "sha256": "66349d96cb0588497e8f100d43dbf212b4c3f1ba130e01f75fcd5710ed30caeb"
+    },
+    {
+      "path": "research/README.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/research/README.md",
+      "sha256": "9933b8dca6104452164c454bd5da10bb75f33203eeecaeb17a9bea7e589517fc"
+    },
+    {
+      "path": "research/Survey_paper/README.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/research/Survey_paper/README.md",
+      "sha256": "c8d225a604c5a013aff14194e343f5fefc852bd02e74dc83226cb455d033723e"
+    },
+    {
+      "path": "research/evidence/README.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/research/evidence/README.md",
+      "sha256": "132b8d4beba973a36e328293019785676107b0093d24a83224e74c6aaa830462"
+    },
+    {
+      "path": "docs/RESEARCH_MAP.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/docs/RESEARCH_MAP.md",
+      "sha256": "79ef76a9a16e9722658ae5b1ee92f8fff93fc1c2bc82d03bc849e395d67a23a0"
+    },
+    {
+      "path": "docs/DATA_AVAILABILITY.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/docs/DATA_AVAILABILITY.md",
+      "sha256": "0520f5b1e5803e124ced5b0731575f6930f703d8246ff108d1e9e30823aa79f3"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/CONTRIBUTING.md",
+      "sha256": "61ce65b66b6146edff8a17636017599c7b86f02ed6b525334dfc9db11cff8c54"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/.github/workflows/validate.yml",
+      "sha256": "ad646e605fc859464d33d8e0586231cbfba6cae6465a76cc02a54c9c91c4492c"
+    },
+    {
+      "path": "requirements-validation.txt",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/requirements-validation.txt",
+      "sha256": "a1432b629e5afc21312529f19a12dc08b81456d4a58b098950cf7a54374dc0f5"
+    },
+    {
+      "path": ".gitignore",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/.gitignore",
+      "sha256": "19f1a6ae7c6f241c3fa9b927d22cd7f0ccc0555daedcd8400785812a22acb7cf"
+    },
+    {
+      "path": "catalog/research_status.json",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/catalog/research_status.json",
+      "sha256": "e24d37a515844b0d804a79adec9cd1e174e497def52deeb0194849a95ae208b3"
+    },
+    {
+      "path": "archive/README.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/archive/README.md",
+      "sha256": "6772b07a6fc84dbe28eea926cfc4b5b88d0baa910c6fe42f6801990f70386f30"
+    },
+    {
+      "path": "ACME/POSITIONING.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/ACME/POSITIONING.md",
+      "sha256": "669f6d37e6fb396fbe29ba395bc209d4a4df10caff2a47641545e9e9a822a1c9"
+    },
+    {
+      "path": "docs/RESOLUTION_20261024.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/docs/RESOLUTION_20261024.md",
+      "sha256": "d6f07eb20fc821fddbea7bf6d3b3553881774fa53dea7b266cd5405f58b69914"
+    },
+    {
+      "path": "catalog/navigation.json",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/catalog/navigation.json",
+      "sha256": "bf6a40e9887e185467543c3b7993ef48d5ee92e4d268cc959c2f37cae9959a7c"
+    },
+    {
+      "path": "ACME/README.md",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/ACME/README.md",
+      "sha256": "eb844dc854bebbb8dd55f359d76e1bc150587f71560791329fe0c7a83c7244b7"
+    },
+    {
+      "path": "catalog/source_packages.json",
+      "archive_path": "archive/navigation_before_acme_cleanup_20261024/catalog/source_packages.json",
+      "sha256": "80b67ab1c3ad435a1ab99f41c1c1b017c89749c6a64d4989b67983f3f784ee97"
+    }
+  ]
+}

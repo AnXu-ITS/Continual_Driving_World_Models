@@ -1,10 +1,10 @@
-# 更新本研究仓库
+# 维护ACME综述资料
 
-1. 原始171条登记、146行账本、旧笔记与源语料保持可追溯。新文献和修订先进入独立增量层，记录URL、实际版本、日期、核读范围和纳排理由；用构建器合并当前索引。新ID不可复用。
-2. 产业论断保留`source_ids / source_urls / local_locators / evidence_type / cl_status / limitation / survey_use`；区分公司披露、作者实验、综述推论。新来源日期不覆盖旧核查日期。
-3. 当前文章为纯综述。历史E1–E5/HIL结果、冻结配置、失败与中断记录不覆盖；修复旧实验不是本篇写作前提。
-4. 对当前导航的改写先保存旧字节，记录快照和哈希，再更新`assets.json`。不能只刷新哈希掩盖原始证据变化。
-5. 执行`python scripts/build_catalog.py`，然后`python scripts/build_catalog.py --check`、`python scripts/verify_repository.py`和`python scripts/verify_enrichment.py`。本机可用`--local-sources`复核已读PDF哈希。
-6. 提交只选本任务路径，检查差异与来源/论断链接。第三方PDF/权重/数据继续按已有权利与可用性保存；当前新PDF不随Git再分发。
+1. 当前范围为AD世界模型持续学习；机器人学用于条件化迁移分析，产业来源用于计算职责和工程约束。文章不包含自有实验。
+2. 原始登记、账本、源文本和逐条来源可追溯；新材料使用增量层，记录版本、日期、核读范围、纳排原因和限制，不复用ID。
+3. 产业事实区分公司披露、论文作者结果、综述推论；不把更新流程、缓存、OTA或产品名称当作已验证的持续保持。
+4. 改写当前导航前保存旧字节和哈希。移动资产保留原始source与sha256，另记当前可用位置；不刷新哈希掩盖证据变化。
+5. 运行README列出的6项检查。必要时使用verify_enrichment.py和verify_acme_analysis.py的--local-sources，以及verify_cleanup.py的--local-archive检查本地材料。
+6. 只提交本任务路径。原PDF、权重、大型实验数据及厂商软件不重新加入当前树。历史实验修复需要单独任务，不受旧自动执行章程驱动。
 
-[本轮文献方法](research/reading_20261024/METHODS.md)说明真实检索与单一编码范围。旧章程、PASS标签和自动执行开关都具有历史版本范围，不构成新的实验授权。
+[文献方法](research/reading_20261024/METHODS.md) · [整理记录](docs/CLEANUP_20261024.md) · [写作蓝图](ACME/WRITING_BLUEPRINT.md)。

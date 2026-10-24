@@ -1,6 +1,6 @@
 {
   "date": "2026-10-22",
-  "scope": "Evidence reconciliation, not new experiment execution",
+  "scope": "Historical experiment statuses retained; current article is an ACME review without original experiments",
   "components": [
     {
       "id": "E1",
@@ -9,6 +9,14 @@
       "limitations": "不支持等效、道路安全或真实道路泛化。",
       "evidence_paths": [
         "research/Experiment/results/charter_v1/RESULTS.md"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "research/Experiment/results/charter_v1/RESULTS.md",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/research/Experiment/results/charter_v1/RESULTS.md",
+          "sha256": "154455d465b9ea59e8fe4428ee7764c3203f38f5830b01d5d2d76e396f55ed08",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/research/Experiment/results/charter_v1/RESULTS.md"
+        }
       ]
     },
     {
@@ -18,6 +26,14 @@
       "limitations": "4 MB在M1未触发容量约束，不能称纯粹有效预算对照。",
       "evidence_paths": [
         "research/Experiment/results/charter_v1/tables/buffer_ledger.csv"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "research/Experiment/results/charter_v1/tables/buffer_ledger.csv",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/research/Experiment/results/charter_v1/tables/buffer_ledger.csv",
+          "sha256": "6a227fcdd4bc231770ad24c68b731191e9ec0078295ebf6a0d92e5630d91c5b1",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/research/Experiment/results/charter_v1/tables/buffer_ledger.csv"
+        }
       ]
     },
     {
@@ -27,6 +43,14 @@
       "limitations": "许可/来源与部分交付源码版本链仍缺；区间跨零。",
       "evidence_paths": [
         "research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt",
+          "sha256": "71b8e0bf497aa906b31e228df786ad97c15cd4b4c5dd927cf06c0d486731f54c",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt"
+        }
       ]
     },
     {
@@ -37,6 +61,20 @@
       "evidence_paths": [
         "EAAI/E4_AUDIT_AND_REBUILD.md",
         "project_admin/e4_audit_20261014/checkpoint_timing.json"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "EAAI/E4_AUDIT_AND_REBUILD.md",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/EAAI/E4_AUDIT_AND_REBUILD.md",
+          "sha256": "e89b02c1eefc1df712d7863bae189c0572d779a9aa1d13b746c5bc677a724956",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/EAAI/E4_AUDIT_AND_REBUILD.md"
+        },
+        {
+          "original_path": "project_admin/e4_audit_20261014/checkpoint_timing.json",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/project_admin/e4_audit_20261014/checkpoint_timing.json",
+          "sha256": "d67f16ee32a87a268f391f2a25a910759f45e80fe99946a6da7db6bb5a37b394",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/project_admin/e4_audit_20261014/checkpoint_timing.json"
+        }
       ]
     },
     {
@@ -46,6 +84,14 @@
       "limitations": "没有v2正式训练或台架结果。",
       "evidence_paths": [
         "EAAI/E4_V2_DESIGN.md"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "EAAI/E4_V2_DESIGN.md",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/EAAI/E4_V2_DESIGN.md",
+          "sha256": "6d86b84df15416742d63b13d48d68ae2ad66334f1f600f54748e49b4310247e0",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/EAAI/E4_V2_DESIGN.md"
+        }
       ]
     },
     {
@@ -56,6 +102,20 @@
       "evidence_paths": [
         "research/Experiment/deliveries/E5_supplement/04_Status/E5_FINAL_STATUS_SUMMARY.md",
         "research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "research/Experiment/deliveries/E5_supplement/04_Status/E5_FINAL_STATUS_SUMMARY.md",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/research/Experiment/deliveries/E5_supplement/04_Status/E5_FINAL_STATUS_SUMMARY.md",
+          "sha256": "ae99a7e5c8495af93e011add1d890d086c5683bd86ca4437b17f3cfc2ac8af03",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/research/Experiment/deliveries/E5_supplement/04_Status/E5_FINAL_STATUS_SUMMARY.md"
+        },
+        {
+          "original_path": "research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt",
+          "sha256": "71b8e0bf497aa906b31e228df786ad97c15cd4b4c5dd927cf06c0d486731f54c",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/research/Experiment/.research/experiment_only/supplement_audit_20261013/WRITING_MATERIAL_READINESS.txt"
+        }
       ]
     },
     {
@@ -65,6 +125,14 @@
       "limitations": "没有v2正式矩阵，不构成驾驶或安全效用证明。",
       "evidence_paths": [
         "research/Experiment/deliveries/E5_paper_package/03_E5_v2_Development/Gate_B_FAIL/gate_b_planner.json"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "research/Experiment/deliveries/E5_paper_package/03_E5_v2_Development/Gate_B_FAIL/gate_b_planner.json",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/research/Experiment/deliveries/E5_paper_package/03_E5_v2_Development/Gate_B_FAIL/gate_b_planner.json",
+          "sha256": "92b71497a8b7893e6bde5255c27f2a720086a914bab7137f1c9bf01076af8353",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/research/Experiment/deliveries/E5_paper_package/03_E5_v2_Development/Gate_B_FAIL/gate_b_planner.json"
+        }
       ]
     },
     {
@@ -76,6 +144,26 @@
         "hil_v1/STATE.json",
         "hil_v1/evidence/hardware_single_wm_batch_01/wm_normal_01/analysis.json",
         "hil_v1/evidence/live_session_01/session_final.json"
+      ],
+      "archived_evidence": [
+        {
+          "original_path": "hil_v1/STATE.json",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/hil_v1/STATE.json",
+          "sha256": "a6cdb2e4f648000b5b276266655201490574293170d37e87c794388768c5faa7",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/hil_v1/STATE.json"
+        },
+        {
+          "original_path": "hil_v1/evidence/hardware_single_wm_batch_01/wm_normal_01/analysis.json",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/hil_v1/evidence/hardware_single_wm_batch_01/wm_normal_01/analysis.json",
+          "sha256": "9740a8c8aabaed5843612f3ea9ae21a53c1f2265f9e8f348685432b3df9fcee4",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/hil_v1/evidence/hardware_single_wm_batch_01/wm_normal_01/analysis.json"
+        },
+        {
+          "original_path": "hil_v1/evidence/live_session_01/session_final.json",
+          "archive_workspace_path": "archive/retired_experiments_20261024/repository/hil_v1/evidence/live_session_01/session_final.json",
+          "sha256": "ad5153988a3e35ff2b9e113efa553daa1365398d83f9fb01f4af9187dcfee54b",
+          "git_url": "https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/hil_v1/evidence/live_session_01/session_final.json"
+        }
       ]
     }
   ],
@@ -84,9 +172,10 @@
     "type": "critical_engineering_survey",
     "original_experiments_in_article": false,
     "experiment_repair_required_for_writing": false,
-    "current_report": "docs/RESOLUTION_20261024.md",
+    "current_report": "ACME/PROJECT_STATUS.md",
     "target_venue": "Archives of Computational Methods in Engineering (preparation)",
     "previous_target_venue": "Engineering Applications of Artificial Intelligence",
-    "computational_analysis": "ACME/README.md"
+    "computational_analysis": "ACME/README.md",
+    "writing_blueprint": "ACME/WRITING_BLUEPRINT.md"
   }
 }

@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "command": "python scripts/build_catalog.py --check",
+      "exit_code": 0,
+      "stdout": "Catalog OK",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_repository.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"scope\": \"Repository integrity and current navigation; no training, hardware or external source re-review\",\n  \"imported_files_checked\": 616,\n  \"legacy_archive_references_checked\": 431,\n  \"local_archive_bytes_checked\": false,\n  \"papers\": 191,\n  \"claims\": 114,\n  \"current_local_links_checked\": 583,\n  \"errors\": [],\n  \"passed\": true\n}",
+      "stderr": "",
+      "note": "Rerun after final report file became available; only initial failure was its previously absent link target."
+    },
+    {
+      "command": "python scripts/verify_enrichment.py --local-sources",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"targeted_reviews\": 46,\n  \"new_papers\": 19,\n  \"local_source_pdfs_checked\": 45,\n  \"errors\": []\n}",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/build_acme_analysis.py --check",
+      "exit_code": 0,
+      "stdout": "ACME tables OK",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_acme_analysis.py --local-sources",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"resource_rows\": 22,\n  \"interface_cases\": 7,\n  \"analysis_claims\": 12,\n  \"local_source_hashes_checked\": 27,\n  \"errors\": []\n}",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_cleanup.py --local-archive",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"retired_references_checked\": 2175,\n  \"navigation_snapshots_checked\": 18,\n  \"local_archived_files_hashed\": 2175,\n  \"local_snapshot_and_run_zip_hashed\": true,\n  \"errors\": []\n}",
+      "stderr": ""
+    }
+  ],
+  "passed": true,
+  "scope": "Survey source integrity, archive identities and current navigation; no experiments",
+  "workspace_archive": {
+    "archived_files_checked": 17065,
+    "passed": true,
+    "errors": []
+  },
+  "all_registered_local_pdfs": {
+    "checked": 189,
+    "passed": true,
+    "errors": []
+  },
+  "recycle_bin": {
+    "status": "confirmed_in_windows_recycle_bin",
+    "api": "IFileOperation with RECYCLEONDELETE and ADDUNDORECORD",
+    "file_count": 1869,
+    "bytes": 8682892004
+  },
+  "git_whitespace_check": {
+    "passed": true,
+    "cr_at_eol_allowed": "Historical navigation snapshots preserve original CRLF bytes."
+  }
+}

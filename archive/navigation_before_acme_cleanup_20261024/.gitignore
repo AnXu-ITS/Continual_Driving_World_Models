@@ -1,0 +1,28 @@
+# Runtime caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+# External assets are declared in catalog/assets.json
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.parquet
+*.zip
+*.7z
+*.tar.gz
+!hil_v1/evidence/candidate_development_700501/*.pt
+hil_v1/build/
+hil_v1/toolchains/
+*.slxc
+*.mldatx
+*_slrealtime_rtw/
+slprj/
+tools/speedgoat/installers/
+tools/speedgoat/logs/
+reports/local/

@@ -1,8 +1,0 @@
-{
-  "revision": "vnext_implementation_1",
-  "E_gap_aggregation": "equal origins within episode, then equal episodes",
-  "origins": "0,stride,2*stride,... before episode end",
-  "short_training_windows": "right padded and masked; burn_in=min(history,valid_length-1)",
-  "gap_definition": "longitudinal_position_difference",
-  "candidate_regret": "gap proxy only; absorbing terminal padding"
-}

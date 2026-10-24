@@ -16,7 +16,7 @@
 | 邻近综述差异不清 | 比较S07/X06/X13/N08/N11/N12的已有贡献与本文增量 | [综述差异表](../research/reading_20261024/SYNTHESIS.md)；移除无依据“首次”定位 |
 | 方法记录不足 | 保存实际定向查询、纳排理由、版本和获取日志；明确单一编码者 | [文献方法](../research/reading_20261024/METHODS.md)，不伪造历史检索量或双人筛选 |
 | 机制与评价表缺口 | 形成机制—条件—成本表、评价接口表、46项逐研究矩阵和10条核心论断链 | [写作综合](../research/reading_20261024/SYNTHESIS.md) · [CSV矩阵](../research/reading_20261024/evidence_matrix.csv) |
-| EAAI最新要求读取失败 | 经官方浏览器页面取得作者指南，核对survey类型、篇幅、匿名审稿和摘要要求 | [投稿要求](../EAAI/VENUE_REQUIREMENTS_20261024.md)；旧403问题已解除 |
+| EAAI最新要求读取失败 | 经官方浏览器页面取得作者指南，核对survey类型、篇幅、匿名审稿和摘要要求 | [投稿要求](https://github.com/AnXu-ITS/Continual_Driving_World_Models/blob/09f5ed4044c3b788c208719e36f53f00ef4d59bd/EAAI/VENUE_REQUIREMENTS_20261024.md)；旧403问题已解除 |
 | 企业调研补充 | 六个主体案例深析，三个次级案例边界核对；22条来源、21条论断 | [产业分析](../EAAI/industry/updates_20261024/ANALYSIS.md)，全库114条产业论断 |
 | 当前页面仍以实验为主线 | 更新定位、入口和状态；旧页面原字节归档 | 纯综述路线生效；E1–E5/HIL状态和数据原样保留 |
 

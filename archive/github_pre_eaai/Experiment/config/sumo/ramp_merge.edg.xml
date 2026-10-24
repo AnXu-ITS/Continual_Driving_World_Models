@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<edges>
-  <!-- 汇入点上游：单车道主线 -->
-  <edge id="main_in" from="A" to="J" priority="10" numLanes="1" speed="30.0"/>
-  <!-- 汇入点下游：双车道（lane 0 直行主线，lane 1 加速车道） -->
-  <edge id="main_out" from="J" to="B" priority="10" numLanes="2" speed="30.0"/>
-  <!-- 匝道：并入 main_out 的 lane 1（加速车道） -->
-  <edge id="ramp" from="R" to="J" priority="2" numLanes="1" speed="30.0"/>
-</edges>

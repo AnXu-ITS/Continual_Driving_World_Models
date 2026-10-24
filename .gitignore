@@ -6,7 +6,8 @@ __pycache__/
 venv/
 .env
 .env.*
-# External assets are declared in catalog/assets.json
+# Third-party and historical large assets remain local
+*.pdf
 *.pt
 *.pth
 *.ckpt
@@ -16,13 +17,12 @@ venv/
 *.zip
 *.7z
 *.tar.gz
-!hil_v1/evidence/candidate_development_700501/*.pt
-hil_v1/build/
-hil_v1/toolchains/
 *.slxc
 *.mldatx
 *_slrealtime_rtw/
 slprj/
-tools/speedgoat/installers/
-tools/speedgoat/logs/
 reports/local/
+# Retired experiments are recoverable from archive metadata and Git history
+/research/Experiment/
+/hil_v1/
+/tools/
