@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-25",
+  "passed": true,
+  "original_snapshot_sha256_verified": true,
+  "revised_blueprint_sha256": "5d0ac20dbdaebe2945b4b50ad6854d0bf54b0c1dab104609e8019d92d77be7bc",
+  "chapter_weights": [
+    6,
+    6,
+    12,
+    23,
+    17,
+    11,
+    13,
+    9,
+    3
+  ],
+  "chapter_weight_sum": 100,
+  "capability_dimensions": 6,
+  "checks": [
+    {
+      "command": "python scripts/build_catalog.py --check",
+      "exit_code": 0,
+      "stdout": "Catalog OK",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_repository.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"scope\": \"Repository integrity and current navigation; no training, hardware or external source re-review\",\n  \"imported_files_checked\": 616,\n  \"legacy_archive_references_checked\": 431,\n  \"local_archive_bytes_checked\": false,\n  \"papers\": 191,\n  \"claims\": 114,\n  \"current_local_links_checked\": 592,\n  \"errors\": [],\n  \"passed\": true\n}",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_enrichment.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"targeted_reviews\": 46,\n  \"new_papers\": 19,\n  \"local_source_pdfs_checked\": 0,\n  \"errors\": []\n}",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/build_acme_analysis.py --check",
+      "exit_code": 0,
+      "stdout": "ACME tables OK",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_acme_analysis.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"resource_rows\": 22,\n  \"interface_cases\": 7,\n  \"analysis_claims\": 12,\n  \"local_source_hashes_checked\": 0,\n  \"errors\": []\n}",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/verify_cleanup.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"retired_references_checked\": 2175,\n  \"navigation_snapshots_checked\": 18,\n  \"local_archived_files_hashed\": 0,\n  \"local_snapshot_and_run_zip_hashed\": false,\n  \"errors\": []\n}",
+      "stderr": ""
+    }
+  ],
+  "scope": "Blueprint, navigation and evidence integrity; no new experiments or blanket source recoding.",
+  "mechanism_selection_scenarios": 7
+}
